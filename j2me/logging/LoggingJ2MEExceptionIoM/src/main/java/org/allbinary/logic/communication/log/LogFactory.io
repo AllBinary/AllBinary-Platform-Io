@@ -1,0 +1,90 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.log
+// jclass LogFactory extends Object
+LogFactory__sinit := 0
+LogFactory__sv_LOG := 0
+LogFactory__sget_LOG := method(
+    LogFactory__clinit()
+    return LogFactory__sv_LOG
+    0
+)
+LogFactory__sset_LOG := method(v,
+    LogFactory__clinit()
+    LogFactory__sv_LOG = v
+    return v
+    0
+)
+LogFactory__clinit := method(
+    if(LogFactory__sinit != 0, return 0)
+    LogFactory__sinit = 1
+    Object__clinit()
+    LogFactory__sv_LOG = Log__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+    return 0
+    0
+)
+LogFactory__initFields := method(this,
+    return 0
+    0
+)
+LogFactory__init_0 := method(this,
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    return LogFactory__initFields(this)
+    0
+)
+LogFactory__new_0 := method(
+    this := 0
+    LogFactory__clinit()
+    this = jnew(jcid_LogFactory, jsize_LogFactory)
+    LogFactory__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+LogFactory__s_getInstanceD_0 := method(
+    l_stringUtil := 0; l_nullUtil := 0
+    LogFactory__clinit()
+    l_stringUtil = StringUtil__s_getInstance_0()
+    if(jexc != 0, return 0)
+    l_nullUtil = NullUtil__s_getInstance_0()
+    if(jexc != 0, return 0)
+    return Log__new_4(jgetf_EMPTY_STRING(l_stringUtil), jgetf_NULL_OBJECT(l_nullUtil), jgetf_EMPTY_STRING(l_stringUtil), jgetf_NULL_OBJECT(l_nullUtil))
+    return 0
+    0
+)
+LogFactory__s_getInstance_4__pSOSO := method(p_specialMessage, p_anyType, p_functionName, p_exception,
+    l_specialMessage := 0; l_anyType := 0; l_functionName := 0; l_exception := 0
+    LogFactory__clinit()
+    l_specialMessage = p_specialMessage
+    l_anyType = p_anyType
+    l_functionName = p_functionName
+    l_exception = p_exception
+    return Log__new_4(l_specialMessage, l_anyType, l_functionName, l_exception)
+    return 0
+    0
+)
+LogFactory__s_getInstanceF_3__pSOS := method(p_specialMessage, p_anyType, p_functionName,
+    l_specialMessage := 0; l_anyType := 0; l_functionName := 0
+    LogFactory__clinit()
+    l_specialMessage = p_specialMessage
+    l_anyType = p_anyType
+    l_functionName = p_functionName
+    return LogFactory__sget_LOG()
+    return 0
+    0
+)
+

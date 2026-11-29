@@ -1,0 +1,81 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.physics.movement
+// jclass XYOscillateVelocityMovement extends BasicConstantVelocityMovement
+// jfield XYOscillateVelocityMovement oscillateMin oscillateMax oscillate oscillatePositive
+XYOscillateVelocityMovement__sinit := 0
+XYOscillateVelocityMovement__clinit := method(
+    if(XYOscillateVelocityMovement__sinit != 0, return 0)
+    XYOscillateVelocityMovement__sinit = 1
+    BasicConstantVelocityMovement__clinit()
+    return 0
+    0
+)
+XYOscillateVelocityMovement__initFields := method(this,
+    return 0
+    0
+)
+XYOscillateVelocityMovement__init_3 := method(this, p_speedBasicDecimal, p_oscillateMin, p_oscillateMax,
+    l_speedBasicDecimal := 0; l_oscillateMin := 0; l_oscillateMax := 0
+    l_speedBasicDecimal = p_speedBasicDecimal
+    l_oscillateMin = p_oscillateMin
+    l_oscillateMax = p_oscillateMax
+    BasicConstantVelocityMovement__init_2(this, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))))
+    if(jexc != 0, return 0)
+    XYOscillateVelocityMovement__initFields(this)
+    XYOscillateVelocityMovement__uset_oscillateMin(this, l_oscillateMin)
+    XYOscillateVelocityMovement__uset_oscillateMax(this, l_oscillateMax)
+    return 0
+    0
+)
+XYOscillateVelocityMovement__new_3 := method(p_speedBasicDecimal, p_oscillateMin, p_oscillateMax,
+    this := 0
+    XYOscillateVelocityMovement__clinit()
+    this = jnew(jcid_XYOscillateVelocityMovement, jsize_XYOscillateVelocityMovement)
+    XYOscillateVelocityMovement__init_3(this, p_speedBasicDecimal, p_oscillateMin, p_oscillateMax)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+XYOscillateVelocityMovement__m_process_1__pO := method(this, p_layer,
+    l_layer := 0
+    l_layer = p_layer
+    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+    if(jexc != 0, return 0)
+    if(if(XYOscillateVelocityMovement__uget_oscillate(this) < XYOscillateVelocityMovement__uget_oscillateMin(this), 1, 0) != 0,
+        XYOscillateVelocityMovement__uset_oscillatePositive(this, 1)
+        jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(jm_getVelocityProperties_0(this)), 3000)
+        if(jexc != 0, return 0)
+    ,
+        if(if(XYOscillateVelocityMovement__uget_oscillate(this) > XYOscillateVelocityMovement__uget_oscillateMax(this), 1, 0) != 0,
+            XYOscillateVelocityMovement__uset_oscillatePositive(this, 0)
+            jm_subtractint_1__hI(jm_getVelocityYBasicDecimalP_0(jm_getVelocityProperties_0(this)), 3000)
+            if(jexc != 0, return 0)
+        )
+    )
+    if(XYOscillateVelocityMovement__uget_oscillatePositive(this) != 0,
+        XYOscillateVelocityMovement__uset_oscillate(this, ji(XYOscillateVelocityMovement__uget_oscillate(this) + 1))
+        jm_addint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 5000)
+        if(jexc != 0, return 0)
+    ,
+        XYOscillateVelocityMovement__uset_oscillate(this, ji(XYOscillateVelocityMovement__uget_oscillate(this) - 1))
+        jm_subtractint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 5000)
+        if(jexc != 0, return 0)
+    )
+    return 0
+    0
+)
+

@@ -1,0 +1,298 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction
+// jclass TransactionResult extends Object implements TransactionResultInterface
+// jfield TransactionResult logUtil commonStrings keyValuePairs result
+TransactionResult__sinit := 0
+TransactionResult__clinit := method(
+    if(TransactionResult__sinit != 0, return 0)
+    TransactionResult__sinit = 1
+    Object__clinit()
+    return 0
+    0
+)
+TransactionResult__initFields := method(this,
+    TransactionResult__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if(jexc != 0, return 0)
+    TransactionResult__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+TransactionResult__init_1 := method(this, p_result,
+    l_result := 0; l_tokenizer := 0; l_tokens := 0; l_tokenizer2 := 0; l_hashtable := 0; l_e := 0; l_exceptionMessage := 0
+    l_result = p_result
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    TransactionResult__initFields(this)
+    while(true,
+        TransactionResult__uset_result(this, l_result)
+        l_tokenizer = Tokenizer__new_1(jgetf_AMPERSAND(CommonSeps__s_getInstance_0()))
+        if(jexc != 0, break)
+        l_tokens = jm_getTokensFromString_2__hSO(l_tokenizer, l_result, BasicArrayListD__new_0())
+        if(jexc != 0, break)
+        l_tokenizer2 = Tokenizer__new_1(jgetf_EQUALS(CommonSeps__s_getInstance_0()))
+        if(jexc != 0, break)
+        l_hashtable = jm_getTokens_1__hO(l_tokenizer2, l_tokens)
+        if(jexc != 0, break)
+        jm_putAll_1__hO(TransactionResult__uget_keyValuePairs(this), l_hashtable)
+        if(jexc != 0, break)
+        break
+    )
+    if((jexc != 0) and ((jr_catch(jcid_Exception)) != 0),
+        l_e = jexc
+        jexc = 0
+        l_exceptionMessage = jr_str(jr_lit("jls_9b11c3b4d5c86d89"))
+        jm_putF_3__hSOS(TransactionResult__uget_logUtil(this), l_exceptionMessage, this, jgetf_CONSTRUCTOR(TransactionResult__uget_commonStrings(this)))
+        if(jexc != 0, return 0)
+    )
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+TransactionResult__new_1 := method(p_result,
+    this := 0
+    TransactionResult__clinit()
+    this = jnew(jcid_TransactionResult, jsize_TransactionResult)
+    TransactionResult__init_1(this, p_result)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+TransactionResult__init_b_1 := method(this, p_keyValuePairs,
+    l_keyValuePairs := 0
+    l_keyValuePairs = p_keyValuePairs
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    TransactionResult__initFields(this)
+    l_keyValuePairs = l_keyValuePairs
+    TransactionResult__uset_result(this, jr_str(jr_lit("jls_d8445f66e226d21a")))
+    return 0
+    0
+)
+TransactionResult__new_b_1 := method(p_keyValuePairs,
+    this := 0
+    TransactionResult__clinit()
+    this = jnew(jcid_TransactionResult, jsize_TransactionResult)
+    TransactionResult__init_b_1(this, p_keyValuePairs)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+TransactionResult__m_toString_0 := method(this,
+    return TransactionResult__uget_result(this)
+    return 0
+    0
+)
+TransactionResult__m_toHashMap_0 := method(this,
+    return TransactionResult__uget_keyValuePairs(this)
+    return 0
+    0
+)
+TransactionResult__m_getAllPossibleKeys_0 := method(this,
+    l_paymentTransactionKeysFactory := 0; l_verisignResponseKeys := 0
+    l_paymentTransactionKeysFactory = PaymentTransactionKeysFactory__s_getInstance_0()
+    if(jexc != 0, return 0)
+    l_verisignResponseKeys = BasicArrayListD__new_0()
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_RESULT(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_PNREF(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_RESPMSG(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_AUTHCODE(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_AVSADDR(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_AVSZIP(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_ORIGRESULT(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_STATUS(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_FRAUDCODE(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_FRAUDMSG(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_ERRCODE(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_SCORE(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_REASON1(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_REASON2(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_REASON3(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION1(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION2(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION3(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION4(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION5(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION6(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION7(l_paymentTransactionKeysFactory)))
+    if(jexc != 0, return 0)
+    return l_verisignResponseKeys
+    return 0
+    0
+)
+TransactionResult__m_getValues_0 := method(this,
+    l_keyVector := 0; l_valueVector := 0; l_size := 0; l_i := 0; jfirst_N71551 := 0; l_key := 0; l_stringUtil := 0
+    l_keyVector = jm_getAllPossibleKeys_0(this)
+    if(jexc != 0, return 0)
+    l_valueVector = BasicArrayListD__new_0()
+    if(jexc != 0, return 0)
+    l_size = jm_size_0(l_keyVector)
+    if(jexc != 0, return 0)
+    l_i = 0
+    jfirst_N71551 = 1
+    while(true,
+        if((jfirst_N71551 != 0) not, l_i = ji(l_i + 1))
+        jfirst_N71551 = 0
+        if((if(l_i < l_size, 1, 0) != 0) not, break)
+        l_key = jm_get_1__hI(l_keyVector, l_i)
+        if(jexc != 0, break)
+        if(jm_containsKey_1__hS(TransactionResult__uget_keyValuePairs(this), l_key) != 0,
+            jm_add_1__hU(l_valueVector, jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), l_key))
+            if(jexc != 0, break)
+        ,
+            l_stringUtil = StringUtil__s_getInstance_0()
+            if(jexc != 0, break)
+            jm_add_1__hS(l_valueVector, jgetf_EMPTY_STRING(l_stringUtil))
+            if(jexc != 0, break)
+        )
+    )
+    if(jexc != 0, return 0)
+    return l_valueVector
+    return 0
+    0
+)
+TransactionResult__m_getPnRef_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_PNREF(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getRespMsg_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_RESPMSG(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getResult_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_RESULT(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getScore_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_SCORE(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getStatus_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_STATUS(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getFraudCode_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_FRAUDCODE(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getFraudMsg_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_FRAUDMSG(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getOrigResult_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_ORIGRESULT(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getAvsAddr_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_AVSADDR(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getAvsZip_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_AVSZIP(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getErrCode_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_ERRCODE(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getException1_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION1(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getException2_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION2(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getException3_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION3(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getException4_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION4(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getException5_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION5(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getException6_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION6(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getException7_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION7(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getReason1_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_REASON1(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getReason2_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_REASON2(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+TransactionResult__m_getReason3_0 := method(this,
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_REASON3(PaymentTransactionKeysFactory__s_getInstance_0())))
+    return 0
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_9b11c3b4d5c86d89", list(84, 114, 97, 110, 115, 97, 99, 116, 105, 111, 110, 82, 101, 115, 117, 108, 116, 32, 67, 111, 110, 115, 116, 114, 117, 99, 116, 111, 114, 32, 70, 97, 105, 108, 101, 100))
+jlsc atPut("jls_d8445f66e226d21a", list(78, 101, 101, 100, 115, 32, 116, 111, 32, 104, 97, 118, 101, 32, 116, 104, 101, 32, 104, 97, 115, 104, 109, 97, 112, 32, 99, 111, 110, 118, 101, 114, 116, 101, 100, 32, 116, 111, 32, 115, 116, 114, 105, 110, 103, 32, 102, 111, 114, 32, 111, 116, 104, 101, 114, 32, 99, 111, 110, 115, 116, 114, 117, 99, 116, 111, 114))
+

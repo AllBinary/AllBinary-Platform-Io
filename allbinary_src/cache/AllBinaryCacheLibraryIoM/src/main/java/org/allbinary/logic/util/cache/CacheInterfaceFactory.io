@@ -1,0 +1,58 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2007 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.util.cache
+// jclass CacheInterfaceFactory extends Object
+CacheInterfaceFactory__sinit := 0
+CacheInterfaceFactory__clinit := method(
+    if(CacheInterfaceFactory__sinit != 0, return 0)
+    CacheInterfaceFactory__sinit = 1
+    Object__clinit()
+    return 0
+    0
+)
+CacheInterfaceFactory__initFields := method(this,
+    return 0
+    0
+)
+CacheInterfaceFactory__init_0 := method(this,
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    CacheInterfaceFactory__initFields(this)
+    return 0
+    0
+)
+CacheInterfaceFactory__new_0 := method(
+    this := 0
+    CacheInterfaceFactory__clinit()
+    this = jnew(jcid_CacheInterfaceFactory, jsize_CacheInterfaceFactory)
+    CacheInterfaceFactory__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+CacheInterfaceFactory__s_getInstance_2__pOO := method(p_cacheType, p_cachePolicy,
+    l_cacheType := 0; l_cachePolicy := 0
+    CacheInterfaceFactory__clinit()
+    l_cacheType = p_cacheType
+    l_cachePolicy = p_cachePolicy
+    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_e6bc6fd8a34a16ae")), jm_toString_0(l_cacheType))))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_e6bc6fd8a34a16ae", list(78, 111, 32, 115, 117, 99, 104, 32))
+

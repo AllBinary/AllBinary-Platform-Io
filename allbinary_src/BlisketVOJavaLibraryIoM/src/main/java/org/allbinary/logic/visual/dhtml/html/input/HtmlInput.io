@@ -1,0 +1,115 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.html.input
+// jclass HtmlInput extends HtmlTag
+// jfield HtmlInput END STARTINPUT ENDINPUT TYPE NAME before type name after
+HtmlInput__sinit := 0
+HtmlInput__clinit := method(
+    if(HtmlInput__sinit != 0, return 0)
+    HtmlInput__sinit = 1
+    HtmlTag__clinit()
+    return 0
+    0
+)
+HtmlInput__initFields := method(this,
+    HtmlInput__uset_END(this, jr_str(jr_lit("jls_60f0933a262c16b7")))
+    if(jexc != 0, return 0)
+    HtmlInput__uset_STARTINPUT(this, jr_str(jr_lit("jls_14054acb9be01ce1")))
+    if(jexc != 0, return 0)
+    HtmlInput__uset_ENDINPUT(this, jr_str(jr_lit("jls_e5aa5877a3f5e0b8")))
+    if(jexc != 0, return 0)
+    HtmlInput__uset_TYPE(this, jr_str(jr_lit("jls_da4727f4c5b530ab")))
+    if(jexc != 0, return 0)
+    HtmlInput__uset_NAME(this, jr_str(jr_lit("jls_7317348a7a2e145a")))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+HtmlInput__init_4 := method(this, p_before, p_type, p_name, p_after,
+    l_before := 0; l_type := 0; l_name := 0; l_after := 0
+    l_before = p_before
+    l_type = p_type
+    l_name = p_name
+    l_after = p_after
+    HtmlTag__init_0(this)
+    if(jexc != 0, return 0)
+    HtmlInput__initFields(this)
+    HtmlInput__uset_before(this, l_before)
+    HtmlInput__uset_type(this, l_type)
+    HtmlInput__uset_name(this, l_name)
+    HtmlInput__uset_after(this, l_after)
+    return 0
+    0
+)
+HtmlInput__new_4 := method(p_before, p_type, p_name, p_after,
+    this := 0
+    HtmlInput__clinit()
+    this = jnew(jcid_HtmlInput, jsize_HtmlInput)
+    HtmlInput__init_4(this, p_before, p_type, p_name, p_after)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+HtmlInput__m_toString_0 := method(this,
+    l_stringUtil := 0; l_result := 0; l_attributeKeys := 0; l_attributeSize := 0; l_i := 0; jfirst_N67178 := 0; l_key := 0; l_value := 0
+    l_stringUtil = StringUtil__s_getInstance_0()
+    if(jexc != 0, return 0)
+    l_result = jgetf_EMPTY_STRING(l_stringUtil)
+    l_attributeKeys = jm_toArray_0(jm_keySet_0(HtmlInput__uget_otherAttributes(this)))
+    if(jexc != 0, return 0)
+    l_attributeSize = jr_alen(l_attributeKeys)
+    l_result = HtmlInput__uget_before(this)
+    l_result = jr_concat(l_result, HtmlInput__uget_STARTINPUT(this))
+    l_result = jr_concat(l_result, HtmlInput__uget_TYPE(this))
+    l_result = jr_concat(l_result, HtmlInput__uget_type(this))
+    l_result = jr_concat(l_result, jr_str(jr_lit("jls_e40cccceb7367cbb")))
+    l_result = jr_concat(l_result, HtmlInput__uget_NAME(this))
+    l_result = jr_concat(l_result, HtmlInput__uget_name(this))
+    l_result = jr_concat(l_result, jr_str(jr_lit("jls_e40cccceb7367cbb")))
+    l_i = 0
+    jfirst_N67178 = 1
+    while(true,
+        if((jfirst_N67178 != 0) not, l_i = ji(l_i + 1))
+        jfirst_N67178 = 0
+        if((if(l_i < l_attributeSize, 1, 0) != 0) not, break)
+        l_key = jr_aget(l_attributeKeys, l_i)
+        if(jexc != 0, break)
+        l_value = jm_get_1__hS(HtmlInput__uget_otherAttributes(this), l_key)
+        if(jexc != 0, break)
+        if(if((if(l_value != 0, 1, 0) != 0) and (if(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0, 1, 0) != 0), 1, 0) != 0,
+            l_result = jr_concat(l_result, l_key)
+            l_result = jr_concat(l_result, jr_str(jr_lit("jls_0477fc9d21efa2ec")))
+            l_result = jr_concat(l_result, l_value)
+            l_result = jr_concat(l_result, jr_str(jr_lit("jls_e40cccceb7367cbb")))
+        )
+    )
+    if(jexc != 0, return 0)
+    l_result = jr_concat(l_result, HtmlInput__uget_END(this))
+    l_result = jr_concat(l_result, HtmlInput__uget_ENDINPUT(this))
+    l_result = jr_concat(l_result, HtmlInput__uget_after(this))
+    return l_result
+    return 0
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_60f0933a262c16b7", list(62))
+jlsc atPut("jls_14054acb9be01ce1", list(60, 73, 78, 80, 85, 84, 32))
+jlsc atPut("jls_e5aa5877a3f5e0b8", list(60, 47, 73, 78, 80, 85, 84, 62))
+jlsc atPut("jls_da4727f4c5b530ab", list(84, 89, 80, 69, 61, 34))
+jlsc atPut("jls_7317348a7a2e145a", list(78, 65, 77, 69, 61, 34))
+jlsc atPut("jls_e40cccceb7367cbb", list(34, 32))
+jlsc atPut("jls_0477fc9d21efa2ec", list(61, 34))
+

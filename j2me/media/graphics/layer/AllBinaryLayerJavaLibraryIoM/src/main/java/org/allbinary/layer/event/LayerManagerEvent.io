@@ -1,0 +1,87 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.layer.event
+// jclass LayerManagerEvent extends AllBinaryEventObject
+// jfield LayerManagerEvent layerInterface crud
+LayerManagerEvent__sinit := 0
+LayerManagerEvent__clinit := method(
+    if(LayerManagerEvent__sinit != 0, return 0)
+    LayerManagerEvent__sinit = 1
+    AllBinaryEventObject__clinit()
+    return 0
+    0
+)
+LayerManagerEvent__initFields := method(this,
+    LayerManagerEvent__uset_layerInterface(this, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+LayerManagerEvent__init_2 := method(this, p_layerManager, p_crud,
+    l_layerManager := 0; l_crud := 0
+    l_layerManager = p_layerManager
+    l_crud = p_crud
+    AllBinaryEventObject__init_1(this, l_layerManager)
+    if(jexc != 0, return 0)
+    LayerManagerEvent__initFields(this)
+    LayerManagerEvent__uset_crud(this, l_crud)
+    return 0
+    0
+)
+LayerManagerEvent__new_2 := method(p_layerManager, p_crud,
+    this := 0
+    LayerManagerEvent__clinit()
+    this = jnew(jcid_LayerManagerEvent, jsize_LayerManagerEvent)
+    LayerManagerEvent__init_2(this, p_layerManager, p_crud)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+LayerManagerEvent__m_getLayerInterface_0 := method(this,
+    return LayerManagerEvent__uget_layerInterface(this)
+    return 0
+    0
+)
+LayerManagerEvent__m_setLayerInterface_1__pO := method(this, p_layerInterface,
+    l_layerInterface := 0
+    l_layerInterface = p_layerInterface
+    LayerManagerEvent__uset_layerInterface(this, l_layerInterface)
+    return 0
+    0
+)
+LayerManagerEvent__m_toString_0 := method(this,
+    l_stringBuffer := 0
+    l_stringBuffer = StringMaker__new_0()
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4cb21c17e5a75a33")))
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5b15767b3f1437dd")))
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getLayerInterface_0(this)))
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_92ecae6c0946d404")))
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, LayerManagerEvent__uget_crud(this))
+    if(jexc != 0, return 0)
+    return jm_toString_0(l_stringBuffer)
+    return 0
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_4cb21c17e5a75a33", list(76, 97, 121, 101, 114, 77, 97, 110, 97, 103, 101, 114, 69, 118, 101, 110, 116, 58, 32, 10))
+jlsc atPut("jls_5b15767b3f1437dd", list(76, 97, 121, 101, 114, 73, 110, 116, 101, 114, 102, 97, 99, 101, 58, 32))
+jlsc atPut("jls_92ecae6c0946d404", list(10, 67, 82, 85, 68, 58, 32))
+

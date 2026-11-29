@@ -1,0 +1,36 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.device
+// jclass OpenGLESGraphicsFactory extends Object
+OpenGLESGraphicsFactory__sinit := 0
+OpenGLESGraphicsFactory__clinit := method(
+    if(OpenGLESGraphicsFactory__sinit != 0, return 0)
+    OpenGLESGraphicsFactory__sinit = 1
+    Object__clinit()
+    return 0
+    0
+)
+OpenGLESGraphicsFactory__initFields := method(this,
+    return 0
+    0
+)
+OpenGLESGraphicsFactory__init_0 := method(this,
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    return OpenGLESGraphicsFactory__initFields(this)
+    0
+)
+OpenGLESGraphicsFactory__new_0 := method(
+    this := 0
+    OpenGLESGraphicsFactory__clinit()
+    this = jnew(jcid_OpenGLESGraphicsFactory, jsize_OpenGLESGraphicsFactory)
+    OpenGLESGraphicsFactory__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+OpenGLESGraphicsFactory__m_getOpenGLESGraphicsInstance_0 := method(this,
+    return OpenGLESNullGraphicsFactory__s_getInstance_0()
+    return 0
+    0
+)
+

@@ -1,0 +1,365 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.io.file
+// jclass AbFile extends Object implements AbFileInterface
+// jfield AbFile file
+AbFile__sinit := 0
+AbFile__sv_NULL_FILE := 0
+AbFile__sget_NULL_FILE := method(
+    AbFile__clinit()
+    return AbFile__sv_NULL_FILE
+    0
+)
+AbFile__sset_NULL_FILE := method(v,
+    AbFile__clinit()
+    AbFile__sv_NULL_FILE = v
+    return v
+    0
+)
+AbFile__clinit := method(
+    if(AbFile__sinit != 0, return 0)
+    AbFile__sinit = 1
+    Object__clinit()
+    AbFile__sv_NULL_FILE = AbFile__s_createAbFileFromRawPath_1__hS(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    return 0
+    0
+)
+AbFile__initFields := method(this,
+    return 0
+    0
+)
+AbFile__s_createAbFileWithChild_2__pOS := method(p_file, p_childPathName,
+    l_file := 0; l_childPathName := 0
+    AbFile__clinit()
+    l_file = p_file
+    l_childPathName = p_childPathName
+    return AbFile__new_1(File__new_2(jm_getFile_0(l_file), l_childPathName))
+    return 0
+    0
+)
+AbFile__s_createAbFile_1__pS := method(p_filePath,
+    l_filePath := 0
+    AbFile__clinit()
+    l_filePath = p_filePath
+    return AbFile__new_1(File__new_1(jm_toFileSystemString_0(AbPath__new_2(l_filePath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))))
+    return 0
+    0
+)
+AbFile__s_createAbFilePathAndName_2__pSS := method(p_filePath, p_fileName,
+    l_filePath := 0; l_fileName := 0
+    AbFile__clinit()
+    l_filePath = p_filePath
+    l_fileName = p_fileName
+    return AbFile__new_1(File__new_2(jm_toFileSystemString_0(AbPath__new_2(l_filePath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))), l_fileName))
+    return 0
+    0
+)
+AbFile__s_createAbFileFromAbPath_1__pO := method(p_abPath,
+    l_abPath := 0
+    AbFile__clinit()
+    l_abPath = p_abPath
+    return AbFile__new_1(File__new_1(jm_toFileSystemString_0(l_abPath)))
+    return 0
+    0
+)
+AbFile__s_createAbFileFromRawPath_1__pS := method(p_filePath,
+    l_filePath := 0
+    AbFile__clinit()
+    l_filePath = p_filePath
+    return AbFile__new_1(File__new_1(l_filePath))
+    return 0
+    0
+)
+AbFile__init_1 := method(this, p_file,
+    l_file := 0
+    l_file = p_file
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    AbFile__initFields(this)
+    AbFile__uset_file(this, l_file)
+    return 0
+    0
+)
+AbFile__new_1 := method(p_file,
+    this := 0
+    AbFile__clinit()
+    this = jnew(jcid_AbFile, jsize_AbFile)
+    AbFile__init_1(this, p_file)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+AbFile__m_getFile_0 := method(this,
+    return AbFile__uget_file(this)
+    return 0
+    0
+)
+AbFile__m_getName_0 := method(this,
+    return jm_getName_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_getParent_0 := method(this,
+    return jm_getParent_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_getParentFile_0 := method(this,
+    return jm_getParentFile_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_getPath_0 := method(this,
+    return jm_getPath_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_isAbsolute_0 := method(this,
+    return jm_isAbsolute_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_getAbsolutePath_0 := method(this,
+    return jm_getAbsolutePath_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_getAbsoluteFile_0 := method(this,
+    return jm_getAbsoluteFile_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_getCanonicalPath_0 := method(this,
+    return jm_getCanonicalPath_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_getCanonicalFile_0 := method(this,
+    return jm_getCanonicalFile_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_toURI_0 := method(this,
+    return jm_toURI_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_canRead_0 := method(this,
+    return jm_canRead_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_canWrite_0 := method(this,
+    return jm_canWrite_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_exists_0 := method(this,
+    return jm_exists_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_isDirectory_0 := method(this,
+    return jm_isDirectory_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_isFile_0 := method(this,
+    return jm_isFile_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_isHidden_0 := method(this,
+    return jm_isHidden_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_lastModified_0 := method(this,
+    return jm_lastModified_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_length_0 := method(this,
+    return jm_length_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_createNewFile_0 := method(this,
+    return jm_createNewFile_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_delete_0 := method(this,
+    return jm_delete_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_deleteOnExit_0 := method(this,
+    jm_deleteOnExit_0(AbFile__uget_file(this))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+AbFile__m_list_0 := method(this,
+    return jm_list_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_listWithFilter_1__pO := method(this, p_filter,
+    l_filter := 0
+    l_filter = p_filter
+    return jm_list_1__hO(AbFile__uget_file(this), l_filter)
+    return 0
+    0
+)
+AbFile__m_listFiles_0 := method(this,
+    return jm_listFiles_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_listFilesFileNameFilter_1__pO := method(this, p_filter,
+    l_filter := 0
+    l_filter = p_filter
+    return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+    return 0
+    0
+)
+AbFile__m_listFilesFileFilter_1__pO := method(this, p_filter,
+    l_filter := 0
+    l_filter = p_filter
+    return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+    return 0
+    0
+)
+AbFile__m_mkdir_0 := method(this,
+    return jm_mkdir_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_mkdirs_0 := method(this,
+    return jm_mkdirs_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_renameTo_1__pO := method(this, p_dest,
+    l_dest := 0
+    l_dest = p_dest
+    return jm_renameTo_1__hO(AbFile__uget_file(this), jm_getFile_0(l_dest))
+    return 0
+    0
+)
+AbFile__m_setLastModified_1__pL := method(this, p_time,
+    l_time := 0
+    l_time = p_time
+    return jm_setLastModified_1__hL(AbFile__uget_file(this), l_time)
+    return 0
+    0
+)
+AbFile__m_setReadOnly_0 := method(this,
+    return jm_setReadOnly_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_setWritable_2__pZZ := method(this, p_writable, p_ownerOnly,
+    l_writable := 0; l_ownerOnly := 0
+    l_writable = p_writable
+    l_ownerOnly = p_ownerOnly
+    return jm_setExecutable_2__hZZ(AbFile__uget_file(this), l_writable, l_ownerOnly)
+    return 0
+    0
+)
+AbFile__m_setWritable_1__pZ := method(this, p_writable,
+    l_writable := 0
+    l_writable = p_writable
+    return jm_setWritable_1__hZ(AbFile__uget_file(this), l_writable)
+    return 0
+    0
+)
+AbFile__m_setReadable_2__pZZ := method(this, p_readable, p_ownerOnly,
+    l_readable := 0; l_ownerOnly := 0
+    l_readable = p_readable
+    l_ownerOnly = p_ownerOnly
+    return jm_setReadable_2__hZZ(AbFile__uget_file(this), l_readable, l_ownerOnly)
+    return 0
+    0
+)
+AbFile__m_setReadable_1__pZ := method(this, p_readable,
+    l_readable := 0
+    l_readable = p_readable
+    return jm_setReadable_1__hZ(AbFile__uget_file(this), l_readable)
+    return 0
+    0
+)
+AbFile__m_setExecutable_2__pZZ := method(this, p_executable, p_ownerOnly,
+    l_executable := 0; l_ownerOnly := 0
+    l_executable = p_executable
+    l_ownerOnly = p_ownerOnly
+    return jm_setExecutable_2__hZZ(AbFile__uget_file(this), l_executable, l_ownerOnly)
+    return 0
+    0
+)
+AbFile__m_setExecutable_1__pZ := method(this, p_executable,
+    l_executable := 0
+    l_executable = p_executable
+    return jm_setExecutable_1__hZ(AbFile__uget_file(this), l_executable)
+    return 0
+    0
+)
+AbFile__m_canExecute_0 := method(this,
+    return jm_canExecute_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_getTotalSpace_0 := method(this,
+    return jm_getTotalSpace_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_getFreeSpace_0 := method(this,
+    return jm_getFreeSpace_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_getUsableSpace_0 := method(this,
+    return jm_getUsableSpace_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_compareTo_1__pO := method(this, p_pathname,
+    l_pathname := 0
+    l_pathname = p_pathname
+    return jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname)
+    return 0
+    0
+)
+AbFile__m_equals_1__pO := method(this, p_obj,
+    l_obj := 0
+    l_obj = p_obj
+    return jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj)
+    return 0
+    0
+)
+AbFile__m_hashCode_0 := method(this,
+    return jm_hashCode_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+AbFile__m_toString_0 := method(this,
+    return jm_toString_0(AbFile__uget_file(this))
+    return 0
+    0
+)
+

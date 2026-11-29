@@ -1,0 +1,190 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.graphics.geography.map.event
+// jclass GeographicMapCellPositionEventHandler extends BasicEventHandler
+// jfield GeographicMapCellPositionEventHandler list
+GeographicMapCellPositionEventHandler__sinit := 0
+GeographicMapCellPositionEventHandler__sv_instance := 0
+GeographicMapCellPositionEventHandler__sget_instance := method(
+    GeographicMapCellPositionEventHandler__clinit()
+    return GeographicMapCellPositionEventHandler__sv_instance
+    0
+)
+GeographicMapCellPositionEventHandler__sset_instance := method(v,
+    GeographicMapCellPositionEventHandler__clinit()
+    GeographicMapCellPositionEventHandler__sv_instance = v
+    return v
+    0
+)
+GeographicMapCellPositionEventHandler__clinit := method(
+    if(GeographicMapCellPositionEventHandler__sinit != 0, return 0)
+    GeographicMapCellPositionEventHandler__sinit = 1
+    BasicEventHandler__clinit()
+    GeographicMapCellPositionEventHandler__sv_instance = GeographicMapCellPositionEventHandler__new_0()
+    return 0
+    0
+)
+GeographicMapCellPositionEventHandler__initFields := method(this,
+    GeographicMapCellPositionEventHandler__uset_list(this, BasicArrayListD__new_0())
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+GeographicMapCellPositionEventHandler__s_getInstance_0 := method(
+    GeographicMapCellPositionEventHandler__clinit()
+    return GeographicMapCellPositionEventHandler__sget_instance()
+    return 0
+    0
+)
+GeographicMapCellPositionEventHandler__init_0 := method(this,
+    BasicEventHandler__init_0(this)
+    if(jexc != 0, return 0)
+    GeographicMapCellPositionEventHandler__initFields(this)
+    return 0
+    0
+)
+GeographicMapCellPositionEventHandler__new_0 := method(
+    this := 0
+    GeographicMapCellPositionEventHandler__clinit()
+    this = jnew(jcid_GeographicMapCellPositionEventHandler, jsize_GeographicMapCellPositionEventHandler)
+    GeographicMapCellPositionEventHandler__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+GeographicMapCellPositionEventHandler__m_addListener_1__pO := method(this, p_miniMapLayer,
+    l_miniMapLayer := 0
+    l_miniMapLayer = p_miniMapLayer
+    if(jnot(jm_contains_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer)) != 0,
+        jm_add_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer)
+        if(jexc != 0, return 0)
+    )
+    return 0
+    0
+)
+GeographicMapCellPositionEventHandler__m_removeAllListeners_0 := method(this,
+    jm_clear_0(GeographicMapCellPositionEventHandler__uget_list(this))
+    if(jexc != 0, return 0)
+    BasicEventHandler__m_removeAllListeners_0(this)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+GeographicMapCellPositionEventHandler__m_removeListener_1__pO := method(this, p_eventListenerInterface,
+    l_eventListenerInterface := 0
+    l_eventListenerInterface = p_eventListenerInterface
+    jm_remove_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_eventListenerInterface)
+    if(jexc != 0, return 0)
+    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+GeographicMapCellPositionEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
+    l_eventObject := 0; l_index := 0; jfirst_N70512 := 0; l_miniMapLayer := 0; l_e := 0
+    l_eventObject = p_eventObject
+    l_index = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this))
+    jfirst_N70512 = 1
+    while(true,
+        jfirst_N70512 = 0
+        if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
+        while(true,
+            l_miniMapLayer = jm_get_1__hI(GeographicMapCellPositionEventHandler__uget_list(this), l_index)
+            if(jexc != 0, break)
+            jm_onGeographicMapCellPositionEvent_1__hO(l_miniMapLayer, l_eventObject)
+            if(jexc != 0, break)
+            break
+        )
+        if((jexc != 0) and ((jr_catch(jcid_Exception)) != 0),
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(GeographicMapCellPositionEventHandler__uget_logUtil(this), jgetf_EXCEPTION(GeographicMapCellPositionEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+            if(jexc != 0, break)
+        )
+        if(jexc != 0, break)
+    )
+    if(jexc != 0, return 0)
+    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO := method(this, p_eventObject,
+    l_eventObject := 0; l_list := 0; l_index := 0; jfirst_N70951 := 0; l_miniMapLayer := 0; l_e := 0; l_eventListenerInterface := 0; l_geographicMapCellPositionEventListenerInterface := 0; l_size := 0; jfirst_N71359 := 0
+    l_eventObject = p_eventObject
+    l_list = GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList(this)
+    l_index = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this))
+    jfirst_N70951 = 1
+    while(true,
+        jfirst_N70951 = 0
+        if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
+        while(true,
+            l_miniMapLayer = jm_get_1__hI(GeographicMapCellPositionEventHandler__uget_list(this), l_index)
+            if(jexc != 0, break)
+            jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_miniMapLayer, l_eventObject)
+            if(jexc != 0, break)
+            break
+        )
+        if((jexc != 0) and ((jr_catch(jcid_Exception)) != 0),
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(GeographicMapCellPositionEventHandler__uget_logUtil(this), jgetf_EXCEPTION(GeographicMapCellPositionEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+            if(jexc != 0, break)
+        )
+        if(jexc != 0, break)
+    )
+    if(jexc != 0, return 0)
+    l_eventListenerInterface = 0
+    l_geographicMapCellPositionEventListenerInterface = 0
+    l_size = jm_size_0(l_list)
+    if(jexc != 0, return 0)
+    l_index = 0
+    jfirst_N71359 = 1
+    while(true,
+        if((jfirst_N71359 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N71359 = 0
+        if((if(l_index < l_size, 1, 0) != 0) not, break)
+        while(true,
+            l_eventListenerInterface = jm_get_1__hI(l_list, l_index)
+            if(jexc != 0, break)
+            l_geographicMapCellPositionEventListenerInterface = (l_eventListenerInterface)
+            jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
+            if(jexc != 0, break)
+            break
+        )
+        if((jexc != 0) and ((jr_catch(jcid_Exception)) != 0),
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(GeographicMapCellPositionEventHandler__uget_logUtil(this), jgetf_EXCEPTION(GeographicMapCellPositionEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+            if(jexc != 0, break)
+        )
+        if(jexc != 0, break)
+    )
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+GeographicMapCellPositionEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+    l_eventObject := 0; l_eventListenerInterface := 0; l_geographicMapCellPositionEventListenerInterface := 0
+    l_eventObject = p_eventObject
+    l_eventListenerInterface = p_eventListenerInterface
+    l_geographicMapCellPositionEventListenerInterface = (l_eventListenerInterface)
+    jm_onGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+

@@ -1,0 +1,62 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.io
+// jclass NullCloseable extends Object implements Closeable
+NullCloseable__sinit := 0
+NullCloseable__sv_NULL_CLOSEABLE := 0
+NullCloseable__sget_NULL_CLOSEABLE := method(
+    NullCloseable__clinit()
+    return NullCloseable__sv_NULL_CLOSEABLE
+    0
+)
+NullCloseable__sset_NULL_CLOSEABLE := method(v,
+    NullCloseable__clinit()
+    NullCloseable__sv_NULL_CLOSEABLE = v
+    return v
+    0
+)
+NullCloseable__clinit := method(
+    if(NullCloseable__sinit != 0, return 0)
+    NullCloseable__sinit = 1
+    Object__clinit()
+    NullCloseable__sv_NULL_CLOSEABLE = NullCloseable__new_0()
+    return 0
+    0
+)
+NullCloseable__initFields := method(this,
+    return 0
+    0
+)
+NullCloseable__init_0 := method(this,
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    return NullCloseable__initFields(this)
+    0
+)
+NullCloseable__new_0 := method(
+    this := 0
+    NullCloseable__clinit()
+    this = jnew(jcid_NullCloseable, jsize_NullCloseable)
+    NullCloseable__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+NullCloseable__m_close_0 := method(this,
+    return 0
+    0
+)
+

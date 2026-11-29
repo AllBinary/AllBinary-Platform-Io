@@ -1,0 +1,175 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.behavior.topview
+// jclass GeographicMapTopViewLayerBehavior extends TopViewGameLayerBehavior
+GeographicMapTopViewLayerBehavior__sinit := 0
+GeographicMapTopViewLayerBehavior__clinit := method(
+    if(GeographicMapTopViewLayerBehavior__sinit != 0, return 0)
+    GeographicMapTopViewLayerBehavior__sinit = 1
+    TopViewGameLayerBehavior__clinit()
+    return 0
+    0
+)
+GeographicMapTopViewLayerBehavior__initFields := method(this,
+    return 0
+    0
+)
+GeographicMapTopViewLayerBehavior__init_1 := method(this, p_maxGravityActionIndex,
+    l_maxGravityActionIndex := 0
+    l_maxGravityActionIndex = p_maxGravityActionIndex
+    TopViewGameLayerBehavior__init_1(this, l_maxGravityActionIndex)
+    if(jexc != 0, return 0)
+    GeographicMapTopViewLayerBehavior__initFields(this)
+    return 0
+    0
+)
+GeographicMapTopViewLayerBehavior__new_1 := method(p_maxGravityActionIndex,
+    this := 0
+    GeographicMapTopViewLayerBehavior__clinit()
+    this = jnew(jcid_GeographicMapTopViewLayerBehavior, jsize_GeographicMapTopViewLayerBehavior)
+    GeographicMapTopViewLayerBehavior__init_1(this, p_maxGravityActionIndex)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y,
+    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_velocityProperties := 0; l_layer := 0; l_x := 0; l_y := 0
+    l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
+    l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
+    l_velocityProperties = p_velocityProperties
+    l_layer = p_layer
+    l_x = p_x
+    l_y = p_y
+    return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
+    return 0
+    0
+)
+GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer,
+    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_geographicMapCellPosition := 0; l_velocityProperties := 0; l_layer := 0
+    l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
+    l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
+    l_geographicMapCellPosition = p_geographicMapCellPosition
+    l_velocityProperties = p_velocityProperties
+    l_layer = p_layer
+    return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
+    return 0
+    0
+)
+GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPositionList, p_velocityProperties, p_layer,
+    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_geographicMapCellPositionList := 0; l_velocityProperties := 0; l_layer := 0
+    l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
+    l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
+    l_geographicMapCellPositionList = p_geographicMapCellPositionList
+    l_velocityProperties = p_velocityProperties
+    l_layer = p_layer
+    return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
+    return 0
+    0
+)
+GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO := method(this, p_velocityProperties, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition,
+    l_velocityProperties := 0; l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_geographicMapCellPosition := 0
+    l_velocityProperties = p_velocityProperties
+    l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
+    l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
+    l_geographicMapCellPosition = p_geographicMapCellPosition
+    return 0
+    0
+)
+GeographicMapTopViewLayerBehavior__m_left_4__pAAOO := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer,
+    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_velocityProperties := 0; l_layer := 0
+    l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
+    l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
+    l_velocityProperties = p_velocityProperties
+    l_layer = p_layer
+    return 0
+    0
+)
+GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y,
+    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_velocityProperties := 0; l_layer := 0; l_x := 0; l_y := 0
+    l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
+    l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
+    l_velocityProperties = p_velocityProperties
+    l_layer = p_layer
+    l_x = p_x
+    l_y = p_y
+    return 0
+    return 0
+    0
+)
+GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer, p_x, p_y,
+    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_geographicMapCellPosition := 0; l_velocityProperties := 0; l_layer := 0; l_x := 0; l_y := 0
+    l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
+    l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
+    l_geographicMapCellPosition = p_geographicMapCellPosition
+    l_velocityProperties = p_velocityProperties
+    l_layer = p_layer
+    l_x = p_x
+    l_y = p_y
+    return 0
+    0
+)
+GeographicMapTopViewLayerBehavior__m_right_4__pAAOO := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer,
+    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_velocityProperties := 0; l_layer := 0
+    l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
+    l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
+    l_velocityProperties = p_velocityProperties
+    l_layer = p_layer
+    return 0
+    0
+)
+GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray,
+    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_size := 0; l_basicTopViewGeographicMapCellTypeFactory := 0; l_index := 0; jfirst_N72557 := 0
+    l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
+    l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
+    l_size = jr_alen(l_geographicMapInterfaceArray)
+    l_basicTopViewGeographicMapCellTypeFactory = 0
+    l_index = 0
+    jfirst_N72557 = 1
+    while(true,
+        if((jfirst_N72557 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N72557 = 0
+        if((if(l_index < l_size, 1, 0) != 0) not, break)
+        l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
+        if(jexc != 0, break)
+        if(jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index)) != 0, return 1)
+    )
+    if(jexc != 0, return 0)
+    return 0
+    return 0
+    0
+)
+GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray,
+    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_size := 0; l_basicTopViewGeographicMapCellTypeFactory := 0; l_index := 0; jfirst_N72922 := 0
+    l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
+    l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
+    l_size = jr_alen(l_geographicMapInterfaceArray)
+    l_basicTopViewGeographicMapCellTypeFactory = 0
+    l_index = 0
+    jfirst_N72922 = 1
+    while(true,
+        if((jfirst_N72922 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N72922 = 0
+        if((if(l_index < l_size, 1, 0) != 0) not, break)
+        l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
+        if(jexc != 0, break)
+        if(jm_isType_1__hO(jgetf_OFF_MAP_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index)) != 0, return 1)
+    )
+    if(jexc != 0, return 0)
+    return 0
+    return 0
+    0
+)
+

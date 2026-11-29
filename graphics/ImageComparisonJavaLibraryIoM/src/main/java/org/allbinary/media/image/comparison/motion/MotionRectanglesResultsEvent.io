@@ -1,0 +1,71 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.image.comparison.motion
+// jclass MotionRectanglesResultsEvent extends AllBinaryEventObject
+// jfield MotionRectanglesResultsEvent frame motionRectangles
+MotionRectanglesResultsEvent__sinit := 0
+MotionRectanglesResultsEvent__clinit := method(
+    if(MotionRectanglesResultsEvent__sinit != 0, return 0)
+    MotionRectanglesResultsEvent__sinit = 1
+    AllBinaryEventObject__clinit()
+    return 0
+    0
+)
+MotionRectanglesResultsEvent__initFields := method(this,
+    return 0
+    0
+)
+MotionRectanglesResultsEvent__init_3 := method(this, p_anyType, p_frame, p_motionRectangles,
+    l_anyType := 0; l_frame := 0; l_motionRectangles := 0
+    l_anyType = p_anyType
+    l_frame = p_frame
+    l_motionRectangles = p_motionRectangles
+    AllBinaryEventObject__init_1(this, l_anyType)
+    if(jexc != 0, return 0)
+    MotionRectanglesResultsEvent__initFields(this)
+    MotionRectanglesResultsEvent__uset_frame(this, l_frame)
+    jm_setMotionRectangles_1__hO(this, l_motionRectangles)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+MotionRectanglesResultsEvent__new_3 := method(p_anyType, p_frame, p_motionRectangles,
+    this := 0
+    MotionRectanglesResultsEvent__clinit()
+    this = jnew(jcid_MotionRectanglesResultsEvent, jsize_MotionRectanglesResultsEvent)
+    MotionRectanglesResultsEvent__init_3(this, p_anyType, p_frame, p_motionRectangles)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+MotionRectanglesResultsEvent__m_getMotionRectangles_0 := method(this,
+    return MotionRectanglesResultsEvent__uget_motionRectangles(this)
+    return 0
+    0
+)
+MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO := method(this, p_motionRectangles,
+    l_motionRectangles := 0
+    l_motionRectangles = p_motionRectangles
+    MotionRectanglesResultsEvent__uset_motionRectangles(this, l_motionRectangles)
+    return 0
+    0
+)
+MotionRectanglesResultsEvent__m_getFrame_0 := method(this,
+    return MotionRectanglesResultsEvent__uget_frame(this)
+    return 0
+    0
+)
+

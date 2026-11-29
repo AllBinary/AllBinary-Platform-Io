@@ -1,0 +1,172 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.shipping
+// jclass ShippingMethodsData extends Object
+ShippingMethodsData__sinit := 0
+ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES := 0
+ShippingMethodsData__sget_SHIPPINGMETHODSORDERSUMMARIES := method(
+    ShippingMethodsData__clinit()
+    return ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES
+    0
+)
+ShippingMethodsData__sset_SHIPPINGMETHODSORDERSUMMARIES := method(v,
+    ShippingMethodsData__clinit()
+    ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES = v
+    return v
+    0
+)
+ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY := 0
+ShippingMethodsData__sget_SHIPPINGMETHODORDERSUMMARY := method(
+    ShippingMethodsData__clinit()
+    return ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY
+    0
+)
+ShippingMethodsData__sset_SHIPPINGMETHODORDERSUMMARY := method(v,
+    ShippingMethodsData__clinit()
+    ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY = v
+    return v
+    0
+)
+ShippingMethodsData__sv_SHIPPINGMETHODS := 0
+ShippingMethodsData__sget_SHIPPINGMETHODS := method(
+    ShippingMethodsData__clinit()
+    return ShippingMethodsData__sv_SHIPPINGMETHODS
+    0
+)
+ShippingMethodsData__sset_SHIPPINGMETHODS := method(v,
+    ShippingMethodsData__clinit()
+    ShippingMethodsData__sv_SHIPPINGMETHODS = v
+    return v
+    0
+)
+ShippingMethodsData__sv_NAME := 0
+ShippingMethodsData__sget_NAME := method(
+    ShippingMethodsData__clinit()
+    return ShippingMethodsData__sv_NAME
+    0
+)
+ShippingMethodsData__sset_NAME := method(v,
+    ShippingMethodsData__clinit()
+    ShippingMethodsData__sv_NAME = v
+    return v
+    0
+)
+ShippingMethodsData__sv_SHIPPINGCOST := 0
+ShippingMethodsData__sget_SHIPPINGCOST := method(
+    ShippingMethodsData__clinit()
+    return ShippingMethodsData__sv_SHIPPINGCOST
+    0
+)
+ShippingMethodsData__sset_SHIPPINGCOST := method(v,
+    ShippingMethodsData__clinit()
+    ShippingMethodsData__sv_SHIPPINGCOST = v
+    return v
+    0
+)
+ShippingMethodsData__sv_TAXRATE := 0
+ShippingMethodsData__sget_TAXRATE := method(
+    ShippingMethodsData__clinit()
+    return ShippingMethodsData__sv_TAXRATE
+    0
+)
+ShippingMethodsData__sset_TAXRATE := method(v,
+    ShippingMethodsData__clinit()
+    ShippingMethodsData__sv_TAXRATE = v
+    return v
+    0
+)
+ShippingMethodsData__sv_SUBTOTAL := 0
+ShippingMethodsData__sget_SUBTOTAL := method(
+    ShippingMethodsData__clinit()
+    return ShippingMethodsData__sv_SUBTOTAL
+    0
+)
+ShippingMethodsData__sset_SUBTOTAL := method(v,
+    ShippingMethodsData__clinit()
+    ShippingMethodsData__sv_SUBTOTAL = v
+    return v
+    0
+)
+ShippingMethodsData__sv_TAX := 0
+ShippingMethodsData__sget_TAX := method(
+    ShippingMethodsData__clinit()
+    return ShippingMethodsData__sv_TAX
+    0
+)
+ShippingMethodsData__sset_TAX := method(v,
+    ShippingMethodsData__clinit()
+    ShippingMethodsData__sv_TAX = v
+    return v
+    0
+)
+ShippingMethodsData__sv_TOTAL := 0
+ShippingMethodsData__sget_TOTAL := method(
+    ShippingMethodsData__clinit()
+    return ShippingMethodsData__sv_TOTAL
+    0
+)
+ShippingMethodsData__sset_TOTAL := method(v,
+    ShippingMethodsData__clinit()
+    ShippingMethodsData__sv_TOTAL = v
+    return v
+    0
+)
+ShippingMethodsData__clinit := method(
+    if(ShippingMethodsData__sinit != 0, return 0)
+    ShippingMethodsData__sinit = 1
+    Object__clinit()
+    ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES = jr_str(jr_lit("jls_3c3849e32c222efa"))
+    ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY = jr_str(jr_lit("jls_2547536bbcd950e4"))
+    ShippingMethodsData__sv_SHIPPINGMETHODS = jr_str(jr_lit("jls_7fba79e75e59a122"))
+    ShippingMethodsData__sv_NAME = jr_str(jr_lit("jls_ccad2ceb339ac367"))
+    ShippingMethodsData__sv_SHIPPINGCOST = jr_str(jr_lit("jls_294a0cb9973668a5"))
+    ShippingMethodsData__sv_TAXRATE = jr_str(jr_lit("jls_bcf009d73c09f2ca"))
+    ShippingMethodsData__sv_SUBTOTAL = jr_str(jr_lit("jls_97232269424cd63d"))
+    ShippingMethodsData__sv_TAX = jr_str(jr_lit("jls_7dde0c80fc5d2e2d"))
+    ShippingMethodsData__sv_TOTAL = jr_str(jr_lit("jls_3eba0df0b976acce"))
+    return 0
+    0
+)
+ShippingMethodsData__initFields := method(this,
+    return 0
+    0
+)
+ShippingMethodsData__init_0 := method(this,
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    return ShippingMethodsData__initFields(this)
+    0
+)
+ShippingMethodsData__new_0 := method(
+    this := 0
+    ShippingMethodsData__clinit()
+    this = jnew(jcid_ShippingMethodsData, jsize_ShippingMethodsData)
+    ShippingMethodsData__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_3c3849e32c222efa", list(83, 72, 73, 80, 80, 73, 78, 71, 77, 69, 84, 72, 79, 68, 83, 95, 79, 82, 68, 69, 82, 83, 85, 77, 77, 65, 82, 73, 69, 83))
+jlsc atPut("jls_2547536bbcd950e4", list(83, 72, 73, 80, 80, 73, 78, 71, 77, 69, 84, 72, 79, 68, 95, 79, 82, 68, 69, 82, 83, 85, 77, 77, 65, 82, 89))
+jlsc atPut("jls_7fba79e75e59a122", list(83, 72, 73, 80, 80, 73, 78, 71, 77, 69, 84, 72, 79, 68, 83))
+jlsc atPut("jls_ccad2ceb339ac367", list(83, 72, 73, 80, 80, 73, 78, 71, 77, 69, 84, 72, 79, 68, 83, 95, 78, 65, 77, 69))
+jlsc atPut("jls_294a0cb9973668a5", list(83, 72, 73, 80, 80, 73, 78, 71, 77, 69, 84, 72, 79, 68, 95, 83, 72, 73, 80, 80, 73, 78, 71, 67, 79, 83, 84))
+jlsc atPut("jls_bcf009d73c09f2ca", list(83, 72, 73, 80, 80, 73, 78, 71, 77, 69, 84, 72, 79, 68, 95, 84, 65, 88, 82, 65, 84, 69))
+jlsc atPut("jls_97232269424cd63d", list(83, 72, 73, 80, 80, 73, 78, 71, 77, 69, 84, 72, 79, 68, 95, 83, 85, 66, 84, 79, 84, 65, 76))
+jlsc atPut("jls_7dde0c80fc5d2e2d", list(83, 72, 73, 80, 80, 73, 78, 71, 77, 69, 84, 72, 79, 68, 95, 84, 65, 88))
+jlsc atPut("jls_3eba0df0b976acce", list(83, 72, 73, 80, 80, 73, 78, 71, 77, 69, 84, 72, 79, 68, 95, 84, 79, 84, 65, 76))
+

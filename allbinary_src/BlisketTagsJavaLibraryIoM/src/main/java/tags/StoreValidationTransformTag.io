@@ -1,0 +1,81 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage tags
+// jclass StoreValidationTransformTag extends ValidationTransformTag
+// jfield StoreValidationTransformTag logUtil storeName
+StoreValidationTransformTag__sinit := 0
+StoreValidationTransformTag__clinit := method(
+    if(StoreValidationTransformTag__sinit != 0, return 0)
+    StoreValidationTransformTag__sinit = 1
+    ValidationTransformTag__clinit()
+    return 0
+    0
+)
+StoreValidationTransformTag__initFields := method(this,
+    StoreValidationTransformTag__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+StoreValidationTransformTag__init_0 := method(this,
+    ValidationTransformTag__init_0(this)
+    if(jexc != 0, return 0)
+    StoreValidationTransformTag__initFields(this)
+    return 0
+    0
+)
+StoreValidationTransformTag__new_0 := method(
+    this := 0
+    StoreValidationTransformTag__clinit()
+    this = jnew(jcid_StoreValidationTransformTag, jsize_StoreValidationTransformTag)
+    StoreValidationTransformTag__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+StoreValidationTransformTag__m_setStoreName_1__pS := method(this, p_value,
+    l_value := 0
+    l_value = p_value
+    StoreValidationTransformTag__uset_storeName(this, l_value)
+    jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), StoreValidationTransformTag__uget_storeName(this))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+StoreValidationTransformTag__m_doStartTag_0 := method(this,
+    l_e := 0
+    while(true,
+        if(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0,
+            jm_putF_3__hSOS(StoreValidationTransformTag__uget_logUtil(this), jr_str(jr_lit("jls_4992944a87aed862")), this, jgetf_DO_START_TAG(StoreValidationTransformTag__uget_tagStrings(this)))
+            if(jexc != 0, break)
+        )
+        return ValidationTransformTag__m_doStartTag_0(this)
+        break
+    )
+    if((jexc != 0) and ((jr_catch(jcid_Exception)) != 0),
+        l_e = jexc
+        jexc = 0
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(StoreValidationTransformTag__uget_pageContext(this), l_e)
+        if(jexc != 0, return 0)
+        return StoreValidationTransformTag__uget_SKIP_BODY(this)
+    )
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_4992944a87aed862", list(84, 97, 103, 32, 83, 116, 97, 114, 116))
+

@@ -1,0 +1,75 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2006 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer.building.event
+// jclass BuildingEventHandler extends BasicEventHandler
+BuildingEventHandler__sinit := 0
+BuildingEventHandler__sv_eventHandler := 0
+BuildingEventHandler__sget_eventHandler := method(
+    BuildingEventHandler__clinit()
+    return BuildingEventHandler__sv_eventHandler
+    0
+)
+BuildingEventHandler__sset_eventHandler := method(v,
+    BuildingEventHandler__clinit()
+    BuildingEventHandler__sv_eventHandler = v
+    return v
+    0
+)
+BuildingEventHandler__clinit := method(
+    if(BuildingEventHandler__sinit != 0, return 0)
+    BuildingEventHandler__sinit = 1
+    BasicEventHandler__clinit()
+    BuildingEventHandler__sv_eventHandler = BuildingEventHandler__new_0()
+    return 0
+    0
+)
+BuildingEventHandler__initFields := method(this,
+    return 0
+    0
+)
+BuildingEventHandler__init_0 := method(this,
+    BasicEventHandler__init_0(this)
+    if(jexc != 0, return 0)
+    BuildingEventHandler__initFields(this)
+    return 0
+    0
+)
+BuildingEventHandler__new_0 := method(
+    this := 0
+    BuildingEventHandler__clinit()
+    this = jnew(jcid_BuildingEventHandler, jsize_BuildingEventHandler)
+    BuildingEventHandler__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+BuildingEventHandler__s_getInstance_0 := method(
+    BuildingEventHandler__clinit()
+    return BuildingEventHandler__sget_eventHandler()
+    return 0
+    0
+)
+BuildingEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+    l_eventObject := 0; l_eventListenerInterface := 0; l_buildingEventListenerInterface := 0
+    l_eventObject = p_eventObject
+    l_eventListenerInterface = p_eventListenerInterface
+    l_buildingEventListenerInterface = (l_eventListenerInterface)
+    jm_onBuildingEvent_1__hO(l_buildingEventListenerInterface, l_eventObject)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+

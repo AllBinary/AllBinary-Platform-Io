@@ -1,0 +1,355 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.image.gui
+// jclass MirrorSpriteImageJPanel extends JPanel implements ImageProcessorInputCompositeInterface
+// jfield MirrorSpriteImageJPanel logUtil commonStrings imageStrings imageProcessorInput result generateJButton horizontalJCheckBox imageHeightIsFrameSizeJCheckBox jLabel2 jLayeredPane1 jPanel1 jPanel2 jPanel3 verticleJCheckBox writeOverOriginalJCheckBox
+MirrorSpriteImageJPanel__sinit := 0
+MirrorSpriteImageJPanel__clinit := method(
+    if(MirrorSpriteImageJPanel__sinit != 0, return 0)
+    MirrorSpriteImageJPanel__sinit = 1
+    JPanel__clinit()
+    return 0
+    0
+)
+MirrorSpriteImageJPanel__initFields := method(this,
+    MirrorSpriteImageJPanel__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__uset_imageStrings(this, ImageStrings__s_getInstance_0())
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+MirrorSpriteImageJPanel__init_1 := method(this, p_imageProcessorInput,
+    l_imageProcessorInput := 0
+    l_imageProcessorInput = p_imageProcessorInput
+    JPanel__init_0(this)
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__initFields(this)
+    jm_putF_3__hSOS(MirrorSpriteImageJPanel__uget_logUtil(this), jr_str(jr_lit("jls_1a53ceb7b7995044")), this, jgetf_CONSTRUCTOR(MirrorSpriteImageJPanel__uget_commonStrings(this)))
+    if(jexc != 0, return 0)
+    jm_initComponents_0(this)
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput)
+    return 0
+    0
+)
+MirrorSpriteImageJPanel__new_1 := method(p_imageProcessorInput,
+    this := 0
+    MirrorSpriteImageJPanel__clinit()
+    this = jnew(jcid_MirrorSpriteImageJPanel, jsize_MirrorSpriteImageJPanel)
+    MirrorSpriteImageJPanel__init_1(this, p_imageProcessorInput)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+MirrorSpriteImageJPanel__m_process_0 := method(this,
+    jm_start_0(MirrorSpriteImageJPanel_1__new_1(this))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+MirrorSpriteImageJPanel__m_initComponents_0 := method(this,
+    l_jPanel1Layout := 0; l_jPanel2Layout := 0; l_jPanel3Layout := 0; l_layout := 0
+    MirrorSpriteImageJPanel__uset_jLayeredPane1(this, JLayeredPane__new_0())
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__uset_jPanel1(this, MirrorSpriteImageJPanel_2__new_1(this))
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__uset_jPanel2(this, JPanel__new_0())
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__uset_imageHeightIsFrameSizeJCheckBox(this, JCheckBox__new_0())
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__uset_horizontalJCheckBox(this, JCheckBox__new_0())
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__uset_verticleJCheckBox(this, JCheckBox__new_0())
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__uset_writeOverOriginalJCheckBox(this, JCheckBox__new_0())
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__uset_generateJButton(this, JButton__new_0())
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__uset_jPanel3(this, JPanel__new_0())
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel__uset_jLabel2(this, JLabel__new_0())
+    if(jexc != 0, return 0)
+    l_jPanel1Layout = GroupLayout__new_1(MirrorSpriteImageJPanel__uget_jPanel1(this))
+    if(jexc != 0, return 0)
+    jm_setLayout_1__hO(MirrorSpriteImageJPanel__uget_jPanel1(this), l_jPanel1Layout)
+    if(jexc != 0, return 0)
+    jm_setHorizontalGroup_1__hU(l_jPanel1Layout, jm_add_3__hIII(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), 0, 507, Short__sget_MAX_VALUE()))
+    if(jexc != 0, return 0)
+    jm_setVerticalGroup_1__hU(l_jPanel1Layout, jm_add_3__hIII(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), 0, 230, Short__sget_MAX_VALUE()))
+    if(jexc != 0, return 0)
+    jm_setSelected_1__hZ(MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox(this), 1)
+    if(jexc != 0, return 0)
+    jm_setText_1__hS(MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox(this), jr_str(jr_lit("jls_1ca7b3af93bcd5ae")))
+    if(jexc != 0, return 0)
+    jm_setEnabled_1__hZ(MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox(this), 0)
+    if(jexc != 0, return 0)
+    jm_addActionListener_1__hO(MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox(this), MirrorSpriteImageJPanel_3__new_1(this))
+    if(jexc != 0, return 0)
+    jm_setSelected_1__hZ(MirrorSpriteImageJPanel__uget_horizontalJCheckBox(this), 1)
+    if(jexc != 0, return 0)
+    jm_setText_1__hS(MirrorSpriteImageJPanel__uget_horizontalJCheckBox(this), jr_str(jr_lit("jls_eb0f285ae9e00d20")))
+    if(jexc != 0, return 0)
+    jm_setEnabled_1__hZ(MirrorSpriteImageJPanel__uget_horizontalJCheckBox(this), 0)
+    if(jexc != 0, return 0)
+    jm_setText_1__hS(MirrorSpriteImageJPanel__uget_verticleJCheckBox(this), jr_str(jr_lit("jls_50d410512d2e4583")))
+    if(jexc != 0, return 0)
+    jm_setEnabled_1__hZ(MirrorSpriteImageJPanel__uget_verticleJCheckBox(this), 0)
+    if(jexc != 0, return 0)
+    jm_setText_1__hS(MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox(this), jr_str(jr_lit("jls_ee6dcd8f7de80ff6")))
+    if(jexc != 0, return 0)
+    jm_setText_1__hS(MirrorSpriteImageJPanel__uget_generateJButton(this), jr_str(jr_lit("jls_1bd515f525c215f7")))
+    if(jexc != 0, return 0)
+    jm_addActionListener_1__hO(MirrorSpriteImageJPanel__uget_generateJButton(this), MirrorSpriteImageJPanel_4__new_1(this))
+    if(jexc != 0, return 0)
+    l_jPanel2Layout = GroupLayout__new_1(MirrorSpriteImageJPanel__uget_jPanel2(this))
+    if(jexc != 0, return 0)
+    jm_setLayout_1__hO(MirrorSpriteImageJPanel__uget_jPanel2(this), l_jPanel2Layout)
+    if(jexc != 0, return 0)
+    jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_jPanel2Layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), MirrorSpriteImageJPanel__uget_verticleJCheckBox(this)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorSpriteImageJPanel__uget_horizontalJCheckBox(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorSpriteImageJPanel__uget_generateJButton(this))))
+    if(jexc != 0, return 0)
+    jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_createSequentialGroup_0(l_jPanel2Layout), jm_add_4__hOUIU(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_4__hOUUI(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), MirrorSpriteImageJPanel__uget_horizontalJCheckBox(this)), MirrorSpriteImageJPanel__uget_verticleJCheckBox(this)), MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox(this)), MirrorSpriteImageJPanel__uget_generateJButton(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 25, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))))))))
+    if(jexc != 0, return 0)
+    jm_setText_1__hS(MirrorSpriteImageJPanel__uget_jLabel2(this), jr_str(jr_lit("jls_02759d9da9feb5a0")))
+    if(jexc != 0, return 0)
+    l_jPanel3Layout = GroupLayout__new_1(MirrorSpriteImageJPanel__uget_jPanel3(this))
+    if(jexc != 0, return 0)
+    jm_setLayout_1__hO(MirrorSpriteImageJPanel__uget_jPanel3(this), l_jPanel3Layout)
+    if(jexc != 0, return 0)
+    jm_setHorizontalGroup_1__hU(l_jPanel3Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hII(jm_add_1__hO(jm_createSequentialGroup_0(l_jPanel3Layout), MirrorSpriteImageJPanel__uget_jLabel2(this)), 448, Short__sget_MAX_VALUE())))
+    if(jexc != 0, return 0)
+    jm_setVerticalGroup_1__hU(l_jPanel3Layout, jm_add_1__hO(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), MirrorSpriteImageJPanel__uget_jLabel2(this)))
+    if(jexc != 0, return 0)
+    l_layout = GroupLayout__new_1(this)
+    if(jexc != 0, return 0)
+    jm_setLayout_1__hO(this, l_layout)
+    if(jexc != 0, return 0)
+    jm_setHorizontalGroup_1__hU(l_layout, jm_add_1__hU(jm_add_4__hOUUI(jm_add_2__hUU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addContainerGap_0(jm_add_4__hOUUI(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), MirrorSpriteImageJPanel__uget_jPanel3(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()))), MirrorSpriteImageJPanel__uget_jPanel1(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), jm_addContainerGap_2__hUI(jm_add_4__hOUUU(jm_createSequentialGroup_0(l_layout), MirrorSpriteImageJPanel__uget_jPanel2(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())))
+    if(jexc != 0, return 0)
+    jm_setVerticalGroup_1__hU(l_layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_4__hOUUI(jm_addPreferredGap_1__hU(jm_add_4__hOUUU(jm_addPreferredGap_1__hU(jm_add_4__hOUIU(jm_createSequentialGroup_0(l_layout), MirrorSpriteImageJPanel__uget_jPanel2(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 25, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorSpriteImageJPanel__uget_jPanel3(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorSpriteImageJPanel__uget_jPanel1(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+MirrorSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO := method(this, p_evt,
+    l_evt := 0
+    l_evt = p_evt
+    jm_process_0(this)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+MirrorSpriteImageJPanel__m_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__pO := method(this, p_evt,
+    l_evt := 0
+    l_evt = p_evt
+    return 0
+    0
+)
+MirrorSpriteImageJPanel__m_getImageProcessorInput_0 := method(this,
+    return MirrorSpriteImageJPanel__uget_imageProcessorInput(this)
+    return 0
+    0
+)
+MirrorSpriteImageJPanel__m_setImageProcessorInput_1__pO := method(this, p_imageProcessorInput,
+    l_imageProcessorInput := 0
+    l_imageProcessorInput = p_imageProcessorInput
+    MirrorSpriteImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput)
+    return 0
+    0
+)
+// jclass MirrorSpriteImageJPanel_1 extends Thread
+// jfield MirrorSpriteImageJPanel_1 jouter
+// jouter MirrorSpriteImageJPanel_1 MirrorSpriteImageJPanel
+MirrorSpriteImageJPanel_1__clinit := method(
+    return 0
+    0
+)
+MirrorSpriteImageJPanel_1__initFields := method(this,
+    return 0
+    0
+)
+MirrorSpriteImageJPanel_1__new_1 := method(p_jouter,
+    this := 0
+    this = jnew(jcid_MirrorSpriteImageJPanel_1, jsize_MirrorSpriteImageJPanel_1)
+    MirrorSpriteImageJPanel_1__uset_jouter(this, p_jouter)
+    Thread__init_0(this)
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel_1__initFields(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+MirrorSpriteImageJPanel_1__m_run_0 := method(this,
+    l_logUtil := 0; l_generatedBufferedImageArray := 0; l_imageProcessorInput := 0; l_bufferedImageArray := 0; l_index := 0; jfirst_N71631 := 0; l_file := 0; l_filePath := 0; l_extensionIndex := 0; l_isWritten := 0; l_e := 0
+    l_logUtil = LogUtil__s_getInstance_0()
+    if(jexc != 0, return 0)
+    while(true,
+        l_generatedBufferedImageArray = 0
+        l_imageProcessorInput = jm_getImageProcessorInput_0(MirrorSpriteImageJPanel_1__uget_jouter(this))
+        if(jexc != 0, break)
+        l_bufferedImageArray = jm_getBufferedImageArray_0(l_imageProcessorInput)
+        if(jexc != 0, break)
+        l_index = 0
+        jfirst_N71631 = 1
+        while(true,
+            if((jfirst_N71631 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N71631 = 0
+            if((if(l_index < jr_alen(l_bufferedImageArray), 1, 0) != 0) not, break)
+            l_generatedBufferedImageArray = jm_getImages_3__hOUU(MirrorImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_isSelected_0(MirrorSpriteImageJPanel_1__uget_verticleJCheckBox(this)), jm_isSelected_0(MirrorSpriteImageJPanel_1__uget_horizontalJCheckBox(this)))
+            if(jexc != 0, break)
+            MirrorSpriteImageJPanel_1__uset_result(this, jm_createSpriteImage_1__hA(BufferedImageUtil2__s_getInstance_0(), l_generatedBufferedImageArray))
+            if(jexc != 0, break)
+            jm_repaint_0(jm_getParent_0(MirrorSpriteImageJPanel_1__uget_jouter(this)))
+            if(jexc != 0, break)
+            l_file = jr_aget(jm_getFiles_0(l_imageProcessorInput), l_index)
+            if(jexc != 0, break)
+            if(jnot(jm_isSelected_0(MirrorSpriteImageJPanel_1__uget_writeOverOriginalJCheckBox(this))) != 0,
+                l_filePath = jm_getAbsolutePath_0(l_file)
+                if(jexc != 0, break)
+                l_extensionIndex = jm_indexOf_1__hS(l_filePath, jgetf_PNG_EXTENSION(MirrorSpriteImageJPanel_1__uget_imageStrings(this)))
+                if(jexc != 0, break)
+                l_filePath = jr_concat(jr_concat(jm_substring_2__hII(l_filePath, 0, l_extensionIndex), jr_str(jr_lit("jls_f7bad3797e26d7d3"))), jgetf_PNG_EXTENSION(MirrorSpriteImageJPanel_1__uget_imageStrings(this)))
+                if(jexc != 0, break)
+                jm_putF_3__hSOS(l_logUtil, jr_concat(jr_str(jr_lit("jls_74b8ef98fbccdf4a")), l_filePath), this, jgetf_RUN(MirrorSpriteImageJPanel_1__uget_commonStrings(this)))
+                if(jexc != 0, break)
+                l_file = File__new_1(l_filePath)
+                if(jexc != 0, break)
+            )
+            l_isWritten = ImageIO__s_write_3__hOSO(MirrorSpriteImageJPanel_1__uget_result(this), jgetf_PNG(MirrorSpriteImageJPanel_1__uget_imageStrings(this)), l_file)
+            if(jexc != 0, break)
+            jm_putF_3__hSOS(l_logUtil, jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_f7140518dbd0003e")), jr_strOf(l_file)), jr_str(jr_lit("jls_921d6e3407d2d836"))), jr_strOfBool(l_isWritten)), this, jgetf_RUN(MirrorSpriteImageJPanel_1__uget_commonStrings(this)))
+            if(jexc != 0, break)
+        )
+        if(jexc != 0, break)
+        break
+    )
+    if((jexc != 0) and ((jr_catch(jcid_Exception)) != 0),
+        l_e = jexc
+        jexc = 0
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(MirrorSpriteImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(MirrorSpriteImageJPanel_1__uget_commonStrings(this)), l_e)
+        if(jexc != 0, return 0)
+    )
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+// jclass MirrorSpriteImageJPanel_2 extends JPanel
+// jfield MirrorSpriteImageJPanel_2 jouter
+// jouter MirrorSpriteImageJPanel_2 MirrorSpriteImageJPanel
+MirrorSpriteImageJPanel_2__clinit := method(
+    return 0
+    0
+)
+MirrorSpriteImageJPanel_2__initFields := method(this,
+    return 0
+    0
+)
+MirrorSpriteImageJPanel_2__new_1 := method(p_jouter,
+    this := 0
+    this = jnew(jcid_MirrorSpriteImageJPanel_2, jsize_MirrorSpriteImageJPanel_2)
+    MirrorSpriteImageJPanel_2__uset_jouter(this, p_jouter)
+    JPanel__init_0(this)
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel_2__initFields(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+MirrorSpriteImageJPanel_2__m_paint_1__pO := method(this, p_graphics,
+    l_graphics := 0
+    l_graphics = p_graphics
+    if(if(MirrorSpriteImageJPanel_2__uget_result(this) != 0, 1, 0) != 0,
+        jm_drawImage_6__hUIIUUN(l_graphics, MirrorSpriteImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(MirrorSpriteImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(MirrorSpriteImageJPanel_2__uget_result(this), 0), 0)
+        if(jexc != 0, return 0)
+    )
+    return 0
+    0
+)
+// jclass MirrorSpriteImageJPanel_3 extends ActionListener
+// jfield MirrorSpriteImageJPanel_3 jouter
+// jouter MirrorSpriteImageJPanel_3 MirrorSpriteImageJPanel
+MirrorSpriteImageJPanel_3__clinit := method(
+    return 0
+    0
+)
+MirrorSpriteImageJPanel_3__initFields := method(this,
+    return 0
+    0
+)
+MirrorSpriteImageJPanel_3__new_1 := method(p_jouter,
+    this := 0
+    this = jnew(jcid_MirrorSpriteImageJPanel_3, jsize_MirrorSpriteImageJPanel_3)
+    MirrorSpriteImageJPanel_3__uset_jouter(this, p_jouter)
+    ActionListener__init_0(this)
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel_3__initFields(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+MirrorSpriteImageJPanel_3__m_actionPerformed_1__pO := method(this, p_evt,
+    l_evt := 0
+    l_evt = p_evt
+    MirrorSpriteImageJPanel_3__u_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__hU(this, l_evt)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+// jclass MirrorSpriteImageJPanel_4 extends ActionListener
+// jfield MirrorSpriteImageJPanel_4 jouter
+// jouter MirrorSpriteImageJPanel_4 MirrorSpriteImageJPanel
+MirrorSpriteImageJPanel_4__clinit := method(
+    return 0
+    0
+)
+MirrorSpriteImageJPanel_4__initFields := method(this,
+    return 0
+    0
+)
+MirrorSpriteImageJPanel_4__new_1 := method(p_jouter,
+    this := 0
+    this = jnew(jcid_MirrorSpriteImageJPanel_4, jsize_MirrorSpriteImageJPanel_4)
+    MirrorSpriteImageJPanel_4__uset_jouter(this, p_jouter)
+    ActionListener__init_0(this)
+    if(jexc != 0, return 0)
+    MirrorSpriteImageJPanel_4__initFields(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+MirrorSpriteImageJPanel_4__m_actionPerformed_1__pO := method(this, p_evt,
+    l_evt := 0
+    l_evt = p_evt
+    MirrorSpriteImageJPanel_4__u_generateJButtonActionPerformed_1__hU(this, l_evt)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_1a53ceb7b7995044", list(83, 116, 97, 114, 116, 105, 110, 103))
+jlsc atPut("jls_1ca7b3af93bcd5ae", list(73, 109, 97, 103, 101, 32, 72, 101, 105, 103, 104, 116, 32, 73, 115, 32, 70, 114, 97, 109, 101, 32, 83, 105, 122, 101))
+jlsc atPut("jls_eb0f285ae9e00d20", list(72, 111, 114, 105, 122, 111, 110, 116, 97, 108))
+jlsc atPut("jls_50d410512d2e4583", list(86, 101, 114, 116, 105, 99, 108, 101))
+jlsc atPut("jls_ee6dcd8f7de80ff6", list(87, 114, 105, 116, 101, 32, 79, 118, 101, 114, 32, 79, 114, 105, 103, 105, 110, 97, 108))
+jlsc atPut("jls_1bd515f525c215f7", list(71, 101, 110, 101, 114, 97, 116, 101))
+jlsc atPut("jls_02759d9da9feb5a0", list(82, 101, 115, 117, 108, 116, 115, 58))
+jlsc atPut("jls_f7bad3797e26d7d3", list(95, 109, 105, 114, 114, 111, 114))
+jlsc atPut("jls_74b8ef98fbccdf4a", list(82, 101, 110, 97, 109, 101, 100, 32, 70, 105, 108, 101, 58, 32))
+jlsc atPut("jls_f7140518dbd0003e", list(70, 105, 108, 101, 58, 32))
+jlsc atPut("jls_921d6e3407d2d836", list(32, 87, 114, 111, 116, 101, 58, 32))
+

@@ -1,0 +1,493 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLConfiguration extends Object
+// jfield OpenGLConfiguration logUtil FILE commonStrings tsUtil opengl type imageColor color versionSelector
+OpenGLConfiguration__sinit := 0
+OpenGLConfiguration__sv_instance := 0
+OpenGLConfiguration__sget_instance := method(
+    OpenGLConfiguration__clinit()
+    return OpenGLConfiguration__sv_instance
+    0
+)
+OpenGLConfiguration__sset_instance := method(v,
+    OpenGLConfiguration__clinit()
+    OpenGLConfiguration__sv_instance = v
+    return v
+    0
+)
+OpenGLConfiguration__clinit := method(
+    if(OpenGLConfiguration__sinit != 0, return 0)
+    OpenGLConfiguration__sinit = 1
+    Object__clinit()
+    OpenGLConfiguration__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+    return 0
+    0
+)
+OpenGLConfiguration__initFields := method(this,
+    OpenGLConfiguration__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if(jexc != 0, return 0)
+    OpenGLConfiguration__uset_FILE(this, jr_str(jr_lit("jls_5bb7d23d6379ff60")))
+    if(jexc != 0, return 0)
+    OpenGLConfiguration__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if(jexc != 0, return 0)
+    OpenGLConfiguration__uset_tsUtil(this, TsUtil__s_getInstance_0())
+    if(jexc != 0, return 0)
+    OpenGLConfiguration__uset_opengl(this, 0)
+    if(jexc != 0, return 0)
+    OpenGLConfiguration__uset_type(this, jgetf_OPENGL_AS_GAME_THREAD(OpenGLFeatureFactory__s_getInstance_0()))
+    if(jexc != 0, return 0)
+    OpenGLConfiguration__uset_imageColor(this, jgetf_IMAGE_COLOR_DEPTH_4444(OpenGLFeatureFactory__s_getInstance_0()))
+    if(jexc != 0, return 0)
+    OpenGLConfiguration__uset_color(this, jgetf_IMAGE_COLOR_DEPTH_4444(OpenGLFeatureFactory__s_getInstance_0()))
+    if(jexc != 0, return 0)
+    OpenGLConfiguration__uset_versionSelector(this, jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0()))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+OpenGLConfiguration__s_getInstance_0 := method(
+    OpenGLConfiguration__clinit()
+    if(if(OpenGLConfiguration__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), 1, 0) != 0,
+        OpenGLConfiguration__sset_instance(OpenGLConfiguration__new_0())
+        if(jexc != 0, return 0)
+    )
+    return OpenGLConfiguration__sget_instance()
+    return 0
+    0
+)
+OpenGLConfiguration__init_0 := method(this,
+    l_e := 0
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    OpenGLConfiguration__initFields(this)
+    while(true,
+        if(jm_isFile_1__hS(FileFactory__s_getInstance_0(), OpenGLConfiguration__uget_FILE(this)) != 0,
+            jm_read_0(this)
+            if(jexc != 0, break)
+        ,
+            jm_write_0(this)
+            if(jexc != 0, break)
+        )
+        break
+    )
+    if((jexc != 0) and ((jr_catch(jcid_Exception)) != 0),
+        l_e = jexc
+        jexc = 0
+        jm_put_4__hSOSU(OpenGLConfiguration__uget_logUtil(this), jgetf_EXCEPTION(OpenGLConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(OpenGLConfiguration__uget_commonStrings(this)), l_e)
+        if(jexc != 0, return 0)
+    )
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+OpenGLConfiguration__new_0 := method(
+    this := 0
+    OpenGLConfiguration__clinit()
+    this = jnew(jcid_OpenGLConfiguration, jsize_OpenGLConfiguration)
+    OpenGLConfiguration__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+OpenGLConfiguration__m_read_0 := method(this,
+    l_openGLFeatureFactory := 0; l_fileInputStreamFactory := 0; l_fileInputStream := 0; l_dataInputStream := 0; l_openGLValue := 0; l_version := 0; l_type := 0; l_imageColor := 0; l_color := 0
+    l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
+    if(jexc != 0, return 0)
+    l_fileInputStreamFactory = FileStreamFactory__s_getInstance_0()
+    if(jexc != 0, return 0)
+    l_fileInputStream = jm_getFileInputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), OpenGLConfiguration__uget_FILE(this))
+    if(jexc != 0, return 0)
+    l_dataInputStream = DataInputStream__new_1(l_fileInputStream)
+    if(jexc != 0, return 0)
+    l_openGLValue = jm_readInt_0(l_dataInputStream)
+    if(jexc != 0, return 0)
+    if(if(l_openGLValue == 0, 1, 0) != 0,
+        jm_setOpenGL_1__hZ(this, 0)
+        if(jexc != 0, return 0)
+    ,
+        if(if(l_openGLValue == 1, 1, 0) != 0,
+            jm_setOpenGL_1__hZ(this, 1)
+            if(jexc != 0, return 0)
+        ,
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_c4316d2b92207d93"))))
+            if(jexc != 0, return 0)
+        )
+    )
+    l_version = jm_readUTF_0(l_dataInputStream)
+    if(jexc != 0, return 0)
+    if(if(jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_version, jm_getName_0(jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))) == 0, 1, 0) != 0,
+        jm_setVersionSelector_1__hU(this, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))
+        if(jexc != 0, return 0)
+    ,
+        if(if(jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_version, jm_getName_0(jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))) == 0, 1, 0) != 0,
+            jm_setVersionSelector_1__hU(this, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))
+            if(jexc != 0, return 0)
+        ,
+            jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_b0b5636a50e175dd")), l_version)))
+            if(jexc != 0, return 0)
+        )
+    )
+    l_type = jm_readUTF_0(l_dataInputStream)
+    if(jexc != 0, return 0)
+    if(if(jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_type, jm_getName_0(jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))) == 0, 1, 0) != 0,
+        jm_setType_1__hU(this, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))
+        if(jexc != 0, return 0)
+    ,
+        if(if(jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_type, jm_getName_0(jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory))) == 0, 1, 0) != 0,
+            jm_setType_1__hU(this, jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory))
+            if(jexc != 0, return 0)
+        ,
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_d4d9f24c24cfc117"))))
+            if(jexc != 0, return 0)
+        )
+    )
+    l_imageColor = jm_readUTF_0(l_dataInputStream)
+    if(jexc != 0, return 0)
+    if(if(jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_imageColor, jm_getName_0(jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))) == 0, 1, 0) != 0,
+        jm_setImageColor_1__hU(this, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))
+        if(jexc != 0, return 0)
+    ,
+        if(if(jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_imageColor, jm_getName_0(jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))) == 0, 1, 0) != 0,
+            jm_setImageColor_1__hU(this, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))
+            if(jexc != 0, return 0)
+        ,
+            if(if(jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_imageColor, jm_getName_0(jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))) == 0, 1, 0) != 0,
+                jm_setImageColor_1__hU(this, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))
+                if(jexc != 0, return 0)
+            ,
+                jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_a849d3f7f11e535e")), l_imageColor)))
+                if(jexc != 0, return 0)
+            )
+        )
+    )
+    l_color = jm_readUTF_0(l_dataInputStream)
+    if(jexc != 0, return 0)
+    if(if(jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_color, jm_getName_0(jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory))) == 0, 1, 0) != 0,
+        jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory))
+        if(jexc != 0, return 0)
+    ,
+        if(if(jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_color, jm_getName_0(jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))) == 0, 1, 0) != 0,
+            jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))
+            if(jexc != 0, return 0)
+        ,
+            if(if(jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_color, jm_getName_0(jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))) == 0, 1, 0) != 0,
+                jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))
+                if(jexc != 0, return 0)
+            ,
+                jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_39fcf2c3706fe8d8")), l_color)))
+                if(jexc != 0, return 0)
+            )
+        )
+    )
+    PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("jls_a2327e2f172ca7df")), jm_toString_0(this)), this, jr_str(jr_lit("jls_81f14637ab2ad676")))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+OpenGLConfiguration__m_write_0 := method(this,
+    l_closeable := 0; l_fileInputStreamFactory := 0; l_fileOutputStream := 0; l_dataOutputStream := 0; l_e := 0; jsave_N75077 := 0
+    l_closeable = NullCloseable__sget_NULL_CLOSEABLE()
+    while(true,
+        PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("jls_6bcb755cd2c2cbdb")), jm_toString_0(this)), this, jr_str(jr_lit("jls_80d0afcb851477df")))
+        if(jexc != 0, break)
+        l_fileInputStreamFactory = FileStreamFactory__s_getInstance_0()
+        if(jexc != 0, break)
+        l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), OpenGLConfiguration__uget_FILE(this))
+        if(jexc != 0, break)
+        l_dataOutputStream = AbDataOutputStream__new_1(l_fileOutputStream)
+        if(jexc != 0, break)
+        l_closeable = l_dataOutputStream
+        if(jm_isOpenGL_0(this) != 0,
+            jm_writeInt_1__hI(l_dataOutputStream, 1)
+            if(jexc != 0, break)
+        ,
+            jm_writeInt_1__hI(l_dataOutputStream, 0)
+            if(jexc != 0, break)
+        )
+        jm_writeUTF_1__hS(l_dataOutputStream, jm_getName_0(jm_getVersionSelector_0(this)))
+        if(jexc != 0, break)
+        jm_writeUTF_1__hS(l_dataOutputStream, jm_getName_0(jm_getType_0(this)))
+        if(jexc != 0, break)
+        jm_writeUTF_1__hS(l_dataOutputStream, jm_getName_0(jm_getImageColor_0(this)))
+        if(jexc != 0, break)
+        jm_writeUTF_1__hS(l_dataOutputStream, jm_getName_0(jm_getColor_0(this)))
+        if(jexc != 0, break)
+        jm_flush_0(l_dataOutputStream)
+        if(jexc != 0, break)
+        break
+    )
+    if((jexc != 0) and ((jr_catch(jcid_Exception)) != 0),
+        l_e = jexc
+        jexc = 0
+        jthrow(l_e)
+        if(jexc != 0, return 0)
+    )
+    jsave_N75077 = jexc
+    jexc = 0
+    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
+    if(jexc != 0, return 0)
+    if(jexc == 0, jexc = jsave_N75077)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+OpenGLConfiguration__m_init_0 := method(this,
+    l_features := 0; l_openGLFeatureFactory := 0
+    l_features = Features__s_getInstance_0()
+    if(jexc != 0, return 0)
+    if(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0())) != 0,
+        l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
+        if(jexc != 0, return 0)
+        if(jm_isOpenGL_0(this) != 0,
+            if(if((if((jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D(l_openGLFeatureFactory)) != 0) or (jm_isFeature_1__hU(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)) != 0), 1, 0) != 0) or (jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory)) != 0), 1, 0) != 0,
+                if(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) != 0,
+                    jm_putF_3__hSOS(OpenGLConfiguration__uget_logUtil(this), jr_str(jr_lit("jls_70c06d349db19bbc")), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
+                    if(jexc != 0, return 0)
+                    jm_addDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
+                    if(jexc != 0, return 0)
+                    jm_putF_3__hSOS(OpenGLConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_4fc99dc565211bbd")), jr_strOf(jm_getType_0(this))), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
+                    if(jexc != 0, return 0)
+                    jm_addDefault_1__hO(l_features, jm_getType_0(this))
+                    if(jexc != 0, return 0)
+                    jm_putF_3__hSOS(OpenGLConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_87510ef5ac1770d4")), jr_strOf(jm_getImageColor_0(this))), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
+                    if(jexc != 0, return 0)
+                    jm_addDefault_1__hO(l_features, jm_getImageColor_0(this))
+                    if(jexc != 0, return 0)
+                    jm_putF_3__hSOS(OpenGLConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_f6f579f4f296ecd9")), jr_strOf(jm_getColor_0(this))), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
+                    if(jexc != 0, return 0)
+                    jm_addDefault_1__hO(l_features, jm_getColor_0(this))
+                    if(jexc != 0, return 0)
+                    jm_putF_3__hSOS(OpenGLConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_aef1a59685aeaf29")), jr_strOf(jm_getVersionSelector_0(this))), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
+                    if(jexc != 0, return 0)
+                    jm_addDefault_1__hO(l_features, jm_getVersionSelector_0(this))
+                    if(jexc != 0, return 0)
+                )
+            ,
+                jm_putF_3__hSOS(OpenGLConfiguration__uget_logUtil(this), jr_str(jr_lit("jls_41cff69cff19c0f8")), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
+                if(jexc != 0, return 0)
+            )
+        ,
+            jm_putF_3__hSOS(OpenGLConfiguration__uget_logUtil(this), jr_str(jr_lit("jls_ea8407dfccbe1ee5")), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
+            if(jexc != 0, return 0)
+        )
+    ,
+        if(if((jm_isOpenGL_0(this) != 0) and (jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) != 0), 1, 0) != 0,
+            PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_50592375a94d8c79")), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
+            if(jexc != 0, return 0)
+        )
+    )
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(this), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+OpenGLConfiguration__m_update_2__pOZ := method(this, p_gameFeature, p_colorLocked,
+    l_gameFeature := 0; l_colorLocked := 0; l_features := 0; l_openGLFeatureFactory := 0; l_modified := 0
+    l_gameFeature = p_gameFeature
+    l_colorLocked = p_colorLocked
+    l_features = Features__s_getInstance_0()
+    if(jexc != 0, return 0)
+    l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
+    if(jexc != 0, return 0)
+    l_modified = 0
+    if(if(l_gameFeature == jgetf_OPENGL(l_openGLFeatureFactory), 1, 0) != 0,
+        if(jm_isFeature_1__hO(l_features, l_gameFeature) != 0,
+            if(jnot(jm_isOpenGL_0(this)) != 0,
+                jm_setOpenGL_1__hZ(this, 1)
+                if(jexc != 0, return 0)
+                l_modified = 1
+            )
+        ,
+            if(jm_isOpenGL_0(this) != 0,
+                jm_setOpenGL_1__hZ(this, 0)
+                if(jexc != 0, return 0)
+                l_modified = 1
+            )
+        )
+    )
+    if(if((if(l_gameFeature == jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory), 1, 0) != 0) or (if(l_gameFeature == jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory), 1, 0) != 0), 1, 0) != 0,
+        if(jm_isFeature_1__hO(l_features, l_gameFeature) != 0,
+            if(if(l_gameFeature != jm_getType_0(this), 1, 0) != 0,
+                jm_setType_1__hO(this, l_gameFeature)
+                if(jexc != 0, return 0)
+                l_modified = 1
+            )
+        )
+    )
+    if(if((if((if(l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory), 1, 0) != 0) or (if(l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory), 1, 0) != 0), 1, 0) != 0) or (if(l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory), 1, 0) != 0), 1, 0) != 0,
+        if(jm_isFeature_1__hO(l_features, l_gameFeature) != 0,
+            if(if(jm_getImageColor_0(this) != l_gameFeature, 1, 0) != 0,
+                jm_setImageColor_1__hO(this, l_gameFeature)
+                if(jexc != 0, return 0)
+                if(l_colorLocked != 0,
+                    if(if(l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory), 1, 0) != 0,
+                        jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory))
+                        if(jexc != 0, return 0)
+                    ,
+                        if(if(l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory), 1, 0) != 0,
+                            jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))
+                            if(jexc != 0, return 0)
+                        ,
+                            if(if(l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory), 1, 0) != 0,
+                                jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))
+                                if(jexc != 0, return 0)
+                            )
+                        )
+                    )
+                )
+                l_modified = 1
+            )
+        )
+    )
+    if(if((if((if(l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory), 1, 0) != 0) or (if(l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory), 1, 0) != 0), 1, 0) != 0) or (if(l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory), 1, 0) != 0), 1, 0) != 0,
+        if(jm_isFeature_1__hO(l_features, l_gameFeature) != 0,
+            if(if(jm_getColor_0(this) != l_gameFeature, 1, 0) != 0,
+                jm_setColor_1__hO(this, l_gameFeature)
+                if(jexc != 0, return 0)
+                l_modified = 1
+            )
+        )
+    )
+    if(if((if(l_gameFeature == jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory), 1, 0) != 0) or (if(l_gameFeature == jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory), 1, 0) != 0), 1, 0) != 0,
+        if(jm_isFeature_1__hO(l_features, l_gameFeature) != 0,
+            jm_setVersionSelector_1__hO(this, l_gameFeature)
+            if(jexc != 0, return 0)
+        )
+        l_modified = 1
+    )
+    if(l_modified != 0,
+        jm_write_0(this)
+        if(jexc != 0, return 0)
+    )
+    return 0
+    0
+)
+OpenGLConfiguration__m_setOpenGL_1__pZ := method(this, p_opengl,
+    l_opengl := 0
+    l_opengl = p_opengl
+    OpenGLConfiguration__uset_opengl(this, l_opengl)
+    return 0
+    0
+)
+OpenGLConfiguration__m_isOpenGL_0 := method(this,
+    return OpenGLConfiguration__uget_opengl(this)
+    return 0
+    0
+)
+OpenGLConfiguration__m_setImageColor_1__pO := method(this, p_imageColor,
+    l_imageColor := 0
+    l_imageColor = p_imageColor
+    OpenGLConfiguration__uset_imageColor(this, l_imageColor)
+    return 0
+    0
+)
+OpenGLConfiguration__m_getImageColor_0 := method(this,
+    return OpenGLConfiguration__uget_imageColor(this)
+    return 0
+    0
+)
+OpenGLConfiguration__m_setColor_1__pO := method(this, p_color,
+    l_color := 0
+    l_color = p_color
+    OpenGLConfiguration__uset_color(this, l_color)
+    return 0
+    0
+)
+OpenGLConfiguration__m_getColor_0 := method(this,
+    return OpenGLConfiguration__uget_color(this)
+    return 0
+    0
+)
+OpenGLConfiguration__m_setVersionSelector_1__pO := method(this, p_versionSelector,
+    l_versionSelector := 0
+    l_versionSelector = p_versionSelector
+    OpenGLConfiguration__uset_versionSelector(this, l_versionSelector)
+    return 0
+    0
+)
+OpenGLConfiguration__m_getVersionSelector_0 := method(this,
+    return OpenGLConfiguration__uget_versionSelector(this)
+    return 0
+    0
+)
+OpenGLConfiguration__m_setType_1__pO := method(this, p_type,
+    l_type := 0
+    l_type = p_type
+    OpenGLConfiguration__uset_type(this, l_type)
+    return 0
+    0
+)
+OpenGLConfiguration__m_getType_0 := method(this,
+    return OpenGLConfiguration__uget_type(this)
+    return 0
+    0
+)
+OpenGLConfiguration__m_toString_0 := method(this,
+    l_stringBuffer := 0; l_stringUtil := 0
+    l_stringBuffer = StringMaker__new_0()
+    if(jexc != 0, return 0)
+    l_stringUtil = StringUtil__s_getInstance_0()
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_7d106e27b8f8fd7b")))
+    if(jexc != 0, return 0)
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isOpenGL_0(this))
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1f78c6635d21afd4")))
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, jm_getVersionSelector_0(this)))
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0af29f8e15d2fad5")))
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, jm_getType_0(this)))
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_b06c947632b1f88a")))
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, jm_getImageColor_0(this)))
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f5b919585d8abac2")))
+    if(jexc != 0, return 0)
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, jm_getColor_0(this)))
+    if(jexc != 0, return 0)
+    return jm_toString_0(l_stringBuffer)
+    return 0
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_5bb7d23d6379ff60", list(79, 112, 101, 110, 71, 76, 67, 111, 110, 102, 105, 103, 117, 114, 97, 116, 105, 111, 110, 46, 100, 97, 116))
+jlsc atPut("jls_c4316d2b92207d93", list(73, 110, 118, 97, 108, 105, 100, 32, 79, 112, 101, 110, 71, 76, 32, 83, 101, 116, 116, 105, 110, 103))
+jlsc atPut("jls_b0b5636a50e175dd", list(79, 112, 101, 110, 71, 76, 67, 111, 110, 102, 105, 103, 117, 114, 97, 116, 105, 111, 110, 58, 32, 69, 114, 114, 111, 114, 32, 114, 101, 97, 100, 105, 110, 103, 32, 118, 101, 114, 115, 105, 111, 110, 32, 115, 101, 108, 101, 99, 116, 111, 114, 58, 32))
+jlsc atPut("jls_d4d9f24c24cfc117", list(79, 112, 101, 110, 71, 76, 67, 111, 110, 102, 105, 103, 117, 114, 97, 116, 105, 111, 110, 58, 32, 69, 114, 114, 111, 114, 32, 114, 101, 97, 100, 105, 110, 103, 32, 105, 109, 97, 103, 101, 32, 99, 111, 108, 111, 114))
+jlsc atPut("jls_a849d3f7f11e535e", list(79, 112, 101, 110, 71, 76, 67, 111, 110, 102, 105, 103, 117, 114, 97, 116, 105, 111, 110, 58, 32, 69, 114, 114, 111, 114, 32, 114, 101, 97, 100, 105, 110, 103, 32, 105, 109, 97, 103, 101, 32, 99, 111, 108, 111, 114, 58, 32))
+jlsc atPut("jls_39fcf2c3706fe8d8", list(79, 112, 101, 110, 71, 76, 67, 111, 110, 102, 105, 103, 117, 114, 97, 116, 105, 111, 110, 58, 32, 69, 114, 114, 111, 114, 32, 114, 101, 97, 100, 105, 110, 103, 32, 99, 111, 108, 111, 114, 58, 32))
+jlsc atPut("jls_a2327e2f172ca7df", list(82, 101, 97, 100, 32, 67, 111, 110, 102, 105, 103, 117, 114, 97, 116, 105, 111, 110, 58, 32))
+jlsc atPut("jls_81f14637ab2ad676", list(114, 101, 97, 100))
+jlsc atPut("jls_6bcb755cd2c2cbdb", list(87, 114, 105, 116, 101, 32, 67, 111, 110, 102, 105, 103, 117, 114, 97, 116, 105, 111, 110, 58, 32))
+jlsc atPut("jls_80d0afcb851477df", list(119, 114, 105, 116, 101))
+jlsc atPut("jls_70c06d349db19bbc", list(84, 117, 114, 110, 105, 110, 103, 32, 111, 110, 32, 79, 112, 101, 110, 71, 76, 32, 97, 115, 32, 68, 101, 102, 97, 117, 108, 116))
+jlsc atPut("jls_4fc99dc565211bbd", list(85, 115, 105, 110, 103, 32, 79, 112, 101, 110, 71, 76, 32, 84, 121, 112, 101, 32, 70, 101, 97, 116, 117, 114, 101, 58, 32))
+jlsc atPut("jls_87510ef5ac1770d4", list(85, 115, 105, 110, 103, 32, 79, 112, 101, 110, 71, 76, 32, 73, 109, 97, 103, 101, 67, 111, 108, 111, 114, 32, 70, 101, 97, 116, 117, 114, 101, 58, 32))
+jlsc atPut("jls_f6f579f4f296ecd9", list(85, 115, 105, 110, 103, 32, 79, 112, 101, 110, 71, 76, 32, 67, 111, 108, 111, 114, 32, 70, 101, 97, 116, 117, 114, 101, 58, 32))
+jlsc atPut("jls_aef1a59685aeaf29", list(85, 115, 105, 110, 103, 32, 79, 112, 101, 110, 71, 76, 32, 86, 101, 114, 115, 105, 111, 110, 32, 83, 101, 108, 101, 99, 116, 111, 114, 32, 70, 101, 97, 116, 117, 114, 101, 58, 32))
+jlsc atPut("jls_41cff69cff19c0f8", list(79, 112, 101, 110, 71, 76, 32, 105, 115, 32, 101, 110, 97, 98, 108, 101, 100, 44, 32, 98, 117, 116, 32, 116, 104, 105, 115, 32, 103, 97, 109, 101, 32, 100, 111, 101, 115, 32, 110, 111, 116, 32, 115, 117, 112, 112, 111, 114, 116, 32, 79, 112, 101, 110, 71, 76, 32, 40, 80, 114, 111, 98, 97, 98, 108, 121, 32, 102, 114, 111, 109, 32, 105, 110, 115, 116, 97, 108, 108, 105, 110, 103, 32, 119, 105, 116, 104, 32, 116, 104, 101, 32, 115, 97, 109, 101, 32, 112, 97, 99, 107, 97, 103, 101, 32, 110, 97, 109, 101, 32, 102, 114, 111, 109, 32, 97, 32, 103, 97, 109, 101, 32, 116, 104, 97, 116, 32, 104, 97, 100, 32, 79, 112, 101, 110, 71, 76, 32, 97, 118, 97, 105, 108, 97, 98, 108, 101, 41))
+jlsc atPut("jls_ea8407dfccbe1ee5", list(79, 112, 101, 110, 71, 76, 32, 105, 115, 32, 79, 102, 102))
+jlsc atPut("jls_50592375a94d8c79", list(79, 112, 101, 110, 71, 76, 32, 105, 115, 32, 115, 101, 116, 32, 98, 117, 116, 32, 110, 111, 116, 32, 69, 110, 97, 98, 108, 101, 100, 32, 115, 105, 110, 99, 101, 32, 115, 116, 97, 116, 105, 99, 115, 32, 119, 104, 101, 114, 101, 32, 110, 111, 116, 32, 99, 108, 101, 97, 114, 101, 100, 32, 40, 82, 101, 98, 111, 111, 116, 32, 111, 114, 32, 67, 111, 109, 112, 108, 101, 116, 101, 32, 101, 120, 105, 116, 32, 105, 115, 32, 82, 101, 113, 117, 105, 114, 101, 100, 41))
+jlsc atPut("jls_7d106e27b8f8fd7b", list(32, 105, 115, 79, 112, 101, 110, 71, 76, 58, 32))
+jlsc atPut("jls_1f78c6635d21afd4", list(32, 86, 101, 114, 115, 105, 111, 110, 83, 101, 108, 101, 99, 116, 111, 114, 58, 32))
+jlsc atPut("jls_0af29f8e15d2fad5", list(32, 84, 121, 112, 101, 58, 32))
+jlsc atPut("jls_b06c947632b1f88a", list(32, 73, 109, 97, 103, 101, 32, 67, 111, 108, 111, 114, 58, 32))
+jlsc atPut("jls_f5b919585d8abac2", list(32, 67, 111, 108, 111, 114, 58, 32))
+

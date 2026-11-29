@@ -1,0 +1,73 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.ag.layer.hud.basic.score
+// jclass ScoreableAddOnlyForHud extends Scoreable
+// jfield ScoreableAddOnlyForHud scoreHudWidget
+ScoreableAddOnlyForHud__sinit := 0
+ScoreableAddOnlyForHud__clinit := method(
+    if(ScoreableAddOnlyForHud__sinit != 0, return 0)
+    ScoreableAddOnlyForHud__sinit = 1
+    Scoreable__clinit()
+    return 0
+    0
+)
+ScoreableAddOnlyForHud__initFields := method(this,
+    return 0
+    0
+)
+ScoreableAddOnlyForHud__init_1 := method(this, p_scoreVectorGraphic,
+    l_scoreVectorGraphic := 0
+    l_scoreVectorGraphic = p_scoreVectorGraphic
+    Scoreable__init_1(this, 0)
+    if(jexc != 0, return 0)
+    ScoreableAddOnlyForHud__initFields(this)
+    ScoreableAddOnlyForHud__uset_scoreHudWidget(this, l_scoreVectorGraphic)
+    jm_set_1__hI(jm_getScoreHudWidget_0(this), 0)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+ScoreableAddOnlyForHud__new_1 := method(p_scoreVectorGraphic,
+    this := 0
+    ScoreableAddOnlyForHud__clinit()
+    this = jnew(jcid_ScoreableAddOnlyForHud, jsize_ScoreableAddOnlyForHud)
+    ScoreableAddOnlyForHud__init_1(this, p_scoreVectorGraphic)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+ScoreableAddOnlyForHud__m_removePoints_1__pI := method(this, p_points,
+    l_points := 0
+    l_points = p_points
+    return 0
+    0
+)
+ScoreableAddOnlyForHud__m_addPoints_1__pI := method(this, p_points,
+    l_points := 0
+    l_points = p_points
+    Scoreable__m_addPoints_1__hI(this, l_points)
+    if(jexc != 0, return 0)
+    jm_add_1__hI(jm_getScoreHudWidget_0(this), l_points)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+ScoreableAddOnlyForHud__m_getScoreHudWidget_0 := method(this,
+    return ScoreableAddOnlyForHud__uget_scoreHudWidget(this)
+    return 0
+    0
+)
+

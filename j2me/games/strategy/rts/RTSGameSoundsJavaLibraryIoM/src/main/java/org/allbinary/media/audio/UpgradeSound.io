@@ -1,0 +1,66 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2002 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.audio
+// jclass UpgradeSound extends CompositeSound
+UpgradeSound__sinit := 0
+UpgradeSound__sv_soundInterface := 0
+UpgradeSound__sget_soundInterface := method(
+    UpgradeSound__clinit()
+    return UpgradeSound__sv_soundInterface
+    0
+)
+UpgradeSound__sset_soundInterface := method(v,
+    UpgradeSound__clinit()
+    UpgradeSound__sv_soundInterface = v
+    return v
+    0
+)
+UpgradeSound__clinit := method(
+    if(UpgradeSound__sinit != 0, return 0)
+    UpgradeSound__sinit = 1
+    CompositeSound__clinit()
+    UpgradeSound__sv_soundInterface = UpgradeSound__new_0()
+    return 0
+    0
+)
+UpgradeSound__initFields := method(this,
+    return 0
+    0
+)
+UpgradeSound__init_0 := method(this,
+    CompositeSound__init_1(this, jr_str(jr_lit("jls_c45a72a43405436c")))
+    if(jexc != 0, return 0)
+    UpgradeSound__initFields(this)
+    return 0
+    0
+)
+UpgradeSound__new_0 := method(
+    this := 0
+    UpgradeSound__clinit()
+    this = jnew(jcid_UpgradeSound, jsize_UpgradeSound)
+    UpgradeSound__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+UpgradeSound__s_getInstance_0 := method(
+    UpgradeSound__clinit()
+    return UpgradeSound__sget_soundInterface()
+    return 0
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_c45a72a43405436c", list(114, 101, 115, 111, 117, 114, 99, 101, 58, 47, 119, 97, 118, 47, 117, 112, 103, 114, 97, 100, 101, 46, 119, 97, 118))
+

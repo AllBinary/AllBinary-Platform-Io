@@ -1,0 +1,61 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.smtp.configuration.user.event
+// jclass UserEmailEventsConfigurationData extends Object
+UserEmailEventsConfigurationData__sinit := 0
+UserEmailEventsConfigurationData__sv_NAME := 0
+UserEmailEventsConfigurationData__sget_NAME := method(
+    UserEmailEventsConfigurationData__clinit()
+    return UserEmailEventsConfigurationData__sv_NAME
+    0
+)
+UserEmailEventsConfigurationData__sset_NAME := method(v,
+    UserEmailEventsConfigurationData__clinit()
+    UserEmailEventsConfigurationData__sv_NAME = v
+    return v
+    0
+)
+UserEmailEventsConfigurationData__clinit := method(
+    if(UserEmailEventsConfigurationData__sinit != 0, return 0)
+    UserEmailEventsConfigurationData__sinit = 1
+    Object__clinit()
+    UserEmailEventsConfigurationData__sv_NAME = jr_str(jr_lit("jls_5dd46dcc56dee40b"))
+    return 0
+    0
+)
+UserEmailEventsConfigurationData__initFields := method(this,
+    return 0
+    0
+)
+UserEmailEventsConfigurationData__init_0 := method(this,
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    UserEmailEventsConfigurationData__initFields(this)
+    return 0
+    0
+)
+UserEmailEventsConfigurationData__new_0 := method(
+    this := 0
+    UserEmailEventsConfigurationData__clinit()
+    this = jnew(jcid_UserEmailEventsConfigurationData, jsize_UserEmailEventsConfigurationData)
+    UserEmailEventsConfigurationData__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_5dd46dcc56dee40b", list(69, 77, 65, 73, 76, 95, 69, 86, 69, 78, 84, 83, 95, 67, 79, 78, 70, 73, 71, 85, 82, 65, 84, 73, 79, 78, 95, 78, 65, 77, 69))
+

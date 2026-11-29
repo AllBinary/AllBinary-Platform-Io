@@ -1,0 +1,162 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.transform.template.customizer.widgets.title
+// jclass TitleView extends Object implements DomNodeInterface
+// jfield TitleView logUtil commonStrings title
+TitleView__sinit := 0
+TitleView__sv_NAME := 0
+TitleView__sget_NAME := method(
+    TitleView__clinit()
+    return TitleView__sv_NAME
+    0
+)
+TitleView__sset_NAME := method(v,
+    TitleView__clinit()
+    TitleView__sv_NAME = v
+    return v
+    0
+)
+TitleView__clinit := method(
+    if(TitleView__sinit != 0, return 0)
+    TitleView__sinit = 1
+    Object__clinit()
+    TitleView__sv_NAME = jr_str(jr_lit("jls_94b29531397ac579"))
+    return 0
+    0
+)
+TitleView__initFields := method(this,
+    TitleView__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if(jexc != 0, return 0)
+    TitleView__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+TitleView__init_0 := method(this,
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    TitleView__initFields(this)
+    TitleView__uset_title(this, TitleView__sget_NAME())
+    return 0
+    0
+)
+TitleView__new_0 := method(
+    this := 0
+    TitleView__clinit()
+    this = jnew(jcid_TitleView, jsize_TitleView)
+    TitleView__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+TitleView__init_1 := method(this, p_node,
+    l_node := 0; l_titleTextNode := 0; l_valueNode := 0
+    l_node = p_node
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    TitleView__initFields(this)
+    l_titleTextNode = DomSearchHelper__s_getNode_2__hSU(jgetf_TEXT(TitleData__s_getInstance_0()), jm_getChildNodes_0(l_node))
+    if(jexc != 0, return 0)
+    l_valueNode = DomSearchHelper__s_getNode_2__hSU(DomData__sget_VALUE(), jm_getChildNodes_0(l_titleTextNode))
+    if(jexc != 0, return 0)
+    TitleView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode))
+    if(jexc != 0, return 0)
+    if(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), TitleView__uget_title(this)) != 0, TitleView__uset_title(this, TitleView__sget_NAME()))
+    if(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0,
+        jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a648a70317aa806e")), jr_strOf(jm_getTitle_0(this))), this, jr_str(jr_lit("jls_3aa79dc29a743811")))
+        if(jexc != 0, return 0)
+    )
+    return 0
+    0
+)
+TitleView__new_1 := method(p_node,
+    this := 0
+    TitleView__clinit()
+    this = jnew(jcid_TitleView, jsize_TitleView)
+    TitleView__init_1(this, p_node)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+TitleView__init_b_1 := method(this, p_hashMap,
+    l_hashMap := 0
+    l_hashMap = p_hashMap
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    TitleView__initFields(this)
+    if(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0,
+        jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_b46d3375aab62504")), jm_toString_0(l_hashMap)), this, jgetf_CONSTRUCTOR(TitleView__uget_commonStrings(this)))
+        if(jexc != 0, return 0)
+    )
+    jm_getFormData_1__hO(this, l_hashMap)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+TitleView__new_b_1 := method(p_hashMap,
+    this := 0
+    TitleView__clinit()
+    this = jnew(jcid_TitleView, jsize_TitleView)
+    TitleView__init_b_1(this, p_hashMap)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+TitleView__m_getTitle_0 := method(this,
+    return TitleView__uget_title(this)
+    return 0
+    0
+)
+TitleView__m_getFormData_1__pO := method(this, p_hashMap,
+    l_hashMap := 0
+    l_hashMap = p_hashMap
+    TitleView__uset_title(this, jm_get_1__hS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0())))
+    if(jexc != 0, return 0)
+    if(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), TitleView__uget_title(this)) != 0, TitleView__uset_title(this, TitleView__sget_NAME()))
+    return 0
+    0
+)
+TitleView__m_toHashMap_0 := method(this,
+    l_hashMap := 0
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0())
+    if(jexc != 0, return 0)
+    jm_put_2__hSO(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jm_getTitle_0(this))
+    if(jexc != 0, return 0)
+    return l_hashMap
+    return 0
+    0
+)
+TitleView__m_toXmlNode_1__pO := method(this, p_document,
+    l_document := 0; l_hashMap := 0
+    l_document = p_document
+    l_hashMap = jm_toHashMap_0(this)
+    if(jexc != 0, return 0)
+    if(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0,
+        jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_ae1de9a7781dfb49")), jm_toString_0(l_hashMap)), this, jr_str(jr_lit("jls_dd783253a05324a0")))
+        if(jexc != 0, return 0)
+    )
+    return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(TitleData__s_getInstance_0()), l_hashMap)
+    return 0
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_94b29531397ac579", list(78, 111, 110, 101))
+jlsc atPut("jls_a648a70317aa806e", list(84, 105, 116, 108, 101, 58, 32))
+jlsc atPut("jls_3aa79dc29a743811", list(67, 111, 110, 115, 114, 117, 99, 116, 111, 114, 40, 41))
+jlsc atPut("jls_b46d3375aab62504", list(72, 97, 115, 104, 77, 97, 112, 58, 32))
+jlsc atPut("jls_ae1de9a7781dfb49", list(84, 105, 116, 108, 101, 86, 105, 101, 119, 32, 72, 97, 115, 104, 77, 97, 112, 58, 32))
+jlsc atPut("jls_dd783253a05324a0", list(116, 111, 88, 109, 108, 78, 111, 100, 101, 40, 41))
+

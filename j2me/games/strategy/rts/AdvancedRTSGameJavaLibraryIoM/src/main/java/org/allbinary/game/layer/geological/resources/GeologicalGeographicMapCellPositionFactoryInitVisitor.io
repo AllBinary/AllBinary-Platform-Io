@@ -1,0 +1,55 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2006 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer.geological.resources
+// jclass GeologicalGeographicMapCellPositionFactoryInitVisitor extends Object implements GeographicMapCellPositionFactoryInitVisitorInterface
+GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit := 0
+GeologicalGeographicMapCellPositionFactoryInitVisitor__clinit := method(
+    if(GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit != 0, return 0)
+    GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit = 1
+    Object__clinit()
+    return 0
+    0
+)
+GeologicalGeographicMapCellPositionFactoryInitVisitor__initFields := method(this,
+    return 0
+    0
+)
+GeologicalGeographicMapCellPositionFactoryInitVisitor__init_0 := method(this,
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    return GeologicalGeographicMapCellPositionFactoryInitVisitor__initFields(this)
+    0
+)
+GeologicalGeographicMapCellPositionFactoryInitVisitor__new_0 := method(
+    this := 0
+    GeologicalGeographicMapCellPositionFactoryInitVisitor__clinit()
+    this = jnew(jcid_GeologicalGeographicMapCellPositionFactoryInitVisitor, jsize_GeologicalGeographicMapCellPositionFactoryInitVisitor)
+    GeologicalGeographicMapCellPositionFactoryInitVisitor__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO := method(this, p_tiledLayer, p_cellPosition,
+    l_tiledLayer := 0; l_cellPosition := 0; l_geologicalGeographicMapCellPosition := 0
+    l_tiledLayer = p_tiledLayer
+    l_cellPosition = p_cellPosition
+    l_geologicalGeographicMapCellPosition = (l_cellPosition)
+    jm_init_0(jm_getGeologicalResource_0(l_geologicalGeographicMapCellPosition))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+

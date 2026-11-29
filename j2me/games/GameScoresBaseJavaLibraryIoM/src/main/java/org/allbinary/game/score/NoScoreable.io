@@ -1,0 +1,77 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.score
+// jclass NoScoreable extends Scoreable
+NoScoreable__sinit := 0
+NoScoreable__sv_SINGLETON := 0
+NoScoreable__sget_SINGLETON := method(
+    NoScoreable__clinit()
+    return NoScoreable__sv_SINGLETON
+    0
+)
+NoScoreable__sset_SINGLETON := method(v,
+    NoScoreable__clinit()
+    NoScoreable__sv_SINGLETON = v
+    return v
+    0
+)
+NoScoreable__clinit := method(
+    if(NoScoreable__sinit != 0, return 0)
+    NoScoreable__sinit = 1
+    Scoreable__clinit()
+    NoScoreable__sv_SINGLETON = NoScoreable__new_0()
+    return 0
+    0
+)
+NoScoreable__initFields := method(this,
+    return 0
+    0
+)
+NoScoreable__s_getInstance_0 := method(
+    NoScoreable__clinit()
+    return NoScoreable__sget_SINGLETON()
+    return 0
+    0
+)
+NoScoreable__init_0 := method(this,
+    Scoreable__init_1(this, 0)
+    if(jexc != 0, return 0)
+    NoScoreable__initFields(this)
+    return 0
+    0
+)
+NoScoreable__new_0 := method(
+    this := 0
+    NoScoreable__clinit()
+    this = jnew(jcid_NoScoreable, jsize_NoScoreable)
+    NoScoreable__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+NoScoreable__m_addPoints_1__pI := method(this, p_points,
+    l_points := 0
+    l_points = p_points
+    return 0
+    0
+)
+NoScoreable__m_removePoints_1__pI := method(this, p_points,
+    l_points := 0
+    l_points = p_points
+    return 0
+    0
+)
+

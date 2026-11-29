@@ -1,0 +1,73 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.data.tree.category
+// jclass CategoryLoaderFactory extends Object
+CategoryLoaderFactory__sinit := 0
+CategoryLoaderFactory__clinit := method(
+    if(CategoryLoaderFactory__sinit != 0, return 0)
+    CategoryLoaderFactory__sinit = 1
+    Object__clinit()
+    return 0
+    0
+)
+CategoryLoaderFactory__initFields := method(this,
+    return 0
+    0
+)
+CategoryLoaderFactory__init_0 := method(this,
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    CategoryLoaderFactory__initFields(this)
+    return 0
+    0
+)
+CategoryLoaderFactory__new_0 := method(
+    this := 0
+    CategoryLoaderFactory__clinit()
+    this = jnew(jcid_CategoryLoaderFactory, jsize_CategoryLoaderFactory)
+    CategoryLoaderFactory__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+CategoryLoaderFactory__s_getInstance_1__pO := method(p_categoryFactoryInterface,
+    l_categoryFactoryInterface := 0; l_logUtil := 0; l_e := 0; l_commonStrings := 0
+    CategoryLoaderFactory__clinit()
+    l_categoryFactoryInterface = p_categoryFactoryInterface
+    l_logUtil = LogUtil__s_getInstance_0()
+    if(jexc != 0, return 0)
+    while(true,
+        return CategoryLoader__new_1(l_categoryFactoryInterface)
+        break
+    )
+    if((jexc != 0) and ((jr_catch(jcid_Exception)) != 0),
+        l_e = jexc
+        jexc = 0
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if(jexc != 0, return 0)
+        if(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0,
+            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("jls_965cf25bcace5341")), jgetf_GET_INSTANCE(l_commonStrings), l_e)
+            if(jexc != 0, return 0)
+        )
+        return 0
+    )
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_965cf25bcace5341", list(67, 97, 116, 101, 103, 111, 114, 121, 78, 111, 100, 101, 70, 97, 99, 116, 111, 114, 121))
+

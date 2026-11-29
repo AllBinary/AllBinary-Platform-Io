@@ -1,0 +1,70 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.style.css.property
+// jclass CssPropertyValueData extends Object
+// jfield CssPropertyValueData NAME
+CssPropertyValueData__sinit := 0
+CssPropertyValueData__sv_instance := 0
+CssPropertyValueData__sget_instance := method(
+    CssPropertyValueData__clinit()
+    return CssPropertyValueData__sv_instance
+    0
+)
+CssPropertyValueData__sset_instance := method(v,
+    CssPropertyValueData__clinit()
+    CssPropertyValueData__sv_instance = v
+    return v
+    0
+)
+CssPropertyValueData__clinit := method(
+    if(CssPropertyValueData__sinit != 0, return 0)
+    CssPropertyValueData__sinit = 1
+    Object__clinit()
+    CssPropertyValueData__sv_instance = CssPropertyValueData__new_0()
+    return 0
+    0
+)
+CssPropertyValueData__initFields := method(this,
+    CssPropertyValueData__uset_NAME(this, jr_str(jr_lit("jls_89afa416e071e0c9")))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+CssPropertyValueData__s_getInstance_0 := method(
+    CssPropertyValueData__clinit()
+    return CssPropertyValueData__sget_instance()
+    return 0
+    0
+)
+CssPropertyValueData__init_0 := method(this,
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    CssPropertyValueData__initFields(this)
+    return 0
+    0
+)
+CssPropertyValueData__new_0 := method(
+    this := 0
+    CssPropertyValueData__clinit()
+    this = jnew(jcid_CssPropertyValueData, jsize_CssPropertyValueData)
+    CssPropertyValueData__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+// The String literals (UTF-16 code units) of this file
+jlsc atPut("jls_89afa416e071e0c9", list(67, 83, 83, 95, 80, 82, 79, 80, 69, 82, 84, 89, 95, 86, 65, 76, 85, 69))
+

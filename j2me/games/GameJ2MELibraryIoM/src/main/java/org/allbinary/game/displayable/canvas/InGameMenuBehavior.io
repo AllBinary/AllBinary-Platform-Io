@@ -1,0 +1,113 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.displayable.canvas
+// jclass InGameMenuBehavior extends BaseMenuBehavior
+InGameMenuBehavior__sinit := 0
+InGameMenuBehavior__sv_instanceC := 0
+InGameMenuBehavior__sget_instanceC := method(
+    InGameMenuBehavior__clinit()
+    return InGameMenuBehavior__sv_instanceC
+    0
+)
+InGameMenuBehavior__sset_instanceC := method(v,
+    InGameMenuBehavior__clinit()
+    InGameMenuBehavior__sv_instanceC = v
+    return v
+    0
+)
+InGameMenuBehavior__clinit := method(
+    if(InGameMenuBehavior__sinit != 0, return 0)
+    InGameMenuBehavior__sinit = 1
+    BaseMenuBehavior__clinit()
+    InGameMenuBehavior__sv_instanceC = InGameMenuBehavior__new_0()
+    return 0
+    0
+)
+InGameMenuBehavior__initFields := method(this,
+    return 0
+    0
+)
+InGameMenuBehavior__init_0 := method(this,
+    BaseMenuBehavior__init_0(this)
+    if(jexc != 0, return 0)
+    return InGameMenuBehavior__initFields(this)
+    0
+)
+InGameMenuBehavior__new_0 := method(
+    this := 0
+    InGameMenuBehavior__clinit()
+    this = jnew(jcid_InGameMenuBehavior, jsize_InGameMenuBehavior)
+    InGameMenuBehavior__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+InGameMenuBehavior__s_getInstance_0 := method(
+    InGameMenuBehavior__clinit()
+    return InGameMenuBehavior__sget_instanceC()
+    return 0
+    0
+)
+InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO := method(this, p_allBinaryGameCanvas, p_displayChangeEvent,
+    l_allBinaryGameCanvas := 0; l_displayChangeEvent := 0
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas
+    l_displayChangeEvent = p_displayChangeEvent
+    jm_updateMenuFromEvent_1__hO(l_allBinaryGameCanvas, l_displayChangeEvent)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+InGameMenuBehavior__m_initSpecialPaint_1__pO := method(this, p_allBinaryGameCanvas,
+    l_allBinaryGameCanvas := 0
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas
+    jm_setNonBotPaintableP_1__hO(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+InGameMenuBehavior__m_initMenu_1__pO := method(this, p_allBinaryGameCanvas,
+    l_allBinaryGameCanvas := 0
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas
+    jm_initMenu2_0(l_allBinaryGameCanvas)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+InGameMenuBehavior__m_updateMenu_1__pO := method(this, p_allBinaryGameCanvas,
+    l_allBinaryGameCanvas := 0
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas
+    jm_initMenu2_0(l_allBinaryGameCanvas)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+InGameMenuBehavior__m_popupMenu_1__pO := method(this, p_allBinaryGameCanvas,
+    l_allBinaryGameCanvas := 0
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas
+    jm_popupMenu2_0(l_allBinaryGameCanvas)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+InGameMenuBehavior__m_closeMenu_1__pO := method(this, p_allBinaryGameCanvas,
+    l_allBinaryGameCanvas := 0
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas
+    jm_closeMenu2_0(l_allBinaryGameCanvas)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+

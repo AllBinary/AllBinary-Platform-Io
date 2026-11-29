@@ -1,0 +1,82 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.j2me.workarea.tools
+// jclass Points extends Object implements PointsInterface
+// jfield Points pointVector
+Points__sinit := 0
+Points__clinit := method(
+    if(Points__sinit != 0, return 0)
+    Points__sinit = 1
+    Object__clinit()
+    return 0
+    0
+)
+Points__initFields := method(this,
+    return 0
+    0
+)
+Points__init_0 := method(this,
+    Object__init_0(this)
+    if(jexc != 0, return 0)
+    Points__initFields(this)
+    Points__uset_pointVector(this, BasicArrayListD__new_0())
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+Points__new_0 := method(
+    this := 0
+    Points__clinit()
+    this = jnew(jcid_Points, jsize_Points)
+    Points__init_0(this)
+    if(jexc != 0, return 0)
+    return this
+    0
+)
+Points__m_init_0 := method(this,
+    jm_clear_0(Points__uget_pointVector(this))
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+Points__m_getPoints_0 := method(this,
+    return Points__uget_pointVector(this)
+    return 0
+    0
+)
+Points__m_addPoints_1__pO := method(this, p_vector,
+    l_vector := 0
+    l_vector = p_vector
+    jm_addAll2_1__hO(Points__uget_pointVector(this), l_vector)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+Points__m_isValid_0 := method(this,
+    if(if(jm_size_0(Points__uget_pointVector(this)) > 1, 1, 0) != 0,
+        return 1
+    ,
+        return 0
+    )
+    return 0
+    0
+)
+Points__m_getSize_0 := method(this,
+    return jm_size_0(Points__uget_pointVector(this))
+    return 0
+    0
+)
+
