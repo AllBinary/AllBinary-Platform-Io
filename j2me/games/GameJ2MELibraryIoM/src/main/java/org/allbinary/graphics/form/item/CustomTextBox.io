@@ -109,7 +109,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII := method(this, p_keyCode, p_deviceId
     l_keyCode = p_keyCode
     l_deviceId = p_deviceId
     while(true,
-        jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)))
+        jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)))
         if(jexc != 0, break)
         l_platformKeyFactory = PlatformKeyFactory__s_getInstance_0()
         if(jexc != 0, break)

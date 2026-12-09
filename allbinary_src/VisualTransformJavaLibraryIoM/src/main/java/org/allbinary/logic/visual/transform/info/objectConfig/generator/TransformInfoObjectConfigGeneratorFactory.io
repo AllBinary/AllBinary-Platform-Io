@@ -79,7 +79,7 @@ TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO := method(this, p
     if(if((if((if(l_type == 0, 1, 0) != 0) or (if(jm_compareTo_1__hS(l_type, jgetf_RESPONSE(InputOutputTypeData__s_getInstance_0())) == 0, 1, 0) != 0), 1, 0) != 0) or (jm_isChild_0(l_transformInfoInterface) != 0), 1, 0) != 0,
         return BasicGenerator__new_0()
     ,
-        if(if(jm_compareTo_1__hU(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) == 0, 1, 0) != 0,
+        if(if(jm_compareTo_1__hS(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) == 0, 1, 0) != 0,
             return StoreFileGenerator__new_1(l_transformInfoInterface)
         ,
             jthrow(Exception__new_1(jr_str(jr_lit("jls_55d2310d9dda6c6d"))))

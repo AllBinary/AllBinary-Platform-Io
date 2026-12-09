@@ -142,7 +142,7 @@ MetasValidation__m_toValidationInfoNode_1__pO := method(this, p_document,
 MetasValidation__m_toXmlNode_1__pO := method(this, p_document,
     l_document := 0; l_node := 0; l_metaArray := 0; l_size := 0; l_i := 0; jfirst_N73285 := 0; l_metaValidation := 0
     l_document = p_document
-    l_node = jm_createElement_1__hU(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()))
+    l_node = jm_createElement_1__hS(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()))
     if(jexc != 0, return 0)
     l_metaArray = jm_toArrayType_1__hA(MetasValidation__uget_metaValidationVector(this), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this))))
     if(jexc != 0, return 0)

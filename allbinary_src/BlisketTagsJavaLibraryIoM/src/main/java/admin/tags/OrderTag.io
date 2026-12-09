@@ -136,7 +136,7 @@ OrderTag__m_doStartTag_0 := method(this,
         if(if(OrderTag__uget_command(this) != 0, 1, 0) != 0,
             OrderTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()))
             if(jexc != 0, break)
-            jm_put_2__hUS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this))
+            jm_put_2__hSS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this))
             if(jexc != 0, break)
             if(if(jm_compareTo_1__hS(OrderTag__uget_command(this), GLOBALS2__sget_PROCESS()) == 0, 1, 0) != 0,
                 jm_process_0(this)

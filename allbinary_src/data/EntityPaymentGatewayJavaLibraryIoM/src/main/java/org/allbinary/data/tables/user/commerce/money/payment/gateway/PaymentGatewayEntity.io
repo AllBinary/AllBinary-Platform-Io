@@ -324,7 +324,7 @@ PaymentGatewayEntity__m_createTableStatement_0 := method(this,
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this)))
     if(jexc != 0, return 0)
-    jm_append_1__hU(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0()))
+    jm_append_1__hS(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0()))
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this)))
     if(jexc != 0, return 0)

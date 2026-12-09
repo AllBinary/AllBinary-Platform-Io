@@ -57,7 +57,7 @@ WeblisketSession__init_b_2 := method(this, p_hashMap, p_httpServletRequest,
     WeblisketSession__uset_session(this, jm_getSession_1__hZ(l_request, 1))
     if(jexc != 0, return 0)
     if(if(jm_getStoreName_0(this) == 0, 1, 0) != 0,
-        jm_setStoreName_1__hO(this, jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
+        jm_setStoreName_1__hO(this, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
         if(jexc != 0, return 0)
     )
     return 0
@@ -134,7 +134,7 @@ WeblisketSession__m_setTimeout_1__pS := method(this, p_value,
 WeblisketSession__m_setStoreName_1__pS := method(this, p_value,
     l_value := 0
     l_value = p_value
-    jm_setAttribute_2__hUS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
+    jm_setAttribute_2__hSS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
     if(jexc != 0, return 0)
     return 0
     0
@@ -175,7 +175,7 @@ WeblisketSession__m_getTimeout_0 := method(this,
     0
 )
 WeblisketSession__m_getStoreName_0 := method(this,
-    return jm_getAttribute_1__hU(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
+    return jm_getAttribute_1__hS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
     return 0
     0
 )

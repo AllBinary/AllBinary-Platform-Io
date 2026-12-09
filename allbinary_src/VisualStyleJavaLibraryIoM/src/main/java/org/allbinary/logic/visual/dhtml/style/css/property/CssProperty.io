@@ -65,7 +65,7 @@ CssProperty__init_b_1 := method(this, p_node,
         jm_putF_3__hSOS(CssProperty__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5e76f9640107b2bb")), jm_getName_0(this)), this, jr_str(jr_lit("jls_435d727904d8f763")))
         if(jexc != 0, return 0)
     )
-    l_propertyValuesNode = DomSearchHelper__s_getNode_2__hUU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node))
+    l_propertyValuesNode = DomSearchHelper__s_getNode_2__hSU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node))
     if(jexc != 0, return 0)
     CssProperty__uset_cssPropertyValues(this, CssPropertyValues__new_1(l_propertyValuesNode))
     if(jexc != 0, return 0)

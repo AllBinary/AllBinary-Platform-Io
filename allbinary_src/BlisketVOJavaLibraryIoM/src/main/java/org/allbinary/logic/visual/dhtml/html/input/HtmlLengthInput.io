@@ -59,7 +59,7 @@ HtmlLengthInput__m_setMaxLength_1__pO := method(this, p_length,
     l_length = p_length
     HtmlLengthInput__uset_length(this, jr_newString1(jm_toString_0(l_length)))
     if(jexc != 0, return 0)
-    HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), jr_alen(this))
+    HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_length(this))
     if(jexc != 0, return 0)
     return 0
     0

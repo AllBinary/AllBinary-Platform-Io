@@ -307,7 +307,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ := method(this, p_originalImage, p_width,
     0
 )
 ImageCopyUtil__m_createImageScale_3__pODZ := method(this, p_originalImage, p_canvasScale, p_resize,
-    l_originalImage := 0; l_canvasScale := 0; l_resize := 0; l_newWidth := 0; l_newHeight := 0; l_image := 0; l_originalImageData := 0; l_mutableImage2 := 0; l_halfWidthDelta := 0; l_halfHeightDelta := 0; l_originalPixelArray := 0; l_newPixelArray := 0; l_width := 0; l_height := 0; l_i := 0; jfirst_N91542 := 0; l_index := 0; jfirst_N91692 := 0; l_index2 := 0; jfirst_N91700 := 0; l_originalImmutableImage := 0; jfirst_N90388 := 0; jfirst_N90538 := 0; jfirst_N90546 := 0
+    l_originalImage := 0; l_canvasScale := 0; l_resize := 0; l_newWidth := 0; l_newHeight := 0; l_image := 0; l_originalImageData := 0; l_mutableImage2 := 0; l_halfWidthDelta := 0; l_halfHeightDelta := 0; l_originalPixelArray := 0; l_newPixelArray := 0; l_width := 0; l_height := 0; l_i := 0; jfirst_N91548 := 0; l_index := 0; jfirst_N91698 := 0; l_index2 := 0; jfirst_N91706 := 0; l_originalImmutableImage := 0; jfirst_N90394 := 0; jfirst_N90544 := 0; jfirst_N90552 := 0
     l_originalImage = p_originalImage
     l_canvasScale = p_canvasScale
     l_resize = p_resize
@@ -343,26 +343,26 @@ ImageCopyUtil__m_createImageScale_3__pODZ := method(this, p_originalImage, p_can
         l_height = jm_getHeight_0(l_originalImage)
         if(jexc != 0, return 0)
         l_i = 0
-        jfirst_N91542 = 1
+        jfirst_N91548 = 1
         while(true,
-            if((jfirst_N91542 != 0) not, l_i = ji(l_i + 1))
-            jfirst_N91542 = 0
+            if((jfirst_N91548 != 0) not, l_i = ji(l_i + 1))
+            jfirst_N91548 = 0
             if((if(l_i < l_height, 1, 0) != 0) not, break)
             jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, ji(jr_imul(l_i, l_width)))
             if(jexc != 0, break)
         )
         if(jexc != 0, return 0)
         l_index = l_halfWidthDelta
-        jfirst_N91692 = 1
+        jfirst_N91698 = 1
         while(true,
-            if((jfirst_N91692 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N91692 = 0
+            if((jfirst_N91698 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N91698 = 0
             if((if(l_index < l_width, 1, 0) != 0) not, break)
             l_index2 = l_halfHeightDelta
-            jfirst_N91700 = 1
+            jfirst_N91706 = 1
             while(true,
-                if((jfirst_N91700 != 0) not, l_index2 = ji(l_index2 + 1))
-                jfirst_N91700 = 0
+                if((jfirst_N91706 != 0) not, l_index2 = ji(l_index2 + 1))
+                jfirst_N91706 = 0
                 if((if(l_index2 < l_height, 1, 0) != 0) not, break)
                 jr_aset(l_newPixelArray, ji(l_index + (ji(jr_imul(l_index2, l_width)))), jr_aget(l_originalPixelArray, ji((ji(l_index - l_halfWidthDelta)) + (ji(jr_imul(ji(l_index2 - l_halfHeightDelta), l_width))))))
                 if(jexc != 0, break)
@@ -390,26 +390,26 @@ ImageCopyUtil__m_createImageScale_3__pODZ := method(this, p_originalImage, p_can
         l_height = jm_getHeight_0(l_originalImage)
         if(jexc != 0, return 0)
         l_i = 0
-        jfirst_N90388 = 1
+        jfirst_N90394 = 1
         while(true,
-            if((jfirst_N90388 != 0) not, l_i = ji(l_i + 1))
-            jfirst_N90388 = 0
+            if((jfirst_N90394 != 0) not, l_i = ji(l_i + 1))
+            jfirst_N90394 = 0
             if((if(l_i < l_height, 1, 0) != 0) not, break)
             jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, ji(jr_imul(l_i, l_width)))
             if(jexc != 0, break)
         )
         if(jexc != 0, return 0)
         l_index = l_halfWidthDelta
-        jfirst_N90538 = 1
+        jfirst_N90544 = 1
         while(true,
-            if((jfirst_N90538 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N90538 = 0
+            if((jfirst_N90544 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N90544 = 0
             if((if(l_index < l_width, 1, 0) != 0) not, break)
             l_index2 = l_halfHeightDelta
-            jfirst_N90546 = 1
+            jfirst_N90552 = 1
             while(true,
-                if((jfirst_N90546 != 0) not, l_index2 = ji(l_index2 + 1))
-                jfirst_N90546 = 0
+                if((jfirst_N90552 != 0) not, l_index2 = ji(l_index2 + 1))
+                jfirst_N90552 = 0
                 if((if(l_index2 < l_height, 1, 0) != 0) not, break)
                 jr_aset(l_newPixelArray, ji(l_index + (ji(jr_imul(l_index2, l_width)))), jr_aget(l_originalPixelArray, ji((ji(l_index - l_halfWidthDelta)) + (ji(jr_imul(ji(l_index2 - l_halfHeightDelta), l_width))))))
                 if(jexc != 0, break)

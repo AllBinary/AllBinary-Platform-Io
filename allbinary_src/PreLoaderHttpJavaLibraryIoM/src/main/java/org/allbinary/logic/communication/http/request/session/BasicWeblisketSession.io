@@ -113,7 +113,7 @@ BasicWeblisketSession__m_setTimeout_1__pS := method(this, p_value,
 BasicWeblisketSession__m_setStoreName_1__pS := method(this, p_value,
     l_value := 0
     l_value = p_value
-    jm_setAttribute_2__hUS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
+    jm_setAttribute_2__hSS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
     if(jexc != 0, return 0)
     return 0
     0
@@ -154,7 +154,7 @@ BasicWeblisketSession__m_getTimeout_0 := method(this,
     0
 )
 BasicWeblisketSession__m_getStoreName_0 := method(this,
-    return jm_getAttribute_1__hU(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
+    return jm_getAttribute_1__hS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
     return 0
     0
 )
