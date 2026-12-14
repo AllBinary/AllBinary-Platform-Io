@@ -49,17 +49,17 @@ ArrayAI__new_3 := method(p_artificialIntelligenceInterface, p_ownerLayerInterfac
     return this
     0
 )
-ArrayAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
-    l_allBinaryLayerManager := 0; l_size := 0; l_index := 0; jfirst_N70194 := 0
+ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
+    l_allBinaryLayerManager := 0; l_size := 0; l_index := 0; jfirst_N70209 := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_size = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this))
     l_index = 0
-    jfirst_N70194 = 1
+    jfirst_N70209 = 1
     while(true,
-        if((jfirst_N70194 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N70194 = 0
+        if((jfirst_N70209 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N70209 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
-        jm_processAI_1__hO(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager)
+        jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

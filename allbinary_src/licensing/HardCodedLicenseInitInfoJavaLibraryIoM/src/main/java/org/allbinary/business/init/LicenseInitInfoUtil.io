@@ -77,7 +77,7 @@ LicenseInitInfoUtil__new_0 := method(
     return this
     0
 )
-LicenseInitInfoUtil__m_write_1__pO := method(this, p_initData,
+LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo := method(this, p_initData,
     l_initData := 0
     l_initData = p_initData
     return 0

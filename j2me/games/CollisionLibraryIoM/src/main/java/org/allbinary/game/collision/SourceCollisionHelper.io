@@ -45,7 +45,7 @@ SourceCollisionHelper__new_1 := method(p_layerInterface,
     return this
     0
 )
-SourceCollisionHelper__m_isCollidable_1__pO := method(this, p_layerInterface,
+SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer := method(this, p_layerInterface,
     l_layerInterface := 0
     l_layerInterface = p_layerInterface
     if(if(SourceCollisionHelper__uget_sourceLayerInterface(this) != l_layerInterface, 1, 0) != 0, return 1)

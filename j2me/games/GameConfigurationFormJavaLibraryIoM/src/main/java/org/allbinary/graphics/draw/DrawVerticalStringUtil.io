@@ -68,7 +68,7 @@ DrawVerticalStringUtil__s_getInstance_0 := method(
     return 0
     0
 )
-DrawVerticalStringUtil__m_updateMeasurement_2__pOS := method(this, p_graphics, p_string,
+DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String := method(this, p_graphics, p_string,
     l_graphics := 0; l_string := 0; l_openGLFeatureUtil := 0; l_font := 0; l_size := 0; l_aChar := 0; l_offsetXArray := 0; l_index := 0; jfirst_N69181 := 0
     l_graphics = p_graphics
     l_string = p_string
@@ -114,7 +114,7 @@ DrawVerticalStringUtil__m_updateMeasurement_2__pOS := method(this, p_graphics, p
     return 0
     0
 )
-DrawVerticalStringUtil__m_paintVerticle_5__pOSIII := method(this, p_graphics, p_string, p_x, p_y, p_anchor,
+DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int := method(this, p_graphics, p_string, p_x, p_y, p_anchor,
     l_graphics := 0; l_string := 0; l_x := 0; l_y := 0; l_anchor := 0; l_size := 0; l_aChar := 0; l_index := 0; jfirst_N69573 := 0
     l_graphics = p_graphics
     l_string = p_string
@@ -139,7 +139,7 @@ DrawVerticalStringUtil__m_paintVerticle_5__pOSIII := method(this, p_graphics, p_
     return 0
     0
 )
-DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII := method(this, p_graphics, p_string, p_offset, p_length, p_x, p_y,
+DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int := method(this, p_graphics, p_string, p_offset, p_length, p_x, p_y,
     l_graphics := 0; l_string := 0; l_offset := 0; l_length := 0; l_x := 0; l_y := 0; l_width := 0; l_e := 0
     l_graphics = p_graphics
     l_string = p_string
@@ -164,7 +164,7 @@ DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII := method(this, p_graphics
     return 0
     0
 )
-DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII := method(this, p_graphics, p_stringArray, p_maxWidth, p_x, p_y,
+DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int := method(this, p_graphics, p_stringArray, p_maxWidth, p_x, p_y,
     l_graphics := 0; l_stringArray := 0; l_maxWidth := 0; l_x := 0; l_y := 0; l_extraLines := 0; l_index := 0; jfirst_N70517 := 0; l_string := 0; l_width := 0; l_minTotalLines := 0; l_linePortion := 0; l_offset := 0; l_currentLength := 0; l_size := 0
     l_graphics = p_graphics
     l_stringArray = p_stringArray
@@ -200,7 +200,7 @@ DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII := method(this, p_graphics
                     if(jexc != 0, break)
                     if(if(l_currentLength <= 4, 1, 0) != 0, l_currentLength = l_linePortion)
                 )
-                jm_drawCenterString_6__hOSIIII(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji(l_y + (ji(jr_imul(ji(l_index + ji((l_extraLines = ji(l_extraLines + 1)) - 1)), DrawVerticalStringUtil__uget_charHeight(this))))))
+                jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji(l_y + (ji(jr_imul(ji(l_index + ji((l_extraLines = ji(l_extraLines + 1)) - 1)), DrawVerticalStringUtil__uget_charHeight(this))))))
                 if(jexc != 0, break)
                 l_offset = ji(l_offset + l_currentLength)
                 l_currentLength = l_linePortion

@@ -55,7 +55,7 @@ ABStringComponent__m_getForegroundBasicColor_0 := method(this,
     return 0
     0
 )
-ABStringComponent__m_setForegroundBasicColor_1__pO := method(this, p_foregroundBasicColor,
+ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor := method(this, p_foregroundBasicColor,
     l_foregroundBasicColor := 0
     l_foregroundBasicColor = p_foregroundBasicColor
     return 0

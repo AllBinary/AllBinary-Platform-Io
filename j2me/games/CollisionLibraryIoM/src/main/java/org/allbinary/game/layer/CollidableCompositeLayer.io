@@ -90,7 +90,7 @@ CollidableCompositeLayer__m_getCollidableInferface_0 := method(this,
     return 0
     0
 )
-CollidableCompositeLayer__m_setCollidableInferface_1__pO := method(this, p_collidableInferface,
+CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior := method(this, p_collidableInferface,
     l_collidableInferface := 0
     l_collidableInferface = p_collidableInferface
     CollidableCompositeLayer__uset_collidableInferface(this, l_collidableInferface)
@@ -102,12 +102,12 @@ CollidableCompositeLayer__m_implmentsCollidableInterface_0 := method(this,
     return 0
     0
 )
-CollidableCompositeLayer__m_toStringAppend_1__pO := method(this, p_stringBuffer,
+CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker := method(this, p_stringBuffer,
     l_stringBuffer := 0; l_commonSeps := 0
     l_stringBuffer = p_stringBuffer
     l_commonSeps = CommonSeps__s_getInstance_0()
     if(jexc != 0, return 0)
-    AllBinaryGameLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+    AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
     if(jexc != 0, return 0)
@@ -120,7 +120,7 @@ CollidableCompositeLayer__m_toString_0 := method(this,
     l_stringBuffer := 0
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)
-    jm_toStringAppend_1__hO(this, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if(jexc != 0, return 0)
     return jm_toString_0(l_stringBuffer)
     return 0

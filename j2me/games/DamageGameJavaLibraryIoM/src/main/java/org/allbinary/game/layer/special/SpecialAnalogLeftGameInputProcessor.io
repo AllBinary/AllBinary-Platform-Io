@@ -45,7 +45,7 @@ SpecialAnalogLeftGameInputProcessor__new_1 := method(p_collidableDestroyableDama
     return this
     0
 )
-SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI := method(this, p_allbinaryLayerManager, p_gameKeyEvent, p_xAnalogValue,
+SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int := method(this, p_allbinaryLayerManager, p_gameKeyEvent, p_xAnalogValue,
     l_allbinaryLayerManager := 0; l_gameKeyEvent := 0; l_xAnalogValue := 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent

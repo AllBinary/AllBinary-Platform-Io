@@ -54,12 +54,12 @@ TerrainEventHandler__s_getInstance_1__pO := method(p_anyType,
     l_anyType := 0; l_eventHandlerCanBeNull := 0
     TerrainEventHandler__clinit()
     l_anyType = p_anyType
-    l_eventHandlerCanBeNull = jm_get_1__hO(TerrainEventHandler__sget_hashtable(), l_anyType)
+    l_eventHandlerCanBeNull = jm_get_1__hO__xAny(TerrainEventHandler__sget_hashtable(), l_anyType)
     if(jexc != 0, return 0)
     if(if(l_eventHandlerCanBeNull == 0, 1, 0) != 0,
         l_eventHandlerCanBeNull = TerrainEventHandler__new_0()
         if(jexc != 0, return 0)
-        jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull)
+        jm_put_2__hOO__xAny_Any(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull)
         if(jexc != 0, return 0)
     )
     return l_eventHandlerCanBeNull
@@ -82,11 +82,11 @@ TerrainEventHandler__new_0 := method(
     return this
     0
 )
-TerrainEventHandler__m_addListener_1__pO := method(this, p_terrainEventListener,
+TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener := method(this, p_terrainEventListener,
     l_terrainEventListener := 0
     l_terrainEventListener = p_terrainEventListener
-    if(jnot(jm_contains_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener)) != 0,
-        jm_add_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener)
+    if(jnot(jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener)) != 0,
+        jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener)
         if(jexc != 0, return 0)
     )
     return 0
@@ -100,28 +100,28 @@ TerrainEventHandler__m_removeAllListeners_0 := method(this,
     return 0
     0
 )
-TerrainEventHandler__m_removeListener_1__pO := method(this, p_eventListenerInterface,
+TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(TerrainEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(this), l_eventListenerInterface)
     if(jexc != 0, return 0)
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-TerrainEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
-    l_eventObject := 0; l_index := 0; jfirst_N69420 := 0; l_terrainEventListener := 0; l_e := 0
+TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
+    l_eventObject := 0; l_index := 0; jfirst_N69463 := 0; l_terrainEventListener := 0; l_e := 0
     l_eventObject = p_eventObject
     l_index = jm_size_0(TerrainEventHandler__uget_list(this))
-    jfirst_N69420 = 1
+    jfirst_N69463 = 1
     while(true,
-        jfirst_N69420 = 0
+        jfirst_N69463 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         while(true,
             l_terrainEventListener = jm_get_1__hI(TerrainEventHandler__uget_list(this), l_index)
             if(jexc != 0, break)
-            jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject)
+            jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListener, l_eventObject)
             if(jexc != 0, break)
             break
         )
@@ -134,17 +134,17 @@ TerrainEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0
 )
-TerrainEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+TerrainEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_terrainEventListenerInterface := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_terrainEventListenerInterface = l_eventListenerInterface
-    jm_onTerrainEvent_1__hO(l_terrainEventListenerInterface, l_eventObject)
+    jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListenerInterface, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

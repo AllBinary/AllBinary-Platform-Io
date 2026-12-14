@@ -76,7 +76,7 @@ LicenseUtil__m_setRunning_1__pZ := method(this, p_running,
     return 0
     0
 )
-LicenseUtil__m_shouldWait_1__pO := method(this, p_commandListener,
+LicenseUtil__m_shouldWait_1__pO__xCommandListener := method(this, p_commandListener,
     l_commandListener := 0
     l_commandListener = p_commandListener
     return jm_isRunning_0(this)

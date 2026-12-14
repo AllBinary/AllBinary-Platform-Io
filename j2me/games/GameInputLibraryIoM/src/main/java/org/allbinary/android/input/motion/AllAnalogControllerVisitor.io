@@ -42,7 +42,7 @@ AllAnalogControllerVisitor__new_0 := method(
     return this
     0
 )
-AllAnalogControllerVisitor__m_process_2__pOO := method(this, p_allbinaryLayerManager, p_analogLocationInputProcessor,
+AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor := method(this, p_allbinaryLayerManager, p_analogLocationInputProcessor,
     l_allbinaryLayerManager := 0; l_analogLocationInputProcessor := 0; l_analogLocationInputList := 0; l_analogLocationInput := 0; l_index := 0; jfirst_N68345 := 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_analogLocationInputProcessor = p_analogLocationInputProcessor
@@ -57,7 +57,7 @@ AllAnalogControllerVisitor__m_process_2__pOO := method(this, p_allbinaryLayerMan
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         l_analogLocationInput = jm_get_1__hI(l_analogLocationInputList, l_index)
         if(jexc != 0, break)
-        jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+        jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

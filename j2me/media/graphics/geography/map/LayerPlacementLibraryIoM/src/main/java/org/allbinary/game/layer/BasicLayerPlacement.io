@@ -66,7 +66,7 @@ BasicLayerPlacement__m_getLayerType_0 := method(this,
     return 0
     0
 )
-BasicLayerPlacement__m_setLayerType_1__pO := method(this, p_layerType,
+BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType := method(this, p_layerType,
     l_layerType := 0
     l_layerType = p_layerType
     BasicLayerPlacement__uset_layerType(this, l_layerType)

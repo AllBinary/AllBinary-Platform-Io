@@ -125,7 +125,7 @@ WeaponProperties__init_5 := method(this, p_reloadTime, p_targetingTime, p_speed,
     if(jexc != 0, return 0)
     jm_setDissipation_1__hI(this, l_dissipation)
     if(jexc != 0, return 0)
-    jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed))
+    jm_setSpeed_1__hO__xBasicDecimal(this, BasicDecimal__new_1(l_speed))
     if(jexc != 0, return 0)
     if(if(l_dissipation != WeaponProperties__uget_ZERO(this), 1, 0) != 0,
         l_unscaledDamage = jlmul(jm_getUnscaled_0(WeaponProperties__uget_speed(this)), l_damage)
@@ -177,7 +177,7 @@ WeaponProperties__m_getSpeed_0 := method(this,
     return 0
     0
 )
-WeaponProperties__m_setSpeed_1__pO := method(this, p_speed,
+WeaponProperties__m_setSpeed_1__pO__xBasicDecimal := method(this, p_speed,
     l_speed := 0
     l_speed = p_speed
     WeaponProperties__uset_speed(this, l_speed)

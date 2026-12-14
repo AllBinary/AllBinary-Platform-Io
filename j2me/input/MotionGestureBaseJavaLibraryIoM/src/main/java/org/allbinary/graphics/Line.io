@@ -38,9 +38,9 @@ Line__init_2 := method(this, p_p1, p_p2,
     Line__uset_p1(this, jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()))
     if(jexc != 0, return 0)
     Line__uset_p2(this, Line__uget_p1(this))
-    jm_setP1_1__hO(this, l_p1)
+    jm_setP1_1__hO__xGPoint(this, l_p1)
     if(jexc != 0, return 0)
-    jm_setP2_1__hO(this, l_p2)
+    jm_setP2_1__hO__xGPoint(this, l_p2)
     if(jexc != 0, return 0)
     return 0
     0
@@ -87,7 +87,7 @@ Line__m_getP2_0 := method(this,
     return 0
     0
 )
-Line__m_setP1_1__pO := method(this, p_p1,
+Line__m_setP1_1__pO__xGPoint := method(this, p_p1,
     l_p1 := 0
     l_p1 = p_p1
     Line__uset_p1(this, l_p1)
@@ -96,7 +96,7 @@ Line__m_setP1_1__pO := method(this, p_p1,
     return 0
     0
 )
-Line__m_setP2_1__pO := method(this, p_p2,
+Line__m_setP2_1__pO__xGPoint := method(this, p_p2,
     l_p2 := 0
     l_p2 = p_p2
     Line__uset_p2(this, l_p2)

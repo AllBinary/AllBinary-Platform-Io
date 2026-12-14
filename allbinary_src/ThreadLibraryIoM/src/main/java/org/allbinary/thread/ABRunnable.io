@@ -45,7 +45,7 @@ ABRunnable__new_0 := method(
     return this
     0
 )
-ABRunnable__m_setThread_1__pO := method(this, p_thread,
+ABRunnable__m_setThread_1__pO__xThread := method(this, p_thread,
     l_thread := 0
     l_thread = p_thread
     return 0

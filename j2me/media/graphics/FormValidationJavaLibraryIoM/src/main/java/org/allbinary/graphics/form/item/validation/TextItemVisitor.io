@@ -43,7 +43,7 @@ TextItemVisitor__new_0 := method(
     return this
     0
 )
-TextItemVisitor__m_visit_1__pO := method(this, p_anyType,
+TextItemVisitor__m_visit_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0; l_value := 0
     l_anyType = p_anyType
     l_value = l_anyType

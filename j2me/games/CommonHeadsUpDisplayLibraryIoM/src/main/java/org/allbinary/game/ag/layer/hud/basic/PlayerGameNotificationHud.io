@@ -83,11 +83,11 @@ PlayerGameNotificationHud__new_4 := method(p_location, p_direction, p_bufferZone
     return this
     0
 )
-PlayerGameNotificationHud__m_updateMeasurement_1__pO := method(this, p_graphics,
+PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0; l_e := 0; l_logUtil := 0; l_commonStrings := 0
     l_graphics = p_graphics
     while(true,
-        GameNotificationHud__m_updateMeasurement_1__hO(this, l_graphics)
+        GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if(jexc != 0, break)
         l_font = jm_getFont_0(l_graphics)
         if(jexc != 0, break)
@@ -127,7 +127,7 @@ PlayerGameNotificationHud__m_getPoint_2__pII := method(this, p_x, p_y,
     return 0
     0
 )
-PlayerGameNotificationHud__m_add_4__pSOOO := method(this, p_string, p_seconds, p_basicColor, p_permanent,
+PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean := method(this, p_string, p_seconds, p_basicColor, p_permanent,
     l_string := 0; l_seconds := 0; l_basicColor := 0; l_permanent := 0
     l_string = p_string
     l_seconds = p_seconds
@@ -139,12 +139,12 @@ PlayerGameNotificationHud__m_add_4__pSOOO := method(this, p_string, p_seconds, p
             jm_putF_3__hSOS(PlayerGameNotificationHud__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), PlayerGameNotificationHud__uget_PERMANENT_GAME_NOTIFICATION(this)), l_string)), this, jgetf_ADD(PlayerGameNotificationHud__uget_commonStrings(this)))
             if(jexc != 0, return 0)
         )
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor)
+        jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor)
         if(jexc != 0, return 0)
         jm_setSize_1__hI(PlayerGameNotificationHud__uget_circularIndexUtil(this), jm_getSize_0(PlayerGameNotificationHud__uget_permanentGameNotification(this)))
         if(jexc != 0, return 0)
     ,
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor)
+        jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor)
         if(jexc != 0, return 0)
     )
     return 0
@@ -196,7 +196,7 @@ PlayerGameNotificationHud__m_setAndRemoveProcess_0 := method(this,
     if(jexc != 0, return 0)
     if(if(l_iTime == 0, 1, 0) != 0, l_iTime = 500)
     jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this), l_iTime)
-    jm_setBasicColorP_1__hO(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0))
+    jm_setBasicColorP_1__hO__xBasicColor(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0))
     if(jexc != 0, return 0)
     return 0
     0
@@ -225,7 +225,7 @@ PlayerGameNotificationHud__m_setNextUnremoveableProcess_0 := method(this,
     if(jexc != 0, return 0)
     jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this), ji(jr_imul(jm_intValue_0(l_time), 1000)))
     if(jexc != 0, return 0)
-    jm_setBasicColorP_1__hO(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index))
+    jm_setBasicColorP_1__hO__xBasicColor(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index))
     if(jexc != 0, return 0)
     jm_next_0(PlayerGameNotificationHud__uget_circularIndexUtil(this))
     if(jexc != 0, return 0)
@@ -240,12 +240,12 @@ PlayerGameNotificationHud__m_clear_0 := method(this,
     return 0
     0
 )
-PlayerGameNotificationHud__m_paint_1__pO := method(this, p_graphics,
+PlayerGameNotificationHud__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_process_1__hO(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
-    GameNotificationHud__m_paintString_2__hOS(this, l_graphics, PlayerGameNotificationHud__uget_string(this))
+    GameNotificationHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PlayerGameNotificationHud__uget_string(this))
     if(jexc != 0, return 0)
     return 0
     0

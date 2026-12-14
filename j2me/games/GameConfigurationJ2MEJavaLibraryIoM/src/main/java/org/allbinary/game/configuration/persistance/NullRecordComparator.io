@@ -55,7 +55,7 @@ NullRecordComparator__new_0 := method(
     return this
     0
 )
-NullRecordComparator__m_compare_2__pAA := method(this, p_rec1, p_rec2,
+NullRecordComparator__m_compare_2__pAA__xbyteA_byteA := method(this, p_rec1, p_rec2,
     l_rec1 := 0; l_rec2 := 0
     l_rec1 = p_rec1
     l_rec2 = p_rec2

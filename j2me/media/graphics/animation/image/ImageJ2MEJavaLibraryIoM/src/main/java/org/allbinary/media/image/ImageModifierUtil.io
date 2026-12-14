@@ -61,7 +61,7 @@ ImageModifierUtil__s_getInstanceOrCreate_0 := method(
     return 0
     0
 )
-ImageModifierUtil__m_setColor_4__pOOIO := method(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor,
+ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor := method(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor,
     l_unusedOriginalImage := 0; l_image := 0; l_imageIndex := 0; l_basicColor := 0
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
@@ -70,7 +70,7 @@ ImageModifierUtil__m_setColor_4__pOOIO := method(this, p_unusedOriginalImage, p_
     return 0
     0
 )
-ImageModifierUtil__m_changeColor_4__pOOIO := method(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor,
+ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor := method(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor,
     l_unusedOriginalImage := 0; l_image := 0; l_imageIndex := 0; l_basicColor := 0
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
@@ -79,7 +79,7 @@ ImageModifierUtil__m_changeColor_4__pOOIO := method(this, p_unusedOriginalImage,
     return 0
     0
 )
-ImageModifierUtil__m_setAlpha_4__pOOII := method(this, p_originalImage, p_image, p_imageIndex, p_alphaInt,
+ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int := method(this, p_originalImage, p_image, p_imageIndex, p_alphaInt,
     l_originalImage := 0; l_image := 0; l_imageIndex := 0; l_alphaInt := 0
     l_originalImage = p_originalImage
     l_image = p_image
@@ -88,14 +88,14 @@ ImageModifierUtil__m_setAlpha_4__pOOII := method(this, p_originalImage, p_image,
     return 0
     0
 )
-ImageModifierUtil__m_getImageArray_1__pA := method(this, p_originalImageArray,
+ImageModifierUtil__m_getImageArray_1__pA__xImageA := method(this, p_originalImageArray,
     l_originalImageArray := 0
     l_originalImageArray = p_originalImageArray
     return l_originalImageArray
     return 0
     0
 )
-ImageModifierUtil__m_handleImage_3__pAIO := method(this, p_imageArray, p_index, p_image,
+ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image := method(this, p_imageArray, p_index, p_image,
     l_imageArray := 0; l_index := 0; l_image := 0
     l_imageArray = p_imageArray
     l_index = p_index

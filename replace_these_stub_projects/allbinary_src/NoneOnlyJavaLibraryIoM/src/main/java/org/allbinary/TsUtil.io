@@ -61,14 +61,14 @@ TsUtil__s_getInstance_0 := method(
     return 0
     0
 )
-TsUtil__m_hashCode_1__pO := method(this, p_anyType,
+TsUtil__m_hashCode_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     return jm_hashCode_0(l_anyType)
     return 0
     0
 )
-TsUtil__m_waitFor_2__pOL := method(this, p_any, p_timeoutMillis,
+TsUtil__m_waitFor_2__pOL__xAny_long := method(this, p_any, p_timeoutMillis,
     l_any := 0; l_timeoutMillis := 0; l_anyType := 0
     l_any = p_any
     l_timeoutMillis = p_timeoutMillis
@@ -78,7 +78,7 @@ TsUtil__m_waitFor_2__pOL := method(this, p_any, p_timeoutMillis,
     return 0
     0
 )
-TsUtil__m_getRecord_2__pOI := method(this, p_anyType, p_recordId,
+TsUtil__m_getRecord_2__pOI__xAny_int := method(this, p_anyType, p_recordId,
     l_anyType := 0; l_recordId := 0
     l_anyType = p_anyType
     l_recordId = p_recordId
@@ -102,11 +102,11 @@ TsUtil__m_equalIgnoreCase_2__pSS := method(this, p_a, p_b,
     return 0
     0
 )
-TsUtil__m_equalsNotstring_2__pOO := method(this, p_anyType, p_object2,
+TsUtil__m_equalsNotstring_2__pOO__xAny_Any := method(this, p_anyType, p_object2,
     l_anyType := 0; l_object2 := 0
     l_anyType = p_anyType
     l_object2 = p_object2
-    return jm_equals_1__hO(l_anyType, l_object2)
+    return jm_equals_1__hO__xAny(l_anyType, l_object2)
     return 0
     0
 )
@@ -131,14 +131,14 @@ TsUtil__m_getByteArray_1__pS := method(this, p_string,
     return 0
     0
 )
-TsUtil__m_isItemListener_1__pO := method(this, p_owner,
+TsUtil__m_isItemListener_1__pO__xAny := method(this, p_owner,
     l_owner := 0
     l_owner = p_owner
     return 0
     return 0
     0
 )
-TsUtil__m_printAvailableMethods_1__pO := method(this, p_anyType,
+TsUtil__m_printAvailableMethods_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     return 0

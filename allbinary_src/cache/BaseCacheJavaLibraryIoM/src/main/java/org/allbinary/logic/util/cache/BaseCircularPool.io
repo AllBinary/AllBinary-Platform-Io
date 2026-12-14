@@ -57,7 +57,7 @@ BaseCircularPool__m_getNextInstance_0 := method(this,
     return 0
     0
 )
-BaseCircularPool__m_init_1__pO := method(this, p_allBinaryObjectFactoryInterface,
+BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface := method(this, p_allBinaryObjectFactoryInterface,
     l_allBinaryObjectFactoryInterface := 0; l_size := 0; l_index := 0; jfirst_N66710 := 0
     l_allBinaryObjectFactoryInterface = p_allBinaryObjectFactoryInterface
     jm_setIndex_1__hI(BaseCircularPool__uget_circularIndexUtil(this), 0)

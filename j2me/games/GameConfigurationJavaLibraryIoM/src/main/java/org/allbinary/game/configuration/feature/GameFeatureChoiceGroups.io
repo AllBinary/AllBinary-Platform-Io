@@ -89,11 +89,11 @@ GameFeatureChoiceGroups__m_get_0 := method(this,
     return 0
     0
 )
-GameFeatureChoiceGroups__m_add_2__pSO := method(this, p_name, p_list,
+GameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList := method(this, p_name, p_list,
     l_name := 0; l_list := 0
     l_name = p_name
     l_list = p_list
-    jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
+    jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
     if(jexc != 0, return 0)
     return 0
     0

@@ -50,7 +50,7 @@ ArrayUtil__s_getInstance_0 := method(
     return 0
     0
 )
-ArrayUtil__m_copyOf_2__pAI := method(this, p_original, p_newLength,
+ArrayUtil__m_copyOf_2__pAI__xAnyA_int := method(this, p_original, p_newLength,
     l_original := 0; l_newLength := 0
     l_original = p_original
     l_newLength = p_newLength
@@ -58,7 +58,7 @@ ArrayUtil__m_copyOf_2__pAI := method(this, p_original, p_newLength,
     return 0
     0
 )
-ArrayUtil__m_copyOfType_3__pAIO := method(this, p_original, p_newLength, p_newType,
+ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class := method(this, p_original, p_newLength, p_newType,
     l_original := 0; l_newLength := 0; l_newType := 0; l_copy := 0
     l_original = p_original
     l_newLength = p_newLength
@@ -71,7 +71,7 @@ ArrayUtil__m_copyOfType_3__pAIO := method(this, p_original, p_newLength, p_newTy
     return 0
     0
 )
-ArrayUtil__m_copyOfbyte_2__pAI := method(this, p_original, p_newLength,
+ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int := method(this, p_original, p_newLength,
     l_original := 0; l_newLength := 0; l_copy := 0
     l_original = p_original
     l_newLength = p_newLength
@@ -83,7 +83,7 @@ ArrayUtil__m_copyOfbyte_2__pAI := method(this, p_original, p_newLength,
     return 0
     0
 )
-ArrayUtil__m_copyOfshort_2__pAI := method(this, p_original, p_newLength,
+ArrayUtil__m_copyOfshort_2__pAI__xshortA_int := method(this, p_original, p_newLength,
     l_original := 0; l_newLength := 0; l_copy := 0
     l_original = p_original
     l_newLength = p_newLength
@@ -95,7 +95,7 @@ ArrayUtil__m_copyOfshort_2__pAI := method(this, p_original, p_newLength,
     return 0
     0
 )
-ArrayUtil__m_copyOfint_2__pAI := method(this, p_original, p_newLength,
+ArrayUtil__m_copyOfint_2__pAI__xintA_int := method(this, p_original, p_newLength,
     l_original := 0; l_newLength := 0; l_copy := 0
     l_original = p_original
     l_newLength = p_newLength
@@ -107,7 +107,7 @@ ArrayUtil__m_copyOfint_2__pAI := method(this, p_original, p_newLength,
     return 0
     0
 )
-ArrayUtil__m_copyOflong_2__pAI := method(this, p_original, p_newLength,
+ArrayUtil__m_copyOflong_2__pAI__xlongA_int := method(this, p_original, p_newLength,
     l_original := 0; l_newLength := 0; l_copy := 0
     l_original = p_original
     l_newLength = p_newLength
@@ -119,7 +119,7 @@ ArrayUtil__m_copyOflong_2__pAI := method(this, p_original, p_newLength,
     return 0
     0
 )
-ArrayUtil__m_copyOfchar_2__pAI := method(this, p_original, p_newLength,
+ArrayUtil__m_copyOfchar_2__pAI__xcharA_int := method(this, p_original, p_newLength,
     l_original := 0; l_newLength := 0; l_copy := 0
     l_original = p_original
     l_newLength = p_newLength
@@ -131,7 +131,7 @@ ArrayUtil__m_copyOfchar_2__pAI := method(this, p_original, p_newLength,
     return 0
     0
 )
-ArrayUtil__m_copyOffloat_2__pAI := method(this, p_original, p_newLength,
+ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int := method(this, p_original, p_newLength,
     l_original := 0; l_newLength := 0; l_copy := 0
     l_original = p_original
     l_newLength = p_newLength
@@ -143,7 +143,7 @@ ArrayUtil__m_copyOffloat_2__pAI := method(this, p_original, p_newLength,
     return 0
     0
 )
-ArrayUtil__m_copyOfdouble_2__pAI := method(this, p_original, p_newLength,
+ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int := method(this, p_original, p_newLength,
     l_original := 0; l_newLength := 0; l_copy := 0
     l_original = p_original
     l_newLength = p_newLength
@@ -155,7 +155,7 @@ ArrayUtil__m_copyOfdouble_2__pAI := method(this, p_original, p_newLength,
     return 0
     0
 )
-ArrayUtil__m_copyOfboolean_2__pAI := method(this, p_original, p_newLength,
+ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int := method(this, p_original, p_newLength,
     l_original := 0; l_newLength := 0; l_copy := 0
     l_original = p_original
     l_newLength = p_newLength
@@ -167,7 +167,7 @@ ArrayUtil__m_copyOfboolean_2__pAI := method(this, p_original, p_newLength,
     return 0
     0
 )
-ArrayUtil__m_reverse_1__pA := method(this, p_intArray,
+ArrayUtil__m_reverse_1__pA__xintA := method(this, p_intArray,
     l_intArray := 0; l_length := 0; l_temp := 0; l_size := 0; l_index := 0; jfirst_N70021 := 0
     l_intArray = p_intArray
     l_length = ji(jr_alen(l_intArray) - 1)
@@ -190,7 +190,7 @@ ArrayUtil__m_reverse_1__pA := method(this, p_intArray,
     return 0
     0
 )
-ArrayUtil__m_flip_3__pAII := method(this, p_intArray, p_width, p_height,
+ArrayUtil__m_flip_3__pAII__xintA_int_int := method(this, p_intArray, p_width, p_height,
     l_intArray := 0; l_width := 0; l_height := 0; l_length := 0; l_temp := 0; l_index := 0; l_rowIndex := 0; l_y := 0; jfirst_N70424 := 0; l_x := 0; jfirst_N70432 := 0
     l_intArray = p_intArray
     l_width = p_width
@@ -226,7 +226,7 @@ ArrayUtil__m_flip_3__pAII := method(this, p_intArray, p_width, p_height,
     return 0
     0
 )
-ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA := method(this, p_twoDimensionalIntArray,
+ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA := method(this, p_twoDimensionalIntArray,
     l_twoDimensionalIntArray := 0; l_stringBuffer := 0; l_commonSeps := 0; l_endIndex := 0; l_endIndex2 := 0; l_index := 0; jfirst_N71144 := 0; l_index2 := 0; jfirst_N71191 := 0
     l_twoDimensionalIntArray = p_twoDimensionalIntArray
     l_stringBuffer = StringMaker__new_0()
@@ -266,7 +266,7 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA := method(this, p_twoDimension
     return 0
     0
 )
-ArrayUtil__m_toStringFromObjectArray_1__pA := method(this, p_objectArray,
+ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA := method(this, p_objectArray,
     l_objectArray := 0; l_stringBuffer := 0; l_commonSeps := 0; l_index := 0; jfirst_N71693 := 0
     l_objectArray = p_objectArray
     l_stringBuffer = StringMaker__new_0()
@@ -289,7 +289,7 @@ ArrayUtil__m_toStringFromObjectArray_1__pA := method(this, p_objectArray,
     return 0
     0
 )
-ArrayUtil__m_toStringFromByteArray_1__pA := method(this, p_byteArray,
+ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA := method(this, p_byteArray,
     l_byteArray := 0; l_stringBuffer := 0; l_commonSeps := 0; l_index := 0; jfirst_N72073 := 0
     l_byteArray = p_byteArray
     l_stringBuffer = StringMaker__new_0()

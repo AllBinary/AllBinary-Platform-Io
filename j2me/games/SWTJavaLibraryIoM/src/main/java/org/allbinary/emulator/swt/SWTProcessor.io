@@ -65,7 +65,7 @@ SWTProcessor__new_0 := method(
     return this
     0
 )
-SWTProcessor__m_process_1__pO := method(this, p_display,
+SWTProcessor__m_process_1__pO__xEclipseDisplay := method(this, p_display,
     l_display := 0
     l_display = p_display
     jm_sleep_0(l_display)

@@ -53,14 +53,14 @@ NumberTextFieldItemValidator__new_4 := method(p_textFieldItem, p_maxChars, p_min
     return this
     0
 )
-NumberTextFieldItemValidator__m_isNumberValid_1__pO := method(this, p_value,
+NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger := method(this, p_value,
     l_value := 0
     l_value = p_value
     return jgetf_TRUE(BooleanFactory__s_getInstance_0())
     return 0
     0
 )
-NumberTextFieldItemValidator__m_toNumberVector_1__pO := method(this, p_value,
+NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger := method(this, p_value,
     l_value := 0
     l_value = p_value
     return BasicArrayListD__new_0()

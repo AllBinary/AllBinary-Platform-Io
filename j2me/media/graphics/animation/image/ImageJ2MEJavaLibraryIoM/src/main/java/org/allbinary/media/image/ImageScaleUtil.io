@@ -62,7 +62,7 @@ ImageScaleUtil__new_0 := method(
     return this
     0
 )
-ImageScaleUtil__m_createImage2_7__pOODDDDZ := method(this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached,
+ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean := method(this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached,
     l_imageCache := 0; l_originalImage := 0; l_scaleNominatorX := 0; l_scaleDenominatorX := 0; l_scaleNominatorY := 0; l_scaleDenominatorY := 0; l_cached := 0
     l_imageCache = p_imageCache
     l_originalImage = p_originalImage
@@ -71,11 +71,11 @@ ImageScaleUtil__m_createImage2_7__pOODDDDZ := method(this, p_imageCache, p_origi
     l_scaleNominatorY = p_scaleNominatorY
     l_scaleDenominatorY = p_scaleDenominatorY
     l_cached = p_cached
-    return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
+    return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
     return 0
     0
 )
-ImageScaleUtil__m_createImage3_8__pOODDDDZZ := method(this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached, p_mutable,
+ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean := method(this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached, p_mutable,
     l_imageCache := 0; l_originalImage := 0; l_scaleNominatorX := 0; l_scaleDenominatorX := 0; l_scaleNominatorY := 0; l_scaleDenominatorY := 0; l_cached := 0; l_mutable := 0
     l_imageCache = p_imageCache
     l_originalImage = p_originalImage

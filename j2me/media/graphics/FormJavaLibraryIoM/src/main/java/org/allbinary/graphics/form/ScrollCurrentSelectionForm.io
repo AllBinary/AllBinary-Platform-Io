@@ -64,11 +64,11 @@ ScrollCurrentSelectionForm__new_8 := method(p_title, p_items, p_formPaintableFac
     return this
     0
 )
-ScrollCurrentSelectionForm__m_init_2__pOO := method(this, p_rectangle, p_formType,
+ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType := method(this, p_rectangle, p_formType,
     l_rectangle := 0; l_formType := 0; l_formTypeFactory := 0
     l_rectangle = p_rectangle
     l_formType = p_formType
-    ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType)
+    ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
     if(jexc != 0, return 0)
     l_formTypeFactory = FormTypeFactory__s_getInstance_0()
     if(jexc != 0, return 0)
@@ -103,7 +103,7 @@ ScrollCurrentSelectionForm__m_init_2__pOO := method(this, p_rectangle, p_formTyp
     return 0
     0
 )
-ScrollCurrentSelectionForm__m_updateMeasurement_1__pO := method(this, p_graphics,
+ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     ScrollCurrentSelectionForm__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
@@ -119,16 +119,16 @@ ScrollCurrentSelectionForm__m_processTempHorizontalForm_0 := method(this,
     0
 )
 ScrollCurrentSelectionForm__m_processHorizontalForm_0 := method(this,
-    l_size := 0; l_totalWidth := 0; l_item := 0; l_index := 0; jfirst_N75084 := 0; l_maxTitleHeight := 0
+    l_size := 0; l_totalWidth := 0; l_item := 0; l_index := 0; jfirst_N75104 := 0; l_maxTitleHeight := 0
     l_size = jm_size_0(this)
     if(jexc != 0, return 0)
     l_totalWidth = 0
     l_item = 0
     l_index = 0
-    jfirst_N75084 = 1
+    jfirst_N75104 = 1
     while(true,
-        if((jfirst_N75084 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N75084 = 0
+        if((jfirst_N75104 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N75104 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_item = jm_get_1__hI(this, l_index)
         if(jexc != 0, break)
@@ -148,16 +148,16 @@ ScrollCurrentSelectionForm__m_processHorizontalForm_0 := method(this,
     0
 )
 ScrollCurrentSelectionForm__m_processVerticalForm_0 := method(this,
-    l_totalHeight := 0; l_size := 0; l_item2 := 0; l_index := 0; jfirst_N75641 := 0; l_maxTitleHeight := 0
+    l_totalHeight := 0; l_size := 0; l_item2 := 0; l_index := 0; jfirst_N75661 := 0; l_maxTitleHeight := 0
     l_totalHeight = 0
     l_size = jm_size_0(this)
     if(jexc != 0, return 0)
     l_item2 = 0
     l_index = 0
-    jfirst_N75641 = 1
+    jfirst_N75661 = 1
     while(true,
-        if((jfirst_N75641 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N75641 = 0
+        if((jfirst_N75661 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N75661 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_item2 = jm_get_1__hI(this, l_index)
         if(jexc != 0, break)
@@ -184,17 +184,17 @@ ScrollCurrentSelectionForm__m_processVerticalForm_0 := method(this,
     return 0
     0
 )
-ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII := method(this, p_index, p_item, p_dx, p_dy,
+ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int := method(this, p_index, p_item, p_dx, p_dy,
     l_index := 0; l_item := 0; l_dx := 0; l_dy := 0
     l_index = p_index
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return jm_getDiffX_1__hO(this, l_item)
+    return jm_getDiffX_1__hO__xABCustomItem(this, l_item)
     return 0
     0
 )
-ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII := method(this, p_index, p_item, p_dx, p_dy,
+ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int := method(this, p_index, p_item, p_dx, p_dy,
     l_index := 0; l_item := 0; l_dx := 0; l_dy := 0
     l_index = p_index
     l_item = p_item
@@ -204,17 +204,17 @@ ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII := method(this, p_inde
     return 0
     0
 )
-ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII := method(this, p_index, p_item, p_dx, p_dy,
+ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int := method(this, p_index, p_item, p_dx, p_dy,
     l_index := 0; l_item := 0; l_dx := 0; l_dy := 0
     l_index = p_index
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return ji(jm_getDiffX_1__hO(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this))
+    return ji(jm_getDiffX_1__hO__xABCustomItem(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this))
     return 0
     0
 )
-ScrollCurrentSelectionForm__m_getDiffX_1__pO := method(this, p_item,
+ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem := method(this, p_item,
     l_item := 0
     l_item = p_item
     return (jishr(ji(ScrollCurrentSelectionForm__uget_maxWidth(this) - jm_getMinimumWidth_0(l_item)), 1))
@@ -231,8 +231,8 @@ ScrollCurrentSelectionForm__m_getDy_0 := method(this,
     return 0
     0
 )
-ScrollCurrentSelectionForm__m_paint_1__pO := method(this, p_graphics,
-    l_graphics := 0; l_delta := 0; l_deltaX := 0; l_deltaY := 0; l_size := 0; l_formTypeFactory := 0; l_item := 0; l_index := 0; jfirst_N77097 := 0; l_diffX := 0; l_e := 0
+ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics := method(this, p_graphics,
+    l_graphics := 0; l_delta := 0; l_deltaX := 0; l_deltaY := 0; l_size := 0; l_formTypeFactory := 0; l_item := 0; l_index := 0; jfirst_N77117 := 0; l_diffX := 0; l_e := 0
     l_graphics = p_graphics
     while(true,
         jm_process_0(ScrollCurrentSelectionForm__uget_processor(this))
@@ -248,24 +248,24 @@ ScrollCurrentSelectionForm__m_paint_1__pO := method(this, p_graphics,
         if(jexc != 0, break)
         l_item = 0
         l_index = 0
-        jfirst_N77097 = 1
+        jfirst_N77117 = 1
         while(true,
-            if((jfirst_N77097 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N77097 = 0
+            if((jfirst_N77117 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N77117 = 0
             if((if(l_index < l_size, 1, 0) != 0) not, break)
             l_item = jm_get_1__hI(this, l_index)
             if(jexc != 0, break)
-            l_diffX = jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this))
+            l_diffX = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this))
             if(jexc != 0, break)
             if(if(l_index == jm_getSelectedIndex_0(this), 1, 0) != 0,
-                l_delta = jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, ji(l_deltaX + l_diffX), l_deltaY)
+                l_delta = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji(l_deltaX + l_diffX), l_deltaY)
                 if(jexc != 0, break)
-                jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji(l_deltaX + l_diffX), l_deltaY)
+                jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji(l_deltaX + l_diffX), l_deltaY)
                 if(jexc != 0, break)
             ,
-                l_delta = jm_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, ji(l_deltaX + l_diffX), l_deltaY)
+                l_delta = jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji(l_deltaX + l_diffX), l_deltaY)
                 if(jexc != 0, break)
-                jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji(l_deltaX + l_diffX), l_deltaY)
+                jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji(l_deltaX + l_diffX), l_deltaY)
                 if(jexc != 0, break)
             )
             if(if(ScrollCurrentSelectionForm__uget_formType(this) == jgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory), 1, 0) != 0,

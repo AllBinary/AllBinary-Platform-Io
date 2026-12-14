@@ -48,15 +48,15 @@ DemoGameMidletEvent__new_2 := method(p_anyType, p_demoGameMidletState,
     return this
     0
 )
-DemoGameMidletEvent__m_init_1__pO := method(this, p_anyType,
+DemoGameMidletEvent__m_init_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
-    jm_setSource_1__hO(this, l_anyType)
+    jm_setSource_1__hO__xAny(this, l_anyType)
     if(jexc != 0, return 0)
     return 0
     0
 )
-DemoGameMidletEvent__m_setDemoGameMidletState_1__pO := method(this, p_demoGameMidletState,
+DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState := method(this, p_demoGameMidletState,
     l_demoGameMidletState := 0
     l_demoGameMidletState = p_demoGameMidletState
     DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState)

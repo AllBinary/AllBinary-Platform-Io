@@ -56,7 +56,7 @@ HackRotationSpriteIndexedAnimation__m_getAnimationSize_0 := method(this,
     return 0
     0
 )
-HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII := method(this, p_g, p_frame, p_x, p_y,
+HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int := method(this, p_g, p_frame, p_x, p_y,
     l_g := 0; l_frame := 0; l_x := 0; l_y := 0
     l_g = p_g
     l_frame = p_frame
@@ -64,27 +64,27 @@ HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII := method(this, p_g, p
     l_y = p_y
     jm_setFrame_1__hI(this, l_frame)
     if(jexc != 0, return 0)
-    jm_paintXY_3__hOII(this, l_g, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_g, l_x, l_y)
     if(jexc != 0, return 0)
     return 0
     0
 )
-HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII := method(this, p_g, p_x, p_y,
+HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_g, p_x, p_y,
     l_g := 0; l_x := 0; l_y := 0
     l_g = p_g
     l_x = p_x
     l_y = p_y
     jm_setPosition_2__hII(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_x, l_y)
     if(jexc != 0, return 0)
-    jm_paint_1__hO(this, l_g)
+    jm_paint_1__hO__xGraphics(this, l_g)
     if(jexc != 0, return 0)
     return 0
     0
 )
-HackRotationSpriteIndexedAnimation__m_paint_1__pO := method(this, p_g,
+HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics := method(this, p_g,
     l_g := 0
     l_g = p_g
-    jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g)
+    jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g)
     if(jexc != 0, return 0)
     return 0
     0
@@ -119,7 +119,7 @@ HackRotationSpriteIndexedAnimation__m_getFrame_0 := method(this,
     return 0
     0
 )
-HackRotationSpriteIndexedAnimation__m_setSequence_1__pA := method(this, p_sequence,
+HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA := method(this, p_sequence,
     l_sequence := 0
     l_sequence = p_sequence
     return 0

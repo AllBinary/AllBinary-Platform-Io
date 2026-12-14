@@ -28,13 +28,13 @@ CompleteMotionGestureInputEventListener__new_0 := method(
     return this
     0
 )
-CompleteMotionGestureInputEventListener__m_onEvent_1__pO := method(this, p_eventObject,
+CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     return 0
     0
 )
-CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO := method(this, p_completeMotionGestureInputEvent,
+CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent := method(this, p_completeMotionGestureInputEvent,
     l_completeMotionGestureInputEvent := 0
     l_completeMotionGestureInputEvent = p_completeMotionGestureInputEvent
     return 0

@@ -62,7 +62,7 @@ HelpPaintable__new_3 := method(p_title, p_backgroundBasicColor, p_basicColor,
     return this
     0
 )
-HelpPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+HelpPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0; l_size := 0; l_index := 0; jfirst_N70491 := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -87,7 +87,7 @@ HelpPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
     return 0
     0
 )
-HelpPaintable__m_setInputInfoP_1__pA := method(this, p_inputInfo,
+HelpPaintable__m_setInputInfoP_1__pA__xStringA := method(this, p_inputInfo,
     l_inputInfo := 0
     l_inputInfo = p_inputInfo
     HelpPaintable__uset_inputInfo(this, l_inputInfo)
@@ -97,10 +97,10 @@ HelpPaintable__m_setInputInfoP_1__pA := method(this, p_inputInfo,
     return 0
     0
 )
-HelpPaintable__m_paint_1__pO := method(this, p_graphics,
+HelpPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_halfWidth := 0; l_size := 0; l_index := 0; jfirst_N71179 := 0
     l_graphics = p_graphics
-    jm_process_1__hO(HelpPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     l_halfWidth = jm_getLastHalfWidth_0(HelpPaintable__uget_displayInfo(this))
     if(jexc != 0, return 0)

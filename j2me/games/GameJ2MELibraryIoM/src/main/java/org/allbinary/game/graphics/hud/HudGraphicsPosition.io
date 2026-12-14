@@ -52,7 +52,7 @@ HudGraphicsPosition__init_2 := method(this, p_point, p_anchor,
     HudGraphicsPosition__initFields(this)
     jm_setAnchor_1__hI(this, l_anchor)
     if(jexc != 0, return 0)
-    jm_setPoint_1__hO(this, l_point)
+    jm_setPoint_1__hO__xGPoint(this, l_point)
     if(jexc != 0, return 0)
     return 0
     0
@@ -83,7 +83,7 @@ HudGraphicsPosition__m_getPoint_0 := method(this,
     return 0
     0
 )
-HudGraphicsPosition__m_setPoint_1__pO := method(this, p_point,
+HudGraphicsPosition__m_setPoint_1__pO__xGPoint := method(this, p_point,
     l_point := 0
     l_point = p_point
     HudGraphicsPosition__uset_point(this, l_point)

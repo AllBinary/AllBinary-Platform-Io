@@ -64,7 +64,7 @@ LevelLayersFinder__s_getInstance_0 := method(
     return 0
     0
 )
-LevelLayersFinder__m_get_1__pO := method(this, p_hashtable,
+LevelLayersFinder__m_get_1__pO__xABHashtable := method(this, p_hashtable,
     l_hashtable := 0; l_smallIntegerSingletonFactory := 0; l_list := 0; l_enumeration := 0; l_layerHashtableCanBeNull := 0; l_integerCanBeNull := 0; l_cachedIntegerCanBeNull := 0
     l_hashtable = p_hashtable
     l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
@@ -76,15 +76,15 @@ LevelLayersFinder__m_get_1__pO := method(this, p_hashtable,
     l_layerHashtableCanBeNull = 0
     l_integerCanBeNull = 0
     l_cachedIntegerCanBeNull = 0
-    while(jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration) != 0,
-        l_layerHashtableCanBeNull = jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))
+    while(jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration) != 0,
+        l_layerHashtableCanBeNull = jm_get_1__hO__xAny(l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))
         if(jexc != 0, break)
-        l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID())
+        l_integerCanBeNull = jm_get_1__hO__xAny(l_layerHashtableCanBeNull, Layer__sget_ID())
         if(jexc != 0, break)
         l_cachedIntegerCanBeNull = jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull))
         if(jexc != 0, break)
-        if(jnot(jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull)) != 0,
-            jm_add_1__hO(l_list, l_cachedIntegerCanBeNull)
+        if(jnot(jm_contains_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull)) != 0,
+            jm_add_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull)
             if(jexc != 0, break)
         )
     )

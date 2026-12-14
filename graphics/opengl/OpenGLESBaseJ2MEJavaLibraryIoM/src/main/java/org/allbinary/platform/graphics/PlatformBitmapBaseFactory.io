@@ -55,7 +55,7 @@ PlatformBitmapBaseFactory__new_0 := method(
     return this
     0
 )
-PlatformBitmapBaseFactory__m_createBitmap_1__pO := method(this, p_image,
+PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage := method(this, p_image,
     l_image := 0
     l_image = p_image
     jthrow(RuntimeException__new_0())

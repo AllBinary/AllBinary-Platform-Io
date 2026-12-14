@@ -50,7 +50,7 @@ NumberLayersSequenceAI__new_4 := method(p_numberOfEnemiesLeft, p_artificialIntel
     return this
     0
 )
-NumberLayersSequenceAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     if(if(jm_getIndex_0(this) == 0, 1, 0) != 0,
@@ -59,7 +59,7 @@ NumberLayersSequenceAI__m_processAI_1__pO := method(this, p_allBinaryLayerManage
             if(jexc != 0, return 0)
         )
     )
-    SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     if(jexc != 0, return 0)
     return 0
     0

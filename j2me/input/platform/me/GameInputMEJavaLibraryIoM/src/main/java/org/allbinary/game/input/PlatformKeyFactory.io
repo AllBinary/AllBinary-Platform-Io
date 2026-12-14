@@ -72,59 +72,59 @@ PlatformKeyFactory__m_getString_1__pI := method(this, p_keyCode,
     return 0
     0
 )
-PlatformKeyFactory__m_isSubmission_1__pO := method(this, p_input,
+PlatformKeyFactory__m_isSubmission_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
-    return jm_isSubmission_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+    return jm_isSubmission_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
     return 0
     0
 )
-PlatformKeyFactory__m_isDelete_1__pO := method(this, p_input,
+PlatformKeyFactory__m_isDelete_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
-    return jm_isDelete_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+    return jm_isDelete_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
     return 0
     0
 )
-PlatformKeyFactory__m_isBackSpace_1__pO := method(this, p_input,
+PlatformKeyFactory__m_isBackSpace_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
-    return jm_isBackSpace_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+    return jm_isBackSpace_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
     return 0
     0
 )
-PlatformKeyFactory__m_isLeft_1__pO := method(this, p_input,
+PlatformKeyFactory__m_isLeft_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
-    return jm_isLeft_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+    return jm_isLeft_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
     return 0
     0
 )
-PlatformKeyFactory__m_isRight_1__pO := method(this, p_input,
+PlatformKeyFactory__m_isRight_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
-    return jm_isRight_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+    return jm_isRight_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
     return 0
     0
 )
-PlatformKeyFactory__m_isUp_1__pO := method(this, p_input,
+PlatformKeyFactory__m_isUp_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
-    return jm_isUp_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+    return jm_isUp_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
     return 0
     0
 )
-PlatformKeyFactory__m_isDown_1__pO := method(this, p_input,
+PlatformKeyFactory__m_isDown_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
-    return jm_isDown_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+    return jm_isDown_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
     return 0
     0
 )
-PlatformKeyFactory__m_isEnter_1__pO := method(this, p_input,
+PlatformKeyFactory__m_isEnter_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
-    return jm_isEnter_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+    return jm_isEnter_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
     return 0
     0
 )

@@ -62,12 +62,12 @@ GameMidletEventHandler__s_getInstance_0 := method(
     return 0
     0
 )
-GameMidletEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+GameMidletEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_gameMidletEventListener := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_gameMidletEventListener = l_eventListenerInterface
-    jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject)
+    jm_onGameEnd_1__hO__xAllBinaryEventObject(l_gameMidletEventListener, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

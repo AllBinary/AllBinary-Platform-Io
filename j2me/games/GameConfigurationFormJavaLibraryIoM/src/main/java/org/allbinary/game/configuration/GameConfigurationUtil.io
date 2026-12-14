@@ -74,22 +74,22 @@ GameConfigurationUtil__s_getInstance_0 := method(
     return 0
     0
 )
-GameConfigurationUtil__m_change_2__pOO := method(this, p_gameOptionsForm, p_gauge,
+GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge := method(this, p_gameOptionsForm, p_gauge,
     l_gameOptionsForm := 0; l_gauge := 0; l_gameConfigurationSingleton := 0; l_gameConfiguration := 0
     l_gameOptionsForm = p_gameOptionsForm
     l_gauge = p_gauge
-    jm_update_1__hO(this, l_gauge)
+    jm_update_1__hO__xGameConfigurationGauge(this, l_gauge)
     if(jexc != 0, return 0)
     l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0()
     if(jexc != 0, return 0)
     l_gameConfiguration = jm_getInstanceByName_1__hS(l_gameConfigurationSingleton, jm_getLabel_0(l_gauge))
     if(jexc != 0, return 0)
-    jm_updateChallange_2__hOO(this, l_gameOptionsForm, l_gameConfiguration)
+    jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this, l_gameOptionsForm, l_gameConfiguration)
     if(jexc != 0, return 0)
     return 0
     0
 )
-GameConfigurationUtil__m_update_1__pO := method(this, p_gauge,
+GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge := method(this, p_gauge,
     l_gauge := 0; l_gameConfigurationSingleton := 0; l_gameConfiguration := 0; l_smallIntegerSingletonFactory := 0; l_value := 0; l_stringBuffer := 0
     l_gauge = p_gauge
     l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0()
@@ -116,12 +116,12 @@ GameConfigurationUtil__m_update_1__pO := method(this, p_gauge,
     if(jexc != 0, return 0)
     jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_UPDATE(GameConfigurationUtil__uget_commonStrings(this)))
     if(jexc != 0, return 0)
-    jm_setValue_1__hO(l_gameConfiguration, l_value)
+    jm_setValue_1__hO__xInteger(l_gameConfiguration, l_value)
     if(jexc != 0, return 0)
     return 0
     0
 )
-GameConfigurationUtil__m_setDefault_1__pO := method(this, p_gauge,
+GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge := method(this, p_gauge,
     l_gauge := 0; l_gameConfigurationSingleton := 0; l_gameConfiguration := 0; l_stringBuffer := 0
     l_gauge = p_gauge
     l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0()
@@ -147,8 +147,8 @@ GameConfigurationUtil__m_setDefault_1__pO := method(this, p_gauge,
     return 0
     0
 )
-GameConfigurationUtil__m_updateChallange_2__pOO := method(this, p_gameOptionsForm, p_gameConfiguration,
-    l_gameOptionsForm := 0; l_gameConfiguration := 0; l_gameConfigurationSingleton := 0; l_gameConfigurationCentral := 0; l_size := 0; l_index := 0; jfirst_N79827 := 0; l_item := 0; l_gauge := 0; l_name := 0; l_nextGameConfiguration := 0
+GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration := method(this, p_gameOptionsForm, p_gameConfiguration,
+    l_gameOptionsForm := 0; l_gameConfiguration := 0; l_gameConfigurationSingleton := 0; l_gameConfigurationCentral := 0; l_size := 0; l_index := 0; jfirst_N81035 := 0; l_item := 0; l_gauge := 0; l_name := 0; l_nextGameConfiguration := 0
     l_gameOptionsForm = p_gameOptionsForm
     l_gameConfiguration = p_gameConfiguration
     l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0()
@@ -169,10 +169,10 @@ GameConfigurationUtil__m_updateChallange_2__pOO := method(this, p_gameOptionsFor
         l_size = jm_size_0(l_gameOptionsForm)
         if(jexc != 0, return 0)
         l_index = 0
-        jfirst_N79827 = 1
+        jfirst_N81035 = 1
         while(true,
-            if((jfirst_N79827 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N79827 = 0
+            if((jfirst_N81035 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N81035 = 0
             if((if(l_index < l_size, 1, 0) != 0) not, break)
             l_item = jm_get_1__hI(l_gameOptionsForm, l_index)
             if(jexc != 0, break)

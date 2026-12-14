@@ -69,8 +69,8 @@ DestroyedLayerProcessor__s_getInstance_0 := method(
     return 0
     0
 )
-DestroyedLayerProcessor__m_process_1__pO := method(this, p_allBinaryLayerManager,
-    l_allBinaryLayerManager := 0; l_list := 0; l_size := 0; l_destroyedEventHandler := 0; l_destroyEventCircularStaticPool := 0; l_destroyedEvent := 0; l_layerInterface := 0; l_index := 0; jfirst_N74046 := 0; l_layerInterfaceCanBeNull := 0; l_commonStrings := 0
+DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
+    l_allBinaryLayerManager := 0; l_list := 0; l_size := 0; l_destroyedEventHandler := 0; l_destroyEventCircularStaticPool := 0; l_destroyedEvent := 0; l_layerInterface := 0; l_index := 0; jfirst_N74061 := 0; l_layerInterfaceCanBeNull := 0; l_commonStrings := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_list = jm_getList_0(this)
     if(jexc != 0, return 0)
@@ -83,20 +83,20 @@ DestroyedLayerProcessor__m_process_1__pO := method(this, p_allBinaryLayerManager
     l_destroyedEvent = 0
     l_layerInterface = 0
     l_index = 0
-    jfirst_N74046 = 1
+    jfirst_N74061 = 1
     while(true,
-        if((jfirst_N74046 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N74046 = 0
+        if((jfirst_N74061 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N74061 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_layerInterfaceCanBeNull = jr_aget(jgetf_objectArray(l_list), l_index)
         if(jexc != 0, break)
         if(if(l_layerInterfaceCanBeNull != 0, 1, 0) != 0,
             l_layerInterface = l_layerInterfaceCanBeNull
-            jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface)
+            jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
             if(jexc != 0, break)
-            l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface)
+            l_destroyedEvent = jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool, l_layerInterface)
             if(jexc != 0, break)
-            jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent)
+            jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent)
             if(jexc != 0, break)
         ,
             l_commonStrings = CommonStrings__s_getInstance_0()

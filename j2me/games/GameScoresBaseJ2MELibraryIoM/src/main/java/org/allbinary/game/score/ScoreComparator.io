@@ -54,7 +54,7 @@ ScoreComparator__m_getBestScore_0 := method(this,
     return 0
     0
 )
-ScoreComparator__m_compare_2__pAA := method(this, p_recordOne, p_recordTwo,
+ScoreComparator__m_compare_2__pAA__xbyteA_byteA := method(this, p_recordOne, p_recordTwo,
     l_recordOne := 0; l_recordTwo := 0; l_byteArrayInputStreamOne := 0; l_inputStreamOne := 0; l_byteArrayInputStreamTwo := 0; l_inputStreamTwo := 0; l_scoreOne := 0; l_scoreTwo := 0; l_e := 0; l_commonStrings := 0
     l_recordOne = p_recordOne
     l_recordTwo = p_recordTwo

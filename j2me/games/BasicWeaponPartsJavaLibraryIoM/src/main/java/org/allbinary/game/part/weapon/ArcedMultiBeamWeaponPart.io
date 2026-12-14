@@ -56,8 +56,8 @@ ArcedMultiBeamWeaponPart__new_7 := method(p_animationInterface, p_sourceLayerInt
     return this
     0
 )
-ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO := method(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface,
-    l_allbinaryLayerManager := 0; l_angle := 0; l_otherAngle := 0; l_weaponProperties := 0; l_scoreableInterface := 0; l_increment := 0; l_minAngle := 0; l_next := 0; l_weaponLayer := 0; l_index := 0; jfirst_N73847 := 0
+ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface := method(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface,
+    l_allbinaryLayerManager := 0; l_angle := 0; l_otherAngle := 0; l_weaponProperties := 0; l_scoreableInterface := 0; l_increment := 0; l_minAngle := 0; l_next := 0; l_weaponLayer := 0; l_index := 0; jfirst_N73862 := 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -68,10 +68,10 @@ ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO := method(this, p_allbinaryLa
     l_next = 0
     l_weaponLayer = 0
     l_index = 0
-    jfirst_N73847 = 1
+    jfirst_N73862 = 1
     while(true,
-        if((jfirst_N73847 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N73847 = 0
+        if((jfirst_N73862 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N73862 = 0
         if((if(l_index < ArcedMultiBeamWeaponPart__uget_total(this), 1, 0) != 0) not, break)
         l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, ji(l_minAngle + l_increment), l_otherAngle, l_weaponProperties, l_scoreableInterface)
         if(jexc != 0, break)

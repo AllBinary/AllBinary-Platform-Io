@@ -48,7 +48,7 @@ MultiPlayerGameFeatureFactory__new_0 := method(
     return this
     0
 )
-MultiPlayerGameFeatureFactory__m_addCommands_1__pO := method(this, p_anyType,
+MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     return 0

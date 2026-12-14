@@ -43,11 +43,11 @@ FrictionProperties__new_0 := method(
     return this
     0
 )
-FrictionProperties__m_friction_2__pOI := method(this, p_velocityProperties, p_nominator,
+FrictionProperties__m_friction_2__pOI__xVelocityProperties_int := method(this, p_velocityProperties, p_nominator,
     l_velocityProperties := 0; l_nominator := 0
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator
-    jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())
+    jm_reduce_3__hOII__xVelocityProperties_int_int(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())
     if(jexc != 0, return 0)
     return 0
     0

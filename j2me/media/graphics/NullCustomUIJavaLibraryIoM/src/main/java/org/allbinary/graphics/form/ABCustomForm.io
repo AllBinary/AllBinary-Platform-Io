@@ -70,21 +70,21 @@ ABCustomForm__m_delete_1__pI := method(this, p_itemNum,
     return 0
     0
 )
-ABCustomForm__m_append_1__pO := method(this, p_item,
+ABCustomForm__m_append_1__pO__xABCustomItem := method(this, p_item,
     l_item := 0
     l_item = p_item
     return (0 - 1)
     return 0
     0
 )
-ABCustomForm__m_insert_2__pIO := method(this, p_itemNum, p_item,
+ABCustomForm__m_insert_2__pIO__xint_ABCustomItem := method(this, p_itemNum, p_item,
     l_itemNum := 0; l_item := 0
     l_itemNum = p_itemNum
     l_item = p_item
     return 0
     0
 )
-ABCustomForm__m_set_2__pIO := method(this, p_itemNum, p_item,
+ABCustomForm__m_set_2__pIO__xint_ABCustomItem := method(this, p_itemNum, p_item,
     l_itemNum := 0; l_item := 0
     l_itemNum = p_itemNum
     l_item = p_item
@@ -104,7 +104,7 @@ ABCustomForm__m_getWidth_0 := method(this,
     return 0
     0
 )
-ABCustomForm__m_paint_1__pO := method(this, p_graphics,
+ABCustomForm__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

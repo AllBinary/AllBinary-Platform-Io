@@ -61,10 +61,10 @@ MidletExitProcessorFactory__s_getInstance_0 := method(
     return 0
     0
 )
-MidletExitProcessorFactory__m_getExitInstance_1__pO := method(this, p_midlet,
+MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet := method(this, p_midlet,
     l_midlet := 0
     l_midlet = p_midlet
-    if(if((AppletUtil__s_isAppletLoader_1__hO(l_midlet) != 0) or (J2MEUtil__s_isJ2ME_0() != 0), 1, 0) != 0,
+    if(if((AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet) != 0) or (J2MEUtil__s_isJ2ME_0() != 0), 1, 0) != 0,
         return Processor__s_getInstance_0()
     ,
         return MidletExitProcessor__new_1(l_midlet)

@@ -42,7 +42,7 @@ TimedVectorAnimationFactory__new_0 := method(
     return this
     0
 )
-TimedVectorAnimationFactory__m_getInstance_2__pAO := method(this, p_points, p_basicColor,
+TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor := method(this, p_points, p_basicColor,
     l_points := 0; l_basicColor := 0
     l_points = p_points
     l_basicColor = p_basicColor

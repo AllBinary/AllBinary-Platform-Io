@@ -77,20 +77,20 @@ ImageFactory__m_createImage_3__pSII := method(this, p_caller, p_width, p_height,
     return 0
     0
 )
-ImageFactory__m_createImageFromInputStream_2__pOO := method(this, p_key, p_inputStream,
+ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream := method(this, p_key, p_inputStream,
     l_key := 0; l_inputStream := 0; l_image := 0
     l_key = p_key
     l_inputStream = p_inputStream
-    l_image = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream)
+    l_image = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
     if(jexc != 0, return 0)
     return l_image
     return 0
     0
 )
-ImageFactory__m_createImageFromInputStream_1__pO := method(this, p_inputStream,
+ImageFactory__m_createImageFromInputStream_1__pO__xInputStream := method(this, p_inputStream,
     l_inputStream := 0
     l_inputStream = p_inputStream
-    return jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream)
+    return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
     return 0
     0
 )

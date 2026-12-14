@@ -65,7 +65,7 @@ PaintableToImageUtil__s_getImage_3__pOII := method(p_paintableInterface, p_width
     if(jexc != 0, return 0)
     l_graphics = jm_getGraphics_0(l_image)
     if(jexc != 0, return 0)
-    jm_paint_1__hO(l_paintableInterface, l_graphics)
+    jm_paint_1__hO__xGraphics(l_paintableInterface, l_graphics)
     if(jexc != 0, return 0)
     return l_image
     return 0

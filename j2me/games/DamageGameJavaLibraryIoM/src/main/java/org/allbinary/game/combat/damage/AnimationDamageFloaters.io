@@ -31,7 +31,7 @@ AnimationDamageFloaters__initFields := method(this,
     0
 )
 AnimationDamageFloaters__init_4 := method(this, p_layerInterface, p_animationInterfaceArray, p_dx, p_dy,
-    l_layerInterface := 0; l_animationInterfaceArray := 0; l_dx := 0; l_dy := 0; l_index := 0; jfirst_N71420 := 0
+    l_layerInterface := 0; l_animationInterfaceArray := 0; l_dx := 0; l_dy := 0; l_index := 0; jfirst_N71435 := 0
     l_layerInterface = p_layerInterface
     l_animationInterfaceArray = p_animationInterfaceArray
     l_dx = p_dx
@@ -41,10 +41,10 @@ AnimationDamageFloaters__init_4 := method(this, p_layerInterface, p_animationInt
     AnimationDamageFloaters__initFields(this)
     AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     l_index = ji(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1)
-    jfirst_N71420 = 1
+    jfirst_N71435 = 1
     while(true,
-        if((jfirst_N71420 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N71420 = 0
+        if((jfirst_N71435 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N71435 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji(jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1))
         if(jexc != 0, break)
@@ -79,8 +79,8 @@ AnimationDamageFloaters__m_add_1__pI := method(this, p_damage,
     return 0
     0
 )
-AnimationDamageFloaters__m_paint_1__pO := method(this, p_graphics,
-    l_graphics := 0; l_viewPosition := 0; l_x := 0; l_y := 0; l_index := 0; jfirst_N72148 := 0; l_animationInterface := 0; l_delta := 0; l_e := 0; l_commonStrings := 0; l_canvasStrings := 0
+AnimationDamageFloaters__m_paint_1__pO__xGraphics := method(this, p_graphics,
+    l_graphics := 0; l_viewPosition := 0; l_x := 0; l_y := 0; l_index := 0; jfirst_N72163 := 0; l_animationInterface := 0; l_delta := 0; l_e := 0; l_commonStrings := 0; l_canvasStrings := 0
     l_graphics = p_graphics
     while(true,
         l_viewPosition = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this))
@@ -90,17 +90,17 @@ AnimationDamageFloaters__m_paint_1__pO := method(this, p_graphics,
         l_y = jm_getY_0(l_viewPosition)
         if(jexc != 0, break)
         l_index = 0
-        jfirst_N72148 = 1
+        jfirst_N72163 = 1
         while(true,
-            if((jfirst_N72148 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N72148 = 0
+            if((jfirst_N72163 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N72163 = 0
             if((if(l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)), 1, 0) != 0) not, break)
             l_animationInterface = jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)
             if(jexc != 0, break)
             if(if(jm_getFrame_0(l_animationInterface) < ji(jm_getAnimationSize_0(l_animationInterface) - 1), 1, 0) != 0,
                 l_delta = ji(jr_imul(jm_getFrame_0(l_animationInterface), 20))
                 if(jexc != 0, break)
-                jm_paintXY_3__hOII(l_animationInterface, l_graphics, ji(l_x + AnimationDamageFloaters__uget_dx(this)), ji(ji(l_y - l_delta) + AnimationDamageFloaters__uget_dy(this)))
+                jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, ji(l_x + AnimationDamageFloaters__uget_dx(this)), ji(ji(l_y - l_delta) + AnimationDamageFloaters__uget_dy(this)))
                 if(jexc != 0, break)
                 jm_nextFrame_0(l_animationInterface)
                 if(jexc != 0, break)

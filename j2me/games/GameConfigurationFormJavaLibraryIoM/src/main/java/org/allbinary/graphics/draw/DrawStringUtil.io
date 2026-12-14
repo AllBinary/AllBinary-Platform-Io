@@ -66,7 +66,7 @@ DrawStringUtil__s_getInstance_0 := method(
     return 0
     0
 )
-DrawStringUtil__m_drawCenterString_6__pOSIIII := method(this, p_graphics, p_string, p_offset, p_length, p_x, p_y,
+DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int := method(this, p_graphics, p_string, p_offset, p_length, p_x, p_y,
     l_graphics := 0; l_string := 0; l_offset := 0; l_length := 0; l_x := 0; l_y := 0; l_width := 0; l_e := 0
     l_graphics = p_graphics
     l_string = p_string
@@ -91,7 +91,7 @@ DrawStringUtil__m_drawCenterString_6__pOSIIII := method(this, p_graphics, p_stri
     return 0
     0
 )
-DrawStringUtil__m_drawCenterStrings_6__pOAIIII := method(this, p_graphics, p_stringArray, p_maxWidth, p_charHeight, p_x, p_y,
+DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int := method(this, p_graphics, p_stringArray, p_maxWidth, p_charHeight, p_x, p_y,
     l_graphics := 0; l_stringArray := 0; l_maxWidth := 0; l_charHeight := 0; l_x := 0; l_y := 0; l_extraLines := 0; l_index := 0; jfirst_N69122 := 0; l_string := 0; l_width := 0; l_minTotalLines := 0; l_linePortion := 0; l_offset := 0; l_currentLength := 0; l_size := 0
     l_graphics = p_graphics
     l_stringArray = p_stringArray
@@ -128,7 +128,7 @@ DrawStringUtil__m_drawCenterStrings_6__pOAIIII := method(this, p_graphics, p_str
                     if(jexc != 0, break)
                     if(if(l_currentLength <= 4, 1, 0) != 0, l_currentLength = l_linePortion)
                 )
-                jm_drawCenterString_6__hOSIIII(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji(l_y + (ji(jr_imul(ji(l_index + ji((l_extraLines = ji(l_extraLines + 1)) - 1)), l_charHeight)))))
+                jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji(l_y + (ji(jr_imul(ji(l_index + ji((l_extraLines = ji(l_extraLines + 1)) - 1)), l_charHeight)))))
                 if(jexc != 0, break)
                 l_offset = ji(l_offset + l_currentLength)
                 l_currentLength = l_linePortion

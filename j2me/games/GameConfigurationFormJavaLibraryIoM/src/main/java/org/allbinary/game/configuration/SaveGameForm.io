@@ -77,7 +77,7 @@ SaveGameForm__init_4 := method(this, p_commandListener, p_title, p_backgrounBasi
     if(jexc != 0, return 0)
     jm_appendItem_2__hOO(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str(jr_lit("jls_5e76f9640107b2bb")), l_timeString, 30, TextField__sget_ANY()))
     if(jexc != 0, return 0)
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     if(jexc != 0, return 0)
     return 0
     0
@@ -91,7 +91,7 @@ SaveGameForm__new_4 := method(p_commandListener, p_title, p_backgrounBasicColor,
     return this
     0
 )
-SaveGameForm__m_initCommands_1__pO := method(this, p_cmdListener,
+SaveGameForm__m_initCommands_1__pO__xCommandListener := method(this, p_cmdListener,
     l_cmdListener := 0; l_gameCommandsFactory := 0
     l_cmdListener = p_cmdListener
     l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
@@ -102,7 +102,7 @@ SaveGameForm__m_initCommands_1__pO := method(this, p_cmdListener,
     if(jexc != 0, return 0)
     jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
     if(jexc != 0, return 0)
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if(jexc != 0, return 0)
     return 0
     0

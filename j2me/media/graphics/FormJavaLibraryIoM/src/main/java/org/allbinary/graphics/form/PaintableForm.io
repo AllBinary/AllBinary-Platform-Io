@@ -66,7 +66,7 @@ PaintableForm__new_4 := method(p_title, p_items, p_backgroundBasicColor, p_foreg
     return this
     0
 )
-PaintableForm__m_init_2__pOO := method(this, p_rectangle, p_formType,
+PaintableForm__m_init_2__pOO__xRectangle_FormType := method(this, p_rectangle, p_formType,
     l_rectangle := 0; l_formType := 0; l_point := 0
     l_rectangle = p_rectangle
     l_formType = p_formType

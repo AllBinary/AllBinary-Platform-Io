@@ -135,7 +135,7 @@ StartCanvas__init_7 := method(this, p_abeClientInformation, p_commandListener, p
     if(jexc != 0, return 0)
     StartCanvas__uset_overlayPaintable(this, l_overlayPaintable)
     StartCanvas__uset_highScoresFactoryInterface(this, l_highScoresFactoryInterface)
-    jm_setDefaultPaintableInterface_1__hO(this, l_paintable)
+    jm_setDefaultPaintableInterface_1__hO__xPaintable(this, l_paintable)
     if(jexc != 0, return 0)
     jm_setPaintableInterface_1__hO(this, jm_getDefaultPaintableInterface_0(this))
     if(jexc != 0, return 0)
@@ -161,7 +161,7 @@ StartCanvas__new_7 := method(p_abeClientInformation, p_commandListener, p_highSc
     return this
     0
 )
-StartCanvas__m_onEvent_1__pO := method(this, p_eventObject,
+StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -169,7 +169,7 @@ StartCanvas__m_onEvent_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-StartCanvas__m_onDisplayChangeEvent_1__pO := method(this, p_displayChangeEvent,
+StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent := method(this, p_displayChangeEvent,
     l_displayChangeEvent := 0; l_scrollSelectionForm := 0; l_formType := 0; l_rectangle := 0; l_e := 0
     l_displayChangeEvent = p_displayChangeEvent
     while(true,
@@ -180,7 +180,7 @@ StartCanvas__m_onDisplayChangeEvent_1__pO := method(this, p_displayChangeEvent,
             if(jexc != 0, break)
             l_rectangle = jm_createFormRectangle_0(StartCanvas__uget_formUtil(this))
             if(jexc != 0, break)
-            jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+            jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
             if(jexc != 0, break)
         )
         jm_init_0(StartCanvas__uget_overlayPaintable(this))
@@ -215,7 +215,7 @@ StartCanvas__m_getCustomCommands_0 := method(this,
         if(jm_isEnabled_0(l_inApplicationPurchaseFactory) != 0,
             l_list = jm_getList_0(LockableFeatureFactory__s_getInstance_0())
             if(jexc != 0, return 0)
-            if(if((if(jm_size_0(l_list) > 0, 1, 0) != 0) and (jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0))) != 0), 1, 0) != 0,
+            if(if((if(jm_size_0(l_list) > 0, 1, 0) != 0) and (jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0))) != 0), 1, 0) != 0,
                 jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory))
                 if(jexc != 0, return 0)
             )
@@ -254,8 +254,8 @@ StartCanvas__m_getCustomCommands_0 := method(this,
     return 0
     0
 )
-StartCanvas__m_initCommands_1__pO := method(this, p_cmdListener,
-    l_cmdListener := 0; l_commandArray := 0; l_size := 0; l_index := 0; jfirst_N100178 := 0
+StartCanvas__m_initCommands_1__pO__xCommandListener := method(this, p_cmdListener,
+    l_cmdListener := 0; l_commandArray := 0; l_size := 0; l_index := 0; jfirst_N100746 := 0
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
     if(jexc != 0, return 0)
@@ -263,18 +263,18 @@ StartCanvas__m_initCommands_1__pO := method(this, p_cmdListener,
     if(jexc != 0, return 0)
     l_size = jr_alen(l_commandArray)
     l_index = 0
-    jfirst_N100178 = 1
+    jfirst_N100746 = 1
     while(true,
-        if((jfirst_N100178 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N100178 = 0
+        if((jfirst_N100746 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N100746 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
-        jm_addCommand_1__hO(this, jr_aget(l_commandArray, l_index))
+        jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     CustomGameMenuUtil__s_add_1__hO(this)
     if(jexc != 0, return 0)
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if(jexc != 0, return 0)
     return 0
     0
@@ -289,7 +289,7 @@ StartCanvas__m_mediaInit_0 := method(this,
     return 0
     0
 )
-StartCanvas__m_itemStateChanged_1__pO := method(this, p_item,
+StartCanvas__m_itemStateChanged_1__pO__xLcduiItem := method(this, p_item,
     l_item := 0
     l_item = p_item
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(StartCanvas__uget_commonStrings(this)), this)
@@ -389,7 +389,7 @@ StartCanvas__m_addGameKeyEvent_2__pIZ := method(this, p_keyCode, p_repeated,
         if(if(l_gameKey != StartCanvas__uget_NONE(this), 1, 0) != 0,
             l_gameKeyEvent = jm_getInstanceForInput_2__hOO(StartCanvas__uget_gameKeyEventFactory(this), this, l_gameKey)
             if(jexc != 0, break)
-            jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
             if(jexc != 0, break)
         ,
             jm_putF_3__hSOS(StartCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(StartCanvas__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_ADD_KEY_EVENT(StartCanvas__uget_gameInputStrings(this)))
@@ -417,7 +417,7 @@ StartCanvas__m_removeGameKeyEvent_2__pIZ := method(this, p_keyCode, p_repeated,
         if(if(l_gameKey != StartCanvas__uget_NONE(this), 1, 0) != 0,
             l_gameKeyEvent = jm_getInstanceForInput_2__hOO(StartCanvas__uget_gameKeyEventFactory(this), this, l_gameKey)
             if(jexc != 0, break)
-            jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
             if(jexc != 0, break)
         ,
             jm_putF_3__hSOS(StartCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(StartCanvas__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_REMOVE_KEY_EVENT(StartCanvas__uget_gameInputStrings(this)))
@@ -467,7 +467,7 @@ StartCanvas__m_isGameOver_0 := method(this,
     return 0
     0
 )
-StartCanvas__m_setLoadStateHashtable_1__pO := method(this, p_hashtable,
+StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable := method(this, p_hashtable,
     l_hashtable := 0
     l_hashtable = p_hashtable
     jm_putF_3__hSOS(StartCanvas__uget_logUtil(this), jr_str(jr_lit("jls_df99f27a4cd8c76a")), this, jr_str(jr_lit("jls_e48f269ad7358895")))
@@ -495,30 +495,30 @@ StartCanvas__m_setHighScoreSubmitted_1__pZ := method(this, p_isNotUsed,
     return 0
     0
 )
-StartCanvas__m_paint_1__pO := method(this, p_graphics,
+StartCanvas__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_paint_1__hO(StartCanvas__uget_paintableInterface(this), l_graphics)
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this), l_graphics)
     if(jexc != 0, return 0)
-    jm_paintXY_3__hOII(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0)
     if(jexc != 0, return 0)
-    jm_paint_1__hO(StartCanvas__uget_highScoresPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_highScoresPaintable(this), l_graphics)
     if(jexc != 0, return 0)
-    jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(this), l_graphics)
+    jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(this), l_graphics)
     if(jexc != 0, return 0)
-    jm_paint_1__hO(StartCanvas__uget_overlayPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_overlayPaintable(this), l_graphics)
     if(jexc != 0, return 0)
-    jm_paint_1__hO(StartCanvas__uget_progressPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_progressPaintable(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
 )
-StartCanvas__m_paintThreed_1__pO := method(this, p_graphics,
+StartCanvas__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_paintThreed_1__hO(StartCanvas__uget_paintableInterface(this), l_graphics)
+    jm_paintThreed_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this), l_graphics)
     if(jexc != 0, return 0)
-    jm_paintThreedXYZ_4__hOIII(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0, 0)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0, 0)
     if(jexc != 0, return 0)
     return 0
     0
@@ -544,7 +544,7 @@ StartCanvas__m_demoStateChange_0 := method(this,
                 if(if(l_highScores == NullHighScoresSingletonFactory__s_getInstance_0(), 1, 0) != 0,
                     l_newState = 0
                 ,
-                    jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(this), l_highScores)
+                    jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this), l_highScores)
                     if(jexc != 0, return 0)
                 )
             )
@@ -770,7 +770,7 @@ StartCanvas__m_end_0 := method(this,
     return 0
     0
 )
-StartCanvas__m_setGameState_1__pO := method(this, p_gameState,
+StartCanvas__m_setGameState_1__pO__xGameState := method(this, p_gameState,
     l_gameState := 0
     l_gameState = p_gameState
     return 0
@@ -805,7 +805,7 @@ StartCanvas__m_getRealHighScoresPaintable_0 := method(this,
     return 0
     0
 )
-StartCanvas__m_setSpecialAnimationInterface_1__pO := method(this, p_specialAnimationInterface,
+StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation := method(this, p_specialAnimationInterface,
     l_specialAnimationInterface := 0
     l_specialAnimationInterface = p_specialAnimationInterface
     jm_setFrame_1__hI(l_specialAnimationInterface, 0)
@@ -819,7 +819,7 @@ StartCanvas__m_getSpecialAnimationInterface_0 := method(this,
     return 0
     0
 )
-StartCanvas__m_setPaintableInterface_1__pO := method(this, p_paintableInterface,
+StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface := method(this, p_paintableInterface,
     l_paintableInterface := 0
     l_paintableInterface = p_paintableInterface
     StartCanvas__uset_paintableInterface(this, l_paintableInterface)
@@ -831,7 +831,7 @@ StartCanvas__m_getPaintableInterface_0 := method(this,
     return 0
     0
 )
-StartCanvas__m_setDefaultPaintableInterface_1__pO := method(this, p_defaultPaintableInterface,
+StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable := method(this, p_defaultPaintableInterface,
     l_defaultPaintableInterface := 0
     l_defaultPaintableInterface = p_defaultPaintableInterface
     StartCanvas__uset_defaultPaintableInterface(this, l_defaultPaintableInterface)
@@ -848,7 +848,7 @@ StartCanvas__m_getHighScoresFactoryInterface_0 := method(this,
     return 0
     0
 )
-StartCanvas__m_setMenuInputProcessor_1__pO := method(this, p_menuInputProcessor,
+StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor := method(this, p_menuInputProcessor,
     l_menuInputProcessor := 0
     l_menuInputProcessor = p_menuInputProcessor
     StartCanvas__uset_menuInputProcessor(this, l_menuInputProcessor)
@@ -865,7 +865,7 @@ StartCanvas__m_getMenuForm_0 := method(this,
     return 0
     0
 )
-StartCanvas__m_setMenuForm_1__pO := method(this, p_menuForm,
+StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm := method(this, p_menuForm,
     l_menuForm := 0
     l_menuForm = p_menuForm
     StartCanvas__uset_menuForm(this, l_menuForm)
@@ -882,7 +882,7 @@ StartCanvas__m_getOverlayPaintable_0 := method(this,
     return 0
     0
 )
-StartCanvas__m_setBasicGameDemoPaintable_1__pO := method(this, p_basicGameDemoPaintable,
+StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable := method(this, p_basicGameDemoPaintable,
     l_basicGameDemoPaintable := 0
     l_basicGameDemoPaintable = p_basicGameDemoPaintable
     StartCanvas__uset_basicGameDemoPaintable(this, l_basicGameDemoPaintable)

@@ -44,7 +44,7 @@ DatabaseEncoder__new_0 := method(
     0
 )
 DatabaseEncoder__s_encode_1__pA := method(p_value,
-    l_value := 0; l_array := 0; l_stringBuffer := 0; l_index := 0; jfirst_N67942 := 0; l_e := 0; l_commonStrings := 0
+    l_value := 0; l_array := 0; l_stringBuffer := 0; l_index := 0; jfirst_N69125 := 0; l_e := 0; l_commonStrings := 0
     DatabaseEncoder__clinit()
     l_value = p_value
     while(true,
@@ -52,10 +52,10 @@ DatabaseEncoder__s_encode_1__pA := method(p_value,
         l_stringBuffer = StringMaker__new_0()
         if(jexc != 0, break)
         l_index = 0
-        jfirst_N67942 = 1
+        jfirst_N69125 = 1
         while(true,
-            if((jfirst_N67942 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N67942 = 0
+            if((jfirst_N69125 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N69125 = 0
             if((if(l_index < jr_alen(l_array), 1, 0) != 0) not, break)
             jm_append_1__hS(l_stringBuffer, jm_toString_0(Byte__new_1(jr_aget(l_array, l_index))))
             if(jexc != 0, break)
@@ -82,13 +82,13 @@ DatabaseEncoder__s_encode_1__pA := method(p_value,
     0
 )
 DatabaseEncoder__s_decode_1__pS := method(p_value,
-    l_value := 0; l_tokenizer := 0; l_vector := 0; l_size := 0; l_decode := 0; l_byteOfData := 0; l_index := 0; jfirst_N68725 := 0; l_e := 0; l_commonStrings := 0
+    l_value := 0; l_tokenizer := 0; l_vector := 0; l_size := 0; l_decode := 0; l_byteOfData := 0; l_index := 0; jfirst_N69908 := 0; l_e := 0; l_commonStrings := 0
     DatabaseEncoder__clinit()
     l_value = p_value
     while(true,
         l_tokenizer = Tokenizer__new_1(jgetf_SPACE(CommonSeps__s_getInstance_0()))
         if(jexc != 0, break)
-        l_vector = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0())
+        l_vector = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_value, BasicArrayListD__new_0())
         if(jexc != 0, break)
         l_size = jm_size_0(l_vector)
         if(jexc != 0, break)
@@ -96,10 +96,10 @@ DatabaseEncoder__s_decode_1__pS := method(p_value,
         if(jexc != 0, break)
         l_byteOfData = 0
         l_index = 0
-        jfirst_N68725 = 1
+        jfirst_N69908 = 1
         while(true,
-            if((jfirst_N68725 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N68725 = 0
+            if((jfirst_N69908 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N69908 = 0
             if((if(l_index < l_size, 1, 0) != 0) not, break)
             l_byteOfData = jr_aget(jgetf_objectArray(l_vector), l_index)
             if(jexc != 0, break)

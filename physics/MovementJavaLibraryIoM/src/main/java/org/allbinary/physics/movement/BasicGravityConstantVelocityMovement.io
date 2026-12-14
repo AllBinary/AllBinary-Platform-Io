@@ -48,10 +48,10 @@ BasicGravityConstantVelocityMovement__new_1 := method(p_speedBasicDecimal,
     return this
     0
 )
-BasicGravityConstantVelocityMovement__m_process_1__pO := method(this, p_layer,
+BasicGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer := method(this, p_layer,
     l_layer := 0
     l_layer = p_layer
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
     if(jexc != 0, return 0)
     jm_process_2__hUI(BasicGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(BasicGravityConstantVelocityMovement__uget_gravityUtil(this)))
     if(jexc != 0, return 0)

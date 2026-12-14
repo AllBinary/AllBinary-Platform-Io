@@ -139,7 +139,7 @@ ApplicationConfiguration__m_read_0 := method(this,
     0
 )
 ApplicationConfiguration__m_write_0 := method(this,
-    l_closeable := 0; l_fileInputStreamFactory := 0; l_fileOutputStream := 0; l_dataOutputStream := 0; l_e := 0; jsave_N73076 := 0
+    l_closeable := 0; l_fileInputStreamFactory := 0; l_fileOutputStream := 0; l_dataOutputStream := 0; l_e := 0; jsave_N73196 := 0
     l_closeable = NullCloseable__sget_NULL_CLOSEABLE()
     while(true,
         jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_6bcb755cd2c2cbdb")), jm_toString_0(this)), this, jr_str(jr_lit("jls_80d0afcb851477df")))
@@ -182,22 +182,22 @@ ApplicationConfiguration__m_write_0 := method(this,
         jthrow(l_e)
         if(jexc != 0, return 0)
     )
-    jsave_N73076 = jexc
+    jsave_N73196 = jexc
     jexc = 0
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
+    jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
     if(jexc != 0, return 0)
-    if(jexc == 0, jexc = jsave_N73076)
+    if(jexc == 0, jexc = jsave_N73196)
     if(jexc != 0, return 0)
     return 0
     0
 )
-ApplicationConfiguration__m_update_1__pO := method(this, p_gameFeature,
+ApplicationConfiguration__m_update_1__pO__xFeature := method(this, p_gameFeature,
     l_gameFeature := 0; l_features := 0
     l_gameFeature = p_gameFeature
     if(if(l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()), 1, 0) != 0,
         l_features = Features__s_getInstance_0()
         if(jexc != 0, return 0)
-        if(jm_isFeature_1__hO(l_features, l_gameFeature) != 0,
+        if(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0,
             if(jnot(jm_isFullscreen_0(this)) != 0,
                 jm_setFullscreen_1__hZ(this, 1)
                 if(jexc != 0, return 0)

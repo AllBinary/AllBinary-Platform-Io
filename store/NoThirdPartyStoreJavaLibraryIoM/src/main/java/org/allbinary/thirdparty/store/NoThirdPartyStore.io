@@ -43,7 +43,7 @@ NoThirdPartyStore__new_0 := method(
     return this
     0
 )
-NoThirdPartyStore__m_authorize_1__pO := method(this, p_clientInformationInterface,
+NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface := method(this, p_clientInformationInterface,
     l_clientInformationInterface := 0
     l_clientInformationInterface = p_clientInformationInterface
     jm_setAuthorized_1__hZ(this, 1)

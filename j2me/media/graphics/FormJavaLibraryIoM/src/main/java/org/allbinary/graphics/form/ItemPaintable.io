@@ -42,7 +42,7 @@ ItemPaintable__new_0 := method(
     return this
     0
 )
-ItemPaintable__m_paint_4__pOIII := method(this, p_graphics, p_currentIndex, p_x, p_y,
+ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int := method(this, p_graphics, p_currentIndex, p_x, p_y,
     l_graphics := 0; l_currentIndex := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_currentIndex = p_currentIndex

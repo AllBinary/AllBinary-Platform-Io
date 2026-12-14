@@ -59,7 +59,7 @@ Sound__m_getPlayerP_0 := method(this,
     return 0
     0
 )
-Sound__m_setPlayerP_1__pO := method(this, p_player,
+Sound__m_setPlayerP_1__pO__xPlayer := method(this, p_player,
     l_player := 0
     l_player = p_player
     Sound__uset_player(this, l_player)

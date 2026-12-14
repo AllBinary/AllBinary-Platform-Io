@@ -69,14 +69,14 @@ TerrainEvent__m_getBasicTerrainInfo_0 := method(this,
     return 0
     0
 )
-TerrainEvent__m_setBasicTerrainInfo_1__pO := method(this, p_basicTerrainInfo,
+TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo := method(this, p_basicTerrainInfo,
     l_basicTerrainInfo := 0
     l_basicTerrainInfo = p_basicTerrainInfo
     TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo)
     return 0
     0
 )
-TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO := method(this, p_basicTerrainInfo,
+TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo := method(this, p_basicTerrainInfo,
     l_basicTerrainInfo := 0
     l_basicTerrainInfo = p_basicTerrainInfo
     TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo)

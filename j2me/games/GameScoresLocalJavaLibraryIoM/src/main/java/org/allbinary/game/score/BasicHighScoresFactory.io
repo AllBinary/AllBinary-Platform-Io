@@ -46,18 +46,18 @@ BasicHighScoresFactory__new_2 := method(p_abeClientInformation, p_softwareInform
     return this
     0
 )
-BasicHighScoresFactory__m_fetchHighScores_2__pOO := method(this, p_gameInfo, p_highScoresResultsListener,
+BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener := method(this, p_gameInfo, p_highScoresResultsListener,
     l_gameInfo := 0; l_highScoresResultsListener := 0
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
     jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this), jr_str(jr_lit("jls_0ecc72e6000a2d22")), this, BasicHighScoresFactory__uget_FETCH(this))
     if(jexc != 0, return 0)
-    jm_fetchHighScoresPreload_3__hOOZ(this, l_gameInfo, l_highScoresResultsListener, 1)
+    jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this, l_gameInfo, l_highScoresResultsListener, 1)
     if(jexc != 0, return 0)
     return 0
     0
 )
-BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ := method(this, p_gameInfo, p_highScoresResultsListener, p_preload,
+BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean := method(this, p_gameInfo, p_highScoresResultsListener, p_preload,
     l_gameInfo := 0; l_highScoresResultsListener := 0; l_preload := 0; l_e := 0
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener

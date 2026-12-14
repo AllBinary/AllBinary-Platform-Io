@@ -63,7 +63,7 @@ BasicGameResources__new_0 := method(
     return this
     0
 )
-BasicGameResources__m_init_2__pSA := method(this, p_ROOT, p_SIZE,
+BasicGameResources__m_init_2__pSA__xString_StringA := method(this, p_ROOT, p_SIZE,
     l_ROOT := 0; l_SIZE := 0; l_scale := 0; l_e := 0; l_commonStrings := 0
     l_ROOT = p_ROOT
     l_SIZE = p_SIZE

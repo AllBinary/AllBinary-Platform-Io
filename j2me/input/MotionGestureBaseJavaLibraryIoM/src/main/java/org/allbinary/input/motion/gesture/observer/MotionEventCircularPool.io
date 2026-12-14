@@ -46,7 +46,7 @@ MotionEventCircularPool__init_1 := method(this, p_id,
     Object__init_0(this)
     if(jexc != 0, return 0)
     MotionEventCircularPool__initFields(this)
-    jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id))
+    jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id))
     if(jexc != 0, return 0)
     return 0
     0
@@ -60,7 +60,7 @@ MotionEventCircularPool__new_1 := method(p_id,
     return this
     0
 )
-MotionEventCircularPool__m_getInstance_1__pO := method(this, p_motionGestureInput,
+MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput := method(this, p_motionGestureInput,
     l_motionGestureInput := 0
     l_motionGestureInput = p_motionGestureInput
     return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this), ji(jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this)))

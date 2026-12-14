@@ -87,7 +87,7 @@ RelativeRelationship__m_getTypesAllowedList_0 := method(this,
     return 0
     0
 )
-RelativeRelationship__m_setTypesAllowedList_1__pO := method(this, p_typesAllowedList,
+RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList := method(this, p_typesAllowedList,
     l_typesAllowedList := 0
     l_typesAllowedList = p_typesAllowedList
     RelativeRelationship__uset_typesAllowedList(this, l_typesAllowedList)

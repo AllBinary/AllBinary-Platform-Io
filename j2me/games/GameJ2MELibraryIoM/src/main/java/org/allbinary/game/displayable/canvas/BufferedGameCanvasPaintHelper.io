@@ -85,7 +85,7 @@ BufferedGameCanvasPaintHelper__m_process_0 := method(this,
     return 0
     0
 )
-BufferedGameCanvasPaintHelper__m_paint_1__pO := method(this, p_graphics,
+BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     BufferedGameCanvasPaintHelper__uset_previousImage(this, jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this))))

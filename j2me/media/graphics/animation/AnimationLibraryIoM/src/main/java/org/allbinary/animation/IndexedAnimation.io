@@ -99,7 +99,7 @@ IndexedAnimation__m_isLastFrame_0 := method(this,
     return 0
     0
 )
-IndexedAnimation__m_setSequence_1__pA := method(this, p_sequence,
+IndexedAnimation__m_setSequence_1__pA__xintA := method(this, p_sequence,
     l_sequence := 0
     l_sequence = p_sequence
     return 0
@@ -110,7 +110,7 @@ IndexedAnimation__m_getSequence_0 := method(this,
     return 0
     0
 )
-IndexedAnimation__m_setState_1__pO := method(this, p_indexedAnimation,
+IndexedAnimation__m_setState_1__pO__xIndexedAnimation := method(this, p_indexedAnimation,
     l_indexedAnimation := 0
     l_indexedAnimation = p_indexedAnimation
     jm_setFrame_1__hI(this, jm_getFrame_0(l_indexedAnimation))

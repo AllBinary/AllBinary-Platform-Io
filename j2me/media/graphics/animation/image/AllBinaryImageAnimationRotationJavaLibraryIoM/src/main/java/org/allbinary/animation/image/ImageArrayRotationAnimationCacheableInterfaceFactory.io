@@ -42,7 +42,7 @@ ImageArrayRotationAnimationCacheableInterfaceFactory__new_0 := method(
     return this
     0
 )
-ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO := method(this, p_key,
+ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO__xAny := method(this, p_key,
     l_key := 0
     l_key = p_key
     return ImageArrayRotationAnimationCacheable__new_2(l_key, AnimationBehavior__s_getInstance_0())

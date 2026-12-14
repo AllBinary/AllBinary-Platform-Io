@@ -63,7 +63,7 @@ IndependentVectorExplosionRotationAnimationFactory__m_init_0 := method(this,
     return 0
     0
 )
-IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO := method(this, p_animationInterface,
+IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation := method(this, p_animationInterface,
     l_animationInterface := 0; l_frame := 0; l_rotationAnimationInterface := 0; l_points := 0
     l_animationInterface = p_animationInterface
     l_frame = 0

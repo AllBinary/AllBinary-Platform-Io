@@ -59,14 +59,14 @@ BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFac
     return 0
     0
 )
-BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA := method(this, p_basicAnimationInterfaceFactoryInterfaceArray,
+BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA := method(this, p_basicAnimationInterfaceFactoryInterfaceArray,
     l_basicAnimationInterfaceFactoryInterfaceArray := 0
     l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray
     BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray)
     return 0
     0
 )
-BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO := method(this, p_scaleProperties,
+BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties := method(this, p_scaleProperties,
     l_scaleProperties := 0
     l_scaleProperties = p_scaleProperties
     return 0

@@ -73,12 +73,12 @@ WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0 := method(
     0
 )
 WeaponLayerArrayLayerCircularStaticPool__m_init_0 := method(this,
-    l_index := 0; jfirst_N72117 := 0
+    l_index := 0; jfirst_N72132 := 0
     l_index = 0
-    jfirst_N72117 = 1
+    jfirst_N72132 = 1
     while(true,
-        if((jfirst_N72117 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N72117 = 0
+        if((jfirst_N72132 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N72132 = 0
         if((if(l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this), 1, 0) != 0) not, break)
         jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(1))
         if(jexc != 0, break)

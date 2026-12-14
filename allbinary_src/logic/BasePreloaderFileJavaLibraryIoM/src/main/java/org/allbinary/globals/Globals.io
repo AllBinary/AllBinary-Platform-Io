@@ -65,7 +65,7 @@ Globals__new_0 := method(
     return this
     0
 )
-Globals__m_init_2__pOS := method(this, p_classLoader, p_pathString,
+Globals__m_init_2__pOS__xClassLoader_String := method(this, p_classLoader, p_pathString,
     l_classLoader := 0; l_pathString := 0; l_commonStrings := 0; l_appUrlGlobals := 0; l_stringBuffer := 0; l_stringValidationUtil := 0
     l_classLoader = p_classLoader
     l_pathString = p_pathString
@@ -75,9 +75,9 @@ Globals__m_init_2__pOS := method(this, p_classLoader, p_pathString,
     if(jexc != 0, return 0)
     jm_setWebappPath_1__hS(l_appUrlGlobals, l_pathString)
     if(jexc != 0, return 0)
-    URLGLOBALS__s_init_1__hO(l_appUrlGlobals)
+    URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals)
     if(jexc != 0, return 0)
-    WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader)
+    WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader)
     if(jexc != 0, return 0)
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)

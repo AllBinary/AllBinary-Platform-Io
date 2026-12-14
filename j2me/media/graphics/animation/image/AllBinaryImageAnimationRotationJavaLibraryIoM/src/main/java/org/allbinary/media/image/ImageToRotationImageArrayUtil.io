@@ -62,8 +62,8 @@ ImageToRotationImageArrayUtil__new_0 := method(
     return this
     0
 )
-ImageToRotationImageArrayUtil__m_generate_3__pOII := method(this, p_image, p_angleIncrement, p_totalAngle,
-    l_image := 0; l_angleIncrement := 0; l_totalAngle := 0; l_imageRotationUtil := 0; l_totalFrames := 0; l_imageArray := 0; l_index := 0; jfirst_N70815 := 0
+ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int := method(this, p_image, p_angleIncrement, p_totalAngle,
+    l_image := 0; l_angleIncrement := 0; l_totalAngle := 0; l_imageRotationUtil := 0; l_totalFrames := 0; l_imageArray := 0; l_index := 0; jfirst_N70842 := 0
     l_image = p_image
     l_angleIncrement = p_angleIncrement
     l_totalAngle = p_totalAngle
@@ -75,12 +75,12 @@ ImageToRotationImageArrayUtil__m_generate_3__pOII := method(this, p_image, p_ang
     jr_aset(l_imageArray, 0, l_image)
     if(jexc != 0, return 0)
     l_index = 1
-    jfirst_N70815 = 1
+    jfirst_N70842 = 1
     while(true,
-        if((jfirst_N70815 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N70815 = 0
+        if((jfirst_N70842 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N70842 = 0
         if((if(l_index < l_totalFrames, 1, 0) != 0) not, break)
-        jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji(jr_imul(l_index, l_angleIncrement))))
+        jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil, l_image, ji(jr_imul(l_index, l_angleIncrement))))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

@@ -55,7 +55,7 @@ BouncyCastleProvider__new_0 := method(
     return this
     0
 )
-BouncyCastleProvider__m_setParameter_2__pSO := method(this, p_parameterName, p_parameter,
+BouncyCastleProvider__m_setParameter_2__pSO__xString_Any := method(this, p_parameterName, p_parameter,
     l_parameterName := 0; l_parameter := 0
     l_parameterName = p_parameterName
     l_parameter = p_parameter

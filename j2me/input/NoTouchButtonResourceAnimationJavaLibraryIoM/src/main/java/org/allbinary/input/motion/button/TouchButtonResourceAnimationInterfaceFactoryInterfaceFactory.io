@@ -59,7 +59,7 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI := me
     return 0
     0
 )
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI := method(this, p_imageCache, p_level,
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int := method(this, p_imageCache, p_level,
     l_imageCache := 0; l_level := 0
     l_imageCache = p_imageCache
     l_level = p_level

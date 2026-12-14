@@ -55,7 +55,7 @@ LayerManagerEvent__m_getLayerInterface_0 := method(this,
     return 0
     0
 )
-LayerManagerEvent__m_setLayerInterface_1__pO := method(this, p_layerInterface,
+LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer := method(this, p_layerInterface,
     l_layerInterface := 0
     l_layerInterface = p_layerInterface
     LayerManagerEvent__uset_layerInterface(this, l_layerInterface)

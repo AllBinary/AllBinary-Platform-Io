@@ -65,11 +65,11 @@ PressGameKeyEventHandler__new_0 := method(
     return this
     0
 )
-PressGameKeyEventHandler__m_addListener_1__pO := method(this, p_playerGameInput,
+PressGameKeyEventHandler__m_addListener_1__pO__xPlayerGameInput := method(this, p_playerGameInput,
     l_playerGameInput := 0
     l_playerGameInput = p_playerGameInput
-    if(jnot(jm_contains_1__hO(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)) != 0,
-        jm_add_1__hO(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)
+    if(jnot(jm_contains_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)) != 0,
+        jm_add_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)
         if(jexc != 0, return 0)
     )
     return 0
@@ -83,17 +83,17 @@ PressGameKeyEventHandler__m_removeAllListeners_0 := method(this,
     return 0
     0
 )
-PressGameKeyEventHandler__m_removeListener_1__pO := method(this, p_eventListenerInterface,
+PressGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface)
     if(jexc != 0, return 0)
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-PressGameKeyEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
+PressGameKeyEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0; l_index := 0; jfirst_N68945 := 0; l_playerGameInput := 0; l_e := 0
     l_eventObject = p_eventObject
     l_index = jm_size_0(PressGameKeyEventHandler__uget_list(this))
@@ -104,7 +104,7 @@ PressGameKeyEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
         while(true,
             l_playerGameInput = jr_aget(jgetf_objectArray(PressGameKeyEventHandler__uget_list(this)), l_index)
             if(jexc != 0, break)
-            jm_onPressGameKeyEvent_1__hO(l_playerGameInput, l_eventObject)
+            jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject)
             if(jexc != 0, break)
             break
         )
@@ -117,17 +117,17 @@ PressGameKeyEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0
 )
-PressGameKeyEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+PressGameKeyEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_pressGameKeyEventListenerInterface := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_pressGameKeyEventListenerInterface = (l_eventListenerInterface)
-    jm_onPressGameKeyEvent_1__hO(l_pressGameKeyEventListenerInterface, l_eventObject)
+    jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_pressGameKeyEventListenerInterface, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

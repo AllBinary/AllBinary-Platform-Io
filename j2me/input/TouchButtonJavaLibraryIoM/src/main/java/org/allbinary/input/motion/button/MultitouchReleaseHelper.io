@@ -45,11 +45,11 @@ MultitouchReleaseHelper__new_1 := method(p_touchButtonRecognizer,
     return this
     0
 )
-MultitouchReleaseHelper__m_release_2__pOI := method(this, p_touchButtonInput, p_deviceId,
+MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int := method(this, p_touchButtonInput, p_deviceId,
     l_touchButtonInput := 0; l_deviceId := 0; l_cancelTouchButtonInput := 0; l_nextTouchButtonInput := 0; l_gameKeyEvent := 0; l_index := 0; jfirst_N67291 := 0
     l_touchButtonInput = p_touchButtonInput
     l_deviceId = p_deviceId
-    l_cancelTouchButtonInput = jm_getCancel_1__hO(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput)
+    l_cancelTouchButtonInput = jm_getCancel_1__hO__xTouchButtonInput(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput)
     if(jexc != 0, return 0)
     l_nextTouchButtonInput = 0
     l_gameKeyEvent = 0
@@ -64,9 +64,9 @@ MultitouchReleaseHelper__m_release_2__pOI := method(this, p_touchButtonInput, p_
         if(if(l_cancelTouchButtonInput == l_nextTouchButtonInput, 1, 0) != 0,
             l_gameKeyEvent = jm_getGameKeyEvent_0(l_nextTouchButtonInput)
             if(jexc != 0, break)
-            jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent)
             if(jexc != 0, break)
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent)
             if(jexc != 0, break)
             jm_removeAt_1__hI(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_index)
             if(jexc != 0, break)

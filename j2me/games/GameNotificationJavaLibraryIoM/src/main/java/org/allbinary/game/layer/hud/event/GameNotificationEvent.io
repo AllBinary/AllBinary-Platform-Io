@@ -45,7 +45,7 @@ GameNotificationEvent__init_5 := method(this, p_anyType, p_string, p_seconds, p_
     jm_setString_1__hS(this, l_string)
     if(jexc != 0, return 0)
     GameNotificationEvent__uset_seconds(this, l_seconds)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if(jexc != 0, return 0)
     GameNotificationEvent__uset_removeable(this, l_permanent)
     return 0
@@ -87,7 +87,7 @@ GameNotificationEvent__m_setString_1__pS := method(this, p_string,
     return 0
     0
 )
-GameNotificationEvent__m_setBasicColorP_1__pO := method(this, p_basicColor,
+GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0
     l_basicColor = p_basicColor
     GameNotificationEvent__uset_basicColor(this, l_basicColor)

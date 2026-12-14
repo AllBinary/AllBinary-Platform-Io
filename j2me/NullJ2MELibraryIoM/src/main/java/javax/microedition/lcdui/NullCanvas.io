@@ -61,7 +61,7 @@ NullCanvas__m_getCommandStack_0 := method(this,
     return 0
     0
 )
-NullCanvas__m_isCommand_1__pO := method(this, p_command,
+NullCanvas__m_isCommand_1__pO__xCommand := method(this, p_command,
     l_command := 0
     l_command = p_command
     jthrow(RuntimeException__new_0())
@@ -69,13 +69,13 @@ NullCanvas__m_isCommand_1__pO := method(this, p_command,
     return 0
     0
 )
-NullCanvas__m_addCommand_1__pO := method(this, p_command,
+NullCanvas__m_addCommand_1__pO__xCommand := method(this, p_command,
     l_command := 0
     l_command = p_command
     return 0
     0
 )
-NullCanvas__m_removeCommand_1__pO := method(this, p_command,
+NullCanvas__m_removeCommand_1__pO__xCommand := method(this, p_command,
     l_command := 0
     l_command = p_command
     return 0
@@ -85,7 +85,7 @@ NullCanvas__m_removeAllCommands_0 := method(this,
     return 0
     0
 )
-NullCanvas__m_setCommandListener_1__pO := method(this, p_l,
+NullCanvas__m_setCommandListener_1__pO__xCommandListener := method(this, p_l,
     l_l := 0
     l_l = p_l
     return 0
@@ -119,7 +119,7 @@ NullCanvas__m_process_0 := method(this,
     return 0
     0
 )
-NullCanvas__m_paint_1__pO := method(this, p_graphics,
+NullCanvas__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

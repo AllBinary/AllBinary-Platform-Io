@@ -50,7 +50,7 @@ ThreadObjectUtil__s_getInstance_0 := method(
     return 0
     0
 )
-ThreadObjectUtil__m_notifyObject_1__pO := method(this, p_anyType,
+ThreadObjectUtil__m_notifyObject_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     jm_notify_0(l_anyType)
@@ -58,7 +58,7 @@ ThreadObjectUtil__m_notifyObject_1__pO := method(this, p_anyType,
     return 0
     0
 )
-ThreadObjectUtil__m_waitObject_1__pO := method(this, p_anyType,
+ThreadObjectUtil__m_waitObject_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     jm_wait_0(l_anyType)
@@ -66,16 +66,16 @@ ThreadObjectUtil__m_waitObject_1__pO := method(this, p_anyType,
     return 0
     0
 )
-ThreadObjectUtil__m_waitObjectFor_2__pOL := method(this, p_anyType, p_delay,
+ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long := method(this, p_anyType, p_delay,
     l_anyType := 0; l_delay := 0
     l_anyType = p_anyType
     l_delay = p_delay
-    jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), l_anyType, l_delay)
+    jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay)
     if(jexc != 0, return 0)
     return 0
     0
 )
-ThreadObjectUtil__m_processThread_1__pO := method(this, p_runnable,
+ThreadObjectUtil__m_processThread_1__pO__xRunnable := method(this, p_runnable,
     l_runnable := 0; l_thread := 0
     l_runnable = p_runnable
     l_thread = Thread__new_1(l_runnable)

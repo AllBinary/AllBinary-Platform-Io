@@ -72,12 +72,12 @@ LockedFeatureNotificationUtil__m_fire_0 := method(this,
     return 0
     0
 )
-LockedFeatureNotificationUtil__m_fireWithColor_1__pO := method(this, p_basicColor,
+LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0
     l_basicColor = p_basicColor
     jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
     if(jexc != 0, return 0)
-    jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor)
     if(jexc != 0, return 0)
     jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(this))
     if(jexc != 0, return 0)

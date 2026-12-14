@@ -69,21 +69,21 @@ PressStartMenuPaintable__new_0 := method(
     return this
     0
 )
-PressStartMenuPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if(jexc != 0, return 0)
     PressStartMenuPaintable__uset_beginWidth(this, jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), PressStartMenuPaintable__uget_startString(this)), 1))
     if(jexc != 0, return 0)
-    PressStartMenuPaintable__uset_line(this, ji((ji(jr_imul(4, MyFontProcessor__s_defaultCharWidth_1__hO(l_font)))) + (jishr(jm_getHeight_0(l_font), 1))))
+    PressStartMenuPaintable__uset_line(this, ji((ji(jr_imul(4, MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)))) + (jishr(jm_getHeight_0(l_font), 1))))
     if(jexc != 0, return 0)
     PressStartMenuPaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
     if(jexc != 0, return 0)
     return 0
     0
 )
-PressStartMenuPaintable__m_paint_1__pO := method(this, p_graphics,
+PressStartMenuPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     if(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this)) != 0,
@@ -96,7 +96,7 @@ PressStartMenuPaintable__m_paint_1__pO := method(this, p_graphics,
         )
     )
     if(jm_isFlash_0(this) != 0,
-        jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics)
         if(jexc != 0, return 0)
         jm_drawString_4__hSIII(l_graphics, PressStartMenuPaintable__uget_startString(this), ji(jm_getLastHalfWidth_0(PressStartMenuPaintable__uget_displayInfo(this)) - PressStartMenuPaintable__uget_beginWidth(this)), ji(jm_getLastHeight_0(PressStartMenuPaintable__uget_displayInfo(this)) - PressStartMenuPaintable__uget_line(this)), PressStartMenuPaintable__uget_anchor(this))
         if(jexc != 0, return 0)

@@ -104,7 +104,7 @@ GameConfigurationCentral__new_0 := method(
     return this
     0
 )
-GameConfigurationCentral__m_load_1__pO := method(this, p_abeClientInformation,
+GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface := method(this, p_abeClientInformation,
     l_abeClientInformation := 0; l_commonStrings := 0; l_smallIntegerSingletonFactory := 0; l_keyValuePersistance := 0; l_list := 0; l_hashtable := 0; l_anyType := 0; l_value := 0; l_e := 0
     l_abeClientInformation = p_abeClientInformation
     l_commonStrings = CommonStrings__s_getInstance_0()
@@ -116,7 +116,7 @@ GameConfigurationCentral__m_load_1__pO := method(this, p_abeClientInformation,
         if(jexc != 0, break)
         jm_clear_0(l_keyValuePersistance)
         if(jexc != 0, break)
-        jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation)
         if(jexc != 0, break)
         l_list = jm_getIds_0(l_keyValuePersistance)
         if(jexc != 0, break)
@@ -125,7 +125,7 @@ GameConfigurationCentral__m_load_1__pO := method(this, p_abeClientInformation,
             if(jexc != 0, break)
             l_anyType = jm_getName_0(GameConfigurationCentral__uget_SCALE(this))
             if(jexc != 0, break)
-            l_value = jm_get_1__hO(l_hashtable, l_anyType)
+            l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType)
             if(jexc != 0, break)
             jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))))
             if(jexc != 0, break)

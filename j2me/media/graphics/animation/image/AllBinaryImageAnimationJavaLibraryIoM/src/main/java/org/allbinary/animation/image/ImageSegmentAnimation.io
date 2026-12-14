@@ -87,7 +87,7 @@ ImageSegmentAnimation__m_getSize_0 := method(this,
     return 0
     0
 )
-ImageSegmentAnimation__m_setSequence_1__pA := method(this, p_sequenceArray,
+ImageSegmentAnimation__m_setSequence_1__pA__xintA := method(this, p_sequenceArray,
     l_sequenceArray := 0
     l_sequenceArray = p_sequenceArray
     ImageSegmentAnimation__uset_sequenceArray(this, l_sequenceArray)
@@ -99,7 +99,7 @@ ImageSegmentAnimation__m_getSequence_0 := method(this,
     return 0
     0
 )
-ImageSegmentAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_x = p_x

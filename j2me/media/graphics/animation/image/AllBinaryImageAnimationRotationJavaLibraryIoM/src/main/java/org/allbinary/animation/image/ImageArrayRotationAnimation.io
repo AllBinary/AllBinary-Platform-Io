@@ -61,7 +61,7 @@ ImageArrayRotationAnimation__new_4 := method(p_imageArray, p_angleInfo, p_totalA
     return this
     0
 )
-ImageArrayRotationAnimation__m_initImageArray_3__pAOI := method(this, p_imageArray, p_angleInfo, p_totalAngle,
+ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int := method(this, p_imageArray, p_angleInfo, p_totalAngle,
     l_imageArray := 0; l_angleInfo := 0; l_totalAngle := 0
     l_imageArray = p_imageArray
     l_angleInfo = p_angleInfo
@@ -77,7 +77,7 @@ ImageArrayRotationAnimation__m_initImageArray_3__pAOI := method(this, p_imageArr
     return 0
     0
 )
-ImageArrayRotationAnimation__m_setImageArray_1__pA := method(this, p_imageArray,
+ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA := method(this, p_imageArray,
     l_imageArray := 0
     l_imageArray = p_imageArray
     ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this, l_imageArray)

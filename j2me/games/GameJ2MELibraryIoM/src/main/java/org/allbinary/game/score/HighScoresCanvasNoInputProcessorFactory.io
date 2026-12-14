@@ -42,7 +42,7 @@ HighScoresCanvasNoInputProcessorFactory__new_0 := method(
     return this
     0
 )
-HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO := method(this, p_highScoresCanvas,
+HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas := method(this, p_highScoresCanvas,
     l_highScoresCanvas := 0
     l_highScoresCanvas = p_highScoresCanvas
     return HighScoresCanvasInputProcessor__new_1(l_highScoresCanvas)

@@ -46,7 +46,7 @@ HighScoresBase__new_0 := method(
     return this
     0
 )
-HighScoresBase__m_fetchHighScores_2__pOO := method(this, p_gameInfo, p_highScoresResultsListener,
+HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener := method(this, p_gameInfo, p_highScoresResultsListener,
     l_gameInfo := 0; l_highScoresResultsListener := 0
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
@@ -55,7 +55,7 @@ HighScoresBase__m_fetchHighScores_2__pOO := method(this, p_gameInfo, p_highScore
     return 0
     0
 )
-HighScoresBase__m_fetchHighScoresPreload_3__pOOZ := method(this, p_gameInfo, p_highScoresResultsListener, p_preload,
+HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean := method(this, p_gameInfo, p_highScoresResultsListener, p_preload,
     l_gameInfo := 0; l_highScoresResultsListener := 0; l_preload := 0
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener

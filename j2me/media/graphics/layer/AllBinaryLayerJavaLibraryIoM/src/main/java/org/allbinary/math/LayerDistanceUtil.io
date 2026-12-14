@@ -64,7 +64,7 @@ LayerDistanceUtil__s_getInstance_0 := method(
     return 0
     0
 )
-LayerDistanceUtil__m_getDistance_2__pOO := method(this, p_layerInterface, p_layerInterface2,
+LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer := method(this, p_layerInterface, p_layerInterface2,
     l_layerInterface := 0; l_layerInterface2 := 0; l_dx := 0; l_dy := 0
     l_layerInterface = p_layerInterface
     l_layerInterface2 = p_layerInterface2
@@ -76,7 +76,7 @@ LayerDistanceUtil__m_getDistance_2__pOO := method(this, p_layerInterface, p_laye
     return 0
     0
 )
-LayerDistanceUtil__m_getDistance3D_2__pOO := method(this, p_layerInterface, p_layerInterface2,
+LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer := method(this, p_layerInterface, p_layerInterface2,
     l_layerInterface := 0; l_layerInterface2 := 0; l_dx := 0; l_dy := 0; l_dz := 0
     l_layerInterface = p_layerInterface
     l_layerInterface2 = p_layerInterface2
@@ -90,7 +90,7 @@ LayerDistanceUtil__m_getDistance3D_2__pOO := method(this, p_layerInterface, p_la
     return 0
     0
 )
-LayerDistanceUtil__m_getDistanceAt_2__pOO := method(this, p_layerInterface, p_point,
+LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint := method(this, p_layerInterface, p_point,
     l_layerInterface := 0; l_point := 0; l_dx := 0; l_dy := 0
     l_layerInterface = p_layerInterface
     l_point = p_point

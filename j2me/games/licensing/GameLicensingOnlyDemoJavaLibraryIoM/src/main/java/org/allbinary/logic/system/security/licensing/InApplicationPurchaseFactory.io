@@ -54,14 +54,14 @@ InApplicationPurchaseFactory__new_0 := method(
     return this
     0
 )
-InApplicationPurchaseFactory__m_init_2__pOO := method(this, p_anyType, p_stateObject,
+InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any := method(this, p_anyType, p_stateObject,
     l_anyType := 0; l_stateObject := 0
     l_anyType = p_anyType
     l_stateObject = p_stateObject
     return 0
     0
 )
-InApplicationPurchaseFactory__m_onCreate_2__pOO := method(this, p_anyType, p_stateObject,
+InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any := method(this, p_anyType, p_stateObject,
     l_anyType := 0; l_stateObject := 0
     l_anyType = p_anyType
     l_stateObject = p_stateObject
@@ -72,7 +72,7 @@ InApplicationPurchaseFactory__m_onStart_0 := method(this,
     return 0
     0
 )
-InApplicationPurchaseFactory__m_onResult_3__pIIO := method(this, p_requestCode, p_resultCode, p_data,
+InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any := method(this, p_requestCode, p_resultCode, p_data,
     l_requestCode := 0; l_resultCode := 0; l_data := 0
     l_requestCode = p_requestCode
     l_resultCode = p_resultCode
@@ -80,7 +80,7 @@ InApplicationPurchaseFactory__m_onResult_3__pIIO := method(this, p_requestCode, 
     return 0
     0
 )
-InApplicationPurchaseFactory__m_onSaveState_1__pO := method(this, p_anyType,
+InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     return 0
@@ -94,20 +94,20 @@ InApplicationPurchaseFactory__m_onDestroy_0 := method(this,
     return 0
     0
 )
-InApplicationPurchaseFactory__m_purchase_1__pO := method(this, p_lockableFeature,
+InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature := method(this, p_lockableFeature,
     l_lockableFeature := 0
     l_lockableFeature = p_lockableFeature
     return 0
     0
 )
-InApplicationPurchaseFactory__m_isPurchased_1__pO := method(this, p_lockableFeature,
+InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature := method(this, p_lockableFeature,
     l_lockableFeature := 0
     l_lockableFeature = p_lockableFeature
     return 0
     return 0
     0
 )
-InApplicationPurchaseFactory__m_add_1__pO := method(this, p_lockableFeature,
+InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature := method(this, p_lockableFeature,
     l_lockableFeature := 0
     l_lockableFeature = p_lockableFeature
     return 0

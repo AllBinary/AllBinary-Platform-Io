@@ -71,7 +71,7 @@ SmallBasicColorCacheFactory__new_0 := method(
     return this
     0
 )
-SmallBasicColorCacheFactory__m_add_1__pO := method(this, p_basicDefaultColor,
+SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor := method(this, p_basicDefaultColor,
     l_basicDefaultColor := 0
     l_basicDefaultColor = p_basicDefaultColor
     jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), SmallBasicColorCacheFactory__uget_colorIndex(this), l_basicDefaultColor)
@@ -98,7 +98,7 @@ SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI := method(this, p_colorAsInt
     l_ALPHA_MASK = ji(4278190080)
     l_basicColor = jm_createInstanceAN_3__hIIS(BasicColorFactory__s_getInstance_0(), jr_and(l_colorAsInt, l_ALPHA_MASK), jr_and(l_colorAsInt, 16777215), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
     if(jexc != 0, return 0)
-    jm_add_1__hO(this, l_basicColor)
+    jm_add_1__hO__xBasicColor(this, l_basicColor)
     if(jexc != 0, return 0)
     return l_basicColor
     return 0

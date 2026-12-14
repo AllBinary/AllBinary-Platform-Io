@@ -54,7 +54,7 @@ PacePatrolAI__new_3 := method(p_hashtable, p_ownerLayerInterface, p_gameInput,
     return this
     0
 )
-PacePatrolAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0; l_direction := 0; l_directionFactory := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jm_update_0(this)
@@ -93,7 +93,7 @@ PacePatrolAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
     0
 )
 PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 := method(this,
-    l_directionFactory := 0; l_ownerLayerInterface := 0; l_direction := 0; l_lastTrackingEvent := 0; l_lastTrackingLayerInterface := 0; l_directionCompositeInterface := 0; l_size := 0; l_index := 0; jfirst_N79276 := 0; l_x := 0; l_y := 0; l_yDistance := 0; l_xDistance := 0; l_absXDistance := 0; l_absYDistance := 0
+    l_directionFactory := 0; l_ownerLayerInterface := 0; l_direction := 0; l_lastTrackingEvent := 0; l_lastTrackingLayerInterface := 0; l_directionCompositeInterface := 0; l_size := 0; l_index := 0; jfirst_N79412 := 0; l_x := 0; l_y := 0; l_yDistance := 0; l_xDistance := 0; l_absXDistance := 0; l_absYDistance := 0
     l_directionFactory = DirectionFactory__s_getInstance_0()
     if(jexc != 0, return 0)
     l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this)
@@ -105,10 +105,10 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 := method(this,
     l_size = jm_size_0(PacePatrolAI__uget_trackingList(this))
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N79276 = 1
+    jfirst_N79412 = 1
     while(true,
-        if((jfirst_N79276 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N79276 = 0
+        if((jfirst_N79412 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N79412 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_lastTrackingEvent = jm_get_1__hI(PacePatrolAI__uget_trackingList(this), 0)
         if(jexc != 0, break)
@@ -147,7 +147,7 @@ PacePatrolAI__m_disable_0 := method(this,
     return 0
     0
 )
-PacePatrolAI__m_onEvent_1__pO := method(this, p_eventObject,
+PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -155,12 +155,12 @@ PacePatrolAI__m_onEvent_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-PacePatrolAI__m_onMovement_1__pO := method(this, p_trackingEvent,
+PacePatrolAI__m_onMovement_1__pO__xTrackingEvent := method(this, p_trackingEvent,
     l_trackingEvent := 0
     l_trackingEvent = p_trackingEvent
     jm_clear_0(PacePatrolAI__uget_trackingList(this))
     if(jexc != 0, return 0)
-    jm_add_1__hO(PacePatrolAI__uget_trackingList(this), l_trackingEvent)
+    jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(this), l_trackingEvent)
     if(jexc != 0, return 0)
     return 0
     0

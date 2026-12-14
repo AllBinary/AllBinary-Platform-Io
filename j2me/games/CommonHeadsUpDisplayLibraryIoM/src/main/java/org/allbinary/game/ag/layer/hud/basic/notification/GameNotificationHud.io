@@ -66,7 +66,7 @@ GameNotificationHud__new_4 := method(p_location, p_direction, p_bufferZone, p_ba
     return this
     0
 )
-GameNotificationHud__m_onEvent_1__pO := method(this, p_eventObject,
+GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -74,7 +74,7 @@ GameNotificationHud__m_onEvent_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-GameNotificationHud__m_onGameNotificationEvent_1__pO := method(this, p_gameNotificationEvent,
+GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent := method(this, p_gameNotificationEvent,
     l_gameNotificationEvent := 0
     l_gameNotificationEvent = p_gameNotificationEvent
     if(if(GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent, 1, 0) != 0,
@@ -87,7 +87,7 @@ GameNotificationHud__m_onGameNotificationEvent_1__pO := method(this, p_gameNotif
     return 0
     0
 )
-GameNotificationHud__m_add_4__pSOOO := method(this, p_string, p_seconds, p_basicColor, p_permanent,
+GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean := method(this, p_string, p_seconds, p_basicColor, p_permanent,
     l_string := 0; l_seconds := 0; l_basicColor := 0; l_permanent := 0
     l_string = p_string
     l_seconds = p_seconds
@@ -100,7 +100,7 @@ GameNotificationHud__m_processTick_0 := method(this,
     return 0
     0
 )
-GameNotificationHud__m_paint_1__pO := method(this, p_graphics,
+GameNotificationHud__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

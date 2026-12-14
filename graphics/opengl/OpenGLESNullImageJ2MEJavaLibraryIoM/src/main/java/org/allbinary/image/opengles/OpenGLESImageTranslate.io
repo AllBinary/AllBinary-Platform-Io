@@ -61,7 +61,7 @@ OpenGLESImageTranslate__s_getInstance_0 := method(
     return 0
     0
 )
-OpenGLESImageTranslate__m_translate_4__pOODD := method(this, p_gl, p_openGLESImage, p_x, p_y,
+OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float := method(this, p_gl, p_openGLESImage, p_x, p_y,
     l_gl := 0; l_openGLESImage := 0; l_x := 0; l_y := 0
     l_gl = p_gl
     l_openGLESImage = p_openGLESImage
@@ -70,7 +70,7 @@ OpenGLESImageTranslate__m_translate_4__pOODD := method(this, p_gl, p_openGLESIma
     return 0
     0
 )
-OpenGLESImageTranslate__m_translate2_2__pOO := method(this, p_gl, p_openGLESImage,
+OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage := method(this, p_gl, p_openGLESImage,
     l_gl := 0; l_openGLESImage := 0
     l_gl = p_gl
     l_openGLESImage = p_openGLESImage

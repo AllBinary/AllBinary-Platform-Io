@@ -53,7 +53,7 @@ KeyValueDrawString__new_2 := method(p_label, p_x,
     return this
     0
 )
-KeyValueDrawString__m_updateMeasurement_1__pO := method(this, p_graphics,
+KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_labelWidth := 0
     l_graphics = p_graphics
     l_labelWidth = ji(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawString__uget_LABEL(this)) - jm_length_0(KeyValueDrawString__uget_LABEL(this)))
@@ -64,11 +64,11 @@ KeyValueDrawString__m_updateMeasurement_1__pO := method(this, p_graphics,
     return 0
     0
 )
-KeyValueDrawString__m_paint_2__pOI := method(this, p_graphics, p_y,
+KeyValueDrawString__m_paint_2__pOI__xGraphics_int := method(this, p_graphics, p_y,
     l_graphics := 0; l_y := 0
     l_graphics = p_graphics
     l_y = p_y
-    jm_process_1__hO(KeyValueDrawString__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(KeyValueDrawString__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     jm_drawString_4__hSIII(l_graphics, KeyValueDrawString__uget_LABEL(this), KeyValueDrawString__uget_labelX(this), l_y, 0)
     if(jexc != 0, return 0)

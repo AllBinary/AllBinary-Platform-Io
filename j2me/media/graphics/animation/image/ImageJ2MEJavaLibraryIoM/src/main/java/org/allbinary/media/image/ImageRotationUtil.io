@@ -65,7 +65,7 @@ ImageRotationUtil__new_0 := method(
     return this
     0
 )
-ImageRotationUtil__m_createRotatedImage_2__pOI := method(this, p_originalImage, p_rotationInDegrees,
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int := method(this, p_originalImage, p_rotationInDegrees,
     l_originalImage := 0; l_rotationInDegrees := 0
     l_originalImage = p_originalImage
     l_rotationInDegrees = p_rotationInDegrees

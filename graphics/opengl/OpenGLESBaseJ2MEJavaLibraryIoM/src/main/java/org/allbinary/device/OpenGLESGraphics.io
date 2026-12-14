@@ -34,13 +34,13 @@ OpenGLESGraphics__new_0 := method(
     return this
     0
 )
-OpenGLESGraphics__m_updateGL_1__pO := method(this, p_gl,
+OpenGLESGraphics__m_updateGL_1__pO__xGL := method(this, p_gl,
     l_gl := 0
     l_gl = p_gl
     return 0
     0
 )
-OpenGLESGraphics__m_set_1__pO := method(this, p_gl,
+OpenGLESGraphics__m_set_1__pO__xGL := method(this, p_gl,
     l_gl := 0
     l_gl = p_gl
     return 0
@@ -67,7 +67,7 @@ OpenGLESGraphics__m_getGlP_0 := method(this,
     return 0
     0
 )
-OpenGLESGraphics__m_setFontDebug_2__pOO := method(this, p_font, p_fontDebug,
+OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase := method(this, p_font, p_fontDebug,
     l_font := 0; l_fontDebug := 0
     l_font = p_font
     l_fontDebug = p_fontDebug

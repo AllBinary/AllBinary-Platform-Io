@@ -43,7 +43,7 @@ LoadGameForm__init_4 := method(this, p_commandListener, p_title, p_backgrounBasi
     if(jexc != 0, return 0)
     jm_update_0(this)
     if(jexc != 0, return 0)
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     if(jexc != 0, return 0)
     return 0
     0
@@ -57,7 +57,7 @@ LoadGameForm__new_4 := method(p_commandListener, p_title, p_backgrounBasicColor,
     return this
     0
 )
-LoadGameForm__m_initCommands_1__pO := method(this, p_cmdListener,
+LoadGameForm__m_initCommands_1__pO__xCommandListener := method(this, p_cmdListener,
     l_cmdListener := 0; l_gameCommandsFactory := 0
     l_cmdListener = p_cmdListener
     l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
@@ -70,7 +70,7 @@ LoadGameForm__m_initCommands_1__pO := method(this, p_cmdListener,
     if(jexc != 0, return 0)
     jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
     if(jexc != 0, return 0)
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if(jexc != 0, return 0)
     return 0
     0
@@ -82,7 +82,7 @@ LoadGameForm__m_update_0 := method(this,
     jm_deleteAll_0(this)
     if(jexc != 0, return 0)
     if(if(jm_size_0(l_list) > 0, 1, 0) != 0,
-        jm_add_3__hOSI(this, l_list, jr_str(jr_lit("jls_42f6c435eac3d83b")), Choice__sget_EXCLUSIVE())
+        jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str(jr_lit("jls_42f6c435eac3d83b")), Choice__sget_EXCLUSIVE())
         if(jexc != 0, return 0)
         LoadGameForm__uset_areChoices(this, 1)
     ,
@@ -95,12 +95,12 @@ LoadGameForm__m_update_0 := method(this,
     return 0
     0
 )
-LoadGameForm__m_add_3__pOSI := method(this, p_list, p_name, p_option,
+LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int := method(this, p_list, p_name, p_option,
     l_list := 0; l_name := 0; l_option := 0; l_choiceGroup := 0
     l_list = p_list
     l_name = p_name
     l_option = p_option
-    l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
+    l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option)
     if(jexc != 0, return 0)
     if(if(jm_size_0(l_list) > 0, 1, 0) != 0,
         jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1)
@@ -111,8 +111,8 @@ LoadGameForm__m_add_3__pOSI := method(this, p_list, p_name, p_option,
     return 0
     0
 )
-LoadGameForm__m_getChoiceGroup_3__pOSI := method(this, p_list, p_name, p_option,
-    l_list := 0; l_name := 0; l_option := 0; l_METHOD_NAME := 0; l_ADDING_CHOICE := 0; l_choiceGroup := 0; l_size := 0; l_index := 0; jfirst_N80747 := 0; l_anyType := 0
+LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int := method(this, p_list, p_name, p_option,
+    l_list := 0; l_name := 0; l_option := 0; l_METHOD_NAME := 0; l_ADDING_CHOICE := 0; l_choiceGroup := 0; l_size := 0; l_index := 0; jfirst_N81226 := 0; l_anyType := 0
     l_list = p_list
     l_name = p_name
     l_option = p_option
@@ -123,10 +123,10 @@ LoadGameForm__m_getChoiceGroup_3__pOSI := method(this, p_list, p_name, p_option,
     l_size = jm_size_0(l_list)
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N80747 = 1
+    jfirst_N81226 = 1
     while(true,
-        if((jfirst_N80747 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N80747 = 0
+        if((jfirst_N81226 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N81226 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)
         if(jexc != 0, break)

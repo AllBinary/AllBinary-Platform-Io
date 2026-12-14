@@ -64,7 +64,7 @@ PlatformRecordIdUtil__s_getInstance_0 := method(
     return 0
     0
 )
-PlatformRecordIdUtil__m_getRecordId_2__pOS := method(this, p_abeClientInformation, p_baseRecordId,
+PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String := method(this, p_abeClientInformation, p_baseRecordId,
     l_abeClientInformation := 0; l_baseRecordId := 0
     l_abeClientInformation = p_abeClientInformation
     l_baseRecordId = p_baseRecordId

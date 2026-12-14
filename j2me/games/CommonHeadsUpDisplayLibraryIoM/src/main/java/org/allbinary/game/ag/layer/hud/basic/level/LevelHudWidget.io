@@ -70,7 +70,7 @@ LevelHudWidget__new_3 := method(p_maxlevel, p_location, p_direction,
     return this
     0
 )
-LevelHudWidget__m_updateMeasurement_1__pO := method(this, p_graphics,
+LevelHudWidget__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -79,7 +79,7 @@ LevelHudWidget__m_updateMeasurement_1__pO := method(this, p_graphics,
     if(jexc != 0, return 0)
     LevelHudWidget__uset_offset(this, ji(jm_charsWidth_3__hAII(l_font, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this))) + jm_getSize_0(l_font)))
     if(jexc != 0, return 0)
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
@@ -125,7 +125,7 @@ LevelHudWidget__m_isComplete_0 := method(this,
     return 0
     0
 )
-LevelHudWidget__m_paint_1__pO := method(this, p_graphics,
+LevelHudWidget__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this)), LevelHudWidget__uget_levelNumberCharArray(this), 0, LevelHudWidget__uget_levelNumberTotalDigits(this), LevelHudWidget__uget_offset(this))
@@ -133,7 +133,7 @@ LevelHudWidget__m_paint_1__pO := method(this, p_graphics,
     return 0
     0
 )
-LevelHudWidget__m_paintThreed_1__pO := method(this, p_graphics,
+LevelHudWidget__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

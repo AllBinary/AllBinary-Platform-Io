@@ -62,8 +62,8 @@ DropLayerProcessor__s_getInstance_0 := method(
     return 0
     0
 )
-DropLayerProcessor__m_process_1__pO := method(this, p_allBinaryLayerManager,
-    l_allBinaryLayerManager := 0; l_list := 0; l_size := 0; l_layerInterface := 0; l_dropLayerInterface := 0; l_index := 0; jfirst_N70131 := 0
+DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
+    l_allBinaryLayerManager := 0; l_list := 0; l_size := 0; l_layerInterface := 0; l_dropLayerInterface := 0; l_index := 0; jfirst_N70146 := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_list = jm_getList_0(this)
     if(jexc != 0, return 0)
@@ -72,10 +72,10 @@ DropLayerProcessor__m_process_1__pO := method(this, p_allBinaryLayerManager,
     l_layerInterface = 0
     l_dropLayerInterface = 0
     l_index = 0
-    jfirst_N70131 = 1
+    jfirst_N70146 = 1
     while(true,
-        if((jfirst_N70131 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N70131 = 0
+        if((jfirst_N70146 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N70146 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_layerInterface = jr_aget(jgetf_objectArray(l_list), l_index)
         if(jexc != 0, break)

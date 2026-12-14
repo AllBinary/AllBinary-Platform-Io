@@ -70,12 +70,12 @@ CombatGameCanvas__m_CombatGameCanvas_init_0 := method(this,
     return 0
     0
 )
-CombatGameCanvas__m_initApp_1__pO := method(this, p_abeClientInformation,
+CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface := method(this, p_abeClientInformation,
     l_abeClientInformation := 0
     l_abeClientInformation = p_abeClientInformation
     jm_CombatGameCanvas_init_0(this)
     if(jexc != 0, return 0)
-    AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation)
+    AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     if(jexc != 0, return 0)
     return 0
     0
@@ -108,13 +108,13 @@ CombatGameCanvas__m_initConfigurablePortion_1__pI := method(this, p_portion,
     0
 )
 CombatGameCanvas__m_processPlayingGame_0 := method(this,
-    l_index := 0; jfirst_N84425 := 0
+    l_index := 0; jfirst_N84503 := 0
     AllBinaryGameCanvas__m_processPlayingGame_0(this)
     if(jexc != 0, return 0)
     l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-    jfirst_N84425 = 1
+    jfirst_N84503 = 1
     while(true,
-        jfirst_N84425 = 0
+        jfirst_N84503 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         jm_process_1__hU(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index), CombatGameCanvas__uget_gameLayerManager(this))
         if(jexc != 0, break)
@@ -124,13 +124,13 @@ CombatGameCanvas__m_processPlayingGame_0 := method(this,
     0
 )
 CombatGameCanvas__m_cleanupGame_0 := method(this,
-    l_index := 0; jfirst_N84620 := 0
+    l_index := 0; jfirst_N84698 := 0
     AllBinaryGameCanvas__m_cleanupGame_0(this)
     if(jexc != 0, return 0)
     l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-    jfirst_N84620 = 1
+    jfirst_N84698 = 1
     while(true,
-        jfirst_N84620 = 0
+        jfirst_N84698 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         jm_clear_0(jm_getList_0(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index)))
         if(jexc != 0, break)

@@ -62,17 +62,17 @@ ImageJ2MEScaleUtil__new_0 := method(
     return this
     0
 )
-ImageJ2MEScaleUtil__m_scaleArray_3__pAII := method(this, p_images, p_width, p_height,
-    l_images := 0; l_width := 0; l_height := 0; l_scaledImages := 0; l_index := 0; jfirst_N70315 := 0
+ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int := method(this, p_images, p_width, p_height,
+    l_images := 0; l_width := 0; l_height := 0; l_scaledImages := 0; l_index := 0; jfirst_N70342 := 0
     l_images = p_images
     l_width = p_width
     l_height = p_height
     l_scaledImages = jr_newArray(jr_alen(l_images))
     if(jexc != 0, return 0)
     l_index = jr_alen(l_images)
-    jfirst_N70315 = 1
+    jfirst_N70342 = 1
     while(true,
-        jfirst_N70315 = 0
+        jfirst_N70342 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         jr_aset(l_scaledImages, l_index, jm_scale_3__hOII(this, jr_aget(l_images, l_index), l_width, l_height))
         if(jexc != 0, break)
@@ -82,8 +82,8 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII := method(this, p_images, p_width, p_he
     return 0
     0
 )
-ImageJ2MEScaleUtil__m_scale_3__pOII := method(this, p_image, p_width, p_height,
-    l_image := 0; l_width := 0; l_height := 0; l_sourceWidth := 0; l_sourceHeight := 0; l_originalData := 0; l_scaledData := 0; l_heightRatioFactor := 0; l_widthRatioFactor := 0; l_scaledIndex := 0; l_dx := 0; l_dy := 0; l_index := 0; jfirst_N71158 := 0; l_index2 := 0; jfirst_N71217 := 0; l_scaledImage := 0
+ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int := method(this, p_image, p_width, p_height,
+    l_image := 0; l_width := 0; l_height := 0; l_sourceWidth := 0; l_sourceHeight := 0; l_originalData := 0; l_scaledData := 0; l_heightRatioFactor := 0; l_widthRatioFactor := 0; l_scaledIndex := 0; l_dx := 0; l_dy := 0; l_index := 0; jfirst_N71185 := 0; l_index2 := 0; jfirst_N71244 := 0; l_scaledImage := 0
     l_image = p_image
     l_width = p_width
     l_height = p_height
@@ -103,15 +103,15 @@ ImageJ2MEScaleUtil__m_scale_3__pOII := method(this, p_image, p_width, p_height,
     l_dx = 0
     l_dy = 0
     l_index = l_height
-    jfirst_N71158 = 1
+    jfirst_N71185 = 1
     while(true,
-        jfirst_N71158 = 0
+        jfirst_N71185 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         l_dy = jishr(ji(jr_imul(l_index, l_heightRatioFactor)), 3)
         l_index2 = l_width
-        jfirst_N71217 = 1
+        jfirst_N71244 = 1
         while(true,
-            jfirst_N71217 = 0
+            jfirst_N71244 = 0
             if((if((l_index2 = ji(l_index2 - 1)) >= 0, 1, 0) != 0) not, break)
             l_dx = jishr(ji(jr_imul(l_index2, l_widthRatioFactor)), 3)
             jr_aset(l_scaledData, ji((l_scaledIndex = ji(l_scaledIndex - 1)) + 1), jr_aget(l_originalData, ji((ji(jr_imul(l_sourceWidth, l_dy))) + l_dx)))

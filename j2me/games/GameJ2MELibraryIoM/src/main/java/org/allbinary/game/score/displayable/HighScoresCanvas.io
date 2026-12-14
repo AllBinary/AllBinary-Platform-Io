@@ -88,7 +88,7 @@ HighScoresCanvas__init_6 := method(this, p_commandListener, p_allBinaryGameLayer
         jm_setPaintable_1__hO(this, jm_getHighScoresPaintable_0(this))
         if(jexc != 0, return 0)
     )
-    jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(this))
+    jm_runTask_1__hO__xHighScoreRunnable(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(this))
     if(jexc != 0, return 0)
     return 0
     0
@@ -102,14 +102,14 @@ HighScoresCanvas__new_6 := method(p_commandListener, p_allBinaryGameLayerManager
     return this
     0
 )
-HighScoresCanvas__m_initCommands_1__pO := method(this, p_cmdListener,
+HighScoresCanvas__m_initCommands_1__pO__xCommandListener := method(this, p_cmdListener,
     l_cmdListener := 0
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
     if(jexc != 0, return 0)
     jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
     if(jexc != 0, return 0)
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if(jexc != 0, return 0)
     return 0
     0
@@ -130,18 +130,18 @@ HighScoresCanvas__m_close_0 := method(this,
     return 0
     0
 )
-HighScoresCanvas__m_paint_1__pO := method(this, p_graphics,
+HighScoresCanvas__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_paint_1__hO(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics)
     if(jexc != 0, return 0)
-    jm_paint_1__hO(HighScoresCanvas__uget_paintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_paintable(this), l_graphics)
     if(jexc != 0, return 0)
     if(if(HighScoresCanvas__uget_waitPaintable(this) != HighScoresCanvas__uget_paintable(this), 1, 0) != 0,
-        jm_paint_1__hO(HighScoresCanvas__uget_highScoresCanvasInputProcessor(this), l_graphics)
+        jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_highScoresCanvasInputProcessor(this), l_graphics)
         if(jexc != 0, return 0)
     )
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     HighScoresCanvas__uset_hasPainted(this, 1)
     return 0
@@ -169,7 +169,7 @@ HighScoresCanvas__m_getHighScoresPaintable_0 := method(this,
     return 0
     0
 )
-HighScoresCanvas__m_setHighScoresArray_1__pA := method(this, p_highScoresArray,
+HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA := method(this, p_highScoresArray,
     l_highScoresArray := 0; l_e := 0
     l_highScoresArray = p_highScoresArray
     while(true,
@@ -198,15 +198,15 @@ HighScoresCanvas__m_setHighScoresArray_1__pA := method(this, p_highScoresArray,
     return 0
     0
 )
-HighScoresCanvas__m_updateCommand_1__pO := method(this, p_command,
+HighScoresCanvas__m_updateCommand_1__pO__xCommand := method(this, p_command,
     l_command := 0; l_gameCommandsFactory := 0; l_index := 0; l_nextIndex := 0; l_highScoresArray := 0
     l_command = p_command
-    jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jm_toString_1__hO(HighScoresCanvas__uget_stringUtil(this), l_command))), this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this)))
+    jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jm_toString_1__hO__xCommand(HighScoresCanvas__uget_stringUtil(this), l_command))), this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this)))
     if(jexc != 0, return 0)
     l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
     if(jexc != 0, return 0)
-    if(jm_isHighScoreCommand_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command) != 0,
-        l_index = jm_getIndex_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command)
+    if(jm_isHighScoreCommand_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command) != 0,
+        l_index = jm_getIndex_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command)
         if(jexc != 0, return 0)
         l_nextIndex = ji(l_index + 1)
         l_highScoresArray = jm_getHighScoresArray_0(HighScoresCanvas__uget_highScoresHelper(this))
@@ -245,7 +245,7 @@ HighScoresCanvas__m_getGameInfo_0 := method(this,
     return 0
     0
 )
-HighScoresCanvas__m_setPaintable_1__pO := method(this, p_paintable,
+HighScoresCanvas__m_setPaintable_1__pO__xPaintable := method(this, p_paintable,
     l_paintable := 0
     l_paintable = p_paintable
     HighScoresCanvas__uset_paintable(this, l_paintable)

@@ -56,7 +56,7 @@ HighScoresCanvasLevelChangeInputProcessor__new_1 := method(p_highScoresCanvas,
     return this
     0
 )
-HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO := method(this, p_graphics,
+HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -81,20 +81,20 @@ HighScoresCanvasLevelChangeInputProcessor__m_close_0 := method(this,
     0
 )
 HighScoresCanvasLevelChangeInputProcessor__m_update_0 := method(this,
-    l_list := 0; l_size := 0; l_index := 0; jfirst_N79925 := 0; l_anyType := 0; l_key := 0
+    l_list := 0; l_size := 0; l_index := 0; jfirst_N80030 := 0; l_anyType := 0; l_key := 0
     l_list = jm_getGameKeyEventList_0(this)
     if(jexc != 0, return 0)
     l_size = jm_size_0(l_list)
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N79925 = 1
+    jfirst_N80030 = 1
     while(true,
-        if((jfirst_N79925 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N79925 = 0
+        if((jfirst_N80030 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N80030 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)
         if(jexc != 0, break)
-        l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+        l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
         if(jexc != 0, break)
         if(if(l_key == Canvas__sget_RIGHT(), 1, 0) != 0,
             jm_nextGameLevel_0(jm_getGameInfo_0(jm_getHighScoresCanvas_0(this)))
@@ -114,10 +114,10 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0 := method(this,
     return 0
     0
 )
-HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO := method(this, p_graphics,
+HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_width := 0; l_topScoresWidth := 0
     l_graphics = p_graphics
-    jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     l_width = jm_getLastWidth_0(HighScoresCanvasLevelChangeInputProcessor__uget_displayInfoSingleton(this))
     if(jexc != 0, return 0)

@@ -64,10 +64,10 @@ ImageArrayRotationAnimationPool__s_getInstance_0 := method(
     return 0
     0
 )
-ImageArrayRotationAnimationPool__m_remove_1__pO := method(this, p_key,
+ImageArrayRotationAnimationPool__m_remove_1__pO__xAny := method(this, p_key,
     l_key := 0; l_cacheableInterface := 0; l_allBinaryImageRotationAnimationInfo := 0; l_imageArrayRotationAnimationCacheable := 0
     l_key = p_key
-    l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO(this, l_key)
+    l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO__xAny(this, l_key)
     if(jexc != 0, return 0)
     l_allBinaryImageRotationAnimationInfo = l_key
     l_imageArrayRotationAnimationCacheable = (l_cacheableInterface)

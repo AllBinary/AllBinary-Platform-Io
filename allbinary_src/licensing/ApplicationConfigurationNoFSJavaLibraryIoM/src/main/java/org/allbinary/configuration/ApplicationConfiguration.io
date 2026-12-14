@@ -92,13 +92,13 @@ ApplicationConfiguration__m_write_0 := method(this,
     return 0
     0
 )
-ApplicationConfiguration__m_update_1__pO := method(this, p_gameFeature,
+ApplicationConfiguration__m_update_1__pO__xFeature := method(this, p_gameFeature,
     l_gameFeature := 0; l_features := 0
     l_gameFeature = p_gameFeature
     if(if(l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()), 1, 0) != 0,
         l_features = Features__s_getInstance_0()
         if(jexc != 0, return 0)
-        if(jm_isFeature_1__hO(l_features, l_gameFeature) != 0,
+        if(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0,
             if(jnot(jm_isFullscreen_0(this)) != 0,
                 jm_setFullscreen_1__hZ(this, 1)
                 if(jexc != 0, return 0)

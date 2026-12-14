@@ -43,20 +43,20 @@ CollidableInterfaceLayerProcessor__new_0 := method(
     return this
     0
 )
-CollidableInterfaceLayerProcessor__m_processAt_3__pOOI := method(this, p_allBinaryLayerManager, p_layerInterface, p_index,
+CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int := method(this, p_allBinaryLayerManager, p_layerInterface, p_index,
     l_allBinaryLayerManager := 0; l_layerInterface := 0; l_index := 0; l_collidableInterfaceCompositeInterface := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = p_layerInterface
     l_index = p_index
     l_collidableInterfaceCompositeInterface = l_layerInterface
-    if(jm_isCollidable_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface) != 0,
+    if(jm_isCollidable_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface) != 0,
         jm_process_3__hUOI(AllBinaryCollisionManager__s_getInstance_0(), jm_getLayerManager_0(this), l_collidableInterfaceCompositeInterface, l_index)
         if(jexc != 0, return 0)
     )
     return 0
     0
 )
-CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO := method(this, p_layerInterface,
+CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer := method(this, p_layerInterface,
     l_layerInterface := 0
     l_layerInterface = p_layerInterface
     if(jm_implmentsCollidableInterface_0(l_layerInterface) != 0,

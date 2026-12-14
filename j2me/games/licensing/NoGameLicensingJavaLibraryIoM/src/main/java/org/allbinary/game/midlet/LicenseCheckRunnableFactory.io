@@ -42,7 +42,7 @@ LicenseCheckRunnableFactory__new_0 := method(
     return this
     0
 )
-LicenseCheckRunnableFactory__m_getInstance_1__pO := method(this, p_specialDemoGameMidlet,
+LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet := method(this, p_specialDemoGameMidlet,
     l_specialDemoGameMidlet := 0
     l_specialDemoGameMidlet = p_specialDemoGameMidlet
     return NullABRunnable__s_getInstance_0()

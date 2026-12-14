@@ -35,7 +35,7 @@ ObjectPermutationVisitor__new_1 := method(p_data,
     return this
     0
 )
-ObjectPermutationVisitor__m_visit_1__pO := method(this, p_anyType,
+ObjectPermutationVisitor__m_visit_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     jm_delete_2__hII(ObjectPermutationVisitor__uget_stringBuilder(this), 0, jm_length_0(ObjectPermutationVisitor__uget_stringBuilder(this)))
@@ -46,7 +46,7 @@ ObjectPermutationVisitor__m_visit_1__pO := method(this, p_anyType,
     return 0
     0
 )
-ObjectPermutationVisitor__m_print_1__pA := method(this, p_data,
+ObjectPermutationVisitor__m_print_1__pA__xAnyA := method(this, p_data,
     l_data := 0; l_stringBuilder := 0
     l_data = p_data
     l_stringBuilder = StringMaker__new_0()
@@ -56,7 +56,7 @@ ObjectPermutationVisitor__m_print_1__pA := method(this, p_data,
     return 0
     0
 )
-ObjectPermutationVisitor__m_print_2__pAO := method(this, p_data, p_stringBuilder,
+ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker := method(this, p_data, p_stringBuilder,
     l_data := 0; l_stringBuilder := 0; l_tsUtil := 0; l_size := 0; l_i := 0; jfirst_N67577 := 0
     l_data = p_data
     l_stringBuilder = p_stringBuilder

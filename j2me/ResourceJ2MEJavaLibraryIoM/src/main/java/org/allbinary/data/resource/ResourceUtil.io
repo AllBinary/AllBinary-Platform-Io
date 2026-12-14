@@ -180,7 +180,7 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI := method(this, p_resource, p_
     return 0
     0
 )
-ResourceUtil__m_addResource_2__pSO := method(this, p_resource, p_value,
+ResourceUtil__m_addResource_2__pSO__xString_Integer := method(this, p_resource, p_value,
     l_resource := 0; l_value := 0
     l_resource = p_resource
     l_value = p_value

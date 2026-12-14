@@ -47,7 +47,7 @@ ScreenRelationalUtil__s_getInstance_0 := method(
     return 0
     0
 )
-ScreenRelationalUtil__m_getScaleImage_1__pO := method(this, p_image,
+ScreenRelationalUtil__m_getScaleImage_1__pO__xImage := method(this, p_image,
     l_image := 0
     l_image = p_image
     return jm_getScaleWH_2__hII(this, jm_getWidth_0(l_image), jm_getHeight_0(l_image))

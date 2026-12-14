@@ -48,7 +48,7 @@ Intermission__new_0 := method(
     return this
     0
 )
-Intermission__m_setListener_1__pO := method(this, p_enableListener,
+Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface := method(this, p_enableListener,
     l_enableListener := 0
     l_enableListener = p_enableListener
     Intermission__uset_intermissionEnableListener(this, l_enableListener)

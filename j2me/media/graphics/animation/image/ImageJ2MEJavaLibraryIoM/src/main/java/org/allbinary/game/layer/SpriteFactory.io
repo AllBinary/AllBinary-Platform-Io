@@ -64,7 +64,7 @@ SpriteFactory__s_getInstance_0 := method(
     return 0
     0
 )
-SpriteFactory__m_createSprite_3__pOII := method(this, p_image, p_frameWidth, p_frameHeight,
+SpriteFactory__m_createSprite_3__pOII__xImage_int_int := method(this, p_image, p_frameWidth, p_frameHeight,
     l_image := 0; l_frameWidth := 0; l_frameHeight := 0
     l_image = p_image
     l_frameWidth = p_frameWidth

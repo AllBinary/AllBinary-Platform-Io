@@ -297,7 +297,7 @@ GameMidlet__m_startApp_0 := method(this,
     return 0
     0
 )
-GameMidlet__m_commandAction_2__pOO := method(this, p_command, p_displayable,
+GameMidlet__m_commandAction_2__pOO__xCommand_Displayable := method(this, p_command, p_displayable,
     l_command := 0; l_displayable := 0; l_displayableAsString := 0; l_label := 0; l_gameCommandsFactory := 0; l_allbinaryGameCanvasRunnableInterface := 0; l_gameCanvasRunnableInterface := 0; l_menuListener := 0; l_inApplicationPurchaseFactory := 0; l_list := 0; l_lockableFeature := 0; l_gameCanvas := 0; l_tempDisplayable := 0; l_gameInputMappingCanvas := 0; l_highScoresCanvas := 0; l_progressCanvas := 0; l_layerManager := 0; l_inGameOptionsFormFactory := 0; l_inGameOptionsForm := 0; l_mainFeatureFactory := 0; l_stringBuffer := 0; l_keyValuePersistance := 0; l_loadGameForm := 0; l_index := 0; l_highScoreTextBox := 0; l_virtualKeyboardEventHandler := 0; l_isFullScreen := 0; l_e := 0
     l_command = p_command
     l_displayable = p_displayable
@@ -320,7 +320,7 @@ GameMidlet__m_commandAction_2__pOO := method(this, p_command, p_displayable,
         l_gameCanvasRunnableInterface = l_allbinaryGameCanvasRunnableInterface
         if(if(l_command == jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory), 1, 0) != 0,
             if(if((if(jm_getCurrent_0(jm_getDisplay_0(this)) != l_gameCanvasRunnableInterface, 1, 0) != 0) and (if(jm_getType_0(l_allbinaryGameCanvasRunnableInterface) != jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()), 1, 0) != 0), 1, 0) != 0,
-                jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface)
+                jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface)
                 if(jexc != 0, break)
             )
             jm_unPauseAppBackground_1__hZ(this, 0)
@@ -330,7 +330,7 @@ GameMidlet__m_commandAction_2__pOO := method(this, p_command, p_displayable,
                 l_menuListener = l_displayable
                 jm_close_0(l_menuListener)
                 if(jexc != 0, break)
-                jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface)
+                jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface)
                 if(jexc != 0, break)
                 jm_unPauseAppBackground_1__hZ(this, 0)
                 if(jexc != 0, break)
@@ -340,7 +340,7 @@ GameMidlet__m_commandAction_2__pOO := method(this, p_command, p_displayable,
                         jm_exitProgress_1__hZ(this, 1)
                         if(jexc != 0, break)
                     )
-                    jm_fireEvent_1__hO(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
+                    jm_fireEvent_1__hO__xDemoGameMidletEvent(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
                     if(jexc != 0, break)
                 ,
                     if(if(l_command == jgetf_EXIT_WITHOUT_PROGRESS_COMMAND(l_gameCommandsFactory), 1, 0) != 0,
@@ -376,8 +376,8 @@ GameMidlet__m_commandAction_2__pOO := method(this, p_command, p_displayable,
                                 if(jexc != 0, break)
                                 l_lockableFeature = jm_get_1__hI(l_list, 0)
                                 if(jexc != 0, break)
-                                if(if((if(jm_size_0(l_list) > 0, 1, 0) != 0) and (jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature)) != 0), 1, 0) != 0,
-                                    jm_purchase_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature)
+                                if(if((if(jm_size_0(l_list) > 0, 1, 0) != 0) and (jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature)) != 0), 1, 0) != 0,
+                                    jm_purchase_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature)
                                     if(jexc != 0, break)
                                 ,
                                     jm_fireSuccess_1__hS(TextNotificationUtil__s_getInstance_0(), jr_str(jr_lit("jls_9b29b1c967e8be55")))
@@ -410,7 +410,7 @@ GameMidlet__m_commandAction_2__pOO := method(this, p_command, p_displayable,
                                             if(if(l_command == jgetf_SET_DISPLAYABLE(GameMidlet__uget_myCommandsFactory(this)), 1, 0) != 0,
                                                 jm_pauseAppBackground_1__hZ(this, 0)
                                                 if(jexc != 0, break)
-                                                jm_setDisplay_1__hO(this, l_displayable)
+                                                jm_setDisplay_1__hO__xDisplayable(this, l_displayable)
                                                 if(jexc != 0, break)
                                             ,
                                                 if(if(l_command == jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), 1, 0) != 0,
@@ -419,7 +419,7 @@ GameMidlet__m_commandAction_2__pOO := method(this, p_command, p_displayable,
                                                     l_menuListener = l_displayable
                                                     jm_open_0(l_menuListener)
                                                     if(jexc != 0, break)
-                                                    jm_setDisplay_1__hO(this, l_displayable)
+                                                    jm_setDisplay_1__hO__xDisplayable(this, l_displayable)
                                                     if(jexc != 0, break)
                                                 ,
                                                     if(if(l_command == jgetf_START_TRACE(l_gameCommandsFactory), 1, 0) != 0,
@@ -447,7 +447,7 @@ GameMidlet__m_commandAction_2__pOO := method(this, p_command, p_displayable,
                                                             if(if(l_command == jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory), 1, 0) != 0,
                                                                 l_tempDisplayable = l_displayable
                                                                 if(jisa(jclass(l_tempDisplayable), jcid_GameOptionsForm) != 0,
-                                                                    jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
+                                                                    jm_setDefault_1__hO__xCommandForm(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
                                                                     if(jexc != 0, break)
                                                                 )
                                                             ,
@@ -461,11 +461,11 @@ GameMidlet__m_commandAction_2__pOO := method(this, p_command, p_displayable,
                                                                     jm_commandAction_2__hUO(this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getInputMappingInstructionsCanvas_0(this))
                                                                     if(jexc != 0, break)
                                                                 ,
-                                                                    if(jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), l_command) != 0,
+                                                                    if(jm_isHighScoreCommand_1__hO__xCommand(HighScoreCommandsFactory__s_getInstance_0(), l_command) != 0,
                                                                         l_tempDisplayable = l_displayable
                                                                         if(jisa(jclass(l_tempDisplayable), jcid_HighScoresCanvas) != 0,
                                                                             l_highScoresCanvas = l_tempDisplayable
-                                                                            jm_updateCommand_1__hO(l_highScoresCanvas, l_command)
+                                                                            jm_updateCommand_1__hO__xCommand(l_highScoresCanvas, l_command)
                                                                             if(jexc != 0, break)
                                                                         )
                                                                     ,
@@ -511,7 +511,7 @@ GameMidlet__m_commandAction_2__pOO := method(this, p_command, p_displayable,
                                                                                             if(jexc != 0, break)
                                                                                             l_inGameOptionsForm = jm_get_0(l_inGameOptionsFormFactory)
                                                                                             if(jexc != 0, break)
-                                                                                            jm_setItemStateListener_1__hO(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
+                                                                                            jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
                                                                                             if(jexc != 0, break)
                                                                                             jm_commandAction_2__hUO(this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), l_inGameOptionsForm)
                                                                                             if(jexc != 0, break)
@@ -519,7 +519,7 @@ GameMidlet__m_commandAction_2__pOO := method(this, p_command, p_displayable,
                                                                                             if(if(l_command == InGameOptionsForm__sget_DEFAULT(), 1, 0) != 0,
                                                                                                 l_inGameOptionsForm = jm_get_0(InGameOptionsFormFactory__s_getInstance_0())
                                                                                                 if(jexc != 0, break)
-                                                                                                jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm)
+                                                                                                jm_setDefault_1__hO__xInGameOptionsForm(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm)
                                                                                                 if(jexc != 0, break)
                                                                                             ,
                                                                                                 if(if(l_command == jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory), 1, 0) != 0,
@@ -576,7 +576,7 @@ GameMidlet__m_commandAction_2__pOO := method(this, p_command, p_displayable,
                                                                                                             if(if(jm_getLoadGameForm_0(this) == CommandForm__s_getNullCommandForm_0(), 1, 0) != 0,
                                                                                                                 l_layerManager = jm_createGameLayerManager_0(this)
                                                                                                                 if(jexc != 0, break)
-                                                                                                                jm_setLoadGameForm_1__hO(this, LoadGameForm__new_4(this, jr_str(jr_lit("jls_9581069e571f2eb1")), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)))
+                                                                                                                jm_setLoadGameForm_1__hO__xLoadGameForm(this, LoadGameForm__new_4(this, jr_str(jr_lit("jls_9581069e571f2eb1")), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)))
                                                                                                                 if(jexc != 0, break)
                                                                                                             ,
                                                                                                                 jm_update_0(jm_getLoadGameForm_0(this))
@@ -740,7 +740,7 @@ GameMidlet__m_updateFullScreen_0 := method(this,
     return 0
     0
 )
-GameMidlet__m_onEvent_1__pO := method(this, p_eventObject,
+GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -831,7 +831,7 @@ GameMidlet__m_getGameCanvasRunnableInterface_0 := method(this,
     return 0
     0
 )
-GameMidlet__m_setGameCanvasRunnableInterface_1__pO := method(this, p_gameCanvasRunnableInterface,
+GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface := method(this, p_gameCanvasRunnableInterface,
     l_gameCanvasRunnableInterface := 0
     l_gameCanvasRunnableInterface = p_gameCanvasRunnableInterface
     GameMidlet__uset_allbinaryGameCanvasRunnableInterface(this, l_gameCanvasRunnableInterface)
@@ -877,10 +877,10 @@ GameMidlet__m_getCurrentStateHashtable_0 := method(this,
         l_enumeration = jm_keys_0(l_currentHashtable)
         if(jexc != 0, return 0)
         l_key = 0
-        while(jm_hasMoreElements_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration) != 0,
-            l_key = jm_nextElement_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration)
+        while(jm_hasMoreElements_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration) != 0,
+            l_key = jm_nextElement_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration)
             if(jexc != 0, break)
-            jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO(l_currentHashtable, l_key))
+            jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO__xAny(l_currentHashtable, l_key))
             if(jexc != 0, break)
         )
         if(jexc != 0, return 0)
@@ -889,7 +889,7 @@ GameMidlet__m_getCurrentStateHashtable_0 := method(this,
     return 0
     0
 )
-GameMidlet__m_setLoadGameForm_1__pO := method(this, p_loadGameForm,
+GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm := method(this, p_loadGameForm,
     l_loadGameForm := 0
     l_loadGameForm = p_loadGameForm
     GameMidlet__uset_loadGameForm(this, l_loadGameForm)

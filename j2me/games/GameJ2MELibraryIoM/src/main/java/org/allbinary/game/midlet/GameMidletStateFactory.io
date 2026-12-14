@@ -58,10 +58,10 @@ GameMidletStateFactory__m_getCurrentGameState_0 := method(this,
     return 0
     0
 )
-GameMidletStateFactory__m_setCurrentGameState_1__pO := method(this, p_currentGameState,
+GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState := method(this, p_currentGameState,
     l_currentGameState := 0
     l_currentGameState = p_currentGameState
-    jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_66492a62e57b884a"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_str(jr_lit("jls_d8b0b105055045b7")))
+    jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_66492a62e57b884a"))), jm_toString_1__hO__xGameState(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_str(jr_lit("jls_d8b0b105055045b7")))
     if(jexc != 0, return 0)
     GameMidletStateFactory__uset_currentGameState(this, l_currentGameState)
     return 0

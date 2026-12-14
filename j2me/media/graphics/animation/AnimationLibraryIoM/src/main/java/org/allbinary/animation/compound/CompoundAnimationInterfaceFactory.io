@@ -76,7 +76,7 @@ CompoundAnimationInterfaceFactory__m_createArray_1__pI := method(this, p_size,
     return 0
     0
 )
-CompoundAnimationInterfaceFactory__m_createAnimation_1__pA := method(this, p_animationInterfaceArray,
+CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA := method(this, p_animationInterfaceArray,
     l_animationInterfaceArray := 0
     l_animationInterfaceArray = p_animationInterfaceArray
     return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
@@ -88,7 +88,7 @@ CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceA
     return 0
     0
 )
-CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO := method(this, p_scaleProperties,
+CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties := method(this, p_scaleProperties,
     l_scaleProperties := 0; l_size := 0; l_index := 0; jfirst_N67688 := 0
     l_scaleProperties = p_scaleProperties
     l_size = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this))
@@ -98,7 +98,7 @@ CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO := method(this, p_sca
         if((jfirst_N67688 != 0) not, l_index = ji(l_index + 1))
         jfirst_N67688 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
-        jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)
+        jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

@@ -62,12 +62,12 @@ BasicMotionGesturesHandler__new_0 := method(
     return this
     0
 )
-BasicMotionGesturesHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+BasicMotionGesturesHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_baseMotionGestureEventListener := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_baseMotionGestureEventListener = l_eventListenerInterface
-    jm_onMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(l_baseMotionGestureEventListener, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

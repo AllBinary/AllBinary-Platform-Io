@@ -62,29 +62,29 @@ AllBinaryCollisionManager__s_getInstance_0 := method(
     return 0
     0
 )
-AllBinaryCollisionManager__m_process_3__pOOI := method(this, p_layerManager, p_collidableInterfaceCompositeInterface, p_startIndex,
-    l_layerManager := 0; l_collidableInterfaceCompositeInterface := 0; l_startIndex := 0; l_size := 0; l_index := 0; jfirst_N69963 := 0; l_collidableInterfaceCompositeInterface2 := 0
+AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int := method(this, p_layerManager, p_collidableInterfaceCompositeInterface, p_startIndex,
+    l_layerManager := 0; l_collidableInterfaceCompositeInterface := 0; l_startIndex := 0; l_size := 0; l_index := 0; jfirst_N69978 := 0; l_collidableInterfaceCompositeInterface2 := 0
     l_layerManager = p_layerManager
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
     l_startIndex = p_startIndex
     l_size = jm_getSize_0(l_layerManager)
     if(jexc != 0, return 0)
     l_index = ji(l_startIndex + 1)
-    jfirst_N69963 = 1
+    jfirst_N69978 = 1
     while(true,
-        if((jfirst_N69963 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N69963 = 0
+        if((jfirst_N69978 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N69978 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index)
         if(jexc != 0, break)
-        jm_collide_3__hOOO(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+        jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     return 0
     0
 )
-AllBinaryCollisionManager__m_collide_3__pOOO := method(this, p_layerManager, p_collidableInterfaceCompositeInterface, p_collidableInterfaceCompositeInterface2,
+AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface := method(this, p_layerManager, p_collidableInterfaceCompositeInterface, p_collidableInterfaceCompositeInterface2,
     l_layerManager := 0; l_collidableInterfaceCompositeInterface := 0; l_collidableInterfaceCompositeInterface2 := 0; l_collidableBase2 := 0; l_collidableBase := 0
     l_layerManager = p_layerManager
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
@@ -93,11 +93,11 @@ AllBinaryCollisionManager__m_collide_3__pOOO := method(this, p_layerManager, p_c
     if(jexc != 0, return 0)
     l_collidableBase = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface)
     if(jexc != 0, return 0)
-    if(jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface) != 0,
-        if(jm_isCollisionInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) != 0,
-            jm_collideInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+    if(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface) != 0,
+        if(jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) != 0,
+            jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
             if(jexc != 0, return 0)
-            jm_collideInterface_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface)
+            jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface)
             if(jexc != 0, return 0)
         )
     )

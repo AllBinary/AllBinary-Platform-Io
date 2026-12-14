@@ -49,7 +49,7 @@ SpinnerAI__new_3 := method(p_direction, p_ownerLayerInterface, p_gameInput,
     return this
     0
 )
-SpinnerAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     if(SpinnerAI__uget_isEven(this) != 0,

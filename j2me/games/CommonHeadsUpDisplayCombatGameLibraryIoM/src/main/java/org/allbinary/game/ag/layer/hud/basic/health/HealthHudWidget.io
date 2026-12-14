@@ -120,10 +120,10 @@ HealthHudWidget__m_onHealthChange_0 := method(this,
     return 0
     0
 )
-HealthHudWidget__m_paint_1__pO := method(this, p_graphics,
+HealthHudWidget__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_index := 0; jfirst_N71174 := 0
     l_graphics = p_graphics
-    jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     l_index = 0
     jfirst_N71174 = 1
@@ -132,7 +132,7 @@ HealthHudWidget__m_paint_1__pO := method(this, p_graphics,
         jfirst_N71174 = 0
         if((if(l_index < HealthHudWidget__uget_max(this), 1, 0) != 0) not, break)
         if(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this))) != 0,
-            jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
+            jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
             if(jexc != 0, break)
         )
     )
@@ -140,7 +140,7 @@ HealthHudWidget__m_paint_1__pO := method(this, p_graphics,
     return 0
     0
 )
-HealthHudWidget__m_paintThreed_1__pO := method(this, p_graphics,
+HealthHudWidget__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

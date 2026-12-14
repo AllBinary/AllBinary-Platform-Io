@@ -64,7 +64,7 @@ HashtableUtil__s_getInstance_0 := method(
     return 0
     0
 )
-HashtableUtil__m_putAll_2__pOO := method(this, p_fromHashtable, p_hashtable,
+HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable := method(this, p_fromHashtable, p_hashtable,
     l_fromHashtable := 0; l_hashtable := 0; l_enumeration := 0; l_keyCanBeNull := 0; l_valueCanBeNull := 0
     l_fromHashtable = p_fromHashtable
     l_hashtable = p_hashtable
@@ -72,15 +72,15 @@ HashtableUtil__m_putAll_2__pOO := method(this, p_fromHashtable, p_hashtable,
     if(jexc != 0, return 0)
     l_keyCanBeNull = 0
     l_valueCanBeNull = 0
-    while(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0,
-        l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)
+    while(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0,
+        l_keyCanBeNull = jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)
         if(jexc != 0, break)
-        l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull)
+        l_valueCanBeNull = jm_get_1__hO__xAny(l_hashtable, l_keyCanBeNull)
         if(jexc != 0, break)
         if(if(l_valueCanBeNull == 0, 1, 0) != 0,
             nil
         ,
-            jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull)
+            jm_put_2__hOO__xAny_Any(l_hashtable, l_keyCanBeNull, l_valueCanBeNull)
             if(jexc != 0, break)
         )
     )
@@ -88,7 +88,7 @@ HashtableUtil__m_putAll_2__pOO := method(this, p_fromHashtable, p_hashtable,
     return 0
     0
 )
-HashtableUtil__m_getKeysAsArray_1__pO := method(this, p_hashtable,
+HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable := method(this, p_hashtable,
     l_hashtable := 0; l_objectArray := 0; l_index := 0; l_enumeration := 0
     l_hashtable = p_hashtable
     l_objectArray = jr_newArray(jm_size_0(l_hashtable))
@@ -96,8 +96,8 @@ HashtableUtil__m_getKeysAsArray_1__pO := method(this, p_hashtable,
     l_index = 0
     l_enumeration = jm_keys_0(l_hashtable)
     if(jexc != 0, return 0)
-    while(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0,
-        jr_aset(l_objectArray, ji((l_index = ji(l_index + 1)) - 1), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
+    while(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0,
+        jr_aset(l_objectArray, ji((l_index = ji(l_index + 1)) - 1), jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
@@ -105,15 +105,15 @@ HashtableUtil__m_getKeysAsArray_1__pO := method(this, p_hashtable,
     return 0
     0
 )
-HashtableUtil__m_getKeysAsList_1__pO := method(this, p_hashtable,
+HashtableUtil__m_getKeysAsList_1__pO__xABHashtable := method(this, p_hashtable,
     l_hashtable := 0; l_list := 0; l_enumeration := 0
     l_hashtable = p_hashtable
     l_list = BasicArrayListS__new_1(jm_size_0(l_hashtable))
     if(jexc != 0, return 0)
     l_enumeration = jm_keys_0(l_hashtable)
     if(jexc != 0, return 0)
-    while(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0,
-        jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
+    while(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0,
+        jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

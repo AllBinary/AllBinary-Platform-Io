@@ -110,11 +110,11 @@ GameGraphicsResourceUtil__m_getString_0 := method(this,
             )
         )
     )
-    return jm_getStringForFeature_1__hO(this, l_graphicsFeature)
+    return jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature)
     return 0
     0
 )
-GameGraphicsResourceUtil__m_getStringForFeature_1__pO := method(this, p_graphicsFeature,
+GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature := method(this, p_graphicsFeature,
     l_graphicsFeature := 0; l_stringBuffer := 0; l_graphicsFeatureFactory := 0; l_features := 0
     l_graphicsFeature = p_graphicsFeature
     l_stringBuffer = StringMaker__new_0()

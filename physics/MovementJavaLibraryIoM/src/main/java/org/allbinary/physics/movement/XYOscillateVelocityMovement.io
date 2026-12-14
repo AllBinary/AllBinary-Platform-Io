@@ -50,10 +50,10 @@ XYOscillateVelocityMovement__new_3 := method(p_speedBasicDecimal, p_oscillateMin
     return this
     0
 )
-XYOscillateVelocityMovement__m_process_1__pO := method(this, p_layer,
+XYOscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer := method(this, p_layer,
     l_layer := 0
     l_layer = p_layer
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
     if(jexc != 0, return 0)
     if(if(XYOscillateVelocityMovement__uget_oscillate(this) < XYOscillateVelocityMovement__uget_oscillateMin(this), 1, 0) != 0,
         XYOscillateVelocityMovement__uset_oscillatePositive(this, 1)

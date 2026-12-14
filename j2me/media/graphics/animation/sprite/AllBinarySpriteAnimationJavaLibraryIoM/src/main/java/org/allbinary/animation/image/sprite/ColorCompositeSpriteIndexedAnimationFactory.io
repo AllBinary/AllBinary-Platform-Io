@@ -62,7 +62,7 @@ ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI := method(this,
     return 0
     0
 )
-ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO := method(this, p_animationInterface,
+ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation := method(this, p_animationInterface,
     l_animationInterface := 0
     l_animationInterface = p_animationInterface
     return jm_getInstance_1__hI(this, 0)

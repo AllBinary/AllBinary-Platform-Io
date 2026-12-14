@@ -58,7 +58,7 @@ BasicEventHandler__m_removeAllListeners_0 := method(this,
     return 0
     0
 )
-BasicEventHandler__m_addListeners_1__pO := method(this, p_vector,
+BasicEventHandler__m_addListeners_1__pO__xBasicArrayList := method(this, p_vector,
     l_vector := 0; l_eventListenerInterface := 0; l_size := 0; l_index := 0; jfirst_N68515 := 0
     l_vector = p_vector
     l_eventListenerInterface = 0
@@ -72,14 +72,14 @@ BasicEventHandler__m_addListeners_1__pO := method(this, p_vector,
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_eventListenerInterface = jm_get_1__hI(l_vector, l_index)
         if(jexc != 0, break)
-        jm_addListenerInterface_1__hO(this, l_eventListenerInterface)
+        jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     return 0
     0
 )
-BasicEventHandler__m_removeListeners_1__pO := method(this, p_vector,
+BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList := method(this, p_vector,
     l_vector := 0; l_eventListenerInterface := 0; l_size := 0; l_index := 0; jfirst_N68815 := 0
     l_vector = p_vector
     l_eventListenerInterface = 0
@@ -93,50 +93,50 @@ BasicEventHandler__m_removeListeners_1__pO := method(this, p_vector,
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_eventListenerInterface = jm_get_1__hI(l_vector, l_index)
         if(jexc != 0, break)
-        jm_removeListener_1__hO(this, l_eventListenerInterface)
+        jm_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     return 0
     0
 )
-BasicEventHandler__m_addListenerSingleThreaded_1__pO := method(this, p_eventListenerInterface,
+BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0
     l_eventListenerInterface = p_eventListenerInterface
-    if(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)) != 0,
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    if(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)) != 0,
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if(jexc != 0, return 0)
     )
     return 0
     0
 )
-BasicEventHandler__m_addListenerInterface_1__pO := method(this, p_eventListenerInterface,
+BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0
     l_eventListenerInterface = p_eventListenerInterface
-    if(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)) != 0,
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    if(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)) != 0,
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if(jexc != 0, return 0)
     )
     return 0
     0
 )
-BasicEventHandler__m_removeListenerSingleThreaded_1__pO := method(this, p_eventListenerInterface,
+BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-BasicEventHandler__m_removeListener_1__pO := method(this, p_eventListenerInterface,
+BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-BasicEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
+BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0; l_eventListenerInterface := 0; l_index := 0; l_e := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = 0
@@ -145,7 +145,7 @@ BasicEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
         while(true,
             l_eventListenerInterface = jm_get_1__hI(BasicEventHandler__uget_eventListenerInterfaceList(this), l_index)
             if(jexc != 0, break)
-            jm_process_2__hOO(this, l_eventObject, l_eventListenerInterface)
+            jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
             if(jexc != 0, break)
             break
         )
@@ -162,11 +162,11 @@ BasicEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-BasicEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    jm_onEvent_1__hO(l_eventListenerInterface, l_eventObject)
+    jm_onEvent_1__hO__xAllBinaryEventObject(l_eventListenerInterface, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

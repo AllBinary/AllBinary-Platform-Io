@@ -79,7 +79,7 @@ OpenGLESImage__init_3 := method(this, p_image, p_bitmapFactory, p_textureFactory
     Object__init_0(this)
     if(jexc != 0, return 0)
     OpenGLESImage__initFields(this)
-    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image))
+    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image))
     if(jexc != 0, return 0)
     OpenGLESImage__uset_textureFactory(this, l_textureFactory)
     return 0
@@ -94,7 +94,7 @@ OpenGLESImage__new_3 := method(p_image, p_bitmapFactory, p_textureFactory,
     return this
     0
 )
-OpenGLESImage__m_set_1__pO := method(this, p_gl,
+OpenGLESImage__m_set_1__pO__xGL := method(this, p_gl,
     l_gl := 0
     l_gl = p_gl
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this))))
@@ -102,14 +102,14 @@ OpenGLESImage__m_set_1__pO := method(this, p_gl,
     return 0
     0
 )
-OpenGLESImage__m_initTexture_1__pO := method(this, p_gl,
+OpenGLESImage__m_initTexture_1__pO__xGL10 := method(this, p_gl,
     l_gl := 0
     l_gl = p_gl
     return 0
     return 0
     0
 )
-OpenGLESImage__m_drawRegion_9__pOIDDDDIII := method(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,
+OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int := method(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,
     l_gl := 0; l_viewHeight := 0; l_x_src := 0; l_y_src := 0; l_width := 0; l_height := 0; l_x := 0; l_y := 0; l_z := 0
     l_gl = p_gl
     l_viewHeight = p_viewHeight
@@ -123,7 +123,7 @@ OpenGLESImage__m_drawRegion_9__pOIDDDDIII := method(this, p_gl, p_viewHeight, p_
     return 0
     0
 )
-OpenGLESImage__m_draw_4__pOIII := method(this, p_gl, p_x, p_y, p_z,
+OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int := method(this, p_gl, p_x, p_y, p_z,
     l_gl := 0; l_x := 0; l_y := 0; l_z := 0
     l_gl = p_gl
     l_x = p_x

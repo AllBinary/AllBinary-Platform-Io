@@ -77,14 +77,14 @@ ImageCopyUtil__new_0 := method(
     return this
     0
 )
-ImageCopyUtil__m_createImageForRotation_1__pO := method(this, p_originalImage,
+ImageCopyUtil__m_createImageForRotation_1__pO__xImage := method(this, p_originalImage,
     l_originalImage := 0
     l_originalImage = p_originalImage
-    return jm_createImage_1__hO(this, l_originalImage)
+    return jm_createImage_1__hO__xImage(this, l_originalImage)
     return 0
     0
 )
-ImageCopyUtil__m_createImage_1__pO := method(this, p_originalImage,
+ImageCopyUtil__m_createImage_1__pO__xImage := method(this, p_originalImage,
     l_originalImage := 0; l_image := 0
     l_originalImage = p_originalImage
     if(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this)))) != 0,
@@ -95,7 +95,7 @@ ImageCopyUtil__m_createImage_1__pO := method(this, p_originalImage,
     l_image = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
     if(jexc != 0, return 0)
     if(jm_isMutable_0(l_image) != 0,
-        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
+        jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
         if(jexc != 0, return 0)
         return l_image
     ,
@@ -105,7 +105,7 @@ ImageCopyUtil__m_createImage_1__pO := method(this, p_originalImage,
     return 0
     0
 )
-ImageCopyUtil__m_createImageScale_3__pODZ := method(this, p_originalImage, p_canvasScale, p_resize,
+ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean := method(this, p_originalImage, p_canvasScale, p_resize,
     l_originalImage := 0; l_canvasScale := 0; l_resize := 0; l_newWidth := 0; l_newHeight := 0; l_image := 0; l_halfWidthDelta := 0; l_halfHeightDelta := 0; l_graphics := 0
     l_originalImage = p_originalImage
     l_canvasScale = p_canvasScale
@@ -132,7 +132,7 @@ ImageCopyUtil__m_createImageScale_3__pODZ := method(this, p_originalImage, p_can
         if(jexc != 0, return 0)
         l_graphics = jm_getGraphics_0(l_image)
         if(jexc != 0, return 0)
-        jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
+        jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
         if(jexc != 0, return 0)
         return l_image
     ,

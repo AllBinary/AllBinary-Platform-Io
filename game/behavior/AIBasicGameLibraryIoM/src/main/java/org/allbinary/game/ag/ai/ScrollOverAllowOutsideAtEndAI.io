@@ -46,7 +46,7 @@ ScrollOverAllowOutsideAtEndAI__new_2 := method(p_ownerLayerInterface, p_gameInpu
     return this
     0
 )
-ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0; l_ownerLayerInterface := 0; l_x := 0; l_y := 0; l_width := 0; l_height := 0; l_displayInfo := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this)

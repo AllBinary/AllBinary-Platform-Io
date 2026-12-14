@@ -49,7 +49,7 @@ AllBinaryEventCircularPool__new_1 := method(p_max,
     return this
     0
 )
-AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO := method(this, p_allBinaryEventObjectFactoryInterface,
+AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface := method(this, p_allBinaryEventObjectFactoryInterface,
     l_allBinaryEventObjectFactoryInterface := 0; l_size := 0; l_index := 0; jfirst_N66453 := 0
     l_allBinaryEventObjectFactoryInterface = p_allBinaryEventObjectFactoryInterface
     jm_setIndex_1__hI(AllBinaryEventCircularPool__uget_circularIndexUtil(this), 0)

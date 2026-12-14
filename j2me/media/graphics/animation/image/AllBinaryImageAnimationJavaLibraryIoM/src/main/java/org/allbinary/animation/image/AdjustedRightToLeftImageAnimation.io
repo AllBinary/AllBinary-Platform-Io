@@ -60,12 +60,12 @@ AdjustedRightToLeftImageAnimation__m_init_2__pII := method(this, p_dx, p_dy,
     return 0
     0
 )
-AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    RightToLeftImageAnimation__m_paintXY_3__hOII(this, l_graphics, ji(l_x + AdjustedRightToLeftImageAnimation__uget_dx(this)), ji(l_y + AdjustedRightToLeftImageAnimation__uget_dy(this)))
+    RightToLeftImageAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji(l_x + AdjustedRightToLeftImageAnimation__uget_dx(this)), ji(l_y + AdjustedRightToLeftImageAnimation__uget_dy(this)))
     if(jexc != 0, return 0)
     return 0
     0

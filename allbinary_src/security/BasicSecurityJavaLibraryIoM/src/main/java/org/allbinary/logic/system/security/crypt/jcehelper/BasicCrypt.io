@@ -65,7 +65,7 @@ BasicCrypt__new_1 := method(p_keyAsString,
     return this
     0
 )
-BasicCrypt__m_encrypt_1__pA := method(this, p_array,
+BasicCrypt__m_encrypt_1__pA__xbyteA := method(this, p_array,
     l_array := 0; l_e := 0
     l_array = p_array
     while(true,
@@ -83,7 +83,7 @@ BasicCrypt__m_encrypt_1__pA := method(this, p_array,
     return 0
     0
 )
-BasicCrypt__m_decrypt_1__pA := method(this, p_array,
+BasicCrypt__m_decrypt_1__pA__xbyteA := method(this, p_array,
     l_array := 0; l_e := 0
     l_array = p_array
     while(true,
@@ -101,7 +101,7 @@ BasicCrypt__m_decrypt_1__pA := method(this, p_array,
     return 0
     0
 )
-BasicCrypt__m_mutilate_1__pA := method(this, p_array,
+BasicCrypt__m_mutilate_1__pA__xbyteA := method(this, p_array,
     l_array := 0; l_value := 0; l_index := 0; jfirst_N67760 := 0
     l_array = p_array
     l_value = 0

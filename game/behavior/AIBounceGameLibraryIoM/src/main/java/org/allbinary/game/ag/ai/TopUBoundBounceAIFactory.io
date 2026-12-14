@@ -42,7 +42,7 @@ TopUBoundBounceAIFactory__new_0 := method(
     return this
     0
 )
-TopUBoundBounceAIFactory__m_getInstance_3__pOOO := method(this, p_hashtable, p_ownerLayerInterface, p_gameInput,
+TopUBoundBounceAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput := method(this, p_hashtable, p_ownerLayerInterface, p_gameInput,
     l_hashtable := 0; l_ownerLayerInterface := 0; l_gameInput := 0; l_velocityInterfaceCompositeInterface := 0; l_velocityInterface := 0; l_maxDistancePerTick := 0; l_halfWidth := 0; l_halfHeight := 0; l_point := 0; l_displayInfo := 0; l_rectangle := 0
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface

@@ -67,7 +67,7 @@ VectorAnimation__init_3 := method(this, p_currentPoints, p_basicColor, p_animati
     VectorAnimation__initFields(this)
     jm_setPoints_1__hA(this, l_currentPoints)
     if(jexc != 0, return 0)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if(jexc != 0, return 0)
     return 0
     0
@@ -81,12 +81,12 @@ VectorAnimation__new_3 := method(p_currentPoints, p_basicColor, p_animationBehav
     return this
     0
 )
-VectorAnimation__m_setBasicColorP_1__pO := method(this, p_basicColor,
+VectorAnimation__m_setBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0; l_changed := 0
     l_basicColor = p_basicColor
     l_changed = 0
     if(if((if(jm_getBasicColorP_0(this) == 0, 1, 0) != 0) or (if(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor), 1, 0) != 0), 1, 0) != 0, l_changed = 1)
-    IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if(jexc != 0, return 0)
     if(l_changed != 0,
         jm_updateModifiers_0(this)
@@ -95,12 +95,12 @@ VectorAnimation__m_setBasicColorP_1__pO := method(this, p_basicColor,
     return 0
     0
 )
-VectorAnimation__m_changeBasicColor_1__pO := method(this, p_basicColor,
+VectorAnimation__m_changeBasicColor_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0; l_changed := 0
     l_basicColor = p_basicColor
     l_changed = 0
     if(if((if(jm_getChangeBasicColor_0(this) == 0, 1, 0) != 0) or (if(jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor), 1, 0) != 0), 1, 0) != 0, l_changed = 1)
-    IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor)
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor)
     if(jexc != 0, return 0)
     if(l_changed != 0,
         jm_updateModifiers_0(this)
@@ -151,7 +151,7 @@ VectorAnimation__m_getSize_0 := method(this,
     return 0
     0
 )
-VectorAnimation__m_setSequence_1__pA := method(this, p_sequence,
+VectorAnimation__m_setSequence_1__pA__xintA := method(this, p_sequence,
     l_sequence := 0
     l_sequence = p_sequence
     return 0
@@ -174,7 +174,7 @@ VectorAnimation__m_previousFrame_0 := method(this,
     return 0
     0
 )
-VectorAnimation__m_paintVectors_3__pOII := method(this, p_graphics, p_x, p_y,
+VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0; l_nextPointX := 0; l_nextPointY := 0; l_nextPoint := 0; l_point := 0; l_currentPointsFrame := 0; l_size := 0; l_index := 0; l_e := 0
     l_graphics = p_graphics
     l_x = p_x
@@ -217,14 +217,14 @@ VectorAnimation__m_paintVectors_3__pOII := method(this, p_graphics, p_x, p_y,
     return 0
     0
 )
-VectorAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
     jm_setBasicColorP_2__hOU(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this))
     if(jexc != 0, return 0)
-    jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y)
+    jm_paintVectors_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if(jexc != 0, return 0)
     return 0
     0
@@ -249,7 +249,7 @@ VectorAnimation__m_getPoints_1__pI := method(this, p_frame,
     return 0
     0
 )
-VectorAnimation__m_setPoints_1__pA := method(this, p_currentPoints,
+VectorAnimation__m_setPoints_1__pA__xintAAA := method(this, p_currentPoints,
     l_currentPoints := 0
     l_currentPoints = p_currentPoints
     VectorAnimation__uset_currentPoints(this, l_currentPoints)

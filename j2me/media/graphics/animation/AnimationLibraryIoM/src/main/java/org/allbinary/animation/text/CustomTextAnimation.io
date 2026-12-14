@@ -57,20 +57,20 @@ CustomTextAnimation__new_3 := method(p_text, p_fontSize, p_animationBehavior,
     return this
     0
 )
-CustomTextAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0; l_existingFont := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(CustomTextAnimation__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     l_existingFont = jm_getFont_0(l_graphics)
     if(jexc != 0, return 0)
     jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), CustomTextAnimation__uget_font(this), l_graphics)
     if(jexc != 0, return 0)
-    TextAnimation__m_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y)
+    TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if(jexc != 0, return 0)
-    jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics)
+    jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
@@ -89,11 +89,11 @@ CustomTextAnimation__m_setScale_2__pDD := method(this, p_scaleX, p_scaleY,
     return 0
     0
 )
-CustomTextAnimation__m_setTextWithOnMeasure_2__pSO := method(this, p_text, p_textChangeListener,
+CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener := method(this, p_text, p_textChangeListener,
     l_text := 0; l_textChangeListener := 0
     l_text = p_text
     l_textChangeListener = p_textChangeListener
-    TextAnimation__m_setTextWithOnMeasure_2__hSO(this, l_text, l_textChangeListener)
+    TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this, l_text, l_textChangeListener)
     if(jexc != 0, return 0)
     return 0
     0

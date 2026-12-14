@@ -54,7 +54,7 @@ Sounds__new_1 := method(p_soundsFactoryInterface,
     0
 )
 Sounds__m_init_0 := method(this,
-    l_commonLabels := 0; l_progressCanvas := 0; l_soundInterfaceArray := 0; l_smallIntegerSingletonFactory := 0; l_indexInteger := 0; l_indexString := 0; l_stringBuffer := 0; l_i := 0; jfirst_N82500 := 0; l_soundInterface := 0
+    l_commonLabels := 0; l_progressCanvas := 0; l_soundInterfaceArray := 0; l_smallIntegerSingletonFactory := 0; l_indexInteger := 0; l_indexString := 0; l_stringBuffer := 0; l_i := 0; jfirst_N82586 := 0; l_soundInterface := 0
     jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_INIT(Sounds__uget_commonStrings(this)))
     if(jexc != 0, return 0)
     l_commonLabels = CommonLabels__s_getInstance_0()
@@ -72,10 +72,10 @@ Sounds__m_init_0 := method(this,
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)
     l_i = 0
-    jfirst_N82500 = 1
+    jfirst_N82586 = 1
     while(true,
-        if((jfirst_N82500 != 0) not, l_i = ji(l_i + 1))
-        jfirst_N82500 = 0
+        if((jfirst_N82586 != 0) not, l_i = ji(l_i + 1))
+        jfirst_N82586 = 0
         if((if(l_i < jr_alen(l_soundInterfaceArray), 1, 0) != 0) not, break)
         l_soundInterface = jr_aget(l_soundInterfaceArray, l_i)
         if(jexc != 0, break)
@@ -111,7 +111,7 @@ Sounds__m_init_0 := method(this,
     0
 )
 Sounds__m_stopAll_0 := method(this,
-    l_soundInterfaceArray := 0; l_progressCanvas := 0; l_player := 0; l_index := 0; jfirst_N83457 := 0
+    l_soundInterfaceArray := 0; l_progressCanvas := 0; l_player := 0; l_index := 0; jfirst_N83543 := 0
     jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_STOP_ALL(Sounds__uget_soundStrings(this)))
     if(jexc != 0, return 0)
     l_soundInterfaceArray = jm_getSoundInterfaceArray_0(Sounds__uget_soundsFactoryInterface(this))
@@ -120,10 +120,10 @@ Sounds__m_stopAll_0 := method(this,
     if(jexc != 0, return 0)
     l_player = 0
     l_index = 0
-    jfirst_N83457 = 1
+    jfirst_N83543 = 1
     while(true,
-        if((jfirst_N83457 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N83457 = 0
+        if((jfirst_N83543 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N83543 = 0
         if((if(l_index < jr_alen(l_soundInterfaceArray), 1, 0) != 0) not, break)
         if(if(jr_aget(l_soundInterfaceArray, l_index) != 0, 1, 0) != 0,
             l_player = jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_index))
@@ -141,7 +141,7 @@ Sounds__m_stopAll_0 := method(this,
     0
 )
 Sounds__m_closeAll_0 := method(this,
-    l_soundInterfaceArray := 0; l_progressCanvas := 0; l_player := 0; l_index := 0; jfirst_N83962 := 0
+    l_soundInterfaceArray := 0; l_progressCanvas := 0; l_player := 0; l_index := 0; jfirst_N84048 := 0
     jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(this)))
     if(jexc != 0, return 0)
     l_soundInterfaceArray = jm_getSoundInterfaceArray_0(Sounds__uget_soundsFactoryInterface(this))
@@ -150,10 +150,10 @@ Sounds__m_closeAll_0 := method(this,
     if(jexc != 0, return 0)
     l_player = 0
     l_index = 0
-    jfirst_N83962 = 1
+    jfirst_N84048 = 1
     while(true,
-        if((jfirst_N83962 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N83962 = 0
+        if((jfirst_N84048 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N84048 = 0
         if((if(l_index < jr_alen(l_soundInterfaceArray), 1, 0) != 0) not, break)
         if(if(jr_aget(l_soundInterfaceArray, l_index) != 0, 1, 0) != 0,
             l_player = jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_index))

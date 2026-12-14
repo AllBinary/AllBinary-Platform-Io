@@ -42,14 +42,14 @@ NoCrypt__new_0 := method(
     return this
     0
 )
-NoCrypt__m_encrypt_1__pA := method(this, p_array,
+NoCrypt__m_encrypt_1__pA__xbyteA := method(this, p_array,
     l_array := 0
     l_array = p_array
     return l_array
     return 0
     0
 )
-NoCrypt__m_decrypt_1__pA := method(this, p_array,
+NoCrypt__m_decrypt_1__pA__xbyteA := method(this, p_array,
     l_array := 0
     l_array = p_array
     return l_array

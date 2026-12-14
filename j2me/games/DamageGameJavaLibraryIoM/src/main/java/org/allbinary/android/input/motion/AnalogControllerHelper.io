@@ -57,7 +57,7 @@ AnalogControllerHelper__new_1 := method(p_reduceTimeFactor,
     return this
     0
 )
-AnalogControllerHelper__m_right_2__pOI := method(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue,
+AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int := method(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue,
     l_collidableDestroyableDamageableLayer := 0; l_xAnalogValue := 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
     l_xAnalogValue = p_xAnalogValue
@@ -69,7 +69,7 @@ AnalogControllerHelper__m_right_2__pOI := method(this, p_collidableDestroyableDa
     return 0
     0
 )
-AnalogControllerHelper__m_left_2__pOI := method(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue,
+AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int := method(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue,
     l_collidableDestroyableDamageableLayer := 0; l_xAnalogValue := 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
     l_xAnalogValue = p_xAnalogValue
@@ -81,7 +81,7 @@ AnalogControllerHelper__m_left_2__pOI := method(this, p_collidableDestroyableDam
     return 0
     0
 )
-AnalogControllerHelper__m_up_2__pOI := method(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue,
+AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int := method(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue,
     l_collidableDestroyableDamageableLayer := 0; l_xAnalogValue := 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
     l_xAnalogValue = p_xAnalogValue
@@ -93,7 +93,7 @@ AnalogControllerHelper__m_up_2__pOI := method(this, p_collidableDestroyableDamag
     return 0
     0
 )
-AnalogControllerHelper__m_down_2__pOI := method(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue,
+AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int := method(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue,
     l_collidableDestroyableDamageableLayer := 0; l_xAnalogValue := 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
     l_xAnalogValue = p_xAnalogValue

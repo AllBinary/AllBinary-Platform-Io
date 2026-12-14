@@ -82,7 +82,7 @@ VectorInfo__m_getPoints_0 := method(this,
     return 0
     0
 )
-VectorInfo__m_setPoints_1__pA := method(this, p_points,
+VectorInfo__m_setPoints_1__pA__xintAA := method(this, p_points,
     l_points := 0
     l_points = p_points
     VectorInfo__uset_points(this, l_points)

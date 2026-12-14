@@ -48,7 +48,7 @@ InputMappingEvent__new_1 := method(p_anyType,
     return this
     0
 )
-InputMappingEvent__m_setInputToGameKeyMapping_1__pO := method(this, p_inputToGameKeyMapping,
+InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping := method(this, p_inputToGameKeyMapping,
     l_inputToGameKeyMapping := 0
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
     InputMappingEvent__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping)

@@ -42,7 +42,7 @@ LoadTextures__new_0 := method(
     return this
     0
 )
-LoadTextures__m_load_1__pO := method(this, p_gl,
+LoadTextures__m_load_1__pO__xGL10 := method(this, p_gl,
     l_gl := 0
     l_gl = p_gl
     return 0

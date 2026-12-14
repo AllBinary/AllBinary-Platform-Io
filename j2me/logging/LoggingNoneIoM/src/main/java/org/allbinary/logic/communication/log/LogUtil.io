@@ -62,13 +62,13 @@ LogUtil__new_0 := method(
     return this
     0
 )
-LogUtil__m_putP_1__pO := method(this, p_log,
+LogUtil__m_putP_1__pO__xLog := method(this, p_log,
     l_log := 0
     l_log = p_log
     return 0
     0
 )
-LogUtil__m_putF_3__pSOS := method(this, p_specialMessage, p_anyType, p_functionName,
+LogUtil__m_putF_3__pSOS__xString_Any_String := method(this, p_specialMessage, p_anyType, p_functionName,
     l_specialMessage := 0; l_anyType := 0; l_functionName := 0
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType
@@ -84,7 +84,7 @@ LogUtil__m_putFS_3__pSSS := method(this, p_specialMessage, p_className, p_functi
     return 0
     0
 )
-LogUtil__m_put_4__pSOSO := method(this, p_specialMessage, p_anyType, p_functionName, p_exception,
+LogUtil__m_put_4__pSOSO__xString_Any_String_Any := method(this, p_specialMessage, p_anyType, p_functionName, p_exception,
     l_specialMessage := 0; l_anyType := 0; l_functionName := 0; l_exception := 0
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType

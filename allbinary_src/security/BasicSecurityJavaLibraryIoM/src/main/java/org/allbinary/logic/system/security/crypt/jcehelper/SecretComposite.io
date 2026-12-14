@@ -53,7 +53,7 @@ SecretComposite__new_3 := method(p_secretKey, p_cipher, p_key,
     return this
     0
 )
-SecretComposite__m_encrypt_1__pA := method(this, p_array,
+SecretComposite__m_encrypt_1__pA__xbyteA := method(this, p_array,
     l_array := 0
     l_array = p_array
     l_array = jm_mutilate_1__hA(this, l_array)
@@ -64,7 +64,7 @@ SecretComposite__m_encrypt_1__pA := method(this, p_array,
     return 0
     0
 )
-SecretComposite__m_decrypt_1__pA := method(this, p_array,
+SecretComposite__m_decrypt_1__pA__xbyteA := method(this, p_array,
     l_array := 0
     l_array = p_array
     jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this))
@@ -73,7 +73,7 @@ SecretComposite__m_decrypt_1__pA := method(this, p_array,
     return 0
     0
 )
-SecretComposite__m_mutilate_1__pA := method(this, p_array,
+SecretComposite__m_mutilate_1__pA__xbyteA := method(this, p_array,
     l_array := 0; l_index := 0; jfirst_N66844 := 0; l_value := 0
     l_array = p_array
     l_index = 0

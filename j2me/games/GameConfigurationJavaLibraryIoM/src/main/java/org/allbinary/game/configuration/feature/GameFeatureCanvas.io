@@ -43,7 +43,7 @@ GameFeatureCanvas__new_0 := method(
     return this
     0
 )
-GameFeatureCanvas__m_paint_1__pO := method(this, p_graphics,
+GameFeatureCanvas__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

@@ -42,19 +42,19 @@ Paintable__new_0 := method(
     return this
     0
 )
-Paintable__m_setBasicColorP_1__pO := method(this, p_basicColor,
+Paintable__m_setBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0
     l_basicColor = p_basicColor
     return 0
     0
 )
-Paintable__m_paint_1__pO := method(this, p_graphics,
+Paintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0
     0
 )
-Paintable__m_paintThreed_1__pO := method(this, p_graphics,
+Paintable__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

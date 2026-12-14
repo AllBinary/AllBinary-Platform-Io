@@ -53,7 +53,7 @@ EndGameInfo__new_0 := method(
     return this
     0
 )
-EndGameInfo__m_update_2__pOO := method(this, p_gameInfo, p_myCanvas,
+EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas := method(this, p_gameInfo, p_myCanvas,
     l_gameInfo := 0; l_myCanvas := 0
     l_gameInfo = p_gameInfo
     l_myCanvas = p_myCanvas

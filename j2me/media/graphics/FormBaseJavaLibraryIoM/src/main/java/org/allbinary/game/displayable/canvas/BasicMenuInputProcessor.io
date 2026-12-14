@@ -53,21 +53,21 @@ BasicMenuInputProcessor__new_3 := method(p_gameKeyEventList, p_playerInputId, p_
     return this
     0
 )
-BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO := method(this, p_motionGestureEvent,
+BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent := method(this, p_motionGestureEvent,
     l_motionGestureEvent := 0
     l_motionGestureEvent = p_motionGestureEvent
-    jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent)
+    jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent)
     if(jexc != 0, return 0)
     return 0
     0
 )
-BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO := method(this, p_motionGestureEvent,
+BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent := method(this, p_motionGestureEvent,
     l_motionGestureEvent := 0
     l_motionGestureEvent = p_motionGestureEvent
     return 0
     0
 )
-BasicMenuInputProcessor__m_setCanvas_1__pO := method(this, p_canvas,
+BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas := method(this, p_canvas,
     l_canvas := 0
     l_canvas = p_canvas
     BasicMenuInputProcessor__uset_canvas(this, l_canvas)

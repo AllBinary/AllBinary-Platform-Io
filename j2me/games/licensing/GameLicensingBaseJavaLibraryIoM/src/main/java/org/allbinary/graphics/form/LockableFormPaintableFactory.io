@@ -47,7 +47,7 @@ LockableFormPaintableFactory__new_1 := method(p_lockedIndex,
     return this
     0
 )
-LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO := method(this, p_paintableForm,
+LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm := method(this, p_paintableForm,
     l_paintableForm := 0
     l_paintableForm = p_paintableForm
     return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this))

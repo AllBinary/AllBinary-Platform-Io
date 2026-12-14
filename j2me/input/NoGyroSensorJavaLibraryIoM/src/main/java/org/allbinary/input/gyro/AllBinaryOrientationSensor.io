@@ -43,7 +43,7 @@ AllBinaryOrientationSensor__initFields := method(this,
     return 0
     0
 )
-AllBinaryOrientationSensor__m_setListener_1__pO := method(this, p_completeMotionGestureInputEventListenerInterface,
+AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface := method(this, p_completeMotionGestureInputEventListenerInterface,
     l_completeMotionGestureInputEventListenerInterface := 0
     l_completeMotionGestureInputEventListenerInterface = p_completeMotionGestureInputEventListenerInterface
     AllBinaryOrientationSensor__uset_listener(this, l_completeMotionGestureInputEventListenerInterface)

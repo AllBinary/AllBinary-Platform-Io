@@ -61,10 +61,10 @@ ChangedGameFeatureListener__s_getInstance_0 := method(
     return 0
     0
 )
-ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO := method(this, p_gameConfiguration,
+ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration := method(this, p_gameConfiguration,
     l_gameConfiguration := 0
     l_gameConfiguration = p_gameConfiguration
-    return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
+    return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
     return 0
     0
 )

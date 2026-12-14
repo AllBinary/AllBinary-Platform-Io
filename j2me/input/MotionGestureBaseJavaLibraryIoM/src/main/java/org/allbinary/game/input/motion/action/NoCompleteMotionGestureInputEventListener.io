@@ -56,7 +56,7 @@ NoCompleteMotionGestureInputEventListener__new_0 := method(
     return this
     0
 )
-NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO := method(this, p_eventObject,
+NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -64,7 +64,7 @@ NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO := method(this, p_eve
     return 0
     0
 )
-NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO := method(this, p_completeMotionGestureInputEvent,
+NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent := method(this, p_completeMotionGestureInputEvent,
     l_completeMotionGestureInputEvent := 0
     l_completeMotionGestureInputEvent = p_completeMotionGestureInputEvent
     return 0

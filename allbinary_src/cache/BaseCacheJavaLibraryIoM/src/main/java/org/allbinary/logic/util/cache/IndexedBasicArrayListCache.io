@@ -94,23 +94,23 @@ IndexedBasicArrayListCache__m_addDefault_0 := method(this,
     return 0
     0
 )
-IndexedBasicArrayListCache__m_addObject_1__pO := method(this, p_anyType,
+IndexedBasicArrayListCache__m_addObject_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_anyType)
+    jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this), l_anyType)
     if(jexc != 0, return 0)
     return 0
     0
 )
-IndexedBasicArrayListCache__m_add_1__pO := method(this, p_cacheableInterface,
+IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface := method(this, p_cacheableInterface,
     l_cacheableInterface := 0
     l_cacheableInterface = p_cacheableInterface
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface)
+    jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-IndexedBasicArrayListCache__m_addArray_1__pA := method(this, p_cacheableInterfaces,
+IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA := method(this, p_cacheableInterfaces,
     l_cacheableInterfaces := 0
     l_cacheableInterfaces = p_cacheableInterfaces
     jthrow(Exception__new_1(jr_str(jr_lit("jls_59649f3bb15f1af2"))))

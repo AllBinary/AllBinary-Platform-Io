@@ -111,10 +111,10 @@ UpGameKeyEventHandler__m_removeAllListeners_0 := method(this,
     return 0
     0
 )
-UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO := method(this, p_eventListenerInterface,
+UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0; l_index := 0; jfirst_N67640 := 0
     l_eventListenerInterface = p_eventListenerInterface
-    UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+    UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if(jexc != 0, return 0)
     l_index = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1)
     jfirst_N67640 = 1
@@ -122,17 +122,17 @@ UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO := method(this, p_ev
         if((jfirst_N67640 != 0) not, l_index = ji(l_index - 1))
         jfirst_N67640 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
-        jm_removeListenerSingleThreaded_1__hO(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+        jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     return 0
     0
 )
-UpGameKeyEventHandler__m_removeListener_1__pO := method(this, p_eventListenerInterface,
+UpGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0; l_index := 0; jfirst_N67872 := 0
     l_eventListenerInterface = p_eventListenerInterface
-    UpGameKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface)
+    UpGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if(jexc != 0, return 0)
     l_index = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1)
     jfirst_N67872 = 1
@@ -140,7 +140,7 @@ UpGameKeyEventHandler__m_removeListener_1__pO := method(this, p_eventListenerInt
         if((jfirst_N67872 != 0) not, l_index = ji(l_index - 1))
         jfirst_N67872 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
-        jm_removeListener_1__hO(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+        jm_removeListener_1__hO__xEventListenerInterface(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

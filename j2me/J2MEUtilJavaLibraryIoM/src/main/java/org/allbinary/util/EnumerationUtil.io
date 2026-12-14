@@ -61,27 +61,27 @@ EnumerationUtil__s_getInstance_0 := method(
     return 0
     0
 )
-EnumerationUtil__m_hasMoreElements_1__pO := method(this, p_enumeration,
+EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration := method(this, p_enumeration,
     l_enumeration := 0
     l_enumeration = p_enumeration
     return jm_hasMoreElements_0(l_enumeration)
     return 0
     0
 )
-EnumerationUtil__m_nextElement_1__pO := method(this, p_enumeration,
+EnumerationUtil__m_nextElement_1__pO__xEnumeration := method(this, p_enumeration,
     l_enumeration := 0
     l_enumeration = p_enumeration
     return jm_nextElement_0(l_enumeration)
     return 0
     0
 )
-EnumerationUtil__m_getAsArray_1__pO := method(this, p_enumeration,
+EnumerationUtil__m_getAsArray_1__pO__xEnumeration := method(this, p_enumeration,
     l_enumeration := 0; l_basicArrayList := 0
     l_enumeration = p_enumeration
     l_basicArrayList = BasicArrayListD__new_0()
     if(jexc != 0, return 0)
-    while(jm_hasMoreElements_1__hO(this, l_enumeration) != 0,
-        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration))
+    while(jm_hasMoreElements_1__hO__xEnumeration(this, l_enumeration) != 0,
+        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this, l_enumeration))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

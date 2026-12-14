@@ -87,7 +87,7 @@ DirectionalAnalogLocationInputProcessor__new_1 := method(p_inputProcessorArray,
     return this
     0
 )
-DirectionalAnalogLocationInputProcessor__m_process_2__pOO := method(this, p_allbinaryLayerManager, p_analogLocationInput,
+DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput := method(this, p_allbinaryLayerManager, p_analogLocationInput,
     l_allbinaryLayerManager := 0; l_analogLocationInput := 0; l_customGPoint := 0; l_x := 0; l_y := 0; l_leftTrigger := 0; l_rightTrigger := 0; l_e := 0; l_commonStrings := 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_analogLocationInput = p_analogLocationInput

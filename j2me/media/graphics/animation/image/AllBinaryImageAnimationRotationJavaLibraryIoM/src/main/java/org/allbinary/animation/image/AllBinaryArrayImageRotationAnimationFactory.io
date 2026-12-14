@@ -102,7 +102,7 @@ AllBinaryArrayImageRotationAnimationFactory__m_initDXY_2__pII := method(this, p_
     0
 )
 AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI := method(this, p_instanceId,
-    l_instanceId := 0; l_scaledImageArray := 0; l_size := 0; l_image := 0; l_index := 0; jfirst_N74391 := 0
+    l_instanceId := 0; l_scaledImageArray := 0; l_size := 0; l_image := 0; l_index := 0; jfirst_N74418 := 0
     l_instanceId = p_instanceId
     l_scaledImageArray = jr_newArray(jr_alen(AllBinaryArrayImageRotationAnimationFactory__uget_imageArray(this)))
     if(jexc != 0, return 0)
@@ -110,12 +110,12 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI := method(this,
     l_image = jm_getImage_0(this)
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N74391 = 1
+    jfirst_N74418 = 1
     while(true,
-        if((jfirst_N74391 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N74391 = 0
+        if((jfirst_N74418 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N74418 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
-        jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))))
+        jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
@@ -129,7 +129,7 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI := method(this,
     return 0
     0
 )
-AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA := method(this, p_imageArray,
+AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA := method(this, p_imageArray,
     l_imageArray := 0
     l_imageArray = p_imageArray
     AllBinaryArrayImageRotationAnimationFactory__uset_imageArray(this, l_imageArray)

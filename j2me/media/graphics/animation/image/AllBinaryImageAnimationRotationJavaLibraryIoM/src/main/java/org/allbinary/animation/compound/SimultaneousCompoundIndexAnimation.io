@@ -106,7 +106,7 @@ SimultaneousCompoundIndexAnimation__m_nextFrame_0 := method(this,
     return 0
     0
 )
-SimultaneousCompoundIndexAnimation__m_setSequence_1__pA := method(this, p_sequence,
+SimultaneousCompoundIndexAnimation__m_setSequence_1__pA__xintA := method(this, p_sequence,
     l_sequence := 0
     l_sequence = p_sequence
     return 0
@@ -117,7 +117,7 @@ SimultaneousCompoundIndexAnimation__m_getSequence_0 := method(this,
     return 0
     0
 )
-SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0; l_index := 0; jfirst_N68965 := 0
     l_graphics = p_graphics
     l_x = p_x
@@ -127,14 +127,14 @@ SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII := method(this, p_graphics
     while(true,
         jfirst_N68965 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
-        jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     return 0
     0
 )
-SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII := method(this, p_graphics, p_x, p_y, p_z,
+SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int := method(this, p_graphics, p_x, p_y, p_z,
     l_graphics := 0; l_x := 0; l_y := 0; l_z := 0; l_index := 0; jfirst_N69204 := 0
     l_graphics = p_graphics
     l_x = p_x
@@ -145,14 +145,14 @@ SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII := method(this, p_
     while(true,
         jfirst_N69204 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
-        jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     return 0
     0
 )
-SimultaneousCompoundIndexAnimation__m_set_1__pO := method(this, p_gl,
+SimultaneousCompoundIndexAnimation__m_set_1__pO__xGL := method(this, p_gl,
     l_gl := 0; l_index := 0; jfirst_N69471 := 0
     l_gl = p_gl
     l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this))
@@ -160,7 +160,7 @@ SimultaneousCompoundIndexAnimation__m_set_1__pO := method(this, p_gl,
     while(true,
         jfirst_N69471 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
-        jm_set_1__hO(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
+        jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
@@ -172,7 +172,7 @@ SimultaneousCompoundIndexAnimation__m_getAnimationInterfaceArray_0 := method(thi
     return 0
     0
 )
-SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA := method(this, p_animationInterfaceArray,
+SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA__xIndexedAnimationA := method(this, p_animationInterfaceArray,
     l_animationInterfaceArray := 0
     l_animationInterfaceArray = p_animationInterfaceArray
     SimultaneousCompoundIndexAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)

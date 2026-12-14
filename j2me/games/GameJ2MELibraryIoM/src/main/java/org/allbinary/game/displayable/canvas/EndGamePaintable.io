@@ -47,10 +47,10 @@ EndGamePaintable__new_1 := method(p_gameCanvas,
     return this
     0
 )
-EndGamePaintable__m_paint_1__pO := method(this, p_graphics,
+EndGamePaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_paintGameOver_1__hO(EndGamePaintable__uget_gameCanvas(this), l_graphics)
+    jm_paintGameOver_1__hO__xGraphics(EndGamePaintable__uget_gameCanvas(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0

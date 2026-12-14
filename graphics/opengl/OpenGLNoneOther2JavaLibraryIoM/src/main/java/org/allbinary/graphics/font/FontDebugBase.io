@@ -50,7 +50,7 @@ FontDebugBase__s_getInstance_0 := method(
     return 0
     0
 )
-FontDebugBase__m_debugMetrics_4__pODOO := method(this, p_currentFont, p_convertedTextSize, p_displayMetrics, p_stringBuffer,
+FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker := method(this, p_currentFont, p_convertedTextSize, p_displayMetrics, p_stringBuffer,
     l_currentFont := 0; l_convertedTextSize := 0; l_displayMetrics := 0; l_stringBuffer := 0
     l_currentFont = p_currentFont
     l_convertedTextSize = p_convertedTextSize
@@ -59,14 +59,14 @@ FontDebugBase__m_debugMetrics_4__pODOO := method(this, p_currentFont, p_converte
     return 0
     0
 )
-FontDebugBase__m_debugDpi_2__pIO := method(this, p_densityDpi, p_stringBuffer,
+FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker := method(this, p_densityDpi, p_stringBuffer,
     l_densityDpi := 0; l_stringBuffer := 0
     l_densityDpi = p_densityDpi
     l_stringBuffer = p_stringBuffer
     return 0
     0
 )
-FontDebugBase__m_debugDimension_4__pODIO := method(this, p_currentFont, p_convertedTextSize, p_longestDimensionTotalPixels, p_stringBuffer,
+FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker := method(this, p_currentFont, p_convertedTextSize, p_longestDimensionTotalPixels, p_stringBuffer,
     l_currentFont := 0; l_convertedTextSize := 0; l_longestDimensionTotalPixels := 0; l_stringBuffer := 0
     l_currentFont = p_currentFont
     l_convertedTextSize = p_convertedTextSize

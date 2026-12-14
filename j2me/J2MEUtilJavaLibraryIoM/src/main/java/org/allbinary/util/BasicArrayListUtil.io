@@ -68,23 +68,23 @@ BasicArrayListUtil__s_getInstance_0 := method(
     return 0
     0
 )
-BasicArrayListUtil__m_getRandom_1__pO := method(this, p_list,
+BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0; l_i_random := 0
     l_list = p_list
-    l_i_random = jm_getRandomIndex_1__hO(this, l_list)
+    l_i_random = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list)
     if(jexc != 0, return 0)
     return jr_aget(jgetf_objectArray(l_list), l_i_random)
     return 0
     0
 )
-BasicArrayListUtil__m_getRandomIndex_1__pO := method(this, p_list,
+BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0
     l_list = p_list
     return jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(this), jm_size_0(l_list))
     return 0
     0
 )
-BasicArrayListUtil__m_reverse_1__pO := method(this, p_list,
+BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0; l_lastMinusOneIndex := 0; l_temp := 0; l_size := 0; l_secondSwapIndex := 0; l_index := 0; jfirst_N68114 := 0
     l_list = p_list
     l_lastMinusOneIndex = ji(jm_size_0(l_list) - 2)
@@ -103,14 +103,14 @@ BasicArrayListUtil__m_reverse_1__pO := method(this, p_list,
         if(jexc != 0, break)
         jm_addAt_2__hIU(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex))
         if(jexc != 0, break)
-        jm_addAt_2__hIO(l_list, ji(l_secondSwapIndex + 1), l_temp)
+        jm_addAt_2__hIO__xint_Any(l_list, ji(l_secondSwapIndex + 1), l_temp)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     return 0
     0
 )
-BasicArrayListUtil__m_log_1__pO := method(this, p_list,
+BasicArrayListUtil__m_log_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0; l_S_LABEL := 0; l_size := 0; l_stringBuffer := 0; l_index := 0; jfirst_N68640 := 0; l_usedList := 0
     l_list = p_list
     l_S_LABEL = jr_str(jr_lit("jls_fff68f98414677f1"))
@@ -171,7 +171,7 @@ BasicArrayListUtil__s_main_1__pA := method(p_args,
     if(jexc != 0, return 0)
     jm_add_1__hS(l_list, jgetf_NINE(l_commonPhoneStrings))
     if(jexc != 0, return 0)
-    jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list)
+    jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list)
     if(jexc != 0, return 0)
     jr_println(jm_toString_0(l_list))
     if(jexc != 0, return 0)

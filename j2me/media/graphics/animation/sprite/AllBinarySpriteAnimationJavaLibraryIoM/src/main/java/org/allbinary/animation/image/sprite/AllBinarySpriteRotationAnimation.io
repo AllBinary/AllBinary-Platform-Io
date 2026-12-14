@@ -65,20 +65,20 @@ AllBinarySpriteRotationAnimation__m_previousRotation_0 := method(this,
     return 0
     0
 )
-AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO := method(this, p_direction,
+AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection := method(this, p_direction,
     l_direction := 0; l_angle := 0
     l_direction = p_direction
-    l_angle = jm_getFrameAngle_1__hO(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction)
+    l_angle = jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction)
     if(jexc != 0, return 0)
-    jm_adjustFrameToAngle_1__hO(this, l_angle)
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
     if(jexc != 0, return 0)
     return 0
     0
 )
-AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO := method(this, p_angle,
+AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle := method(this, p_angle,
     l_angle := 0
     l_angle = p_angle
-    jm_adjustFrameToAngle_1__hO(this, l_angle)
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
     if(jexc != 0, return 0)
     return 0
     0
@@ -93,7 +93,7 @@ AllBinarySpriteRotationAnimation__m_setFrame_1__pI := method(this, p_index,
     return 0
     0
 )
-AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO := method(this, p_angle,
+AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle := method(this, p_angle,
     l_angle := 0
     l_angle = p_angle
     jm_adjustFrame_1__hI(this, jm_getValue_0(l_angle))

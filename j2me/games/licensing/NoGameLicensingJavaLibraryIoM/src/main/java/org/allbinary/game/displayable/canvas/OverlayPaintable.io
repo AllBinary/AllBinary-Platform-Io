@@ -63,7 +63,7 @@ OverlayPaintable__m_update_0 := method(this,
     return 0
     0
 )
-OverlayPaintable__m_paint_1__pO := method(this, p_graphics,
+OverlayPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

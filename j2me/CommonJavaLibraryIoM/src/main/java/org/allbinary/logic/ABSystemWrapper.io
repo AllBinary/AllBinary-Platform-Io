@@ -61,7 +61,7 @@ ABSystemWrapper__s_getInstance_0 := method(
     return 0
     0
 )
-ABSystemWrapper__m_arraycopy_5__pOIOII := method(this, p_src, p_srcPos, p_dest, p_destPos, p_length,
+ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int := method(this, p_src, p_srcPos, p_dest, p_destPos, p_length,
     l_src := 0; l_srcPos := 0; l_dest := 0; l_destPos := 0; l_length := 0
     l_src = p_src
     l_srcPos = p_srcPos

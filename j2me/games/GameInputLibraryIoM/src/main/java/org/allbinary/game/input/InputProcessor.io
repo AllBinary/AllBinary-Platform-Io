@@ -52,7 +52,7 @@ InputProcessor__m_keyPressedByDevice_2__pII := method(this, p_keyCode, p_deviceI
     return 0
     0
 )
-InputProcessor__m_keyReleasedByDevice_3__pOII := method(this, p_canvas, p_keyCode, p_deviceId,
+InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int := method(this, p_canvas, p_keyCode, p_deviceId,
     l_canvas := 0; l_keyCode := 0; l_deviceId := 0
     l_canvas = p_canvas
     l_keyCode = p_keyCode

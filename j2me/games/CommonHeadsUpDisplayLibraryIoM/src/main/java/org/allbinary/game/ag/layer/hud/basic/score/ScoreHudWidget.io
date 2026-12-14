@@ -60,14 +60,14 @@ ScoreHudWidget__new_5 := method(p_maxscore, p_location, p_direction, p_bufferZon
     return this
     0
 )
-ScoreHudWidget__m_updateMeasurement_1__pO := method(this, p_graphics,
+ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if(jexc != 0, return 0)
     ScoreHudWidget__uset_updateMaxWidth(this, ji(jr_imul(jm_getSize_0(l_font), 5)))
     if(jexc != 0, return 0)
-    NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
+    NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     return 0
     0

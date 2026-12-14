@@ -83,7 +83,7 @@ InGameOptionsForm__init_4 := method(this, p_commandListener, p_title, p_backgrou
     if(jexc != 0, return 0)
     jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE())
     if(jexc != 0, return 0)
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     if(jexc != 0, return 0)
     return 0
     0
@@ -97,7 +97,7 @@ InGameOptionsForm__new_4 := method(p_commandListener, p_title, p_backgrounBasicC
     return this
     0
 )
-InGameOptionsForm__m_initCommands_1__pO := method(this, p_cmdListener,
+InGameOptionsForm__m_initCommands_1__pO__xCommandListener := method(this, p_cmdListener,
     l_cmdListener := 0
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
@@ -106,7 +106,7 @@ InGameOptionsForm__m_initCommands_1__pO := method(this, p_cmdListener,
     if(jexc != 0, return 0)
     jm_addCommand_1__hO(this, InGameOptionsForm__sget_DEFAULT())
     if(jexc != 0, return 0)
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if(jexc != 0, return 0)
     return 0
     0

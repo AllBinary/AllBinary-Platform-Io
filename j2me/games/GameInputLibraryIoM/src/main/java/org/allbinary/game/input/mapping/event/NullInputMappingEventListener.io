@@ -55,13 +55,13 @@ NullInputMappingEventListener__new_0 := method(
     return this
     0
 )
-NullInputMappingEventListener__m_onInputMappingEvent_1__pO := method(this, p_inputMappingEvent,
+NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent := method(this, p_inputMappingEvent,
     l_inputMappingEvent := 0
     l_inputMappingEvent = p_inputMappingEvent
     return 0
     0
 )
-NullInputMappingEventListener__m_onEvent_1__pO := method(this, p_eventObject,
+NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     return 0

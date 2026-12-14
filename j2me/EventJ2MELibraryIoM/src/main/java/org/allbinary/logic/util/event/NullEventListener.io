@@ -55,7 +55,7 @@ NullEventListener__new_0 := method(
     return this
     0
 )
-NullEventListener__m_onEvent_1__pO := method(this, p_eventObject,
+NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     return 0

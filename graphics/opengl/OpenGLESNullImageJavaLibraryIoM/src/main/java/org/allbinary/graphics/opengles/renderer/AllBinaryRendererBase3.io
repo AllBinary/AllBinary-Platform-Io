@@ -45,14 +45,14 @@ AllBinaryRendererBase3__new_0 := method(
     return this
     0
 )
-AllBinaryRendererBase3__m_update_1__pO := method(this, p_gl,
+AllBinaryRendererBase3__m_update_1__pO__xGL10 := method(this, p_gl,
     l_gl := 0; l_openGLESImage := 0
     l_gl = p_gl
     while(if(jm_size_0(AllBinaryRendererBase3__uget_list(this)) > 0, 1, 0) != 0,
         l_openGLESImage = jm_removeAt_1__hI(AllBinaryRendererBase3__uget_list(this), 0)
         if(jexc != 0, break)
         if(if(l_openGLESImage != 0, 1, 0) != 0,
-            jm_set_1__hO(l_openGLESImage, l_gl)
+            jm_set_1__hO__xGL10(l_openGLESImage, l_gl)
             if(jexc != 0, break)
         )
     )
@@ -60,10 +60,10 @@ AllBinaryRendererBase3__m_update_1__pO := method(this, p_gl,
     return 0
     0
 )
-AllBinaryRendererBase3__m_add_1__pO := method(this, p_image,
+AllBinaryRendererBase3__m_add_1__pO__xImage := method(this, p_image,
     l_image := 0
     l_image = p_image
-    jm_add_1__hO(AllBinaryRendererBase3__uget_list(this), l_image)
+    jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this), l_image)
     if(jexc != 0, return 0)
     return 0
     0

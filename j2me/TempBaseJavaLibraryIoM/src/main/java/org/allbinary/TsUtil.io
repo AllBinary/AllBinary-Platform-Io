@@ -75,14 +75,14 @@ TsUtil__m_intBitsToFloat_1__pI := method(this, p_bits,
     return 0
     0
 )
-TsUtil__m_hashCode_1__pO := method(this, p_anyType,
+TsUtil__m_hashCode_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     return jm_hashCode_0(l_anyType)
     return 0
     0
 )
-TsUtil__m_waitFor_2__pOL := method(this, p_any, p_timeoutMillis,
+TsUtil__m_waitFor_2__pOL__xAny_long := method(this, p_any, p_timeoutMillis,
     l_any := 0; l_timeoutMillis := 0; l_anyType := 0
     l_any = p_any
     l_timeoutMillis = p_timeoutMillis

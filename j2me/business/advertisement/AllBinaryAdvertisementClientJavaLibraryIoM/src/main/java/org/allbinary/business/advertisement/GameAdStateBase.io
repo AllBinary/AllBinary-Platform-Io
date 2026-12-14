@@ -49,13 +49,13 @@ GameAdStateBase__new_1 := method(p_adConfiguration,
     return this
     0
 )
-GameAdStateBase__m_initViewArray_1__pA := method(this, p_viewArray,
+GameAdStateBase__m_initViewArray_1__pA__xAnyA := method(this, p_viewArray,
     l_viewArray := 0
     l_viewArray = p_viewArray
     return 0
     0
 )
-GameAdStateBase__m_onStart_1__pO := method(this, p_anyType,
+GameAdStateBase__m_onStart_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     jm_init_0(this)
@@ -87,7 +87,7 @@ GameAdStateBase__m_hide_0 := method(this,
     return 0
     0
 )
-GameAdStateBase__m_onEvent_1__pO := method(this, p_eventObject,
+GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -95,7 +95,7 @@ GameAdStateBase__m_onEvent_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-GameAdStateBase__m_processAdState_2__pOO := method(this, p_gameState, p_gameType,
+GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType := method(this, p_gameState, p_gameType,
     l_gameState := 0; l_gameType := 0
     l_gameState = p_gameState
     l_gameType = p_gameType

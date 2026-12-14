@@ -69,7 +69,7 @@ KeySpecFactory__new_0 := method(
     return this
     0
 )
-KeySpecFactory__m_getInstance_2__pSA := method(this, p_algorithm, p_keyData,
+KeySpecFactory__m_getInstance_2__pSA__xString_byteA := method(this, p_algorithm, p_keyData,
     l_algorithm := 0; l_keyData := 0; l_tsUtil := 0; l_e := 0; l_commonStrings := 0
     l_algorithm = p_algorithm
     l_keyData = p_keyData

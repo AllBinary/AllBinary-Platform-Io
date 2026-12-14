@@ -72,7 +72,7 @@ FormInputProcessor__m_keyPressedByDevice_2__pII := method(this, p_keyCode, p_dev
         if(jexc != 0, break)
         l_gameKeyEvent = jm_getInstanceForInput_2__hOO(FormInputProcessor__uget_gameKeyEventFactory(this), FormInputProcessor__uget_allBinaryGameCanvas(this), l_input)
         if(jexc != 0, break)
-        jm_fireEventForGameKeyEvent_1__hO(FormInputProcessor__uget_downKeyEventHandler(this), l_gameKeyEvent)
+        jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent(FormInputProcessor__uget_downKeyEventHandler(this), l_gameKeyEvent)
         if(jexc != 0, break)
         break
     )
@@ -86,7 +86,7 @@ FormInputProcessor__m_keyPressedByDevice_2__pII := method(this, p_keyCode, p_dev
     return 0
     0
 )
-FormInputProcessor__m_keyReleasedByDevice_3__pOII := method(this, p_canvas, p_keyCode, p_deviceId,
+FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int := method(this, p_canvas, p_keyCode, p_deviceId,
     l_canvas := 0; l_keyCode := 0; l_deviceId := 0; l_input := 0; l_gameKey := 0; l_gameKeyEventSourceInterface := 0; l_gameKeyEvent := 0; l_e := 0
     l_canvas = p_canvas
     l_keyCode = p_keyCode
@@ -94,17 +94,17 @@ FormInputProcessor__m_keyReleasedByDevice_3__pOII := method(this, p_canvas, p_ke
     while(true,
         l_input = jm_getInstanceById_1__hI(FormInputProcessor__uget_inputFactory(this), l_keyCode)
         if(jexc != 0, break)
-        if(jm_isEnter_1__hO(FormInputProcessor__uget_platformKeyFactory(this), l_input) != 0,
+        if(jm_isEnter_1__hO__xInput(FormInputProcessor__uget_platformKeyFactory(this), l_input) != 0,
             PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this))), l_deviceId)), this, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(this)))
             if(jexc != 0, break)
             l_gameKey = jgetf_KEY_NUM0(GameKeyFactory__s_getInstance_0())
             if(jexc != 0, break)
             l_gameKeyEventSourceInterface = l_canvas
-            l_gameKeyEvent = jm_getInstanceForInput_2__hOO(FormInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey)
+            l_gameKeyEvent = jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(FormInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey)
             if(jexc != 0, break)
-            jm_fireEvent_1__hO(FormInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(FormInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
             if(jexc != 0, break)
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(FormInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(FormInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
             if(jexc != 0, break)
         )
         break

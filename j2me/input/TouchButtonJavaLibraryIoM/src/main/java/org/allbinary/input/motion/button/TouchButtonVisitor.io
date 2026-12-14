@@ -42,7 +42,7 @@ TouchButtonVisitor__new_0 := method(
     return this
     0
 )
-TouchButtonVisitor__m_process_2__pOS := method(this, p_touchButtonInput, p_string,
+TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String := method(this, p_touchButtonInput, p_string,
     l_touchButtonInput := 0; l_string := 0
     l_touchButtonInput = p_touchButtonInput
     l_string = p_string

@@ -83,7 +83,7 @@ BasicAI__new_2 := method(p_ownerLayerInterface, p_gameInput,
     return this
     0
 )
-BasicAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+BasicAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this))))

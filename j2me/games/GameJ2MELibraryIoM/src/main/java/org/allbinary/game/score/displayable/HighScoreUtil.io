@@ -78,7 +78,7 @@ HighScoreUtil__new_7 := method(p_highScoresFactoryInterface, p_highScoresHelper,
     return this
     0
 )
-HighScoreUtil__m_setHighScoresArray_1__pA := method(this, p_highScoresArray,
+HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA := method(this, p_highScoresArray,
     l_highScoresArray := 0
     l_highScoresArray = p_highScoresArray
     HighScoreUtil__uset_highScoresArray(this, l_highScoresArray)
@@ -99,7 +99,7 @@ HighScoreUtil__m_update_1__pS := method(this, p_name,
     0
 )
 HighScoreUtil__m_saveHighScore_0 := method(this,
-    l_size := 0; l_highScores := 0; l_highScoresAsString := 0; l_index := 0; jfirst_N80081 := 0
+    l_size := 0; l_highScores := 0; l_highScoresAsString := 0; l_index := 0; jfirst_N80167 := 0
     jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str(jr_lit("jls_a3e56dd859883685")))
     if(jexc != 0, return 0)
     l_size = jr_alen(HighScoreUtil__uget_highScoresArray(this))
@@ -113,10 +113,10 @@ HighScoreUtil__m_saveHighScore_0 := method(this,
     l_highScores = 0
     l_highScoresAsString = 0
     l_index = 0
-    jfirst_N80081 = 1
+    jfirst_N80167 = 1
     while(true,
-        if((jfirst_N80081 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N80081 = 0
+        if((jfirst_N80167 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N80167 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_highScores = jr_aget(HighScoreUtil__uget_highScoresArray(this), l_index)
         if(jexc != 0, break)
@@ -133,7 +133,7 @@ HighScoreUtil__m_saveHighScore_0 := method(this,
     return 0
     0
 )
-HighScoreUtil__m_submit_1__pO := method(this, p_myCanvas,
+HighScoreUtil__m_submit_1__pO__xMyCanvas := method(this, p_myCanvas,
     l_myCanvas := 0; l_commandListener := 0
     l_myCanvas = p_myCanvas
     l_commandListener = jm_getCustomCommandListener_0(l_myCanvas)

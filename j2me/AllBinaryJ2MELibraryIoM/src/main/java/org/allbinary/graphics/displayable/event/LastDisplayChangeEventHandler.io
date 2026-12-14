@@ -62,12 +62,12 @@ LastDisplayChangeEventHandler__new_0 := method(
     return this
     0
 )
-LastDisplayChangeEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+LastDisplayChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_displayChangeEventListener := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_displayChangeEventListener = (l_eventListenerInterface)
-    jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject)
+    jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(l_displayChangeEventListener, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

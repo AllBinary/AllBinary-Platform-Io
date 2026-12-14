@@ -65,17 +65,17 @@ TerrainEventCircularStaticPool__s_getInstance_0 := method(
     0
 )
 TerrainEventCircularStaticPool__m_init_0 := method(this,
-    jm_initAllBinaryEventCircularPool_1__hO(TerrainEventCircularStaticPool__uget_EVENT_POOL(this), TerrainEventFactory__new_0())
+    jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory(TerrainEventCircularStaticPool__uget_EVENT_POOL(this), TerrainEventFactory__new_0())
     if(jexc != 0, return 0)
     return 0
     0
 )
-TerrainEventCircularStaticPool__m_getNext_1__pO := method(this, p_basicTerrainInfo,
+TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo := method(this, p_basicTerrainInfo,
     l_basicTerrainInfo := 0; l_trackingEvent := 0
     l_basicTerrainInfo = p_basicTerrainInfo
     l_trackingEvent = jm_getNextInstance_0(TerrainEventCircularStaticPool__uget_EVENT_POOL(this))
     if(jexc != 0, return 0)
-    jm_setBasicTerrainInfoForCircularStaticPool_1__hO(l_trackingEvent, l_basicTerrainInfo)
+    jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent, l_basicTerrainInfo)
     if(jexc != 0, return 0)
     return l_trackingEvent
     return 0

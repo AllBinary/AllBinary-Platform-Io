@@ -88,14 +88,14 @@ DirectionUtil__new_0 := method(
     return this
     0
 )
-DirectionUtil__m_getAngle_1__pO := method(this, p_direction,
+DirectionUtil__m_getAngle_1__pO__xDirection := method(this, p_direction,
     l_direction := 0
     l_direction = p_direction
     return jr_aget(DirectionUtil__uget_directionArray2(this), jm_getValue_0(l_direction))
     return 0
     0
 )
-DirectionUtil__m_getFrameAngle_1__pO := method(this, p_direction,
+DirectionUtil__m_getFrameAngle_1__pO__xDirection := method(this, p_direction,
     l_direction := 0
     l_direction = p_direction
     return jr_aget(DirectionUtil__uget_directionArray(this), jm_getValue_0(l_direction))

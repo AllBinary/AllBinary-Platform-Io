@@ -52,8 +52,8 @@ FlockingAI__new_3 := method(p_hashtable, p_ownerLayerInterface, p_gameInput,
     return this
     0
 )
-FlockingAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
-    l_allBinaryLayerManager := 0; l_maxDistance := 0; l_farAllbinaryLayer := 0; l_groupLayerManagerListener := 0; l_list := 0; l_size := 0; l_allBinaryLayer := 0; l_ownerLayerInterface := 0; l_index := 0; jfirst_N80771 := 0; l_distance := 0
+FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
+    l_allBinaryLayerManager := 0; l_maxDistance := 0; l_farAllbinaryLayer := 0; l_groupLayerManagerListener := 0; l_list := 0; l_size := 0; l_allBinaryLayer := 0; l_ownerLayerInterface := 0; l_index := 0; jfirst_N80907 := 0; l_distance := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_maxDistance = 0
     l_farAllbinaryLayer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()
@@ -66,15 +66,15 @@ FlockingAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
     l_allBinaryLayer = 0
     l_ownerLayerInterface = 0
     l_index = 0
-    jfirst_N80771 = 1
+    jfirst_N80907 = 1
     while(true,
-        if((jfirst_N80771 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N80771 = 0
+        if((jfirst_N80907 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N80907 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_allBinaryLayer = jm_get_1__hI(l_list, l_index)
         if(jexc != 0, break)
         if(if(jm_getType_0(l_allBinaryLayer) != WeaponLayer__s_getStaticType_0(), 1, 0) != 0,
-            l_distance = jm_getXYDistance_1__hO(this, l_allBinaryLayer)
+            l_distance = jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer)
             if(jexc != 0, break)
             if(if(l_distance > l_maxDistance, 1, 0) != 0,
                 l_maxDistance = l_distance
@@ -112,7 +112,7 @@ FlockingAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
     return 0
     0
 )
-FlockingAI__m_getXYDistance_1__pO := method(this, p_allBinaryLayer,
+FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer := method(this, p_allBinaryLayer,
     l_allBinaryLayer := 0; l_ownerLayerInterface := 0; l_xTotalDistance := 0; l_yTotalDistance := 0; l_mathUtil := 0; l_totalDistance := 0
     l_allBinaryLayer = p_allBinaryLayer
     l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this)

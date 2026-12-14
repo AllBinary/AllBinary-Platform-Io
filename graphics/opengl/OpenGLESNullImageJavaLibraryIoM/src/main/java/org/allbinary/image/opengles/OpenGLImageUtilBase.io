@@ -42,7 +42,7 @@ OpenGLImageUtilBase__new_0 := method(
     return this
     0
 )
-OpenGLImageUtilBase__m_paint_3__pOOI := method(this, p_alphaBitmap, p_originalBitmap, p_index,
+OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int := method(this, p_alphaBitmap, p_originalBitmap, p_index,
     l_alphaBitmap := 0; l_originalBitmap := 0; l_index := 0
     l_alphaBitmap = p_alphaBitmap
     l_originalBitmap = p_originalBitmap
@@ -52,7 +52,7 @@ OpenGLImageUtilBase__m_paint_3__pOOI := method(this, p_alphaBitmap, p_originalBi
     return 0
     0
 )
-OpenGLImageUtilBase__m_paint_4__pOOIO := method(this, p_colorBitmap, p_originalBitmap, p_alpha, p_basicColor,
+OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor := method(this, p_colorBitmap, p_originalBitmap, p_alpha, p_basicColor,
     l_colorBitmap := 0; l_originalBitmap := 0; l_alpha := 0; l_basicColor := 0
     l_colorBitmap = p_colorBitmap
     l_originalBitmap = p_originalBitmap
@@ -71,7 +71,7 @@ OpenGLImageUtilBase__m_createImage_1__pS := method(this, p_name,
     return 0
     0
 )
-OpenGLImageUtilBase__m_createImageFromInputStream_1__pO := method(this, p_inputStream,
+OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream := method(this, p_inputStream,
     l_inputStream := 0
     l_inputStream = p_inputStream
     jthrow(RuntimeException__new_0())

@@ -59,15 +59,15 @@ BasicPersitance__new_1 := method(p_recordId,
     return this
     0
 )
-BasicPersitance__m_deleteRecoreStore_1__pO := method(this, p_abeClientInformation,
+BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface := method(this, p_abeClientInformation,
     l_abeClientInformation := 0
     l_abeClientInformation = p_abeClientInformation
-    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(this, l_abeClientInformation))
+    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation))
     if(jexc != 0, return 0)
     return 0
     0
 )
-BasicPersitance__m_deleteAll_1__pO := method(this, p_abeClientInformation,
+BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface := method(this, p_abeClientInformation,
     l_abeClientInformation := 0; l_size := 0; l_index := 0; jfirst_N69509 := 0; l_integer := 0
     l_abeClientInformation = p_abeClientInformation
     l_size = jm_size_0(BasicPersitance__uget_idList(this))
@@ -80,7 +80,7 @@ BasicPersitance__m_deleteAll_1__pO := method(this, p_abeClientInformation,
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_integer = jr_aget(jgetf_objectArray(BasicPersitance__uget_idList(this)), l_index)
         if(jexc != 0, break)
-        jm_delete_2__hOI(this, l_abeClientInformation, jm_intValue_0(l_integer))
+        jm_delete_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_intValue_0(l_integer))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
@@ -89,7 +89,7 @@ BasicPersitance__m_deleteAll_1__pO := method(this, p_abeClientInformation,
     return 0
     0
 )
-BasicPersitance__m_delete_2__pOI := method(this, p_abeClientInformation, p_deleteId,
+BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int := method(this, p_abeClientInformation, p_deleteId,
     l_abeClientInformation := 0; l_deleteId := 0; l_recordStore := 0; l_e := 0; jsave_N69820 := 0
     l_abeClientInformation = p_abeClientInformation
     l_deleteId = p_deleteId
@@ -97,7 +97,7 @@ BasicPersitance__m_delete_2__pOI := method(this, p_abeClientInformation, p_delet
     while(true,
         jm_putF_3__hSOS(BasicPersitance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_DELETING_WITH_ID(BasicPersitance__uget_persistanceStrings(this))), l_deleteId)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)))
         if(jexc != 0, break)
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
         if(jexc != 0, break)
         jm_deleteRecord_1__hI(l_recordStore, l_deleteId)
         if(jexc != 0, break)
@@ -122,10 +122,10 @@ BasicPersitance__m_delete_2__pOI := method(this, p_abeClientInformation, p_delet
     return 0
     0
 )
-BasicPersitance__m_getRecordId_1__pO := method(this, p_abeClientInformation,
+BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface := method(this, p_abeClientInformation,
     l_abeClientInformation := 0
     l_abeClientInformation = p_abeClientInformation
-    return jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this))
+    return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this))
     return 0
     0
 )

@@ -67,7 +67,7 @@ OrderedObjectArrayPermutationUtil__new_0 := method(
     return this
     0
 )
-OrderedObjectArrayPermutationUtil__m_getNext_1__pA := method(this, p_data,
+OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA := method(this, p_data,
     l_data := 0; l_length := 0; l_i := 0; l_tsUtil := 0; l_j := 0
     l_data = p_data
     l_length = jr_alen(l_data)
@@ -97,7 +97,7 @@ OrderedObjectArrayPermutationUtil__m_getNext_1__pA := method(this, p_data,
     return 0
     0
 )
-OrderedObjectArrayPermutationUtil__m_swap_3__pAII := method(this, p_data, p_a, p_b,
+OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int := method(this, p_data, p_a, p_b,
     l_data := 0; l_a := 0; l_b := 0; l_temp := 0
     l_data = p_data
     l_a = p_a
@@ -129,7 +129,7 @@ OrderedObjectArrayPermutationUtil__m_factorial_1__pI := method(this, p_dataLengt
     return 0
     0
 )
-OrderedObjectArrayPermutationUtil__m_generate_2__pAO := method(this, p_data, p_visitor,
+OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor := method(this, p_data, p_visitor,
     l_data := 0; l_visitor := 0; l_iterations := 0; l_count := 0; jfirst_N68318 := 0
     l_data = p_data
     l_visitor = p_visitor

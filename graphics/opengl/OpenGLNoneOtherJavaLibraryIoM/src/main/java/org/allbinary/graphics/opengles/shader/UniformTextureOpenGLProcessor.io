@@ -46,7 +46,7 @@ UniformTextureOpenGLProcessor__new_2 := method(p_shaderComposite, p_handleIndex,
     return this
     0
 )
-UniformTextureOpenGLProcessor__m_process_3__pOOI := method(this, p_gl, p_unused, p_index,
+UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int := method(this, p_gl, p_unused, p_index,
     l_gl := 0; l_unused := 0; l_index := 0
     l_gl = p_gl
     l_unused = p_unused

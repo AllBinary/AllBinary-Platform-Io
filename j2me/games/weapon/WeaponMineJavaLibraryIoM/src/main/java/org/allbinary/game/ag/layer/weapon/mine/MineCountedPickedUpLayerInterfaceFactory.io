@@ -81,15 +81,15 @@ MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0 := method(this,
     return 0
     0
 )
-MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII := method(this, p_hashtable, p_x, p_y, p_z,
+MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int := method(this, p_hashtable, p_x, p_y, p_z,
     l_hashtable := 0; l_x := 0; l_y := 0; l_z := 0; l_sourceLayerInterface := 0; l_angle := 0; l_scoreableInterface := 0
     l_hashtable = p_hashtable
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    l_sourceLayerInterface = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0))
+    l_sourceLayerInterface = jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0))
     if(jexc != 0, return 0)
-    l_angle = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1))
+    l_angle = jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1))
     if(jexc != 0, return 0)
     l_scoreableInterface = l_sourceLayerInterface
     return jm_getInstanceWeaponLayer_8__hOIIIIIOO(MineCountedPickedUpLayerInterfaceFactory__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, l_x, l_y, l_z, jm_intValue_0(l_angle), 0, MineCountedPickedUpLayerInterfaceFactory__uget_weaponProperties(this), l_scoreableInterface)

@@ -51,10 +51,10 @@ GameCanvasPaintHelper__m_process_0 := method(this,
     return 0
     0
 )
-GameCanvasPaintHelper__m_paint_1__pO := method(this, p_graphics,
+GameCanvasPaintHelper__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_draw_1__hO(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics)
+    jm_draw_1__hO__xGraphics(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0

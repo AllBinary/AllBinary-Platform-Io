@@ -47,7 +47,7 @@ ReleaseHelper__new_1 := method(p_touchButtonRecognizer,
     return this
     0
 )
-ReleaseHelper__m_release_2__pOI := method(this, p_touchButtonInput, p_deviceId,
+ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int := method(this, p_touchButtonInput, p_deviceId,
     l_touchButtonInput := 0; l_deviceId := 0; l_nextTouchButtonInput := 0; l_gameKeyEvent := 0; l_index := 0; jfirst_N67207 := 0
     l_touchButtonInput = p_touchButtonInput
     l_deviceId = p_deviceId
@@ -63,9 +63,9 @@ ReleaseHelper__m_release_2__pOI := method(this, p_touchButtonInput, p_deviceId,
         if(jexc != 0, break)
         l_gameKeyEvent = jm_getGameKeyEvent_0(l_nextTouchButtonInput)
         if(jexc != 0, break)
-        jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent)
+        jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent)
         if(jexc != 0, break)
-        jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent)
+        jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent)
         if(jexc != 0, break)
         jm_removeAt_1__hI(jgetf_currentlyPressedTouchButtonSingleton(ReleaseHelper__uget_touchButtonRecognizer(this)), l_index)
         if(jexc != 0, break)

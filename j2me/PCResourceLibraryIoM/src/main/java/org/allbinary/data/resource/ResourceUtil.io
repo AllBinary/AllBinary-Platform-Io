@@ -78,7 +78,7 @@ ResourceUtil__m_setLoadingPaths_2__pSS := method(this, p_path, p_ext,
     return 0
     0
 )
-ResourceUtil__m_setClassLoader_1__pO := method(this, p_classLoader,
+ResourceUtil__m_setClassLoader_1__pO__xClassLoader := method(this, p_classLoader,
     l_classLoader := 0
     l_classLoader = p_classLoader
     return 0
@@ -118,7 +118,7 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI := method(this, p_resource, p_
     return 0
     0
 )
-ResourceUtil__m_addResource_2__pSO := method(this, p_resource, p_value,
+ResourceUtil__m_addResource_2__pSO__xString_Integer := method(this, p_resource, p_value,
     l_resource := 0; l_value := 0
     l_resource = p_resource
     l_value = p_value

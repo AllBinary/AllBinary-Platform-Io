@@ -68,7 +68,7 @@ WebCommandProcessor__s_getInstance_0 := method(
     return 0
     0
 )
-WebCommandProcessor__m_process_3__pOOO := method(this, p_midletCommandListener, p_command, p_canvas,
+WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas := method(this, p_midletCommandListener, p_command, p_canvas,
     l_midletCommandListener := 0; l_command := 0; l_canvas := 0; l_e := 0; l_commonStrings := 0
     l_midletCommandListener = p_midletCommandListener
     l_command = p_command

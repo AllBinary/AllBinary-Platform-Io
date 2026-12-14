@@ -46,7 +46,7 @@ TextItemUserIdentifierVisitor__new_0 := method(
     return this
     0
 )
-TextItemUserIdentifierVisitor__m_visit_1__pO := method(this, p_anyType,
+TextItemUserIdentifierVisitor__m_visit_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0; l_value := 0; l_charValue := 0; l_stringValidationUtil := 0; l_e := 0; l_commonStrings := 0
     l_anyType = p_anyType
     l_value = l_anyType

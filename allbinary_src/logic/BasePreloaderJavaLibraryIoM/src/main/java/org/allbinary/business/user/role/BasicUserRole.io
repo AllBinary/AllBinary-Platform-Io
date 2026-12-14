@@ -96,7 +96,7 @@ BasicUserRole__m_getSessionInactivityTimeout_0 := method(this,
     return 0
     0
 )
-BasicUserRole__m_equals_1__pO := method(this, p_basicUserRole,
+BasicUserRole__m_equals_1__pO__xBasicUserRole := method(this, p_basicUserRole,
     l_basicUserRole := 0
     l_basicUserRole = p_basicUserRole
     if(if(jm_getRoleId_0(this) == jm_getRoleId_0(l_basicUserRole), 1, 0) != 0, return 1)

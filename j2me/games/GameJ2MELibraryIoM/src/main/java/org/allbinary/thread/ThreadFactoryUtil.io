@@ -64,21 +64,21 @@ ThreadFactoryUtil__s_getInstance_0 := method(
     return 0
     0
 )
-ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO := method(this, p_runnable,
+ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface := method(this, p_runnable,
     l_runnable := 0
     l_runnable = p_runnable
-    return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable))
+    return jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(this, l_runnable, jm_getType_0(l_runnable))
     return 0
     0
 )
-ThreadFactoryUtil__m_getInstanceForRunnable_1__pO := method(this, p_runnable,
+ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable := method(this, p_runnable,
     l_runnable := 0
     l_runnable = p_runnable
-    return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable))
+    return jm_getInstanceType_2__hOI__xABRunnable_int(this, l_runnable, jm_getType_0(l_runnable))
     return 0
     0
 )
-ThreadFactoryUtil__m_getInstanceType_2__pOI := method(this, p_runnable, p_type,
+ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int := method(this, p_runnable, p_type,
     l_runnable := 0; l_type := 0; l_commonStrings := 0; l_demoGameSingleThreadStartRunnable := 0; l_primaryThreadPool := 0; l_thread := 0
     l_runnable = p_runnable
     l_type = p_type
@@ -88,18 +88,18 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI := method(this, p_runnable, p_type,
         if(if((if(l_type == DemoCanvas__sget_TYPE(), 1, 0) != 0) or (if(l_type == AllBinaryGameCanvas__sget_TYPE(), 1, 0) != 0), 1, 0) != 0,
             l_demoGameSingleThreadStartRunnable = RunnableCanvasSingleThreadStartRunnable__new_1(l_runnable)
             if(jexc != 0, return 0)
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_f3b8e0761c17e851"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_f3b8e0761c17e851"))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
             if(jexc != 0, return 0)
             l_primaryThreadPool = PrimaryThreadPool__s_getInstance_0()
             if(jexc != 0, return 0)
-            jm_runTask_1__hO(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable)
+            jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable)
             if(jexc != 0, return 0)
         ,
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5d7dbc3ff0239ef0"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5d7dbc3ff0239ef0"))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
             if(jexc != 0, return 0)
             l_primaryThreadPool = PrimaryThreadPool__s_getInstance_0()
             if(jexc != 0, return 0)
-            jm_runTask_1__hO(l_primaryThreadPool, l_runnable)
+            jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable)
             if(jexc != 0, return 0)
         )
     )
@@ -111,7 +111,7 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI := method(this, p_runnable, p_type,
     return 0
     0
 )
-ThreadFactoryUtil__m_start_1__pO := method(this, p_thread,
+ThreadFactoryUtil__m_start_1__pO__xThread := method(this, p_thread,
     l_thread := 0
     l_thread = p_thread
     jm_start_0(l_thread)

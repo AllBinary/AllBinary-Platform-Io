@@ -69,7 +69,7 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI := metho
     return 0
     0
 )
-SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA := method(this, p_animationInterfaceArray,
+SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA := method(this, p_animationInterfaceArray,
     l_animationInterfaceArray := 0
     l_animationInterfaceArray = p_animationInterfaceArray
     return SimultaneousCompoundIndexAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
@@ -81,7 +81,7 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInterface
     return 0
     0
 )
-SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO := method(this, p_scaleProperties,
+SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties := method(this, p_scaleProperties,
     l_scaleProperties := 0
     l_scaleProperties = p_scaleProperties
     return 0

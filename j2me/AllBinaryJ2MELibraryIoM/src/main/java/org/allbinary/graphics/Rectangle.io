@@ -56,7 +56,7 @@ Rectangle__m_getPoint_0 := method(this,
     return 0
     0
 )
-Rectangle__m_setPoint_1__pO := method(this, p_point,
+Rectangle__m_setPoint_1__pO__xGPoint := method(this, p_point,
     l_point := 0
     l_point = p_point
     Rectangle__uset_point(this, l_point)

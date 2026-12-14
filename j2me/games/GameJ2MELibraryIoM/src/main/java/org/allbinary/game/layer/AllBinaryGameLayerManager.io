@@ -109,7 +109,7 @@ AllBinaryGameLayerManager__m_getBackgroundBasicColor_0 := method(this,
     return 0
     0
 )
-AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO := method(this, p_backgroundBasicColor,
+AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor := method(this, p_backgroundBasicColor,
     l_backgroundBasicColor := 0
     l_backgroundBasicColor = p_backgroundBasicColor
     AllBinaryGameLayerManager__uset_backgroundBasicColor(this, l_backgroundBasicColor)
@@ -123,7 +123,7 @@ AllBinaryGameLayerManager__m_getForegroundBasicColor_0 := method(this,
     return 0
     0
 )
-AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO := method(this, p_foregroundBasicColor,
+AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor := method(this, p_foregroundBasicColor,
     l_foregroundBasicColor := 0
     l_foregroundBasicColor = p_foregroundBasicColor
     AllBinaryGameLayerManager__uset_foregroundBasicColor(this, l_foregroundBasicColor)
@@ -137,14 +137,14 @@ AllBinaryGameLayerManager__m_getGameInfo_0 := method(this,
     return 0
     0
 )
-AllBinaryGameLayerManager__m_setGameInfo_1__pO := method(this, p_gameInfo,
+AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo := method(this, p_gameInfo,
     l_gameInfo := 0
     l_gameInfo = p_gameInfo
     AllBinaryGameLayerManager__uset_gameInfo(this, l_gameInfo)
     return 0
     0
 )
-AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO := method(this, p_list,
+AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0; l_layerProcessorInterfaceArray := 0; l_size := 0; l_index := 0; jfirst_N71323 := 0
     l_list = p_list
     l_layerProcessorInterfaceArray = jr_newArray(jm_size_0(l_list))
@@ -165,7 +165,7 @@ AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO := method(this, p_list,
     return 0
     0
 )
-AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO := method(this, p_playerGameInputCompositeInterface,
+AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface := method(this, p_playerGameInputCompositeInterface,
     l_playerGameInputCompositeInterface := 0
     l_playerGameInputCompositeInterface = p_playerGameInputCompositeInterface
     AllBinaryGameLayerManager__uset_playerGameInputCompositeInterface(this, l_playerGameInputCompositeInterface)

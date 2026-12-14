@@ -69,11 +69,11 @@ LayerManagerEventHandler__new_0 := method(
     return this
     0
 )
-LayerManagerEventHandler__m_addListener_1__pO := method(this, p_layerManagerEventListener,
+LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener := method(this, p_layerManagerEventListener,
     l_layerManagerEventListener := 0
     l_layerManagerEventListener = p_layerManagerEventListener
-    if(jnot(jm_contains_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)) != 0,
-        jm_add_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
+    if(jnot(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)) != 0,
+        jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
         if(jexc != 0, return 0)
     )
     return 0
@@ -87,17 +87,17 @@ LayerManagerEventHandler__m_removeAllListeners_0 := method(this,
     return 0
     0
 )
-LayerManagerEventHandler__m_removeListener_1__pO := method(this, p_eventListenerInterface,
+LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
     if(jexc != 0, return 0)
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-LayerManagerEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
+LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0; l_index := 0; jfirst_N68378 := 0; l_layerManagerEventListener := 0; l_e := 0
     l_eventObject = p_eventObject
     l_index = jm_size_0(LayerManagerEventHandler__uget_list(this))
@@ -108,7 +108,7 @@ LayerManagerEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
         while(true,
             l_layerManagerEventListener = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index)
             if(jexc != 0, break)
-            jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+            jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
             if(jexc != 0, break)
             break
         )
@@ -121,12 +121,12 @@ LayerManagerEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0
 )
-LayerManagerEventHandler__m_fireDeleteEvent_1__pO := method(this, p_eventObject,
+LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0; l_index := 0; jfirst_N68870 := 0; l_layerManagerEventListener := 0; l_e := 0; l_eventListenerInterfaceList := 0; l_eventListenerInterface := 0; l_layerManagerEventListenerInterface := 0; l_listenerIndex := 0
     l_eventObject = p_eventObject
     l_index = jm_size_0(LayerManagerEventHandler__uget_list(this))
@@ -137,7 +137,7 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO := method(this, p_eventObject,
         while(true,
             l_layerManagerEventListener = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index)
             if(jexc != 0, break)
-            jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+            jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
             if(jexc != 0, break)
             break
         )
@@ -159,7 +159,7 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO := method(this, p_eventObject,
             l_eventListenerInterface = jr_aget(jgetf_objectArray(l_eventListenerInterfaceList), l_listenerIndex)
             if(jexc != 0, break)
             l_layerManagerEventListenerInterface = (l_eventListenerInterface)
-            jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+            jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
             if(jexc != 0, break)
             break
         )
@@ -176,12 +176,12 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-LayerManagerEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_layerManagerEventListenerInterface := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_layerManagerEventListenerInterface = (l_eventListenerInterface)
-    jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+    jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

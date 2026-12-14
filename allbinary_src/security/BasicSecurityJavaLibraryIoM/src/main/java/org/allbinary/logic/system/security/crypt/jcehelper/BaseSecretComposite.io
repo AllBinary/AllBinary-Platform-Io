@@ -55,14 +55,14 @@ BaseSecretComposite__new_0 := method(
     return this
     0
 )
-BaseSecretComposite__m_encrypt_1__pA := method(this, p_array,
+BaseSecretComposite__m_encrypt_1__pA__xbyteA := method(this, p_array,
     l_array := 0
     l_array = p_array
     return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
     return 0
     0
 )
-BaseSecretComposite__m_decrypt_1__pA := method(this, p_array,
+BaseSecretComposite__m_decrypt_1__pA__xbyteA := method(this, p_array,
     l_array := 0
     l_array = p_array
     return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())

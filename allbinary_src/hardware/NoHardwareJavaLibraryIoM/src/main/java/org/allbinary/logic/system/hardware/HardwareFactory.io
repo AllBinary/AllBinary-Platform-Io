@@ -65,7 +65,7 @@ HardwareFactory__new_0 := method(
     return this
     0
 )
-HardwareFactory__m_getInstance_1__pO := method(this, p_os,
+HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface := method(this, p_os,
     l_os := 0; l_e := 0
     l_os = p_os
     while(true,

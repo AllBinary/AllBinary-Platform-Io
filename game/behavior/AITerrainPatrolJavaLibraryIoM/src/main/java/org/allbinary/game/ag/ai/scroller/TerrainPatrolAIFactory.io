@@ -42,7 +42,7 @@ TerrainPatrolAIFactory__new_0 := method(
     return this
     0
 )
-TerrainPatrolAIFactory__m_getInstance_3__pOOO := method(this, p_hashtable, p_ownerLayerInterface, p_gameInput,
+TerrainPatrolAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput := method(this, p_hashtable, p_ownerLayerInterface, p_gameInput,
     l_hashtable := 0; l_ownerLayerInterface := 0; l_gameInput := 0
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface

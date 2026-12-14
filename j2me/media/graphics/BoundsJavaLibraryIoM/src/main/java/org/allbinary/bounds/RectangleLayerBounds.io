@@ -45,7 +45,7 @@ RectangleLayerBounds__new_1 := method(p_rectangle,
     return this
     0
 )
-RectangleLayerBounds__m_visit_1__pO := method(this, p_boundsVisitorInterface,
+RectangleLayerBounds__m_visit_1__pO__xBoundsVisitorInterface := method(this, p_boundsVisitorInterface,
     l_boundsVisitorInterface := 0
     l_boundsVisitorInterface = p_boundsVisitorInterface
     if(if(jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(RectangleLayerBounds__uget_rectangle(this)), 1, 0) != 0,

@@ -101,7 +101,7 @@ MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI := method(this, p_range,
     return 0
     0
 )
-MyRandomFactory__m_shuffle_1__pA := method(this, p_intArray,
+MyRandomFactory__m_shuffle_1__pA__xintA := method(this, p_intArray,
     l_intArray := 0
     l_intArray = p_intArray
     jm_shuffleTotal_2__hAI(this, l_intArray, ji(jr_imul(jr_alen(l_intArray), 7)))
@@ -109,7 +109,7 @@ MyRandomFactory__m_shuffle_1__pA := method(this, p_intArray,
     return 0
     0
 )
-MyRandomFactory__m_shuffleTotal_2__pAI := method(this, p_intArray, p_shuffleTotal,
+MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int := method(this, p_intArray, p_shuffleTotal,
     l_intArray := 0; l_shuffleTotal := 0; l_size := 0; l_randomIndex := 0; l_randomIndex2 := 0; l_value := 0; l_index := 0; jfirst_N68038 := 0
     l_intArray = p_intArray
     l_shuffleTotal = p_shuffleTotal
@@ -138,7 +138,7 @@ MyRandomFactory__m_shuffleTotal_2__pAI := method(this, p_intArray, p_shuffleTota
     return 0
     0
 )
-MyRandomFactory__m_shuffle2_2__pAA := method(this, p_intArray, p_intArray2,
+MyRandomFactory__m_shuffle2_2__pAA__xintA_intA := method(this, p_intArray, p_intArray2,
     l_intArray := 0; l_intArray2 := 0
     l_intArray = p_intArray
     l_intArray2 = p_intArray2
@@ -147,7 +147,7 @@ MyRandomFactory__m_shuffle2_2__pAA := method(this, p_intArray, p_intArray2,
     return 0
     0
 )
-MyRandomFactory__m_shuffle2Total_3__pAAI := method(this, p_intArray, p_intArray2, p_shuffleTotal,
+MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int := method(this, p_intArray, p_intArray2, p_shuffleTotal,
     l_intArray := 0; l_intArray2 := 0; l_shuffleTotal := 0; l_size := 0; l_randomIndex := 0; l_randomIndex2 := 0; l_value := 0; l_value2 := 0; l_index := 0; jfirst_N68683 := 0
     l_intArray = p_intArray
     l_intArray2 = p_intArray2

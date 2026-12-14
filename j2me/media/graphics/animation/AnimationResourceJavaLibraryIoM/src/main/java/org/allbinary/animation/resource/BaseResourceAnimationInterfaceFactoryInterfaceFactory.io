@@ -74,22 +74,22 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI := method(th
     return 0
     0
 )
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI := method(this, p_imageCache, p_level,
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int := method(this, p_imageCache, p_level,
     l_imageCache := 0; l_level := 0
     l_imageCache = p_imageCache
     l_level = p_level
     return 0
     0
 )
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO := method(this, p_resource, p_animationInterfaceFactoryInterface,
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface := method(this, p_resource, p_animationInterfaceFactoryInterface,
     l_resource := 0; l_animationInterfaceFactoryInterface := 0
     l_resource = p_resource
     l_animationInterfaceFactoryInterface = p_animationInterfaceFactoryInterface
-    if(jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource) != 0,
+    if(jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource) != 0,
         jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_6b489aa3cb1cbc56"))), l_resource))))
         if(jexc != 0, return 0)
     )
-    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface)
+    jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface)
     if(jexc != 0, return 0)
     return 0
     0
@@ -114,11 +114,11 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS := m
     return 0
     0
 )
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO := method(this, p_resource, p_rectangle,
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle := method(this, p_resource, p_rectangle,
     l_resource := 0; l_rectangle := 0
     l_resource = p_resource
     l_rectangle = p_rectangle
-    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle)
+    jm_put_2__hSO__xString_Rectangle(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle)
     if(jexc != 0, return 0)
     return 0
     0
@@ -137,7 +137,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArra
     return 0
     0
 )
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA := method(this, p_resource, p_rectangleArrayOfArrays,
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA := method(this, p_resource, p_rectangleArrayOfArrays,
     l_resource := 0; l_rectangleArrayOfArrays := 0
     l_resource = p_resource
     l_rectangleArrayOfArrays = p_rectangleArrayOfArrays

@@ -115,7 +115,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII := method(this, p_keyCode, p_deviceId
         if(jexc != 0, break)
         l_input = jm_getInstanceById_1__hI(CustomTextBox__uget_inputFactory(this), l_keyCode)
         if(jexc != 0, break)
-        if(jm_isSubmission_1__hO(l_platformKeyFactory, l_input) != 0,
+        if(jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input) != 0,
             jm_submit_0(this)
             if(jexc != 0, break)
         ,
@@ -141,7 +141,7 @@ CustomTextBox__m_keyReleasedByDevice_2__pII := method(this, p_keyCode, p_deviceI
     return 0
     0
 )
-CustomTextBox__m_paint_1__pO := method(this, p_graphics,
+CustomTextBox__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     jm_setColor_1__hU(l_graphics, CustomTextBox__uget_backgroundColor(this))
@@ -154,19 +154,19 @@ CustomTextBox__m_paint_1__pO := method(this, p_graphics,
         jm_drawString_4__hUIII(l_graphics, jm_getTitle_0(this), 8, 1, 0)
         if(jexc != 0, return 0)
     )
-    jm_paintXY_3__hOII(this, l_graphics, 8, ji(jm_getHeight_0(jm_getFont_0(l_graphics)) + 2))
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, 8, ji(jm_getHeight_0(jm_getFont_0(l_graphics)) + 2))
     if(jexc != 0, return 0)
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
 )
-CustomTextBox__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y)
     if(jexc != 0, return 0)
     return 0
     0

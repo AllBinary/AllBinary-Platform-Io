@@ -62,7 +62,7 @@ BasicColorSetUtil__new_0 := method(
     return this
     0
 )
-BasicColorSetUtil__m_setBasicColorP_2__pOO := method(this, p_graphics, p_basicColor,
+BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor := method(this, p_graphics, p_basicColor,
     l_graphics := 0; l_basicColor := 0
     l_graphics = p_graphics
     l_basicColor = p_basicColor
@@ -71,7 +71,7 @@ BasicColorSetUtil__m_setBasicColorP_2__pOO := method(this, p_graphics, p_basicCo
     return 0
     0
 )
-BasicColorSetUtil__m_setBasicColorP3_3__pOOI := method(this, p_graphics, p_basicColor, p_value,
+BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int := method(this, p_graphics, p_basicColor, p_value,
     l_graphics := 0; l_basicColor := 0; l_value := 0
     l_graphics = p_graphics
     l_basicColor = p_basicColor

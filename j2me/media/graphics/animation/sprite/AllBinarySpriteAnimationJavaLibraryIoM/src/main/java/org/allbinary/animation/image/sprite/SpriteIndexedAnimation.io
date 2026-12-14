@@ -61,14 +61,14 @@ SpriteIndexedAnimation__m_getAnimationSize_0 := method(this,
     return 0
     0
 )
-SpriteIndexedAnimation__m_setBasicColorP_1__pO := method(this, p_basicColor,
-    l_basicColor := 0; l_index := 0; jfirst_N73762 := 0
+SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
+    l_basicColor := 0; l_index := 0; jfirst_N73789 := 0
     l_basicColor = p_basicColor
     l_index = 0
-    jfirst_N73762 = 1
+    jfirst_N73789 = 1
     while(true,
-        if((jfirst_N73762 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N73762 = 0
+        if((jfirst_N73789 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N73789 = 0
         if((if(l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)), 1, 0) != 0) not, break)
         if(if(l_basicColor == jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index), 1, 0) != 0,
             jm_setFrame_1__hI(this, l_index)
@@ -89,7 +89,7 @@ SpriteIndexedAnimation__m_getBasicColorP_0 := method(this,
     return 0
     0
 )
-SpriteIndexedAnimation__m_paintFrame_4__pOIII := method(this, p_graphics, p_frame, p_x, p_y,
+SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int := method(this, p_graphics, p_frame, p_x, p_y,
     l_graphics := 0; l_frame := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_frame = p_frame
@@ -99,27 +99,27 @@ SpriteIndexedAnimation__m_paintFrame_4__pOIII := method(this, p_graphics, p_fram
     if(jexc != 0, return 0)
     jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y)
     if(jexc != 0, return 0)
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
 )
-SpriteIndexedAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
     jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y)
     if(jexc != 0, return 0)
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
 )
-SpriteIndexedAnimation__m_paint_1__pO := method(this, p_graphics,
+SpriteIndexedAnimation__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
@@ -168,7 +168,7 @@ SpriteIndexedAnimation__m_getLastFrame_0 := method(this,
     return 0
     0
 )
-SpriteIndexedAnimation__m_setSequence_1__pA := method(this, p_sequence,
+SpriteIndexedAnimation__m_setSequence_1__pA__xintA := method(this, p_sequence,
     l_sequence := 0
     l_sequence = p_sequence
     return 0

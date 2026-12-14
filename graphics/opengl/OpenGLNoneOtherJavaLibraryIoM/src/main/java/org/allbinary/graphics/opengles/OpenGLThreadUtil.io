@@ -47,7 +47,7 @@ OpenGLThreadUtil__s_getInstance_0 := method(
     return 0
     0
 )
-OpenGLThreadUtil__m_set_1__pO := method(this, p_glSurfaceView,
+OpenGLThreadUtil__m_set_1__pO__xAny := method(this, p_glSurfaceView,
     l_glSurfaceView := 0
     l_glSurfaceView = p_glSurfaceView
     return 0

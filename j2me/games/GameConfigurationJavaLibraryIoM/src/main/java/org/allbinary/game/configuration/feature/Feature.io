@@ -77,7 +77,7 @@ Feature__s_add_2__pSO := method(p_name, p_gameFeature,
     Feature__clinit()
     l_name = p_name
     l_gameFeature = p_gameFeature
-    jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature)
+    jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), l_name, l_gameFeature)
     if(jexc != 0, return 0)
     return 0
     0

@@ -67,8 +67,8 @@ KeyValueFactory__s_getInstance_0 := method(
 KeyValueFactory__m_get_1__pS := method(this, p_key,
     l_key := 0
     l_key = p_key
-    if(jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key)) != 0, return l_key)
-    return jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key)
+    if(jnot(jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key)) != 0, return l_key)
+    return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key)
     return 0
     0
 )

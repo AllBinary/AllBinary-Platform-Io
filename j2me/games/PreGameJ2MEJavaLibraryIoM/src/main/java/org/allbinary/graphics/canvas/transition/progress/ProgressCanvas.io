@@ -85,7 +85,7 @@ ProgressCanvas__new_3 := method(p_title, p_backgroundBasicColor, p_foregroundBas
     return this
     0
 )
-ProgressCanvas__m_updateMeasurement_1__pO := method(this, p_graphics,
+ProgressCanvas__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -97,20 +97,20 @@ ProgressCanvas__m_updateMeasurement_1__pO := method(this, p_graphics,
     return 0
     0
 )
-ProgressCanvas__m_init_1__pO := method(this, p_gameMidlet,
+ProgressCanvas__m_init_1__pO__xAllBinaryMidlet := method(this, p_gameMidlet,
     l_gameMidlet := 0
     l_gameMidlet = p_gameMidlet
     ProgressCanvas__uset_allbinaryMidlet(this, l_gameMidlet)
     return 0
     0
 )
-ProgressCanvas__m_update_1__pO := method(this, p_graphics,
+ProgressCanvas__m_update_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0
     0
 )
-ProgressCanvas__m_initCommands_1__pO := method(this, p_cmdListener,
+ProgressCanvas__m_initCommands_1__pO__xCommandListener := method(this, p_cmdListener,
     l_cmdListener := 0
     l_cmdListener = p_cmdListener
     return 0
@@ -258,30 +258,30 @@ ProgressCanvas__m_setValue_1__pI := method(this, p_value,
     return 0
     0
 )
-ProgressCanvas__m_paint_1__pO := method(this, p_graphics,
+ProgressCanvas__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_paint_1__hO(ProgressCanvas__uget_paintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
 )
-ProgressCanvas__m_paint2_1__pO := method(this, p_graphics,
+ProgressCanvas__m_paint2_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_process_1__hO(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     jm_setColor_1__hI(l_graphics, jm_intValue_0(ProgressCanvas__uget_backgroundBasicColor(this)))
     if(jexc != 0, return 0)
     jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(ProgressCanvas__uget_displayInfo(this)), jm_getLastHeight_0(ProgressCanvas__uget_displayInfo(this)))
     if(jexc != 0, return 0)
-    jm_paintXY_3__hOII(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0)
     if(jexc != 0, return 0)
     ProgressCanvas__uset_hasPainted(this, 1)
     return 0
     0
 )
-ProgressCanvas__m_paintThreed_1__pO := method(this, p_graphics,
+ProgressCanvas__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

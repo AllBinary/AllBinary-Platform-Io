@@ -60,7 +60,7 @@ NullPlayerGameInputComposite__m_getName_0 := method(this,
     return 0
     0
 )
-NullPlayerGameInputComposite__m_processInput_1__pO := method(this, p_layerManager,
+NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager := method(this, p_layerManager,
     l_layerManager := 0
     l_layerManager = p_layerManager
     return 0

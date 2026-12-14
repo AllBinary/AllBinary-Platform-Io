@@ -55,7 +55,7 @@ NullRecordFilter__new_0 := method(
     return this
     0
 )
-NullRecordFilter__m_matches_1__pA := method(this, p_candidate,
+NullRecordFilter__m_matches_1__pA__xbyteA := method(this, p_candidate,
     l_candidate := 0
     l_candidate = p_candidate
     return 1

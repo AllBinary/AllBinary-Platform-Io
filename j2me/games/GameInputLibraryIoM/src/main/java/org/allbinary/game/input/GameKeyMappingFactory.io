@@ -127,7 +127,7 @@ GameKeyMappingFactory__m_getGameKey_1__pI := method(this, p_key,
     return 0
     0
 )
-GameKeyMappingFactory__m_setGameKey_1__pO := method(this, p_gameKey,
+GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey := method(this, p_gameKey,
     l_gameKey := 0
     l_gameKey = p_gameKey
     jr_aset(GameKeyMappingFactory__uget_intKeyToGameKey(this), jm_getId_0(l_gameKey), l_gameKey)

@@ -79,10 +79,10 @@ GameConfigurationSingleton__m_getOptionsBasicArrayList_0 := method(this,
     return 0
     0
 )
-GameConfigurationSingleton__m_add_1__pO := method(this, p_gameConfiguration,
+GameConfigurationSingleton__m_add_1__pO__xGameConfiguration := method(this, p_gameConfiguration,
     l_gameConfiguration := 0
     l_gameConfiguration = p_gameConfiguration
-    jm_add_1__hO(GameConfigurationSingleton__uget_list(this), l_gameConfiguration)
+    jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this), l_gameConfiguration)
     if(jexc != 0, return 0)
     return 0
     0

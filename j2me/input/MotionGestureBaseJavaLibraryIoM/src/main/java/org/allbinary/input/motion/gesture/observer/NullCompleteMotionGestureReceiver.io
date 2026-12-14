@@ -51,7 +51,7 @@ NullCompleteMotionGestureReceiver__new_0 := method(
     return this
     0
 )
-NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO := method(this, p_list,
+NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0
     l_list = p_list
     return 0

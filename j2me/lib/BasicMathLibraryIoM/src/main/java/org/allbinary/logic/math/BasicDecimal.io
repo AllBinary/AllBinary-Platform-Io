@@ -92,7 +92,7 @@ BasicDecimal__m_setlong_1__pL := method(this, p_value,
     return 0
     0
 )
-BasicDecimal__m_set_1__pO := method(this, p_bigDecimal,
+BasicDecimal__m_set_1__pO__xBasicDecimal := method(this, p_bigDecimal,
     l_bigDecimal := 0
     l_bigDecimal = p_bigDecimal
     BasicDecimal__uset_units(this, jm_getUnscaled_0(l_bigDecimal))
@@ -120,7 +120,7 @@ BasicDecimal__m_addlong_1__pL := method(this, p_value,
     return 0
     0
 )
-BasicDecimal__m_add_1__pO := method(this, p_bigDecimal,
+BasicDecimal__m_add_1__pO__xBasicDecimal := method(this, p_bigDecimal,
     l_bigDecimal := 0
     l_bigDecimal = p_bigDecimal
     BasicDecimal__uset_units(this, jladd(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
@@ -148,7 +148,7 @@ BasicDecimal__m_subtractlong_1__pL := method(this, p_value,
     return 0
     0
 )
-BasicDecimal__m_subtract_1__pO := method(this, p_bigDecimal,
+BasicDecimal__m_subtract_1__pO__xBasicDecimal := method(this, p_bigDecimal,
     l_bigDecimal := 0
     l_bigDecimal = p_bigDecimal
     BasicDecimal__uset_units(this, jlsub(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
@@ -176,7 +176,7 @@ BasicDecimal__m_multiplylong_1__pL := method(this, p_value,
     return 0
     0
 )
-BasicDecimal__m_multiply_1__pO := method(this, p_bigDecimal,
+BasicDecimal__m_multiply_1__pO__xBasicDecimal := method(this, p_bigDecimal,
     l_bigDecimal := 0
     l_bigDecimal = p_bigDecimal
     BasicDecimal__uset_units(this, jlmul(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
@@ -204,7 +204,7 @@ BasicDecimal__m_dividelong_1__pL := method(this, p_value,
     return 0
     0
 )
-BasicDecimal__m_divide_1__pO := method(this, p_bigDecimal,
+BasicDecimal__m_divide_1__pO__xBasicDecimal := method(this, p_bigDecimal,
     l_bigDecimal := 0
     l_bigDecimal = p_bigDecimal
     BasicDecimal__uset_units(this, jldiv(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))

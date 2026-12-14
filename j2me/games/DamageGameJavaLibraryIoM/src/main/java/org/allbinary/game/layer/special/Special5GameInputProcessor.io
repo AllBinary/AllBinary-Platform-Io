@@ -45,11 +45,11 @@ Special5GameInputProcessor__new_1 := method(p_collidableDestroyableDamageableLay
     return this
     0
 )
-Special5GameInputProcessor__m_processEvent_2__pOO := method(this, p_allbinaryLayerManager, p_gameKeyEvent,
+Special5GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent := method(this, p_allbinaryLayerManager, p_gameKeyEvent,
     l_allbinaryLayerManager := 0; l_gameKeyEvent := 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
-    jm_special5_2__hOO(Special5GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent)
+    jm_special5_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special5GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent)
     if(jexc != 0, return 0)
     return 0
     0

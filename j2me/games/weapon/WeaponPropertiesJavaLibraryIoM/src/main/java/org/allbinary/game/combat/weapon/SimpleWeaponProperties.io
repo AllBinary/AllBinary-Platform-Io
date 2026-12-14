@@ -43,7 +43,7 @@ SimpleWeaponProperties__new_0 := method(
     return this
     0
 )
-SimpleWeaponProperties__m_set_1__pO := method(this, p_simpleWeaponProperties,
+SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties := method(this, p_simpleWeaponProperties,
     l_simpleWeaponProperties := 0
     l_simpleWeaponProperties = p_simpleWeaponProperties
     jm_setDamage_1__hI(this, jm_getDamage_0(l_simpleWeaponProperties))

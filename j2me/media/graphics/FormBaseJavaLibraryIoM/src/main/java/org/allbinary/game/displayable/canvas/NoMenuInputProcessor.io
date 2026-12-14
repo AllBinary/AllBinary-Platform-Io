@@ -62,19 +62,19 @@ NoMenuInputProcessor__new_0 := method(
     return this
     0
 )
-NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO := method(this, p_gameKeyEvent,
+NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     0
 )
-NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO := method(this, p_gameKeyEvent,
+NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     0
 )
-NoMenuInputProcessor__m_onMotionGestureEvent_1__pO := method(this, p_motionGestureEvent,
+NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent := method(this, p_motionGestureEvent,
     l_motionGestureEvent := 0
     l_motionGestureEvent = p_motionGestureEvent
     return 0

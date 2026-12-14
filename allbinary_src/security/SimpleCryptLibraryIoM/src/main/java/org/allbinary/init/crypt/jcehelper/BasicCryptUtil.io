@@ -68,7 +68,7 @@ BasicCryptUtil__s_getInstance_0 := method(
     return 0
     0
 )
-BasicCryptUtil__m_getDecryptedInputStream_2__pOO := method(this, p_inputStream, p_cryptInterface,
+BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface := method(this, p_inputStream, p_cryptInterface,
     l_inputStream := 0; l_cryptInterface := 0; l_buffer := 0; l_ch := 0; l_decrypted := 0; l_decryptedString := 0; l_index := 0
     l_inputStream = p_inputStream
     l_cryptInterface = p_cryptInterface

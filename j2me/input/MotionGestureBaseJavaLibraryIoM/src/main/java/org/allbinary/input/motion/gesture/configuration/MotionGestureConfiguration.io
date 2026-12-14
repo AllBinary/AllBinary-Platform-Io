@@ -60,11 +60,11 @@ MotionGestureConfiguration__new_0 := method(
     return this
     0
 )
-MotionGestureConfiguration__m_addMotionGestureAction_2__pOO := method(this, p_list, p_commandAction,
+MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent := method(this, p_list, p_commandAction,
     l_list := 0; l_commandAction := 0
     l_list = p_list
     l_commandAction = p_commandAction
-    jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
+    jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
     if(jexc != 0, return 0)
     return 0
     0
@@ -145,7 +145,7 @@ MotionGestureConfiguration__m_getColor_0 := method(this,
     return 0
     0
 )
-MotionGestureConfiguration__m_setColor_1__pO := method(this, p_color,
+MotionGestureConfiguration__m_setColor_1__pO__xBasicColor := method(this, p_color,
     l_color := 0
     l_color = p_color
     MotionGestureConfiguration__uset_color(this, l_color)

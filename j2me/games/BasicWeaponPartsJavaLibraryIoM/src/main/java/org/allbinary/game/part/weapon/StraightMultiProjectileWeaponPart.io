@@ -65,8 +65,8 @@ StraightMultiProjectileWeaponPart__new_7 := method(p_animationInterface, p_sourc
     return this
     0
 )
-StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO := method(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface,
-    l_allbinaryLayerManager := 0; l_angle := 0; l_otherAngle := 0; l_weaponProperties := 0; l_scoreableInterface := 0; l_sourceLayerInterface := 0; l_reducedWidth := 0; l_halfWidth := 0; l_x := 0; l_y := 0; l_sine := 0; l_beamX := 0; l_cosine := 0; l_beamY := 0; l_weaponLayer := 0; l_increment := 0; l_next := 0; l_index := 0; jfirst_N74354 := 0
+StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface := method(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface,
+    l_allbinaryLayerManager := 0; l_angle := 0; l_otherAngle := 0; l_weaponProperties := 0; l_scoreableInterface := 0; l_sourceLayerInterface := 0; l_reducedWidth := 0; l_halfWidth := 0; l_x := 0; l_y := 0; l_sine := 0; l_beamX := 0; l_cosine := 0; l_beamY := 0; l_weaponLayer := 0; l_increment := 0; l_next := 0; l_index := 0; jfirst_N74369 := 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -89,10 +89,10 @@ StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO := method(this, p_al
     l_increment = jidiv(l_reducedWidth, ji(StraightMultiProjectileWeaponPart__uget_total(this) - 1))
     l_next = ji(0 - l_halfWidth)
     l_index = 0
-    jfirst_N74354 = 1
+    jfirst_N74369 = 1
     while(true,
-        if((jfirst_N74354 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N74354 = 0
+        if((jfirst_N74369 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N74369 = 0
         if((if(l_index < StraightMultiProjectileWeaponPart__uget_total(this), 1, 0) != 0) not, break)
         l_sine = (jlmul(l_next, jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle)))
         if(jexc != 0, break)
@@ -100,7 +100,7 @@ StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO := method(this, p_al
         l_cosine = (jlmul(l_next, jm_cos_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle)))
         if(jexc != 0, break)
         l_beamY = ji(0 - ji(jldiv(l_cosine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this)))))
-        l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji(l_x + l_beamX), ji(l_y + l_beamY), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface)
+        l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji(l_x + l_beamX), ji(l_y + l_beamY), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface)
         if(jexc != 0, break)
         jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
         if(jexc != 0, break)

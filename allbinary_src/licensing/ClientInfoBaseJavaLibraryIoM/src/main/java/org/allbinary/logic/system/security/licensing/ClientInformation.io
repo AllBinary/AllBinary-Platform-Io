@@ -136,7 +136,7 @@ ClientInformation__m_toHashtable_0 := method(this,
     if(jexc != 0, return 0)
     jm_put_2__hSS(l_clientInfoHashtable, jgetf_OS(l_abeClientInformationData), jm_toString_0(l_genericOperatingSystem))
     if(jexc != 0, return 0)
-    l_hardwareInterface = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
+    l_hardwareInterface = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
     if(jexc != 0, return 0)
     l_hardwareString = jm_toString_0(l_hardwareInterface)
     if(jexc != 0, return 0)
@@ -157,8 +157,8 @@ ClientInformation__m_isSameId_1__pS := method(this, p_alicenseId,
     return 0
     0
 )
-ClientInformation__m_isLargerOrDifferentServerList_1__pO := method(this, p_list,
-    l_list := 0; l_size := 0; l_currentSize := 0; l_index := 0; jfirst_N89900 := 0; l_newServerName := 0; l_index2 := 0; jfirst_N89982 := 0; l_nextOldServerName := 0
+ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList := method(this, p_list,
+    l_list := 0; l_size := 0; l_currentSize := 0; l_index := 0; jfirst_N89949 := 0; l_newServerName := 0; l_index2 := 0; jfirst_N90031 := 0; l_nextOldServerName := 0
     l_list = p_list
     l_size = ji(jm_size_0(l_list) - 1)
     if(jexc != 0, return 0)
@@ -166,18 +166,18 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO := method(this, p_list,
     if(jexc != 0, return 0)
     if(if(l_size > l_currentSize, 1, 0) != 0, return 1)
     l_index = l_size
-    jfirst_N89900 = 1
+    jfirst_N89949 = 1
     while(true,
-        if((jfirst_N89900 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N89900 = 0
+        if((jfirst_N89949 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N89949 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         l_newServerName = jr_aget(jgetf_objectArray(l_list), l_index)
         if(jexc != 0, break)
         l_index2 = l_currentSize
-        jfirst_N89982 = 1
+        jfirst_N90031 = 1
         while(true,
-            if((jfirst_N89982 != 0) not, l_index2 = ji(l_index2 - 1))
-            jfirst_N89982 = 0
+            if((jfirst_N90031 != 0) not, l_index2 = ji(l_index2 - 1))
+            jfirst_N90031 = 0
             if((if(l_index2 >= 0, 1, 0) != 0) not, break)
             l_nextOldServerName = jr_aget(jgetf_objectArray(ClientInformation__uget_licenseServers(this)), l_index)
             if(jexc != 0, break)
@@ -202,7 +202,7 @@ ClientInformation__m_isHardSale_0 := method(this,
     return 0
     0
 )
-ClientInformation__m_setOperatingSystemInterface_1__pO := method(this, p_operatingSystemInterface,
+ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem := method(this, p_operatingSystemInterface,
     l_operatingSystemInterface := 0
     l_operatingSystemInterface = p_operatingSystemInterface
     ClientInformation__uset_operatingSystemInterface(this, l_operatingSystemInterface)
@@ -216,7 +216,7 @@ ClientInformation__m_setLicenseId_1__pS := method(this, p_licenseId,
     return 0
     0
 )
-ClientInformation__m_setLicenseServers_1__pO := method(this, p_licenseServers,
+ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList := method(this, p_licenseServers,
     l_licenseServers := 0
     l_licenseServers = p_licenseServers
     ClientInformation__uset_licenseServers(this, l_licenseServers)

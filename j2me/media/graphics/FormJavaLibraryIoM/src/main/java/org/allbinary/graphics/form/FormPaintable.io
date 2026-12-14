@@ -47,10 +47,10 @@ FormPaintable__new_1 := method(p_form,
     return this
     0
 )
-FormPaintable__m_paint_1__pO := method(this, p_graphics,
+FormPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_paint_1__hO(FormPaintable__uget_form(this), l_graphics)
+    jm_paint_1__hO__xGraphics(FormPaintable__uget_form(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0

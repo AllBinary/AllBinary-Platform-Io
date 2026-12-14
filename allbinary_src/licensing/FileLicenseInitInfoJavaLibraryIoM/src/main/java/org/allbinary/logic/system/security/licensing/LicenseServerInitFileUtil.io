@@ -76,7 +76,7 @@ LicenseServerInitFileUtil__m_init_0 := method(this,
     0
 )
 LicenseServerInitFileUtil__m_write_0 := method(this,
-    l_fileOutputStream := 0; l_resourceUtil := 0; l_filePath := 0; l_inputStream := 0; l_fileStreamFactory := 0; l_b := 0; l_index := 0; l_e := 0; jsave_N71670 := 0
+    l_fileOutputStream := 0; l_resourceUtil := 0; l_filePath := 0; l_inputStream := 0; l_fileStreamFactory := 0; l_b := 0; l_index := 0; l_e := 0; jsave_N72461 := 0
     l_fileOutputStream = LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(this)
     while(true,
         l_resourceUtil = ResourceUtil__s_getInstance_0()
@@ -114,11 +114,11 @@ LicenseServerInitFileUtil__m_write_0 := method(this,
         jm_put_4__hSOSU(LicenseServerInitFileUtil__uget_logUtil(this), jgetf_EXCEPTION(LicenseServerInitFileUtil__uget_commonStrings(this)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)), l_e)
         if(jexc != 0, return 0)
     )
-    jsave_N71670 = jexc
+    jsave_N72461 = jexc
     jexc = 0
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream)
+    jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
     if(jexc != 0, return 0)
-    if(jexc == 0, jexc = jsave_N71670)
+    if(jexc == 0, jexc = jsave_N72461)
     if(jexc != 0, return 0)
     return 0
     0

@@ -46,13 +46,13 @@ GLHolder__new_0 := method(
     return this
     0
 )
-GLHolder__m_runOnSurfaceCreated_1__pO := method(this, p_renderer,
+GLHolder__m_runOnSurfaceCreated_1__pO__xAny := method(this, p_renderer,
     l_renderer := 0
     l_renderer = p_renderer
     return 0
     0
 )
-GLHolder__m_runOnSurfaceChanged_3__pOII := method(this, p_renderer, p_width, p_height,
+GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int := method(this, p_renderer, p_width, p_height,
     l_renderer := 0; l_width := 0; l_height := 0
     l_renderer = p_renderer
     l_width = p_width
@@ -60,7 +60,7 @@ GLHolder__m_runOnSurfaceChanged_3__pOII := method(this, p_renderer, p_width, p_h
     return 0
     0
 )
-GLHolder__m_run_1__pO := method(this, p_renderer,
+GLHolder__m_run_1__pO__xAny := method(this, p_renderer,
     l_renderer := 0
     l_renderer = p_renderer
     return 0

@@ -61,11 +61,11 @@ FontDebugFactory__s_getInstance_0 := method(
     return 0
     0
 )
-FontDebugFactory__m_setFont_2__pOO := method(this, p_font, p_graphics,
+FontDebugFactory__m_setFont_2__pOO__xFont_Graphics := method(this, p_font, p_graphics,
     l_font := 0; l_graphics := 0
     l_font = p_font
     l_graphics = p_graphics
-    jm_setFont_1__hO(l_graphics, l_font)
+    jm_setFont_1__hO__xFont(l_graphics, l_font)
     if(jexc != 0, return 0)
     return 0
     0

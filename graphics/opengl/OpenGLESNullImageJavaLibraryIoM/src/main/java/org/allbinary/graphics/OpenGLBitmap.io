@@ -33,7 +33,7 @@ OpenGLBitmap__new_1 := method(p_bitmap,
     return this
     0
 )
-OpenGLBitmap__m_getPixels_7__pAIIIIII := method(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height,
+OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int := method(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height,
     l_pixels := 0; l_offset := 0; l_stride := 0; l_x := 0; l_y := 0; l_width := 0; l_height := 0
     l_pixels = p_pixels
     l_offset = p_offset
@@ -45,7 +45,7 @@ OpenGLBitmap__m_getPixels_7__pAIIIIII := method(this, p_pixels, p_offset, p_stri
     return 0
     0
 )
-OpenGLBitmap__m_setPixels_7__pAIIIIII := method(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height,
+OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int := method(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height,
     l_pixels := 0; l_offset := 0; l_stride := 0; l_x := 0; l_y := 0; l_width := 0; l_height := 0
     l_pixels = p_pixels
     l_offset = p_offset

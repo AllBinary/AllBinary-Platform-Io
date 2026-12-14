@@ -77,10 +77,10 @@ HealPickedUpLayerInterfaceFactory__s_getInstance_0 := method(
     return 0
     0
 )
-HealPickedUpLayerInterfaceFactory__m_process_1__pO := method(this, p_sourceLayerInterface,
+HealPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer := method(this, p_sourceLayerInterface,
     l_sourceLayerInterface := 0
     l_sourceLayerInterface = p_sourceLayerInterface
-    jm_visit_1__hO(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
+    jm_visit_1__hO__xAllBinaryLayer(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
     if(jexc != 0, return 0)
     return 0
     0

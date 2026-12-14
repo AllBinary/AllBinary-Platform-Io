@@ -120,7 +120,7 @@ TouchScreenFactory__m_isMultiTouchDistinct_0 := method(this,
     return 0
     0
 )
-TouchScreenFactory__m_setTouchScreenType_1__pO := method(this, p_touchScreenType,
+TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType := method(this, p_touchScreenType,
     l_touchScreenType := 0
     l_touchScreenType = p_touchScreenType
     TouchScreenFactory__uset_touchScreenType(this, l_touchScreenType)

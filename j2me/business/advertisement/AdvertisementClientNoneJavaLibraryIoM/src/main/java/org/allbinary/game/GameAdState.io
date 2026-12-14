@@ -47,16 +47,16 @@ GameAdState__new_1 := method(p_adConfiguration,
     return this
     0
 )
-GameAdState__m_onVirtualKeyboardEvent_1__pO := method(this, p_virtualKeyboardEvent,
+GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent := method(this, p_virtualKeyboardEvent,
     l_virtualKeyboardEvent := 0
     l_virtualKeyboardEvent = p_virtualKeyboardEvent
     return 0
     0
 )
-GameAdState__m_onEvent_1__pO := method(this, p_eventObject,
+GameAdState__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
-    GameAdStateBase__m_onEvent_1__hO(this, l_eventObject)
+    GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

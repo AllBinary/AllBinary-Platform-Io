@@ -71,14 +71,14 @@ CollidableBaseBehavior__m_setCollidable_1__pZ := method(this, p_collidable,
     return 0
     0
 )
-CollidableBaseBehavior__m_isCollidable_1__pO := method(this, p_ownerLayer,
+CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer := method(this, p_ownerLayer,
     l_ownerLayer := 0
     l_ownerLayer = p_ownerLayer
     return CollidableBaseBehavior__uget_collidable(this)
     return 0
     0
 )
-CollidableBaseBehavior__m_collide_2__pOO := method(this, p_ownerLayer, p_allbinaryCollidableLayer,
+CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_ownerLayer, p_allbinaryCollidableLayer,
     l_ownerLayer := 0; l_allbinaryCollidableLayer := 0
     l_ownerLayer = p_ownerLayer
     l_allbinaryCollidableLayer = p_allbinaryCollidableLayer
@@ -87,23 +87,23 @@ CollidableBaseBehavior__m_collide_2__pOO := method(this, p_ownerLayer, p_allbina
     return 0
     0
 )
-CollidableBaseBehavior__m_isCollision_2__pOO := method(this, p_ownerLayer, p_collisionLayer,
+CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_ownerLayer, p_collisionLayer,
     l_ownerLayer := 0; l_collisionLayer := 0
     l_ownerLayer = p_ownerLayer
     l_collisionLayer = p_collisionLayer
-    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer)
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer)
     return 0
     0
 )
-CollidableBaseBehavior__m_isCollisionInterface_2__pOO := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
+CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
     l_ownerLayer := 0; l_collidableInterfaceCompositeInterface := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
-    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
     return 0
     0
 )
-CollidableBaseBehavior__m_collideInterface_2__pOO := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
+CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
     l_ownerLayer := 0; l_collidableInterfaceCompositeInterface := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
@@ -112,14 +112,14 @@ CollidableBaseBehavior__m_collideInterface_2__pOO := method(this, p_ownerLayer, 
     return 0
     0
 )
-CollidableBaseBehavior__m_paint_2__pOO := method(this, p_ownerLayer, p_graphics,
+CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics := method(this, p_ownerLayer, p_graphics,
     l_ownerLayer := 0; l_graphics := 0
     l_ownerLayer = p_ownerLayer
     l_graphics = p_graphics
     return 0
     0
 )
-CollidableBaseBehavior__m_getCollisionTypeWith_1__pO := method(this, p_layerInterface,
+CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer := method(this, p_layerInterface,
     l_layerInterface := 0
     l_layerInterface = p_layerInterface
     return jgetf_NONE(CollisionTypeFactory__s_getInstance_0())

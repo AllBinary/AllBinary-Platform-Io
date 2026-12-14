@@ -119,10 +119,10 @@ CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII := method(this, 
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_paint_1__pO := method(this, p_graphics,
+CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    CollidableCompositeLayer__m_paint_1__hO(this, l_graphics)
+    CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
@@ -155,14 +155,14 @@ CollidableDestroyableDamageableLayer__m_getGroupInterface_0 := method(this,
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA := method(this, p_teamInterface,
+CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA := method(this, p_teamInterface,
     l_teamInterface := 0
     l_teamInterface = p_teamInterface
     CollidableDestroyableDamageableLayer__uset_groupInterface(this, l_teamInterface)
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO := method(this, p_allBinaryGameLayerManager,
+CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager := method(this, p_allBinaryGameLayerManager,
     l_allBinaryGameLayerManager := 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
@@ -229,42 +229,42 @@ CollidableDestroyableDamageableLayer__m_strafeRight_0 := method(this,
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_fire_2__pOO := method(this, p_layerManager, p_gameKeyEvent,
+CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent := method(this, p_layerManager, p_gameKeyEvent,
     l_layerManager := 0; l_gameKeyEvent := 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_special1_2__pOO := method(this, p_layerManager, p_gameKeyEvent,
+CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent := method(this, p_layerManager, p_gameKeyEvent,
     l_layerManager := 0; l_gameKeyEvent := 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_special2_2__pOO := method(this, p_layerManager, p_gameKeyEvent,
+CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent := method(this, p_layerManager, p_gameKeyEvent,
     l_layerManager := 0; l_gameKeyEvent := 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_special3_2__pOO := method(this, p_layerManager, p_gameKeyEvent,
+CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent := method(this, p_layerManager, p_gameKeyEvent,
     l_layerManager := 0; l_gameKeyEvent := 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_special4_2__pOO := method(this, p_layerManager, p_gameKeyEvent,
+CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent := method(this, p_layerManager, p_gameKeyEvent,
     l_layerManager := 0; l_gameKeyEvent := 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_special5_2__pOO := method(this, p_layerManager, p_gameKeyEvent,
+CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent := method(this, p_layerManager, p_gameKeyEvent,
     l_layerManager := 0; l_gameKeyEvent := 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
@@ -295,7 +295,7 @@ CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI := method(this, p_xAnal
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI := method(this, p_layerManager, p_gameKeyEvent, p_xAnalogValue,
+CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int := method(this, p_layerManager, p_gameKeyEvent, p_xAnalogValue,
     l_layerManager := 0; l_gameKeyEvent := 0; l_xAnalogValue := 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
@@ -303,7 +303,7 @@ CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI := method(this, p_l
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI := method(this, p_layerManager, p_gameKeyEvent, p_xAnalogValue,
+CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int := method(this, p_layerManager, p_gameKeyEvent, p_xAnalogValue,
     l_layerManager := 0; l_gameKeyEvent := 0; l_xAnalogValue := 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
@@ -311,7 +311,7 @@ CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI := method(this, p_la
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO := method(this, p_destroyedEvent,
+CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent := method(this, p_destroyedEvent,
     l_destroyedEvent := 0
     l_destroyedEvent = p_destroyedEvent
     return 0
@@ -322,20 +322,20 @@ CollidableDestroyableDamageableLayer__m_getPickupBehavior_0 := method(this,
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO := method(this, p_pickupBehavior,
+CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior := method(this, p_pickupBehavior,
     l_pickupBehavior := 0
     l_pickupBehavior = p_pickupBehavior
     CollidableDestroyableDamageableLayer__uset_pickupBehavior(this, l_pickupBehavior)
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_addPart_1__pO := method(this, p_pickedUpLayerInterfaceFactoryInterface,
+CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface := method(this, p_pickedUpLayerInterfaceFactoryInterface,
     l_pickedUpLayerInterfaceFactoryInterface := 0
     l_pickedUpLayerInterfaceFactoryInterface = p_pickedUpLayerInterfaceFactoryInterface
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA := method(this, p_partInterfaceArray,
+CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA := method(this, p_partInterfaceArray,
     l_partInterfaceArray := 0
     l_partInterfaceArray = p_partInterfaceArray
     CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(this, l_partInterfaceArray)
@@ -347,14 +347,14 @@ CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0 := method(this,
     return 0
     0
 )
-CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO := method(this, p_stringBuffer,
-    l_stringBuffer := 0; l_commonSeps := 0; l_positionStrings := 0; l_groupInterfaceArray := 0; l_size := 0; l_index := 0; jfirst_N81261 := 0; l_pickupBehavior := 0
+CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker := method(this, p_stringBuffer,
+    l_stringBuffer := 0; l_commonSeps := 0; l_positionStrings := 0; l_groupInterfaceArray := 0; l_size := 0; l_index := 0; jfirst_N82082 := 0; l_pickupBehavior := 0
     l_stringBuffer = p_stringBuffer
     l_commonSeps = CommonSeps__s_getInstance_0()
     if(jexc != 0, return 0)
     l_positionStrings = PositionStrings__s_getInstance_0()
     if(jexc != 0, return 0)
-    CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+    CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
     if(jexc != 0, return 0)
@@ -362,10 +362,10 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO := method(this, p_s
     if(jexc != 0, return 0)
     l_size = jr_alen(l_groupInterfaceArray)
     l_index = 0
-    jfirst_N81261 = 1
+    jfirst_N82082 = 1
     while(true,
-        if((jfirst_N81261 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N81261 = 0
+        if((jfirst_N82082 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N82082 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(l_groupInterfaceArray, l_index)))
         if(jexc != 0, break)
@@ -412,7 +412,7 @@ CollidableDestroyableDamageableLayer__m_toString_0 := method(this,
     l_stringBuffer := 0
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)
-    jm_toStringAppend_1__hO(this, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if(jexc != 0, return 0)
     return jm_toString_0(l_stringBuffer)
     return 0

@@ -61,13 +61,13 @@ DisposalUtil__s_getInstance_0 := method(
     return 0
     0
 )
-DisposalUtil__m_disposeImage_1__pO := method(this, p_image,
+DisposalUtil__m_disposeImage_1__pO__xImage := method(this, p_image,
     l_image := 0
     l_image = p_image
     return 0
     0
 )
-DisposalUtil__m_disposeResource_1__pO := method(this, p_resource,
+DisposalUtil__m_disposeResource_1__pO__xResource := method(this, p_resource,
     l_resource := 0
     l_resource = p_resource
     if(jnot(jm_isDisposed_0(l_resource)) != 0,

@@ -68,25 +68,25 @@ DemoGameBehavior__m_init_0 := method(this,
     return 0
     0
 )
-DemoGameBehavior__m_pause_1__pO := method(this, p_allBinaryGameCanvas,
+DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     0
 )
-DemoGameBehavior__m_unPause_1__pO := method(this, p_allBinaryGameCanvas,
+DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     0
 )
-DemoGameBehavior__m_updateTouch_1__pO := method(this, p_allBinaryGameCanvas,
+DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     0
 )
-DemoGameBehavior__m_updateScreenButtonPaintable_1__pO := method(this, p_allBinaryGameCanvas,
+DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
@@ -94,31 +94,31 @@ DemoGameBehavior__m_updateScreenButtonPaintable_1__pO := method(this, p_allBinar
     return 0
     0
 )
-DemoGameBehavior__m_setGameState_1__pO := method(this, p_allBinaryGameCanvas,
+DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     0
 )
-DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO := method(this, p_allBinaryGameCanvas,
+DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     0
 )
-DemoGameBehavior__m_updateEndGameProcessor_1__pO := method(this, p_allBinaryGameCanvas,
+DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     0
 )
-DemoGameBehavior__m_buildGame_1__pO := method(this, p_allBinaryGameCanvas,
+DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     0
 )
-DemoGameBehavior__m_run_1__pO := method(this, p_allBinaryGameCanvas,
+DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0; l_commonStrings := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     l_commonStrings = CommonStrings__s_getInstance_0()
@@ -128,7 +128,7 @@ DemoGameBehavior__m_run_1__pO := method(this, p_allBinaryGameCanvas,
     return 0
     0
 )
-DemoGameBehavior__m_setHighScore_6__pOOSLZZ := method(this, p_abeClientInformation, p_allBinaryGameCanvas, p_name, p_score, p_autoSubmit, p_isLast,
+DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean := method(this, p_abeClientInformation, p_allBinaryGameCanvas, p_name, p_score, p_autoSubmit, p_isLast,
     l_abeClientInformation := 0; l_allBinaryGameCanvas := 0; l_name := 0; l_score := 0; l_autoSubmit := 0; l_isLast := 0
     l_abeClientInformation = p_abeClientInformation
     l_allBinaryGameCanvas = p_allBinaryGameCanvas

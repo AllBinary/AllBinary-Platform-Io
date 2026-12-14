@@ -93,7 +93,7 @@ InputFactory__new_0 := method(
     return this
     0
 )
-InputFactory__m_add_2__pIO := method(this, p_id, p_input,
+InputFactory__m_add_2__pIO__xint_Input := method(this, p_id, p_input,
     l_id := 0; l_input := 0
     l_id = p_id
     l_input = p_input

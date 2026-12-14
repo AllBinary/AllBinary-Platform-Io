@@ -110,7 +110,7 @@ TitleAnimation__m_isComplete_0 := method(this,
     return 0
     0
 )
-TitleAnimation__m_setSequence_1__pA := method(this, p_sequence,
+TitleAnimation__m_setSequence_1__pA__xintA := method(this, p_sequence,
     l_sequence := 0
     l_sequence = p_sequence
     return 0
@@ -179,7 +179,7 @@ TitleAnimation__m_previousFrame_0 := method(this,
     return 0
     0
 )
-TitleAnimation__m_paintFrameXY_4__pOIII := method(this, p_graphics, p_frame, p_x, p_y,
+TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int := method(this, p_graphics, p_frame, p_x, p_y,
     l_graphics := 0; l_frame := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_frame = p_frame
@@ -187,12 +187,12 @@ TitleAnimation__m_paintFrameXY_4__pOIII := method(this, p_graphics, p_frame, p_x
     l_y = p_y
     jm_setFrame_1__hI(this, l_frame)
     if(jexc != 0, return 0)
-    jm_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if(jexc != 0, return 0)
     return 0
     0
 )
-TitleAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_ax, p_ay,
+TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_ax, p_ay,
     l_graphics := 0; l_ax := 0; l_ay := 0; l_x := 0; l_deltaX := 0; l_deltaY := 0; l_index := 0; jfirst_N72338 := 0
     l_graphics = p_graphics
     l_ax = p_ax
@@ -218,7 +218,7 @@ TitleAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_ax, p_ay,
             jm_setBasicColorP_2__hOO(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index))
             if(jexc != 0, break)
         )
-        jm_paintXY_3__hOII(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

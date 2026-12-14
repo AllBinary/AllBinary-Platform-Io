@@ -102,7 +102,7 @@ GameKeyEventFactory__m_init_0 := method(this,
     return 0
     0
 )
-GameKeyEventFactory__m_getInstanceForKey_2__pOI := method(this, p_anyType, p_key,
+GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int := method(this, p_anyType, p_key,
     l_anyType := 0; l_key := 0; l_gameKeyEvent := 0
     l_anyType = p_anyType
     l_key = p_key
@@ -112,7 +112,7 @@ GameKeyEventFactory__m_getInstanceForKey_2__pOI := method(this, p_anyType, p_key
     return 0
     0
 )
-GameKeyEventFactory__m_getInstanceForInput_2__pOO := method(this, p_anyType, p_input,
+GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input := method(this, p_anyType, p_input,
     l_anyType := 0; l_input := 0; l_gameKeyEvent := 0
     l_anyType = p_anyType
     l_input = p_input

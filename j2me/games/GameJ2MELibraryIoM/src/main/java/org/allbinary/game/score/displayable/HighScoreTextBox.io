@@ -72,7 +72,7 @@ HighScoreTextBox__new_9 := method(p_highScoresFactoryInterface, p_highScoresHelp
     return this
     0
 )
-HighScoreTextBox__m_initCommands_1__pO := method(this, p_cmdListener,
+HighScoreTextBox__m_initCommands_1__pO__xCommandListener := method(this, p_cmdListener,
     l_cmdListener := 0
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
@@ -81,7 +81,7 @@ HighScoreTextBox__m_initCommands_1__pO := method(this, p_cmdListener,
     if(jexc != 0, return 0)
     jm_addCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND())
     if(jexc != 0, return 0)
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if(jexc != 0, return 0)
     return 0
     0
@@ -132,12 +132,12 @@ HighScoreTextBox__m_update_0 := method(this,
     return 0
     0
 )
-HighScoreTextBox__m_paint_1__pO := method(this, p_graphics,
+HighScoreTextBox__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    CustomTextBox__m_paint_1__hO(this, l_graphics)
+    CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
-    jm_paint_1__hO(HighScoreTextBox__uget_paintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(HighScoreTextBox__uget_paintable(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0

@@ -49,14 +49,14 @@ CommandTextItemArrayFactory__new_1 := method(p_visitorInterface,
     return this
     0
 )
-CommandTextItemArrayFactory__m_getInstance_3__pOOO := method(this, p_vector, p_backgroundBasicColor, p_foregroundBasicColor,
-    l_vector := 0; l_backgroundBasicColor := 0; l_foregroundBasicColor := 0; l_vectorUtil := 0; l_size := 0; l_textItem := 0; l_priorityLimit := 0; l_displayInfo := 0; l_isLargeEnoughDisplayForBigMenu := 0; l_command := 0; l_index := 0; jfirst_N73682 := 0; l_aBoolean := 0; l_textItemArray := 0; l_size2 := 0; jfirst_N74217 := 0
+CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor := method(this, p_vector, p_backgroundBasicColor, p_foregroundBasicColor,
+    l_vector := 0; l_backgroundBasicColor := 0; l_foregroundBasicColor := 0; l_vectorUtil := 0; l_size := 0; l_textItem := 0; l_priorityLimit := 0; l_displayInfo := 0; l_isLargeEnoughDisplayForBigMenu := 0; l_command := 0; l_index := 0; jfirst_N73899 := 0; l_aBoolean := 0; l_textItemArray := 0; l_size2 := 0; jfirst_N74434 := 0
     l_vector = p_vector
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
     l_vectorUtil = VectorUtil__s_getInstance_0()
     if(jexc != 0, return 0)
-    l_size = jm_getSize_1__hO(l_vectorUtil, l_vector)
+    l_size = jm_getSize_1__hO__xAny(l_vectorUtil, l_vector)
     if(jexc != 0, return 0)
     jm_clear_0(CommandTextItemArrayFactory__uget_list(this))
     if(jexc != 0, return 0)
@@ -69,20 +69,20 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO := method(this, p_vector, p_b
     if(if((jnot(l_isLargeEnoughDisplayForBigMenu) != 0) and (if(l_size > 3, 1, 0) != 0), 1, 0) != 0, l_priorityLimit = 3)
     l_command = 0
     l_index = 0
-    jfirst_N73682 = 1
+    jfirst_N73899 = 1
     while(true,
-        if((jfirst_N73682 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N73682 = 0
+        if((jfirst_N73899 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N73899 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
-        l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index)
+        l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index)
         if(jexc != 0, break)
         if(if(jm_getPriority_0(l_command) < l_priorityLimit, 1, 0) != 0,
-            l_aBoolean = jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command)
+            l_aBoolean = jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command)
             if(jexc != 0, break)
             if(jm_booleanValue_0(l_aBoolean) != 0,
                 l_textItem = CommandTextItem__new_5(l_command, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_backgroundBasicColor, l_foregroundBasicColor)
                 if(jexc != 0, break)
-                jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem)
+                jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this), l_textItem)
                 if(jexc != 0, break)
             )
         )
@@ -92,10 +92,10 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO := method(this, p_vector, p_b
     if(jexc != 0, return 0)
     l_size2 = jr_alen(l_textItemArray)
     l_index = 0
-    jfirst_N74217 = 1
+    jfirst_N74434 = 1
     while(true,
-        if((jfirst_N74217 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N74217 = 0
+        if((jfirst_N74434 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N74434 = 0
         if((if(l_index < l_size2, 1, 0) != 0) not, break)
         jr_aset(l_textItemArray, l_index, jr_aget(jgetf_objectArray(CommandTextItemArrayFactory__uget_list(this)), l_index))
         if(jexc != 0, break)

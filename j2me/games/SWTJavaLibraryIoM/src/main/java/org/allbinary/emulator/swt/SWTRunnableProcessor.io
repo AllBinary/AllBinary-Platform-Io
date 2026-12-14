@@ -62,7 +62,7 @@ SWTRunnableProcessor__new_0 := method(
     return this
     0
 )
-SWTRunnableProcessor__m_process_1__pO := method(this, p_display,
+SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay := method(this, p_display,
     l_display := 0
     l_display = p_display
     jm_run_0(SWTRunnableProcessor__uget_runnable(this))

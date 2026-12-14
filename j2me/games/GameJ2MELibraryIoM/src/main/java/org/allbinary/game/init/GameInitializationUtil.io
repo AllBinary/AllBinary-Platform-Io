@@ -58,7 +58,7 @@ GameInitializationUtil__new_0 := method(
     return this
     0
 )
-GameInitializationUtil__m_initDemo_3__pOOO := method(this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface,
+GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory := method(this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface,
     l_abeClientInformation := 0; l_canvas := 0; l_gameInitializationInterfaceFactoryInterface := 0; l_mainFeatureFactory := 0; l_gameInitializationInterface := 0; l_features := 0; l_resourceLoadingLevelFactory := 0
     l_abeClientInformation = p_abeClientInformation
     l_canvas = p_canvas
@@ -71,7 +71,7 @@ GameInitializationUtil__m_initDemo_3__pOOO := method(this, p_abeClientInformatio
         l_features = Features__s_getInstance_0()
         if(jexc != 0, return 0)
         if(jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory)) != 0,
-            jm_initGame_3__hOOO(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
+            jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
             if(jexc != 0, return 0)
         ,
             if(jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(l_mainFeatureFactory)) != 0,
@@ -92,7 +92,7 @@ GameInitializationUtil__m_initDemo_3__pOOO := method(this, p_abeClientInformatio
     return 0
     0
 )
-GameInitializationUtil__m_initGame_3__pOOO := method(this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface,
+GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory := method(this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface,
     l_abeClientInformation := 0; l_canvas := 0; l_gameInitializationInterfaceFactoryInterface := 0; l_gameInitializationInterface := 0; l_resourceLoadingLevelFactory := 0
     l_abeClientInformation = p_abeClientInformation
     l_canvas = p_canvas

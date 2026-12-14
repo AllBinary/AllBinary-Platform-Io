@@ -43,13 +43,13 @@ LifeLayer__new_0 := method(
     return this
     0
 )
-LifeLayer__m_paint_1__pO := method(this, p_graphics,
+LifeLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0
     0
 )
-LifeLayer__m_visit_1__pO := method(this, p_lifeInterface,
+LifeLayer__m_visit_1__pO__xLife := method(this, p_lifeInterface,
     l_lifeInterface := 0
     l_lifeInterface = p_lifeInterface
     jm_add_1__hI(l_lifeInterface, jr_i16(1))

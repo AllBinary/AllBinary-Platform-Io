@@ -48,16 +48,16 @@ CollidableDestroyableDamageableBehavior__new_1 := method(p_collidable,
     return this
     0
 )
-CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO := method(this, p_ownerLayer, p_collisionLayer,
+CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_ownerLayer, p_collisionLayer,
     l_ownerLayer := 0; l_collisionLayer := 0
     l_ownerLayer = p_ownerLayer
     l_collisionLayer = p_collisionLayer
-    if(if(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0), 1, 0) != 0, return CollidableBaseBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer))
+    if(if(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0), 1, 0) != 0, return CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer))
     return 0
     return 0
     0
 )
-CollidableDestroyableDamageableBehavior__m_collide_2__pOO := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
+CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
     l_ownerLayer := 0; l_collidableInterfaceCompositeInterface := 0; l_ownerCollidableDestroyableDamageableLayer := 0; l_collidableDestroyableDamageableLayer := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
@@ -68,7 +68,7 @@ CollidableDestroyableDamageableBehavior__m_collide_2__pOO := method(this, p_owne
     return 0
     0
 )
-CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
+CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
     l_ownerLayer := 0; l_collidableInterfaceCompositeInterface := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
@@ -78,7 +78,7 @@ CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO := method
     return 0
     0
 )
-CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
+CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
     l_ownerLayer := 0; l_collidableInterfaceCompositeInterface := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface

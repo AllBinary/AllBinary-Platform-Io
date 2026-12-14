@@ -31,7 +31,7 @@ TerrainEventListener__new_0 := method(
     return this
     0
 )
-TerrainEventListener__m_onEvent_1__pO := method(this, p_eventObject,
+TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -39,12 +39,12 @@ TerrainEventListener__m_onEvent_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-TerrainEventListener__m_onTerrainEvent_1__pO := method(this, p_terrainEvent,
+TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent := method(this, p_terrainEvent,
     l_terrainEvent := 0
     l_terrainEvent = p_terrainEvent
     jm_clear_0(TerrainEventListener__uget_list(this))
     if(jexc != 0, return 0)
-    jm_add_1__hO(TerrainEventListener__uget_list(this), l_terrainEvent)
+    jm_add_1__hO__xTerrainEvent(TerrainEventListener__uget_list(this), l_terrainEvent)
     if(jexc != 0, return 0)
     return 0
     0

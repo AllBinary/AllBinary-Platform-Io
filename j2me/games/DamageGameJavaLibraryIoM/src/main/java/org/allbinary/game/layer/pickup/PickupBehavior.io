@@ -74,7 +74,7 @@ PickupBehavior__new_2 := method(p_ownerLayerInterface, p_countedIndex,
     return this
     0
 )
-PickupBehavior__m_doPickup_1__pO := method(this, p_pickupProcessorInterface,
+PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface := method(this, p_pickupProcessorInterface,
     l_pickupProcessorInterface := 0; l_healthInterfaceCompositeInterface := 0; l_e := 0; l_commonStrings := 0
     l_pickupProcessorInterface = p_pickupProcessorInterface
     while(true,
@@ -97,7 +97,7 @@ PickupBehavior__m_doPickup_1__pO := method(this, p_pickupProcessorInterface,
     return 0
     0
 )
-PickupBehavior__m_doPickupLayer_1__pO := method(this, p_pickupLayerInterface,
+PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface := method(this, p_pickupLayerInterface,
     l_pickupLayerInterface := 0; l_pickedUpLayerInterfaceFactoryInterface := 0; l_pickedUpLayerType := 0; l_pickedUpLayerTypeFactory := 0; l_collidableDestroyableDamageableLayer := 0; l_pickupProcessorInterface := 0; l_e := 0; l_commonStrings := 0
     l_pickupLayerInterface = p_pickupLayerInterface
     while(true,
@@ -108,19 +108,19 @@ PickupBehavior__m_doPickupLayer_1__pO := method(this, p_pickupLayerInterface,
         l_pickedUpLayerTypeFactory = PickedUpLayerTypeFactory__s_getInstance_0()
         if(jexc != 0, break)
         if(if((if((if((if(l_pickedUpLayerType == jgetf_BEAM(l_pickedUpLayerTypeFactory), 1, 0) != 0) or (if(l_pickedUpLayerType == jgetf_MINE(l_pickedUpLayerTypeFactory), 1, 0) != 0), 1, 0) != 0) or (if(l_pickedUpLayerType == jgetf_PROJECTILE(l_pickedUpLayerTypeFactory), 1, 0) != 0), 1, 0) != 0) or (if(l_pickedUpLayerType == jgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory), 1, 0) != 0), 1, 0) != 0,
-            jm_add_1__hO(this, l_pickedUpLayerInterfaceFactoryInterface)
+            jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface)
             if(jexc != 0, break)
         ,
             if(if(jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface) == jgetf_PART(l_pickedUpLayerTypeFactory), 1, 0) != 0,
                 l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this)
-                jm_addPart_1__hO(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
+                jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
                 if(jexc != 0, break)
             ,
                 if(if(l_pickedUpLayerType == jgetf_NONE(l_pickedUpLayerTypeFactory), 1, 0) != 0,
                     nil
                 ,
                     l_pickupProcessorInterface = l_pickedUpLayerInterfaceFactoryInterface
-                    jm_doPickup_1__hO(this, l_pickupProcessorInterface)
+                    jm_doPickup_1__hO__xPickupProcessorInterface(this, l_pickupProcessorInterface)
                     if(jexc != 0, break)
                 )
             )
@@ -141,17 +141,17 @@ PickupBehavior__m_doPickupLayer_1__pO := method(this, p_pickupLayerInterface,
     return 0
     0
 )
-PickupBehavior__m_add_1__pO := method(this, p_countedPickedUpLayerInterfaceFactoryInterface,
+PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface := method(this, p_countedPickedUpLayerInterfaceFactoryInterface,
     l_countedPickedUpLayerInterfaceFactoryInterface := 0; l_partIndex := 0
     l_countedPickedUpLayerInterfaceFactoryInterface = p_countedPickedUpLayerInterfaceFactoryInterface
     l_partIndex = ji(jm_getId_0(l_countedPickedUpLayerInterfaceFactoryInterface) + PickupBehavior__uget_countedIndex(this))
     if(jexc != 0, return 0)
-    jm_addAt_2__hOI(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex)
+    jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex)
     if(jexc != 0, return 0)
     return 0
     0
 )
-PickupBehavior__m_addAt_2__pOI := method(this, p_countedPickedUpLayerInterfaceFactoryInterface, p_partIndex,
+PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int := method(this, p_countedPickedUpLayerInterfaceFactoryInterface, p_partIndex,
     l_countedPickedUpLayerInterfaceFactoryInterface := 0; l_partIndex := 0; l_collidableDestroyableDamageableLayer := 0; l_countedLayerInterfaceFactory := 0
     l_countedPickedUpLayerInterfaceFactoryInterface = p_countedPickedUpLayerInterfaceFactoryInterface
     l_partIndex = p_partIndex
@@ -163,8 +163,8 @@ PickupBehavior__m_addAt_2__pOI := method(this, p_countedPickedUpLayerInterfaceFa
     return 0
     0
 )
-PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA := method(this, p_pickedUpLayerTypeArray,
-    l_pickedUpLayerTypeArray := 0; l_collidableDestroyableDamageableLayer := 0; l_partInterfaceArray := 0; l_size := 0; l_nextCountedLayerInterfaceFactory := 0; l_countedPickedUpLayerInterfaceFactory := 0; l_index := 0; jfirst_N74677 := 0; l_index2 := 0; jfirst_N74775 := 0
+PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA := method(this, p_pickedUpLayerTypeArray,
+    l_pickedUpLayerTypeArray := 0; l_collidableDestroyableDamageableLayer := 0; l_partInterfaceArray := 0; l_size := 0; l_nextCountedLayerInterfaceFactory := 0; l_countedPickedUpLayerInterfaceFactory := 0; l_index := 0; jfirst_N74692 := 0; l_index2 := 0; jfirst_N74790 := 0
     l_pickedUpLayerTypeArray = p_pickedUpLayerTypeArray
     l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this)
     l_partInterfaceArray = jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer)
@@ -173,19 +173,19 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA := method(
     l_nextCountedLayerInterfaceFactory = 0
     l_countedPickedUpLayerInterfaceFactory = 0
     l_index = PickupBehavior__uget_countedIndex(this)
-    jfirst_N74677 = 1
+    jfirst_N74692 = 1
     while(true,
-        if((jfirst_N74677 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N74677 = 0
+        if((jfirst_N74692 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N74692 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_nextCountedLayerInterfaceFactory = jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index)
         if(jexc != 0, break)
         l_countedPickedUpLayerInterfaceFactory = jm_getCountedPickedUpLayerInterfaceFactory_0(l_nextCountedLayerInterfaceFactory)
         if(jexc != 0, break)
         l_index2 = jr_alen(l_pickedUpLayerTypeArray)
-        jfirst_N74775 = 1
+        jfirst_N74790 = 1
         while(true,
-            jfirst_N74775 = 0
+            jfirst_N74790 = 0
             if((if((l_index2 = ji(l_index2 - 1)) >= 0, 1, 0) != 0) not, break)
             if(if(jm_getPickedUpLayerType_0(l_countedPickedUpLayerInterfaceFactory) == jr_aget(l_pickedUpLayerTypeArray, l_index2), 1, 0) != 0, if(if(jm_getTotal_0(l_nextCountedLayerInterfaceFactory) > 0, 1, 0) != 0, return l_nextCountedLayerInterfaceFactory))
         )
@@ -197,7 +197,7 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA := method(
     0
 )
 PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI := method(this, p_slotIndex,
-    l_slotIndex := 0; l_currentSlot := 0; l_collidableDestroyableDamageableLayer := 0; l_partInterfaceArray := 0; l_size := 0; l_nextCountedLayerInterfaceFactory := 0; l_index := 0; jfirst_N75310 := 0
+    l_slotIndex := 0; l_currentSlot := 0; l_collidableDestroyableDamageableLayer := 0; l_partInterfaceArray := 0; l_size := 0; l_nextCountedLayerInterfaceFactory := 0; l_index := 0; jfirst_N75325 := 0
     l_slotIndex = p_slotIndex
     l_currentSlot = 0
     l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this)
@@ -206,10 +206,10 @@ PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI := method(this, p
     l_size = jr_alen(l_partInterfaceArray)
     l_nextCountedLayerInterfaceFactory = 0
     l_index = PickupBehavior__uget_countedIndex(this)
-    jfirst_N75310 = 1
+    jfirst_N75325 = 1
     while(true,
-        if((jfirst_N75310 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N75310 = 0
+        if((jfirst_N75325 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N75325 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_nextCountedLayerInterfaceFactory = jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index)
         if(jexc != 0, break)

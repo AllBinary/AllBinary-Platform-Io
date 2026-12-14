@@ -50,7 +50,7 @@ BasicArrayList__new_1 := method(p_objectArray,
     return this
     0
 )
-BasicArrayList__m_addAt_2__pIO := method(this, p_index, p_element,
+BasicArrayList__m_addAt_2__pIO__xint_Any := method(this, p_index, p_element,
     l_index := 0; l_element := 0; l_stringBuffer := 0
     l_index = p_index
     l_element = p_element
@@ -78,7 +78,7 @@ BasicArrayList__m_addAt_2__pIO := method(this, p_index, p_element,
     return 0
     0
 )
-BasicArrayList__m_add_1__pO := method(this, p_anyType,
+BasicArrayList__m_add_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     jm_ensureCapacity_1__hI(this, ji(BasicArrayList__uget_currentIndex(this) + 1))
@@ -119,7 +119,7 @@ BasicArrayList__m_removeAt_1__pI := method(this, p_index,
     return 0
     0
 )
-BasicArrayList__m_remove_1__pO := method(this, p_anyType,
+BasicArrayList__m_remove_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0; l_index := 0; jfirst_N69308 := 0; l_numMoved := 0; jfirst_N68906 := 0
     l_anyType = p_anyType
     if(if(l_anyType == 0, 1, 0) != 0,
@@ -165,7 +165,7 @@ BasicArrayList__m_remove_1__pO := method(this, p_anyType,
     return 0
     0
 )
-BasicArrayList__m_removeAll2_1__pO := method(this, p_list,
+BasicArrayList__m_removeAll2_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0; l_result := 0; l_size := 0; l_index := 0; jfirst_N69795 := 0
     l_list = p_list
     l_result = 1
@@ -188,7 +188,7 @@ BasicArrayList__m_removeAll2_1__pO := method(this, p_list,
     return 0
     0
 )
-BasicArrayList__m_addAll2_1__pO := method(this, p_list,
+BasicArrayList__m_addAll2_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0; l_listSize := 0; l_index := 0; jfirst_N70110 := 0
     l_list = p_list
     jm_ensureCapacity_1__hU(this, ji(BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list)))
@@ -208,7 +208,7 @@ BasicArrayList__m_addAll2_1__pO := method(this, p_list,
     return 0
     0
 )
-BasicArrayList__m_addAllList_1__pO := method(this, p_list,
+BasicArrayList__m_addAllList_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0; l_newObjectArray := 0
     l_list = p_list
     l_newObjectArray = jm_toArray_0(l_list)
@@ -217,7 +217,7 @@ BasicArrayList__m_addAllList_1__pO := method(this, p_list,
     return 0
     0
 )
-BasicArrayList__m_addAll_1__pA := method(this, p_newObjectArray,
+BasicArrayList__m_addAll_1__pA__xAnyA := method(this, p_newObjectArray,
     l_newObjectArray := 0; l_numSize := 0
     l_newObjectArray = p_newObjectArray
     l_numSize = jr_alen(l_newObjectArray)
@@ -253,7 +253,7 @@ BasicArrayList__m_trimToSize_0 := method(this,
     return 0
     0
 )
-BasicArrayList__m_indexOf_1__pO := method(this, p_anyType,
+BasicArrayList__m_indexOf_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0; l_i := 0; jfirst_N71421 := 0; jfirst_N71272 := 0
     l_anyType = p_anyType
     if(if(l_anyType == 0, 1, 0) != 0,
@@ -281,7 +281,7 @@ BasicArrayList__m_indexOf_1__pO := method(this, p_anyType,
     return 0
     0
 )
-BasicArrayList__m_lastIndexOf_1__pO := method(this, p_anyType,
+BasicArrayList__m_lastIndexOf_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0; l_i := 0; jfirst_N71814 := 0; jfirst_N71656 := 0
     l_anyType = p_anyType
     if(if(l_anyType == 0, 1, 0) != 0,
@@ -330,7 +330,7 @@ BasicArrayList__m_get_1__pI := method(this, p_index,
     return 0
     0
 )
-BasicArrayList__m_set_2__pIO := method(this, p_index, p_element,
+BasicArrayList__m_set_2__pIO__xint_Any := method(this, p_index, p_element,
     l_index := 0; l_element := 0; l_stringBuffer := 0; l_oldValue := 0
     l_index = p_index
     l_element = p_element
@@ -382,10 +382,10 @@ BasicArrayList__m_isEmpty_0 := method(this,
     return 0
     0
 )
-BasicArrayList__m_contains_1__pO := method(this, p_anyType,
+BasicArrayList__m_contains_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
-    return if(jm_indexOf_1__hO(this, l_anyType) >= 0, 1, 0)
+    return if(jm_indexOf_1__hO__xAny(this, l_anyType) >= 0, 1, 0)
     return 0
     0
 )
@@ -394,7 +394,7 @@ BasicArrayList__m_toArray_0 := method(this,
     return 0
     0
 )
-BasicArrayList__m_toArrayType_1__pA := method(this, p_objectArray,
+BasicArrayList__m_toArrayType_1__pA__xAnyA := method(this, p_objectArray,
     l_objectArray := 0
     l_objectArray = p_objectArray
     if(if(jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this), 1, 0) != 0, return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classNameOf(l_objectArray)))
@@ -423,7 +423,7 @@ BasicArrayList__m_clone_0 := method(this,
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_anyType = jr_aget(BasicArrayList__uget_objectArray(this), l_index)
         if(jexc != 0, break)
-        jm_add_1__hO(l_list, l_anyType)
+        jm_add_1__hO__xAny(l_list, l_anyType)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

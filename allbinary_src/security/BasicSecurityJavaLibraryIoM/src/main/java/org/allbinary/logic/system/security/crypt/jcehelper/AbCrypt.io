@@ -58,7 +58,7 @@ AbCrypt__m_init_1__pS := method(this, p_keyAsString,
     if(jexc != 0, return 0)
     while(true,
         while(true,
-            Security__s_addProvider_1__hO(BouncyCastleProvider__new_0())
+            Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0())
             if(jexc != 0, break)
             break
         )
@@ -75,7 +75,7 @@ AbCrypt__m_init_1__pS := method(this, p_keyAsString,
         if(jexc != 0, break)
         l_keyFactory = SecretKeyFactory__s_getInstance_1__hS(AbCrypt__uget_algorithm(this))
         if(jexc != 0, break)
-        l_secretKey = jm_generateSecret_1__hO(l_keyFactory, l_keySpec)
+        l_secretKey = jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec)
         if(jexc != 0, break)
         l_cipher = Cipher__s_getInstance_1__hS(AbCrypt__uget_algorithm(this))
         if(jexc != 0, break)
@@ -93,7 +93,7 @@ AbCrypt__m_init_1__pS := method(this, p_keyAsString,
     return 0
     0
 )
-AbCrypt__m_encrypt_1__pA := method(this, p_array,
+AbCrypt__m_encrypt_1__pA__xbyteA := method(this, p_array,
     l_array := 0; l_e := 0
     l_array = p_array
     while(true,
@@ -111,7 +111,7 @@ AbCrypt__m_encrypt_1__pA := method(this, p_array,
     return 0
     0
 )
-AbCrypt__m_decrypt_1__pA := method(this, p_array,
+AbCrypt__m_decrypt_1__pA__xbyteA := method(this, p_array,
     l_array := 0; l_e := 0
     l_array = p_array
     while(true,

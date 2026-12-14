@@ -61,7 +61,7 @@ PointsUtil__s_getInstance_0 := method(
     return 0
     0
 )
-PointsUtil__m_adjustXY_3__pAII := method(this, p_points, p_x, p_y,
+PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int := method(this, p_points, p_x, p_y,
     l_points := 0; l_x := 0; l_y := 0; l_size := 0; l_newPoints := 0; l_index := 0; jfirst_N66026 := 0; l_size2 := 0; l_index2 := 0; jfirst_N66152 := 0
     l_points = p_points
     l_x = p_x
@@ -104,7 +104,7 @@ PointsUtil__m_adjustXY_3__pAII := method(this, p_points, p_x, p_y,
     return 0
     0
 )
-PointsUtil__m_adjust_2__pAI := method(this, p_points, p_both,
+PointsUtil__m_adjust_2__pAI__xintAA_int := method(this, p_points, p_both,
     l_points := 0; l_both := 0
     l_points = p_points
     l_both = p_both
@@ -112,7 +112,7 @@ PointsUtil__m_adjust_2__pAI := method(this, p_points, p_both,
     return 0
     0
 )
-PointsUtil__m_adjust_3__pAII := method(this, p_points, p_x, p_y,
+PointsUtil__m_adjust_3__pAII__xintAA_int_int := method(this, p_points, p_x, p_y,
     l_points := 0; l_x := 0; l_y := 0; l_newPoints := 0; l_index2 := 0; jfirst_N67001 := 0
     l_points = p_points
     l_x = p_x

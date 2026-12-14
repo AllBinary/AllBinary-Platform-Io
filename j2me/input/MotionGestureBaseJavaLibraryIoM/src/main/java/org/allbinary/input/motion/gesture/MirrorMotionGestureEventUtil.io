@@ -59,7 +59,7 @@ MirrorMotionGestureEventUtil__new_0 := method(
     return this
     0
 )
-MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI := method(this, p_motionGestureEvent, p_halfWidth,
+MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int := method(this, p_motionGestureEvent, p_halfWidth,
     l_motionGestureEvent := 0; l_halfWidth := 0; l_event := 0; l_previousNewX := 0; l_currentNewX := 0; l_pointFactory := 0; l_mirroredPreviousPoint := 0; l_mirroredCurrentPoint := 0
     l_motionGestureEvent = p_motionGestureEvent
     l_halfWidth = p_halfWidth
@@ -75,9 +75,9 @@ MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI := method(this, p_motionGe
     if(jexc != 0, return 0)
     l_mirroredCurrentPoint = jm_createXY_2__hII(l_pointFactory, l_currentNewX, jm_getY_0(jm_getCurrentPoint_0(l_motionGestureEvent)))
     if(jexc != 0, return 0)
-    jm_setPreviousPoint_1__hO(l_event, l_mirroredPreviousPoint)
+    jm_setPreviousPoint_1__hO__xGPoint(l_event, l_mirroredPreviousPoint)
     if(jexc != 0, return 0)
-    jm_setCurrentPoint_1__hO(l_event, l_mirroredCurrentPoint)
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_mirroredCurrentPoint)
     if(jexc != 0, return 0)
     return l_event
     return 0

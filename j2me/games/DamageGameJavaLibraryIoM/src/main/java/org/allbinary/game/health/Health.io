@@ -205,7 +205,7 @@ Health__m_getHealth_0 := method(this,
     return 0
     0
 )
-Health__m_addListener_1__pO := method(this, p_healthGraphic,
+Health__m_addListener_1__pO__xHealthListenerInterface := method(this, p_healthGraphic,
     l_healthGraphic := 0
     l_healthGraphic = p_healthGraphic
     Health__uset_healthListenerInterface(this, l_healthGraphic)

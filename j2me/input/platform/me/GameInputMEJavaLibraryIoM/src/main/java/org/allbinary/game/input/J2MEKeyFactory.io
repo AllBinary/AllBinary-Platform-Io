@@ -82,7 +82,7 @@ J2MEKeyFactory__m_init_0 := method(this,
     return 0
     0
 )
-J2MEKeyFactory__m_isSubmission_1__pO := method(this, p_input,
+J2MEKeyFactory__m_isSubmission_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
     if(if(l_input == jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this)), 1, 0) != 0, return 1)
@@ -90,7 +90,7 @@ J2MEKeyFactory__m_isSubmission_1__pO := method(this, p_input,
     return 0
     0
 )
-J2MEKeyFactory__m_isDelete_1__pO := method(this, p_input,
+J2MEKeyFactory__m_isDelete_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
     if(if(l_input == jgetf_GAME_D(J2MEKeyFactory__uget_gameKeyFactory(this)), 1, 0) != 0, return 1)
@@ -98,14 +98,14 @@ J2MEKeyFactory__m_isDelete_1__pO := method(this, p_input,
     return 0
     0
 )
-J2MEKeyFactory__m_isBackSpace_1__pO := method(this, p_input,
+J2MEKeyFactory__m_isBackSpace_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
     return 0
     return 0
     0
 )
-J2MEKeyFactory__m_isUp_1__pO := method(this, p_input,
+J2MEKeyFactory__m_isUp_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
     if(if(l_input == jgetf_UP(J2MEKeyFactory__uget_gameKeyFactory(this)), 1, 0) != 0, return 1)
@@ -113,7 +113,7 @@ J2MEKeyFactory__m_isUp_1__pO := method(this, p_input,
     return 0
     0
 )
-J2MEKeyFactory__m_isDown_1__pO := method(this, p_input,
+J2MEKeyFactory__m_isDown_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
     if(if(l_input == jgetf_DOWN(J2MEKeyFactory__uget_gameKeyFactory(this)), 1, 0) != 0, return 1)
@@ -121,7 +121,7 @@ J2MEKeyFactory__m_isDown_1__pO := method(this, p_input,
     return 0
     0
 )
-J2MEKeyFactory__m_isLeft_1__pO := method(this, p_input,
+J2MEKeyFactory__m_isLeft_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
     if(if(l_input == jgetf_LEFT(J2MEKeyFactory__uget_gameKeyFactory(this)), 1, 0) != 0, return 1)
@@ -129,7 +129,7 @@ J2MEKeyFactory__m_isLeft_1__pO := method(this, p_input,
     return 0
     0
 )
-J2MEKeyFactory__m_isRight_1__pO := method(this, p_input,
+J2MEKeyFactory__m_isRight_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
     if(if(l_input == jgetf_RIGHT(J2MEKeyFactory__uget_gameKeyFactory(this)), 1, 0) != 0, return 1)
@@ -137,7 +137,7 @@ J2MEKeyFactory__m_isRight_1__pO := method(this, p_input,
     return 0
     0
 )
-J2MEKeyFactory__m_isEnter_1__pO := method(this, p_input,
+J2MEKeyFactory__m_isEnter_1__pO__xInput := method(this, p_input,
     l_input := 0
     l_input = p_input
     if(if(l_input == jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this)), 1, 0) != 0, return 1)

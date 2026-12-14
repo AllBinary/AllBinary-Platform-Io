@@ -62,7 +62,7 @@ ByteUtil__new_0 := method(
     return this
     0
 )
-ByteUtil__m_xor_2__pAI := method(this, p_array, p_mask,
+ByteUtil__m_xor_2__pAI__xbyteA_byte := method(this, p_array, p_mask,
     l_array := 0; l_mask := 0; l_bytes := 0; l_size := 0; l_index := 0; l_currentByte := 0
     l_array = p_array
     l_mask = p_mask
@@ -83,7 +83,7 @@ ByteUtil__m_xor_2__pAI := method(this, p_array, p_mask,
     return 0
     0
 )
-ByteUtil__m_not_1__pA := method(this, p_array,
+ByteUtil__m_not_1__pA__xbyteA := method(this, p_array,
     l_array := 0; l_bytes := 0; l_size := 0; l_index := 0
     l_array = p_array
     l_bytes = jr_newArray(jr_alen(l_array))
@@ -100,7 +100,7 @@ ByteUtil__m_not_1__pA := method(this, p_array,
     return 0
     0
 )
-ByteUtil__m_xorByte_2__pAI := method(this, p_array, p_index,
+ByteUtil__m_xorByte_2__pAI__xbyteA_int := method(this, p_array, p_index,
     l_array := 0; l_index := 0; l_mask := 0
     l_array = p_array
     l_index = p_index
@@ -117,7 +117,7 @@ ByteUtil__m_xorByte_2__pAI := method(this, p_array, p_index,
     return 0
     0
 )
-ByteUtil__m_compare_2__pAA := method(this, p_newByteArray, p_oldByteArray,
+ByteUtil__m_compare_2__pAA__xbyteA_byteA := method(this, p_newByteArray, p_oldByteArray,
     l_newByteArray := 0; l_oldByteArray := 0; l_size := 0; l_index := 0; jfirst_N67088 := 0
     l_newByteArray = p_newByteArray
     l_oldByteArray = p_oldByteArray
@@ -140,7 +140,7 @@ ByteUtil__m_compare_2__pAA := method(this, p_newByteArray, p_oldByteArray,
     return 0
     0
 )
-ByteUtil__m_compareWithStats_4__pAIAA := method(this, p_newByteArray, p_newSize, p_oldByteArray, p_stats,
+ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA := method(this, p_newByteArray, p_newSize, p_oldByteArray, p_stats,
     l_newByteArray := 0; l_newSize := 0; l_oldByteArray := 0; l_stats := 0; l_size := 0; l_index := 0; jfirst_N67576 := 0
     l_newByteArray = p_newByteArray
     l_newSize = p_newSize

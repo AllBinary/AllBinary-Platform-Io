@@ -64,7 +64,7 @@ AlwaysRepaintBehavior__s_getInstance_0 := method(
     return 0
     0
 )
-AlwaysRepaintBehavior__m_repaint_1__pO := method(this, p_canvas,
+AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas := method(this, p_canvas,
     l_canvas := 0; l_features := 0; l_openGLFeatureFactory := 0; l_thread := 0
     l_canvas = p_canvas
     l_features = Features__s_getInstance_0()
@@ -83,7 +83,7 @@ AlwaysRepaintBehavior__m_repaint_1__pO := method(this, p_canvas,
     return 0
     0
 )
-AlwaysRepaintBehavior__m_onChangeRepaint_1__pO := method(this, p_canvas,
+AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas := method(this, p_canvas,
     l_canvas := 0
     l_canvas = p_canvas
     return 0

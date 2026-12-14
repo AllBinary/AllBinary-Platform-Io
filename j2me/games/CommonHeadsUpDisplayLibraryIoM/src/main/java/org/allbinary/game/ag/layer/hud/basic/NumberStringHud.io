@@ -64,14 +64,14 @@ NumberStringHud__new_6 := method(p_prependString, p_max, p_location, p_direction
     return this
     0
 )
-NumberStringHud__m_updateMeasurement_1__pO := method(this, p_graphics,
+NumberStringHud__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if(jexc != 0, return 0)
-    NumberStringHud__uset_offset(this, ji(jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO(l_font)))
+    NumberStringHud__uset_offset(this, ji(jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)))
     if(jexc != 0, return 0)
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
@@ -109,7 +109,7 @@ NumberStringHud__m_reduce_1__pI := method(this, p_value,
     return 0
     0
 )
-NumberStringHud__m_paint_1__pO := method(this, p_graphics,
+NumberStringHud__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, NumberStringHud__uget_PREPEND_STRING(this), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(this)), NumberStringHud__uget_valueString(this), 0, NumberStringHud__uget_valueTotalDigits(this), NumberStringHud__uget_offset(this))
@@ -117,12 +117,12 @@ NumberStringHud__m_paint_1__pO := method(this, p_graphics,
     return 0
     0
 )
-NumberStringHud__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0; l_charArray := 0; l_len := 0; l_charArray2 := 0; l_len2 := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(NumberStringHud__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(NumberStringHud__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     l_charArray = NumberStringHud__uget_PREPEND_STRING(this)
     l_len = jr_alen(NumberStringHud__uget_PREPEND_STRING(this))
@@ -137,7 +137,7 @@ NumberStringHud__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
     return 0
     0
 )
-NumberStringHud__m_paintThreed_1__pO := method(this, p_graphics,
+NumberStringHud__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

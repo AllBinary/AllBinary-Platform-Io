@@ -57,7 +57,7 @@ GameAdStateFactory__m_getCurrentInstance_0 := method(this,
     return 0
     0
 )
-GameAdStateFactory__m_getInstanceForApp_1__pO := method(this, p_softwareInformation,
+GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation := method(this, p_softwareInformation,
     l_softwareInformation := 0
     l_softwareInformation = p_softwareInformation
     GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0))

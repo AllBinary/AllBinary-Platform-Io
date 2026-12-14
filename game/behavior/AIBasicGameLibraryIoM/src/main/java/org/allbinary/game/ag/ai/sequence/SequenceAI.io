@@ -61,10 +61,10 @@ SequenceAI__new_3 := method(p_artificialIntelligenceInterfaceArray, p_ownerLayer
     return this
     0
 )
-SequenceAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager)
+    jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager)
     if(jexc != 0, return 0)
     return 0
     0

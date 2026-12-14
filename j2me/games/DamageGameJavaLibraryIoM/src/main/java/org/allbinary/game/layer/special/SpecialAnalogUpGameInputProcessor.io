@@ -45,7 +45,7 @@ SpecialAnalogUpGameInputProcessor__new_1 := method(p_collidableDestroyableDamage
     return this
     0
 )
-SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI := method(this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue,
+SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int := method(this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue,
     l_allbinaryLayerManager := 0; l_gameKeyEvent := 0; l_yAnalogValue := 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent

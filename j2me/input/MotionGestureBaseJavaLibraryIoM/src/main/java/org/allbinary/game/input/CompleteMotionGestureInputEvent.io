@@ -44,7 +44,7 @@ CompleteMotionGestureInputEvent__init_2 := method(this, p_name, p_motionGestureI
     jm_setName_1__hS(this, l_name)
     if(jexc != 0, return 0)
     while(true,
-        jm_setMotionGestureInput_1__hO(this, l_motionGestureInput)
+        jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput)
         if(jexc != 0, break)
         break
     )
@@ -81,7 +81,7 @@ CompleteMotionGestureInputEvent__m_getName_0 := method(this,
     return 0
     0
 )
-CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO := method(this, p_motionGestureInput,
+CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput := method(this, p_motionGestureInput,
     l_motionGestureInput := 0
     l_motionGestureInput = p_motionGestureInput
     CompleteMotionGestureInputEvent__uset_motionGestureInput(this, l_motionGestureInput)

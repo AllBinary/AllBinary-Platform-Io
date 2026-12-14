@@ -61,32 +61,24 @@ InGameMenuBehavior__s_getInstance_0 := method(
     return 0
     0
 )
-InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO := method(this, p_allBinaryGameCanvas, p_displayChangeEvent,
+InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent := method(this, p_allBinaryGameCanvas, p_displayChangeEvent,
     l_allBinaryGameCanvas := 0; l_displayChangeEvent := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     l_displayChangeEvent = p_displayChangeEvent
-    jm_updateMenuFromEvent_1__hO(l_allBinaryGameCanvas, l_displayChangeEvent)
+    jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(l_allBinaryGameCanvas, l_displayChangeEvent)
     if(jexc != 0, return 0)
     return 0
     0
 )
-InGameMenuBehavior__m_initSpecialPaint_1__pO := method(this, p_allBinaryGameCanvas,
+InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
-    jm_setNonBotPaintableP_1__hO(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas))
+    jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas))
     if(jexc != 0, return 0)
     return 0
     0
 )
-InGameMenuBehavior__m_initMenu_1__pO := method(this, p_allBinaryGameCanvas,
-    l_allBinaryGameCanvas := 0
-    l_allBinaryGameCanvas = p_allBinaryGameCanvas
-    jm_initMenu2_0(l_allBinaryGameCanvas)
-    if(jexc != 0, return 0)
-    return 0
-    0
-)
-InGameMenuBehavior__m_updateMenu_1__pO := method(this, p_allBinaryGameCanvas,
+InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     jm_initMenu2_0(l_allBinaryGameCanvas)
@@ -94,7 +86,15 @@ InGameMenuBehavior__m_updateMenu_1__pO := method(this, p_allBinaryGameCanvas,
     return 0
     0
 )
-InGameMenuBehavior__m_popupMenu_1__pO := method(this, p_allBinaryGameCanvas,
+InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
+    l_allBinaryGameCanvas := 0
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas
+    jm_initMenu2_0(l_allBinaryGameCanvas)
+    if(jexc != 0, return 0)
+    return 0
+    0
+)
+InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     jm_popupMenu2_0(l_allBinaryGameCanvas)
@@ -102,7 +102,7 @@ InGameMenuBehavior__m_popupMenu_1__pO := method(this, p_allBinaryGameCanvas,
     return 0
     0
 )
-InGameMenuBehavior__m_closeMenu_1__pO := method(this, p_allBinaryGameCanvas,
+InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas := method(this, p_allBinaryGameCanvas,
     l_allBinaryGameCanvas := 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     jm_closeMenu2_0(l_allBinaryGameCanvas)

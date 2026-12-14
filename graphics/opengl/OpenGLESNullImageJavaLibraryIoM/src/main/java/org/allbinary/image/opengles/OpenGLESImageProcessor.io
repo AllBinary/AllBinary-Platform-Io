@@ -61,7 +61,7 @@ OpenGLESImageProcessor__s_getInstance_0 := method(
     return 0
     0
 )
-OpenGLESImageProcessor__m_translate_3__pODD := method(this, p_gl, p_translateX, p_translateY,
+OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float := method(this, p_gl, p_translateX, p_translateY,
     l_gl := 0; l_translateX := 0; l_translateY := 0
     l_gl = p_gl
     l_translateX = p_translateX
@@ -69,14 +69,14 @@ OpenGLESImageProcessor__m_translate_3__pODD := method(this, p_gl, p_translateX, 
     return 0
     0
 )
-OpenGLESImageProcessor__m_rotate_2__pOD := method(this, p_gl, p_angle,
+OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float := method(this, p_gl, p_angle,
     l_gl := 0; l_angle := 0
     l_gl = p_gl
     l_angle = p_angle
     return 0
     0
 )
-OpenGLESImageProcessor__m_scale_3__pODD := method(this, p_gl, p_scaleX, p_scaleY,
+OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float := method(this, p_gl, p_scaleX, p_scaleY,
     l_gl := 0; l_scaleX := 0; l_scaleY := 0
     l_gl = p_gl
     l_scaleX = p_scaleX
@@ -84,7 +84,7 @@ OpenGLESImageProcessor__m_scale_3__pODD := method(this, p_gl, p_scaleX, p_scaleY
     return 0
     0
 )
-OpenGLESImageProcessor__m_colorMask_5__pODDDD := method(this, p_gl, p_red, p_green, p_blue, p_alpha,
+OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float := method(this, p_gl, p_red, p_green, p_blue, p_alpha,
     l_gl := 0; l_red := 0; l_green := 0; l_blue := 0; l_alpha := 0
     l_gl = p_gl
     l_red = p_red

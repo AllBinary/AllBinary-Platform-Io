@@ -43,7 +43,7 @@ AllCommandsVisitor__new_0 := method(
     return this
     0
 )
-AllCommandsVisitor__m_visit_1__pO := method(this, p_anyType,
+AllCommandsVisitor__m_visit_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     return jgetf_TRUE(BooleanFactory__s_getInstance_0())

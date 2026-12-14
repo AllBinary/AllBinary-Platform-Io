@@ -42,7 +42,7 @@ VelocityBehaviorBase__new_0 := method(
     return this
     0
 )
-VelocityBehaviorBase__m_reduce_3__pOII := method(this, p_velocityProperties, p_nominator, p_denominator,
+VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int := method(this, p_velocityProperties, p_nominator, p_denominator,
     l_velocityProperties := 0; l_nominator := 0; l_denominator := 0
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator
@@ -50,7 +50,7 @@ VelocityBehaviorBase__m_reduce_3__pOII := method(this, p_velocityProperties, p_n
     return 0
     0
 )
-VelocityBehaviorBase__m_reduceX_3__pOII := method(this, p_velocityProperties, p_nominator, p_denominator,
+VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int := method(this, p_velocityProperties, p_nominator, p_denominator,
     l_velocityProperties := 0; l_nominator := 0; l_denominator := 0
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator
@@ -58,7 +58,7 @@ VelocityBehaviorBase__m_reduceX_3__pOII := method(this, p_velocityProperties, p_
     return 0
     0
 )
-VelocityBehaviorBase__m_reduceY_3__pOII := method(this, p_velocityProperties, p_nominator, p_denominator,
+VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int := method(this, p_velocityProperties, p_nominator, p_denominator,
     l_velocityProperties := 0; l_nominator := 0; l_denominator := 0
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator

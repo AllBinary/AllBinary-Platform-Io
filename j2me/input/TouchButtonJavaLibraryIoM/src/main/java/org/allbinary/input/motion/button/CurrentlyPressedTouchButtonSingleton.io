@@ -77,10 +77,10 @@ CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI := method(this, p_index,
     return 0
     0
 )
-CurrentlyPressedTouchButtonSingleton__m_remove_1__pO := method(this, p_touchButtonInput,
+CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput := method(this, p_touchButtonInput,
     l_touchButtonInput := 0
     l_touchButtonInput = p_touchButtonInput
-    return jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+    return jm_remove_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
     return 0
     0
 )
@@ -91,17 +91,17 @@ CurrentlyPressedTouchButtonSingleton__m_get_1__pI := method(this, p_index,
     return 0
     0
 )
-CurrentlyPressedTouchButtonSingleton__m_contains_1__pO := method(this, p_touchButtonInput,
+CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput := method(this, p_touchButtonInput,
     l_touchButtonInput := 0
     l_touchButtonInput = p_touchButtonInput
-    return jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+    return jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
     return 0
     0
 )
-CurrentlyPressedTouchButtonSingleton__m_add_1__pO := method(this, p_touchButtonInput,
+CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput := method(this, p_touchButtonInput,
     l_touchButtonInput := 0
     l_touchButtonInput = p_touchButtonInput
-    jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+    jm_add_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
     if(jexc != 0, return 0)
     return 0
     0

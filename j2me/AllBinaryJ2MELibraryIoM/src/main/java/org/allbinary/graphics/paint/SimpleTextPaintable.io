@@ -61,7 +61,7 @@ SimpleTextPaintable__new_2 := method(p_text, p_basicColor,
     return this
     0
 )
-SimpleTextPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -75,10 +75,10 @@ SimpleTextPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
     return 0
     0
 )
-SimpleTextPaintable__m_paint_1__pO := method(this, p_graphics,
+SimpleTextPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_width := 0
     l_graphics = p_graphics
-    jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     l_width = jr_aget(jm_getLast_0(SimpleTextPaintable__uget_displayInfoSingleton(this)), jgetf_WIDTH(SimpleTextPaintable__uget_displayInfoSingleton(this)))
     if(jexc != 0, return 0)
@@ -89,7 +89,7 @@ SimpleTextPaintable__m_paint_1__pO := method(this, p_graphics,
     return 0
     0
 )
-SimpleTextPaintable__m_setBasicColorP_1__pO := method(this, p_basicColor,
+SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0
     l_basicColor = p_basicColor
     SimpleTextPaintable__uset_basicColor(this, l_basicColor)

@@ -72,7 +72,7 @@ AboutPaintable__new_2 := method(p_info, p_developers,
     return this
     0
 )
-AboutPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+AboutPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0; l_infoSize := 0; l_index := 0; jfirst_N70383 := 0; l_size := 0; jfirst_N70593 := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -113,10 +113,10 @@ AboutPaintable__m_getPaintableArrayInstance_0 := method(this,
     return 0
     0
 )
-AboutPaintable__m_paint_1__pO := method(this, p_graphics,
+AboutPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_halfWidth := 0; l_infoSize := 0; l_index := 0; jfirst_N71124 := 0; l_size := 0; jfirst_N71377 := 0
     l_graphics = p_graphics
-    jm_process_1__hO(AboutPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     l_halfWidth = jm_getLastHalfWidth_0(AboutPaintable__uget_displayInfoSingleton(this))
     if(jexc != 0, return 0)

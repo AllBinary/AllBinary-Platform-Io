@@ -48,7 +48,7 @@ LastKeyAIVisitor__new_0 := method(
     return this
     0
 )
-LastKeyAIVisitor__m_visit_1__pO := method(this, p_anyType,
+LastKeyAIVisitor__m_visit_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0; l_basicAI := 0; l_key := 0; l_e := 0; l_commonStrings := 0
     l_anyType = p_anyType
     while(true,

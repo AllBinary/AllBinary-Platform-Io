@@ -47,13 +47,13 @@ VerticalItemIndexDx__new_1 := method(p_scrollCurrentSelectionForm,
     return this
     0
 )
-VerticalItemIndexDx__m_getDx_4__pIOII := method(this, p_index, p_item, p_dx, p_dy,
+VerticalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int := method(this, p_index, p_item, p_dx, p_dy,
     l_index := 0; l_item := 0; l_dx := 0; l_dy := 0
     l_index = p_index
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return jm_getXVerticalForm_4__hIOII(VerticalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy)
+    return jm_getXVerticalForm_4__hIOII__xint_ABCustomItem_int_int(VerticalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy)
     return 0
     0
 )

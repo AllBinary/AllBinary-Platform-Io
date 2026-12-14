@@ -65,7 +65,7 @@ StreamUtil__new_0 := method(
     return this
     0
 )
-StreamUtil__m_get_3__pOOA := method(this, p_inputStream, p_outputStream, p_buffer,
+StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA := method(this, p_inputStream, p_outputStream, p_buffer,
     l_inputStream := 0; l_outputStream := 0; l_buffer := 0; l_len := 0
     l_inputStream = p_inputStream
     l_outputStream = p_outputStream
@@ -87,7 +87,7 @@ StreamUtil__m_get_3__pOOA := method(this, p_inputStream, p_outputStream, p_buffe
     return 0
     0
 )
-StreamUtil__m_getByteArray_3__pOOA := method(this, p_inputStream, p_outputStream2, p_byteArray,
+StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA := method(this, p_inputStream, p_outputStream2, p_byteArray,
     l_inputStream := 0; l_outputStream2 := 0; l_byteArray := 0; l_outputStream := 0; l_e := 0; jsave_N69233 := 0
     l_inputStream = p_inputStream
     l_outputStream2 = p_outputStream2
@@ -107,14 +107,14 @@ StreamUtil__m_getByteArray_3__pOOA := method(this, p_inputStream, p_outputStream
     )
     jsave_N69233 = jexc
     jexc = 0
-    jm_close_1__hO(this, l_outputStream)
+    jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream)
     if(jexc != 0, return 0)
     if(jexc == 0, jexc = jsave_N69233)
     if(jexc != 0, return 0)
     return 0
     0
 )
-StreamUtil__m_close_1__pO := method(this, p_closeable,
+StreamUtil__m_close_1__pO__xCloseable := method(this, p_closeable,
     l_closeable := 0; l_e := 0; l_commonStrings := 0
     l_closeable = p_closeable
     while(true,

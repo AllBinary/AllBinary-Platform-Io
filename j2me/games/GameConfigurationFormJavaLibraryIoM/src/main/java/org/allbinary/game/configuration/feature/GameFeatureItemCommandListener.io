@@ -49,7 +49,7 @@ GameFeatureItemCommandListener__new_1 := method(p_gameOptionsForm,
     return this
     0
 )
-GameFeatureItemCommandListener__m_commandAction_2__pOO := method(this, p_command, p_item,
+GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem := method(this, p_command, p_item,
     l_command := 0; l_item := 0; l_itemLabel := 0; l_e := 0; l_commonStrings := 0
     l_command = p_command
     l_item = p_item

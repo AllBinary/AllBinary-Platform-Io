@@ -62,13 +62,13 @@ NoPlayerGameInput__new_0 := method(
     return this
     0
 )
-NoPlayerGameInput__m_onDownGameKeyEvent_1__pO := method(this, p_gameKeyEvent,
+NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     0
 )
-NoPlayerGameInput__m_onUpGameKeyEvent_1__pO := method(this, p_gameKeyEvent,
+NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0
     l_gameKeyEvent = p_gameKeyEvent
     return 0

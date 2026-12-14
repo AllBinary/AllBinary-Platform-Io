@@ -57,7 +57,7 @@ AdConfiguration__m_getValidAdSpots_0 := method(this,
     return 0
     0
 )
-AdConfiguration__m_process_1__pO := method(this, p_gameState,
+AdConfiguration__m_process_1__pO__xGameState := method(this, p_gameState,
     l_gameState := 0
     l_gameState = p_gameState
     return 0

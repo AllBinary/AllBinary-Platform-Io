@@ -66,7 +66,7 @@ RandomRotationFactory__s_getInstance_0 := method(
     return 0
     0
 )
-RandomRotationFactory__m_getInstanceList_2__pOI := method(this, p_vector, p_howMuch,
+RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int := method(this, p_vector, p_howMuch,
     l_vector := 0; l_howMuch := 0; l_graphicsPipe := 0
     l_vector = p_vector
     l_howMuch = p_howMuch

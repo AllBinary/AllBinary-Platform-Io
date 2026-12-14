@@ -65,7 +65,7 @@ AllBinaryGameLayer__new_3 := method(p_name, p_layerInfo, p_viewPosition,
     return this
     0
 )
-AllBinaryGameLayer__m_set_1__pO := method(this, p_gl,
+AllBinaryGameLayer__m_set_1__pO__xGL := method(this, p_gl,
     l_gl := 0
     l_gl = p_gl
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
@@ -82,7 +82,7 @@ AllBinaryGameLayer__m_getGameKeyEventList_0 := method(this,
     return 0
     0
 )
-AllBinaryGameLayer__m_processInput_1__pO := method(this, p_allBinaryLayerManager,
+AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
@@ -90,7 +90,7 @@ AllBinaryGameLayer__m_processInput_1__pO := method(this, p_allBinaryLayerManager
     return 0
     0
 )
-AllBinaryGameLayer__m_processTick_1__pO := method(this, p_allBinaryLayerManager,
+AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
@@ -98,7 +98,7 @@ AllBinaryGameLayer__m_processTick_1__pO := method(this, p_allBinaryLayerManager,
     return 0
     0
 )
-AllBinaryGameLayer__m_onEvent_1__pO := method(this, p_eventObject,
+AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -112,7 +112,7 @@ AllBinaryGameLayer__m_onViewPositionChangeEvent_0 := method(this,
     return 0
     0
 )
-AllBinaryGameLayer__m_onChangeEvent_1__pO := method(this, p_layerManagerEvent,
+AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent := method(this, p_layerManagerEvent,
     l_layerManagerEvent := 0
     l_layerManagerEvent = p_layerManagerEvent
     if(GameLayerUtil__s_isOnScreen_1__hO(this) != 0,
@@ -125,15 +125,15 @@ AllBinaryGameLayer__m_onChangeEvent_1__pO := method(this, p_layerManagerEvent,
     return 0
     0
 )
-AllBinaryGameLayer__m_paintFirst_1__pO := method(this, p_graphics,
+AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_paint_1__hO(AllBinaryGameLayer__uget_paintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
 )
-AllBinaryGameLayer__m_paintDebug_1__pO := method(this, p_graphics,
+AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_viewPosition := 0; l_viewX := 0; l_viewY := 0
     l_graphics = p_graphics
     l_viewPosition = jm_getViewPosition_0(this)

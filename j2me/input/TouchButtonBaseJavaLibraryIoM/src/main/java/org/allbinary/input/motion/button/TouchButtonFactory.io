@@ -78,7 +78,7 @@ TouchButtonFactory__m_defaultList_0 := method(this,
     return 0
     0
 )
-TouchButtonFactory__m_toggle_2__pZO := method(this, p_save, p_list,
+TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList := method(this, p_save, p_list,
     l_save := 0; l_list := 0
     l_save = p_save
     l_list = p_list
@@ -102,7 +102,7 @@ TouchButtonFactory__m_toggle_2__pZO := method(this, p_save, p_list,
     return 0
     0
 )
-TouchButtonFactory__m_setList_1__pO := method(this, p_list,
+TouchButtonFactory__m_setList_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0
     l_list = p_list
     if(if(l_list == 0, 1, 0) != 0,

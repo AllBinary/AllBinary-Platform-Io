@@ -302,7 +302,7 @@ DisplayInfoSingleton__m_add_1__pS := method(this, p_reason,
     if(jexc != 0, return 0)
     jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
     if(jexc != 0, return 0)
-    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this))
+    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this))
     if(jexc != 0, return 0)
     jm_add_1__hS(DisplayInfoSingleton__uget_list(this), l_reason)
     if(jexc != 0, return 0)
@@ -355,7 +355,7 @@ DisplayInfoSingleton__m_processForced_0 := method(this,
     return 0
     0
 )
-DisplayInfoSingleton__m_update_2__pOS := method(this, p_displayable, p_reason,
+DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String := method(this, p_displayable, p_reason,
     l_displayable := 0; l_reason := 0; l_aLastWidth := 0; l_aLastHeight := 0; l_aFullWidth := 0; l_aFullHeight := 0; l_stringMaker := 0; l_features := 0; l_openGLFeatureFactory := 0; l_operatingSystemInterface := 0
     l_displayable = p_displayable
     l_reason = p_reason
@@ -459,11 +459,11 @@ DisplayInfoSingleton__m_toString_0 := method(this,
     l_stringBuffer := 0
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)
-    return jm_toStringAppend_1__hO(this, l_stringBuffer)
+    return jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     return 0
     0
 )
-DisplayInfoSingleton__m_toStringAppend_1__pO := method(this, p_stringBuffer,
+DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker := method(this, p_stringBuffer,
     l_stringBuffer := 0
     l_stringBuffer = p_stringBuffer
     jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this))
@@ -587,7 +587,7 @@ DisplayInfoSingleton__m_setCustom_2__pII := method(this, p_width, p_height,
     return 0
     0
 )
-DisplayInfoSingleton__m_setScalableListener_1__pO := method(this, p_scalableListener,
+DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable := method(this, p_scalableListener,
     l_scalableListener := 0
     l_scalableListener = p_scalableListener
     DisplayInfoSingleton__uset_scalableListener(this, l_scalableListener)

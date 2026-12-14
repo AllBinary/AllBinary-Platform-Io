@@ -42,7 +42,7 @@ AnalogControllerVisitor__new_0 := method(
     return this
     0
 )
-AnalogControllerVisitor__m_process_2__pOO := method(this, p_allbinaryLayerManager, p_analogLocationInputProcessor,
+AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor := method(this, p_allbinaryLayerManager, p_analogLocationInputProcessor,
     l_allbinaryLayerManager := 0; l_analogLocationInputProcessor := 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_analogLocationInputProcessor = p_analogLocationInputProcessor

@@ -100,7 +100,7 @@ LicenseInitInfo__m_getServerList_0 := method(this,
     return 0
     0
 )
-LicenseInitInfo__m_setServerList_1__pO := method(this, p_servers,
+LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList := method(this, p_servers,
     l_servers := 0
     l_servers = p_servers
     if(if(DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0(), 1, 0) != 0, LicenseInitInfo__uset_serverList(this, l_servers))

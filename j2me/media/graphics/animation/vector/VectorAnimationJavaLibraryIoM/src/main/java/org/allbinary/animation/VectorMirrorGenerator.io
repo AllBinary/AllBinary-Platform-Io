@@ -67,7 +67,7 @@ VectorMirrorGenerator__new_0 := method(
     return this
     0
 )
-VectorMirrorGenerator__m_getInstance_2__pAI := method(this, p_points, p_width,
+VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int := method(this, p_points, p_width,
     l_points := 0; l_width := 0; l_pointFactory := 0; l_pointBasicArrayList := 0; l_nextPoints := 0; l_size2 := 0; l_size := 0; l_pointsBasicArrayList := 0; l_frame := 0; jfirst_N68710 := 0; l_index := 0; jfirst_N68828 := 0; jfirst_N69097 := 0; l_newPoints := 0; l_e := 0; l_commonStrings := 0
     l_points = p_points
     l_width = p_width
@@ -101,7 +101,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI := method(this, p_points, p_width,
                 if(jexc != 0, break)
             )
             if(jexc != 0, break)
-            jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList)
+            jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList)
             if(jexc != 0, break)
         )
         if(jexc != 0, break)
@@ -111,11 +111,11 @@ VectorMirrorGenerator__m_getInstance_2__pAI := method(this, p_points, p_width,
             if((jfirst_N69097 != 0) not, l_index = ji(l_index + 1))
             jfirst_N69097 = 0
             if((if(l_index < jr_alen(l_points), 1, 0) != 0) not, break)
-            jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width))
+            jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width))
             if(jexc != 0, break)
         )
         if(jexc != 0, break)
-        l_newPoints = jm_toAnimationArrayFromListOfPointList_1__hO(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList)
+        l_newPoints = jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList)
         if(jexc != 0, break)
         return l_newPoints
         break
@@ -133,7 +133,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI := method(this, p_points, p_width,
     return 0
     0
 )
-VectorMirrorGenerator__m_getInstance_2__pOI := method(this, p_pointBasicArrayList, p_width,
+VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int := method(this, p_pointBasicArrayList, p_width,
     l_pointBasicArrayList := 0; l_width := 0; l_graphicsPipe := 0
     l_pointBasicArrayList = p_pointBasicArrayList
     l_width = p_width

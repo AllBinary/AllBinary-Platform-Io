@@ -54,7 +54,7 @@ ShakeAnimationListener__m_onLargeShakeEvent_0 := method(this,
     return 0
     0
 )
-ShakeAnimationListener__m_onShakeEvent_1__pO := method(this, p_shakeEvent,
+ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent := method(this, p_shakeEvent,
     l_shakeEvent := 0
     l_shakeEvent = p_shakeEvent
     return 0

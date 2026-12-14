@@ -47,10 +47,10 @@ UpdateMyFontProcessor__new_1 := method(p_keyValueDrawCharArray,
     return this
     0
 )
-UpdateMyFontProcessor__m_process_1__pO := method(this, p_graphics,
+UpdateMyFontProcessor__m_process_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics)
+    jm_updateMeasurement_1__hO__xGraphics(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0

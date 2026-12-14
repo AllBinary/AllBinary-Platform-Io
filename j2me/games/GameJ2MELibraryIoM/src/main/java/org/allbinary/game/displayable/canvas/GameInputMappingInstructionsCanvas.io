@@ -98,24 +98,24 @@ GameInputMappingInstructionsCanvas__new_2 := method(p_commandListener, p_allBina
     return this
     0
 )
-GameInputMappingInstructionsCanvas__m_initCommands_1__pO := method(this, p_cmdListener,
+GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener := method(this, p_cmdListener,
     l_cmdListener := 0
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
     if(jexc != 0, return 0)
     jm_addCommand_1__hO(this, GameInputMappingInstructionsCanvas__sget_CLOSE())
     if(jexc != 0, return 0)
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if(jexc != 0, return 0)
     return 0
     0
 )
-GameInputMappingInstructionsCanvas__m_paint_1__pO := method(this, p_graphics,
+GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_halfWidth := 0; l_beginWidth := 0
     l_graphics = p_graphics
-    jm_process_1__hO(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
-    jm_paint_1__hO(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics)
     if(jexc != 0, return 0)
     l_halfWidth = jm_getLastHalfWidth_0(GameInputMappingInstructionsCanvas__uget_displayInfo(this))
     if(jexc != 0, return 0)
@@ -127,7 +127,7 @@ GameInputMappingInstructionsCanvas__m_paint_1__pO := method(this, p_graphics,
     if(jexc != 0, return 0)
     jm_drawCenterStrings_6__hOAIUIU(GameInputMappingInstructionsCanvas__uget_drawStringUtil(this), l_graphics, GameInputMappingInstructionsCanvas__uget_instructions(this), jm_getLastWidth_0(GameInputMappingInstructionsCanvas__uget_displayInfo(this)), GameInputMappingInstructionsCanvas__uget_fontHeight(this), l_halfWidth, ji(jr_imul(3, GameInputMappingInstructionsCanvas__uget_fontHeight(this))))
     if(jexc != 0, return 0)
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     return 0
     0

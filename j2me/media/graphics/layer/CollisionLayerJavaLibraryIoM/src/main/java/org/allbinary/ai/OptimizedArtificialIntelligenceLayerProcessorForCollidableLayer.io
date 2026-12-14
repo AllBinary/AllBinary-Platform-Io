@@ -43,18 +43,18 @@ OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__new_0 := method
     return this
     0
 )
-OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_processAt_3__pOOI := method(this, p_allBinaryLayerManager, p_layerInterface, p_index,
+OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int := method(this, p_allBinaryLayerManager, p_layerInterface, p_index,
     l_allBinaryLayerManager := 0; l_layerInterface := 0; l_index := 0; l_artificialIntelligenceCompositeInterface := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = p_layerInterface
     l_index = p_index
     l_artificialIntelligenceCompositeInterface = l_layerInterface
-    jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager)
+    jm_processAI_1__hO__xAllBinaryLayerManager(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager)
     if(jexc != 0, return 0)
     return 0
     0
 )
-OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO := method(this, p_layerInterface,
+OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer := method(this, p_layerInterface,
     l_layerInterface := 0
     l_layerInterface = p_layerInterface
     if(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_layerInterface) != 0,

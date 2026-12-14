@@ -61,7 +61,7 @@ NullWriter__m_write_1__pI := method(this, p_c,
     return 0
     0
 )
-NullWriter__m_write_3__pAII := method(this, p_cbuf, p_off, p_len,
+NullWriter__m_write_3__pAII__xcharA_int_int := method(this, p_cbuf, p_off, p_len,
     l_cbuf := 0; l_off := 0; l_len := 0
     l_cbuf = p_cbuf
     l_off = p_off

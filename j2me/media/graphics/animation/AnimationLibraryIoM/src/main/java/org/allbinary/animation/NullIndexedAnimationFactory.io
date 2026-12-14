@@ -85,14 +85,14 @@ NullIndexedAnimationFactory__m_getInstance_1__pI := method(this, p_instanceId,
     return 0
     0
 )
-NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO := method(this, p_animationInterface,
+NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation := method(this, p_animationInterface,
     l_animationInterface := 0
     l_animationInterface = p_animationInterface
     return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this)
     return 0
     0
 )
-NullIndexedAnimationFactory__m_setInitialScale_1__pO := method(this, p_scaleProperties,
+NullIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties := method(this, p_scaleProperties,
     l_scaleProperties := 0
     l_scaleProperties = p_scaleProperties
     return 0

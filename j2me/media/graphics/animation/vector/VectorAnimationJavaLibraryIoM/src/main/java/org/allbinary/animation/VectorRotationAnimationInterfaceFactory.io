@@ -41,7 +41,7 @@ VectorRotationAnimationInterfaceFactory__init_3 := method(this, p_currentPoints,
     if(jexc != 0, return 0)
     VectorRotationAnimationInterfaceFactory__initFields(this)
     VectorRotationAnimationInterfaceFactory__uset_currentPoints(this, l_currentPoints)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if(jexc != 0, return 0)
     VectorRotationAnimationInterfaceFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory)
     return 0
@@ -63,7 +63,7 @@ VectorRotationAnimationInterfaceFactory__m_getInstance_1__pI := method(this, p_i
     return 0
     0
 )
-VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO := method(this, p_basicColor,
+VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0
     l_basicColor = p_basicColor
     VectorRotationAnimationInterfaceFactory__uset_basicColor(this, l_basicColor)
@@ -75,7 +75,7 @@ VectorRotationAnimationInterfaceFactory__m_getBasicColorP_0 := method(this,
     return 0
     0
 )
-VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO := method(this, p_scaleProperties,
+VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties := method(this, p_scaleProperties,
     l_scaleProperties := 0
     l_scaleProperties = p_scaleProperties
     return 0

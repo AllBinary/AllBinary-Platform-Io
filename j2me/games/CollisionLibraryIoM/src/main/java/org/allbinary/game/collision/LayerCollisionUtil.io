@@ -75,11 +75,11 @@ LayerCollisionUtil__new_0 := method(
     return this
     0
 )
-LayerCollisionUtil__m_isCollision_2__pOO := method(this, p_myLayer, p_myLayer2,
+LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer := method(this, p_myLayer, p_myLayer2,
     l_myLayer := 0; l_myLayer2 := 0
     l_myLayer = p_myLayer
     l_myLayer2 = p_myLayer2
-    return jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2)
+    return jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2)
     return 0
     0
 )

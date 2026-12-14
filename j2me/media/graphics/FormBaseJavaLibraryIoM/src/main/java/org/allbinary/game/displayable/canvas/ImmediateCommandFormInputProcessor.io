@@ -52,11 +52,11 @@ ImmediateCommandFormInputProcessor__new_4 := method(p_gameKeyEventList, p_player
     return this
     0
 )
-ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO := method(this, p_gameKeyEvent,
+ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0; l_e := 0
     l_gameKeyEvent = p_gameKeyEvent
     while(true,
-        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if(jexc != 0, break)
         if(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)) != 0,
             jm_processInputList_0(this)
@@ -76,11 +76,11 @@ ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO := method(this, 
     return 0
     0
 )
-ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO := method(this, p_gameKeyEvent,
+ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0; l_e := 0
     l_gameKeyEvent = p_gameKeyEvent
     while(true,
-        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if(jexc != 0, break)
         if(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)) != 0,
             jm_processInputList_0(this)
@@ -100,11 +100,11 @@ ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO := method(this, p
     return 0
     0
 )
-ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO := method(this, p_gameKeyEvent,
+ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0; l_e := 0
     l_gameKeyEvent = p_gameKeyEvent
     while(true,
-        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if(jexc != 0, break)
         if(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)) != 0,
             jm_processInputList_0(this)
@@ -124,11 +124,11 @@ ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO := method(this, p_g
     return 0
     0
 )
-ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO := method(this, p_motionGestureEvent,
+ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent := method(this, p_motionGestureEvent,
     l_motionGestureEvent := 0; l_e := 0
     l_motionGestureEvent = p_motionGestureEvent
     while(true,
-        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent)
+        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
         if(jexc != 0, break)
         if(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)) != 0,
             jm_processInputList_0(this)

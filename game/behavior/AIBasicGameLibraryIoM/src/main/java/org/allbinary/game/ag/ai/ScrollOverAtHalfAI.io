@@ -46,7 +46,7 @@ ScrollOverAtHalfAI__new_2 := method(p_ownerLayerInterface, p_gameInput,
     return this
     0
 )
-ScrollOverAtHalfAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+ScrollOverAtHalfAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0; l_ownerLayerInterface := 0; l_x := 0; l_y := 0; l_halfWidth := 0; l_halfHeight := 0; l_displayInfo := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this)

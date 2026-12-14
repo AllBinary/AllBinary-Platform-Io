@@ -39,7 +39,7 @@ BasicConstantVelocityMovement__init_2 := method(this, p_basicDecimal, p_velocity
     Movement__init_0(this)
     if(jexc != 0, return 0)
     BasicConstantVelocityMovement__initFields(this)
-    jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal)
+    jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this, l_basicDecimal)
     if(jexc != 0, return 0)
     BasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties)
     return 0
@@ -54,7 +54,7 @@ BasicConstantVelocityMovement__new_2 := method(p_basicDecimal, p_velocityPropert
     return this
     0
 )
-BasicConstantVelocityMovement__m_init_3__pOII := method(this, p_speedBasicDecimal, p_angle, p_otherAngle,
+BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int := method(this, p_speedBasicDecimal, p_angle, p_otherAngle,
     l_speedBasicDecimal := 0; l_angle := 0; l_otherAngle := 0; l_angleFactory := 0
     l_speedBasicDecimal = p_speedBasicDecimal
     l_angle = p_angle
@@ -67,7 +67,7 @@ BasicConstantVelocityMovement__m_init_3__pOII := method(this, p_speedBasicDecima
     return 0
     0
 )
-BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII := method(this, p_layer, p_radius, p_angle, p_otherAngle,
+BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int := method(this, p_layer, p_radius, p_angle, p_otherAngle,
     l_layer := 0; l_radius := 0; l_angle := 0; l_otherAngle := 0; l_scaleFactorValue := 0; l_xVector := 0; l_yVector := 0; l_zVector := 0
     l_layer = p_layer
     l_radius = p_radius
@@ -86,7 +86,7 @@ BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII := method(this, p_la
     return 0
     0
 )
-BasicConstantVelocityMovement__m_process_1__pO := method(this, p_layer,
+BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer := method(this, p_layer,
     l_layer := 0
     l_layer = p_layer
     jm_moveDXYZ_3__hIII(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityZBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(this))))
@@ -110,14 +110,14 @@ BasicConstantVelocityMovement__m_getVelocityProperties_0 := method(this,
     return 0
     0
 )
-BasicConstantVelocityMovement__m_setVelocityProperties_1__pO := method(this, p_velocityProperties,
+BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties := method(this, p_velocityProperties,
     l_velocityProperties := 0
     l_velocityProperties = p_velocityProperties
     BasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties)
     return 0
     0
 )
-BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO := method(this, p_speedBasicDecimal,
+BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal := method(this, p_speedBasicDecimal,
     l_speedBasicDecimal := 0
     l_speedBasicDecimal = p_speedBasicDecimal
     BasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal)

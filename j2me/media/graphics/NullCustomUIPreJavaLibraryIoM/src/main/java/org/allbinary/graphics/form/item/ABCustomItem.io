@@ -56,13 +56,13 @@ ABCustomItem__new_3 := method(p_label, p_backgroundBasicColor, p_foregroundBasic
     return this
     0
 )
-ABCustomItem__m_setOwner_1__pO := method(this, p_owner,
+ABCustomItem__m_setOwner_1__pO__xScreen := method(this, p_owner,
     l_owner := 0
     l_owner = p_owner
     return 0
     0
 )
-ABCustomItem__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_x = p_x
@@ -70,7 +70,7 @@ ABCustomItem__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
     return 0
     0
 )
-ABCustomItem__m_paintUnselected_3__pOII := method(this, p_graphics, p_x, p_y,
+ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_x = p_x
@@ -126,7 +126,7 @@ ABCustomItem__m_getMinimumHeight_0 := method(this,
     return 0
     0
 )
-ABCustomItem__m_preMeasurement_1__pO := method(this, p_graphics,
+ABCustomItem__m_preMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

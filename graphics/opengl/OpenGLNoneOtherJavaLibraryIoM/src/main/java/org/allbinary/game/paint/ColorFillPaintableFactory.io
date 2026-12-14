@@ -61,7 +61,7 @@ ColorFillPaintableFactory__s_getInstance_0 := method(
     return 0
     0
 )
-ColorFillPaintableFactory__m_getInstance_2__pOZ := method(this, p_basicColor, p_forThreedCanvas,
+ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean := method(this, p_basicColor, p_forThreedCanvas,
     l_basicColor := 0; l_forThreedCanvas := 0; l_operatingSystem := 0
     l_basicColor = p_basicColor
     l_forThreedCanvas = p_forThreedCanvas

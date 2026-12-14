@@ -55,7 +55,7 @@ UpDownVectorAI__new_2 := method(p_ownerLayerInterface, p_gameInput,
     return this
     0
 )
-UpDownVectorAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0; l_y := 0; l_basicDecimal := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_y = ji(jr_imul(jm_getHeight_0(jm_getOwnerLayerInterface_0(this)), 270))
@@ -79,7 +79,7 @@ UpDownVectorAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
             UpDownVectorAI__uset_index(this, ji(UpDownVectorAI__uget_index(this) + 1))
         ,
             UpDownVectorAI__uset_index(this, 0)
-            jm_processAI_1__hO(this, l_allBinaryLayerManager)
+            jm_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
             if(jexc != 0, return 0)
         )
     )

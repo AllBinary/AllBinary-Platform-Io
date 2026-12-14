@@ -65,7 +65,7 @@ ImageAnimationFactory__m_getInstance_1__pI := method(this, p_instanceId,
     if(jexc != 0, return 0)
     l_openGLUtil = OpenGLUtil__s_getInstance_0()
     if(jexc != 0, return 0)
-    l_scaledImage = jm_addImage_1__hO(l_openGLUtil, l_scaledImage)
+    l_scaledImage = jm_addImage_1__hO__xImage(l_openGLUtil, l_scaledImage)
     if(jexc != 0, return 0)
     if(if((if(jgetf_dx(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0, 1, 0) != 0) or (if(jgetf_dy(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0, 1, 0) != 0), 1, 0) != 0,
         jm_processAdjust_1__hO(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), this)

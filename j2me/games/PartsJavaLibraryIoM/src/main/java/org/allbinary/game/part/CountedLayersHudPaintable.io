@@ -72,7 +72,7 @@ CountedLayersHudPaintable__new_5 := method(p_partInterfaceArray, p_dropSize, p_s
     return this
     0
 )
-CountedLayersHudPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0; l_XXString := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -90,10 +90,10 @@ CountedLayersHudPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
     return 0
     0
 )
-CountedLayersHudPaintable__m_paint_1__pO := method(this, p_graphics,
-    l_graphics := 0; l_lastWidth := 0; l_widthEdge := 0; l_size := 0; l_count := 0; l_y := 0; l_countedLayerInterfaceFactory := 0; l_pickedUpLayerInterfaceFactoryInterface := 0; l_layerInterface := 0; l_charArray := 0; l_index := 0; jfirst_N73070 := 0
+CountedLayersHudPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
+    l_graphics := 0; l_lastWidth := 0; l_widthEdge := 0; l_size := 0; l_count := 0; l_y := 0; l_countedLayerInterfaceFactory := 0; l_pickedUpLayerInterfaceFactoryInterface := 0; l_layerInterface := 0; l_charArray := 0; l_index := 0; jfirst_N73085 := 0
     l_graphics = p_graphics
-    jm_process_1__hO(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     l_lastWidth = jm_getLastWidth_0(CountedLayersHudPaintable__uget_displayInfoSingleton(this))
     if(jexc != 0, return 0)
@@ -106,10 +106,10 @@ CountedLayersHudPaintable__m_paint_1__pO := method(this, p_graphics,
     l_layerInterface = 0
     l_charArray = 0
     l_index = CountedLayersHudPaintable__uget_startIndex(this)
-    jfirst_N73070 = 1
+    jfirst_N73085 = 1
     while(true,
-        if((jfirst_N73070 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N73070 = 0
+        if((jfirst_N73085 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N73085 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_countedLayerInterfaceFactory = jr_aget(CountedLayersHudPaintable__uget_partInterfaceArray(this), l_index)
         if(jexc != 0, break)
@@ -121,11 +121,11 @@ CountedLayersHudPaintable__m_paint_1__pO := method(this, p_graphics,
             l_y = ji(40 + (ji(jr_imul(l_count, CountedLayersHudPaintable__uget_height(this)))))
             jm_setPosition_3__hIII(l_layerInterface, l_widthEdge, l_y, jm_getZP_0(l_layerInterface))
             if(jexc != 0, break)
-            jm_paint_1__hO(l_layerInterface, l_graphics)
+            jm_paint_1__hO__xGraphics(l_layerInterface, l_graphics)
             if(jexc != 0, break)
             jm_setColor_1__hI(l_graphics, CountedLayersHudPaintable__uget_countedTotalStringColor(this))
             if(jexc != 0, break)
-            jm_paint_1__hO(l_countedLayerInterfaceFactory, l_graphics)
+            jm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory, l_graphics)
             if(jexc != 0, break)
             l_charArray = jm_getTotalString_0(l_countedLayerInterfaceFactory)
             if(jexc != 0, break)
@@ -144,7 +144,7 @@ CountedLayersHudPaintable__m_paint_1__pO := method(this, p_graphics,
     return 0
     0
 )
-CountedLayersHudPaintable__m_paintThreed_1__pO := method(this, p_graphics,
+CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

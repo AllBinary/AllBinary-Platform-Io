@@ -43,7 +43,7 @@ NoBasicConstantVelocityMovement__new_0 := method(
     return this
     0
 )
-NoBasicConstantVelocityMovement__m_process_1__pO := method(this, p_layer,
+NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer := method(this, p_layer,
     l_layer := 0
     l_layer = p_layer
     return 0

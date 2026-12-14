@@ -47,13 +47,13 @@ PointsLayer__new_1 := method(p_points,
     return this
     0
 )
-PointsLayer__m_paint_1__pO := method(this, p_graphics,
+PointsLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0
     0
 )
-PointsLayer__m_visit_1__pO := method(this, p_scoreableInterface,
+PointsLayer__m_visit_1__pO__xScoreableInterface := method(this, p_scoreableInterface,
     l_scoreableInterface := 0
     l_scoreableInterface = p_scoreableInterface
     jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(this))

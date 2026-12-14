@@ -81,7 +81,7 @@ HorizontaRotationManeuverAI__m_transition_0 := method(this,
     return 0
     0
 )
-HorizontaRotationManeuverAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0; l_rotationAnimationInterface := 0; l_angleIncrementInfo := 0; l_frame := 0; l_ownerLayerInterface := 0; l_displayInfo := 0; l_index := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_rotationAnimationInterface = (HorizontaRotationManeuverAI__uget_rotationAnimationInterface(this))

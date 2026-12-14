@@ -47,7 +47,7 @@ OpenGLUtil__s_getInstance_0 := method(
     return 0
     0
 )
-OpenGLUtil__m_addImage_1__pO := method(this, p_image,
+OpenGLUtil__m_addImage_1__pO__xImage := method(this, p_image,
     l_image := 0
     l_image = p_image
     return l_image
@@ -58,7 +58,7 @@ OpenGLUtil__m_clear_0 := method(this,
     return 0
     0
 )
-OpenGLUtil__m_addRunnable_1__pO := method(this, p_runnable,
+OpenGLUtil__m_addRunnable_1__pO__xRunnable := method(this, p_runnable,
     l_runnable := 0
     l_runnable = p_runnable
     return 0

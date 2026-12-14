@@ -57,18 +57,18 @@ PlayerComposite__new_2 := method(p_player, p_repeatTime,
     return this
     0
 )
-PlayerComposite__m_addPlayerListener_1__pO := method(this, p_playerListener,
+PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener := method(this, p_playerListener,
     l_playerListener := 0
     l_playerListener = p_playerListener
-    jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener)
+    jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
     if(jexc != 0, return 0)
     return 0
     0
 )
-PlayerComposite__m_removePlayerListener_1__pO := method(this, p_playerListener,
+PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener := method(this, p_playerListener,
     l_playerListener := 0
     l_playerListener = p_playerListener
-    jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener)
+    jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
     if(jexc != 0, return 0)
     return 0
     0

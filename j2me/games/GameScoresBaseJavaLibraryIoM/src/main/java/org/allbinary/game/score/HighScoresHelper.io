@@ -47,7 +47,7 @@ HighScoresHelper__new_0 := method(
     return this
     0
 )
-HighScoresHelper__m_setHighScoresArray_1__pA := method(this, p_highScoresArrayP,
+HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA := method(this, p_highScoresArrayP,
     l_highScoresArrayP := 0
     l_highScoresArrayP = p_highScoresArrayP
     HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP)

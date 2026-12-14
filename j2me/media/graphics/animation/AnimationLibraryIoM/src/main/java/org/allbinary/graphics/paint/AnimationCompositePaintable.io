@@ -47,18 +47,18 @@ AnimationCompositePaintable__new_1 := method(p_animationInterface,
     return this
     0
 )
-AnimationCompositePaintable__m_paint_1__pO := method(this, p_graphics,
+AnimationCompositePaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_paintXY_3__hOII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0)
     if(jexc != 0, return 0)
     return 0
     0
 )
-AnimationCompositePaintable__m_paintThreed_1__pO := method(this, p_graphics,
+AnimationCompositePaintable__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_paintThreedXYZ_4__hOIII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0, 0)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0, 0)
     if(jexc != 0, return 0)
     return 0
     0

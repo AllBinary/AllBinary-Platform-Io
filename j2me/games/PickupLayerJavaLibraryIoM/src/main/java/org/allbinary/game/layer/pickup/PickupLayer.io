@@ -50,7 +50,7 @@ PickupLayer__init_7 := method(this, p_name, p_remoteInfo, p_total, p_pickedUpLay
     if(jexc != 0, return 0)
     jm_setLayerHeight_1__hI(this, 10)
     if(jexc != 0, return 0)
-    jm_init_2__hOO(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
+    jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
     if(jexc != 0, return 0)
     return 0
     0
@@ -64,7 +64,7 @@ PickupLayer__new_7 := method(p_name, p_remoteInfo, p_total, p_pickedUpLayerInter
     return this
     0
 )
-PickupLayer__m_init_2__pOO := method(this, p_pickedUpLayerInterfaceFactoryInterface, p_animationInterface,
+PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation := method(this, p_pickedUpLayerInterfaceFactoryInterface, p_animationInterface,
     l_pickedUpLayerInterfaceFactoryInterface := 0; l_animationInterface := 0
     l_pickedUpLayerInterfaceFactoryInterface = p_pickedUpLayerInterfaceFactoryInterface
     l_animationInterface = p_animationInterface
@@ -85,7 +85,7 @@ PickupLayer__m_initXYZ_3__pIII := method(this, p_x, p_y, p_z,
     return 0
     0
 )
-PickupLayer__m_paint_1__pO := method(this, p_graphics,
+PickupLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_viewPosition := 0; l_viewX := 0; l_viewY := 0
     l_graphics = p_graphics
     l_viewPosition = jm_getViewPosition_0(this)
@@ -94,12 +94,12 @@ PickupLayer__m_paint_1__pO := method(this, p_graphics,
     if(jexc != 0, return 0)
     l_viewY = jm_getY_0(l_viewPosition)
     if(jexc != 0, return 0)
-    jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
+    jm_paintXY_3__hOII__xGraphics_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
     if(jexc != 0, return 0)
     return 0
     0
 )
-PickupLayer__m_paintThreed_1__pO := method(this, p_graphics,
+PickupLayer__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_viewPosition := 0; l_viewX := 0; l_viewY := 0
     l_graphics = p_graphics
     l_viewPosition = jm_getViewPosition_0(this)
@@ -108,7 +108,7 @@ PickupLayer__m_paintThreed_1__pO := method(this, p_graphics,
     if(jexc != 0, return 0)
     l_viewY = jm_getY_0(l_viewPosition)
     if(jexc != 0, return 0)
-    jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3)
     if(jexc != 0, return 0)
     return 0
     0
@@ -154,11 +154,11 @@ PickupLayer__m_getDamage_1__pI := method(this, p_damageType,
     return 0
     0
 )
-PickupLayer__m_set_1__pO := method(this, p_gl,
+PickupLayer__m_set_1__pO__xGL := method(this, p_gl,
     l_gl := 0; l_openGLSurfaceChangedInterface := 0
     l_gl = p_gl
     l_openGLSurfaceChangedInterface = PickupLayer__uget_animationInterface(this)
-    jm_set_1__hO(l_openGLSurfaceChangedInterface, l_gl)
+    jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl)
     if(jexc != 0, return 0)
     return 0
     0

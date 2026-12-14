@@ -62,7 +62,7 @@ PostGameCommandFactory__s_getInstance_0 := method(
     return 0
     0
 )
-PostGameCommandFactory__m_addCommands_1__pO := method(this, p_canvas,
+PostGameCommandFactory__m_addCommands_1__pO__xCanvas := method(this, p_canvas,
     l_canvas := 0
     l_canvas = p_canvas
     return 0

@@ -122,7 +122,7 @@ ThreadPool__m_runAPriorityTask_0 := method(this,
     return 0
     0
 )
-ThreadPool__m_runTaskWithPriority_1__pO := method(this, p_task,
+ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable := method(this, p_task,
     l_task := 0; l_size := 0; l_runnable := 0; l_lowerPriorityRunnable := 0; l_index := 0; jfirst_N71167 := 0
     l_task = p_task
     if(jnot(ThreadPool__uget_isAlive(this)) != 0,
@@ -149,12 +149,12 @@ ThreadPool__m_runTaskWithPriority_1__pO := method(this, p_task,
         )
         if(jexc != 0, return 0)
         if(if(l_lowerPriorityRunnable == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this)), 1, 0) != 0,
-            jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task)
+            jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_task)
             if(jexc != 0, return 0)
         ,
-            l_index = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
+            l_index = jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
             if(jexc != 0, return 0)
-            jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this), l_index, l_task)
+            jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(this), l_index, l_task)
             if(jexc != 0, return 0)
         )
         jm_notify_0(this)
@@ -163,7 +163,7 @@ ThreadPool__m_runTaskWithPriority_1__pO := method(this, p_task,
     return 0
     0
 )
-ThreadPool__m_runTask_1__pO := method(this, p_task,
+ThreadPool__m_runTask_1__pO__xRunnable := method(this, p_task,
     l_task := 0
     l_task = p_task
     if(jnot(ThreadPool__uget_isAlive(this)) != 0,
@@ -171,7 +171,7 @@ ThreadPool__m_runTask_1__pO := method(this, p_task,
         if(jexc != 0, return 0)
     )
     if(if(l_task != 0, 1, 0) != 0,
-        jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task)
+        jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(this), l_task)
         if(jexc != 0, return 0)
         jm_notify_0(this)
         if(jexc != 0, return 0)
@@ -240,13 +240,13 @@ ThreadPool__m_threadStopped_0 := method(this,
     return 0
     0
 )
-ThreadPool__m_startTask_1__pO := method(this, p_task,
+ThreadPool__m_startTask_1__pO__xRunnable := method(this, p_task,
     l_task := 0
     l_task = p_task
     return 0
     0
 )
-ThreadPool__m_completedTask_1__pO := method(this, p_task,
+ThreadPool__m_completedTask_1__pO__xRunnable := method(this, p_task,
     l_task := 0
     l_task = p_task
     return 0

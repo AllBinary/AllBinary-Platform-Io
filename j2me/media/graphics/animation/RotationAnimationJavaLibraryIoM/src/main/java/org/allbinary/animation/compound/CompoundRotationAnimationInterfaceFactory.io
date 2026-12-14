@@ -57,7 +57,7 @@ CompoundRotationAnimationInterfaceFactory__m_createArray_1__pI := method(this, p
     return 0
     0
 )
-CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA := method(this, p_animationInterfaceArray,
+CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA := method(this, p_animationInterfaceArray,
     l_animationInterfaceArray := 0
     l_animationInterfaceArray = p_animationInterfaceArray
     return CompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(CompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))

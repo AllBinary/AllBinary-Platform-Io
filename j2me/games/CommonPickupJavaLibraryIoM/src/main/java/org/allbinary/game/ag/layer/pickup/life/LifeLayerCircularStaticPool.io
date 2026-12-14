@@ -34,7 +34,7 @@ LifeLayerCircularStaticPool__init_2 := method(this, p_allbinaryLayerFactoryInter
     AllBinaryLayerCircularPool__init_0(this)
     if(jexc != 0, return 0)
     LifeLayerCircularStaticPool__initFields(this)
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total)
+    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total)
     if(jexc != 0, return 0)
     return 0
     0
@@ -48,7 +48,7 @@ LifeLayerCircularStaticPool__new_2 := method(p_allbinaryLayerFactoryInterface, p
     return this
     0
 )
-LifeLayerCircularStaticPool__m_visit_1__pO := method(this, p_sourceLayerInterface,
+LifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer := method(this, p_sourceLayerInterface,
     l_sourceLayerInterface := 0; l_lifeLayer := 0; l_lifeInterfaceCompositeInterface := 0; l_lifeInterface := 0
     l_sourceLayerInterface = p_sourceLayerInterface
     l_lifeLayer = jm_getNextInstance_0(this)
@@ -56,7 +56,7 @@ LifeLayerCircularStaticPool__m_visit_1__pO := method(this, p_sourceLayerInterfac
     l_lifeInterfaceCompositeInterface = l_sourceLayerInterface
     l_lifeInterface = jm_getLifeInterface_0(l_lifeInterfaceCompositeInterface)
     if(jexc != 0, return 0)
-    jm_visit_1__hO(l_lifeLayer, l_lifeInterface)
+    jm_visit_1__hO__xLife(l_lifeLayer, l_lifeInterface)
     if(jexc != 0, return 0)
     return 0
     0

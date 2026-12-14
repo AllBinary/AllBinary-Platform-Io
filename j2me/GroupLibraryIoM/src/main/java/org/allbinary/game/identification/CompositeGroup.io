@@ -57,7 +57,7 @@ CompositeGroup__m_clear_0 := method(this,
     return 0
     0
 )
-CompositeGroup__m_add_1__pO := method(this, p_groupInterface,
+CompositeGroup__m_add_1__pO__xGroup := method(this, p_groupInterface,
     l_groupInterface := 0; l_commonStrings := 0; l_groupCommonFactory := 0; l_stringBuffer := 0
     l_groupInterface = p_groupInterface
     l_commonStrings = CommonStrings__s_getInstance_0()
@@ -76,15 +76,15 @@ CompositeGroup__m_add_1__pO := method(this, p_groupInterface,
     if(jexc != 0, return 0)
     jm_putF_3__hSOS(CompositeGroup__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_ADD(l_commonStrings))
     if(jexc != 0, return 0)
-    jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface)
+    jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-CompositeGroup__m_isInGroup_1__pO := method(this, p_groupInterface,
+CompositeGroup__m_isInGroup_1__pO__xGroup := method(this, p_groupInterface,
     l_groupInterface := 0
     l_groupInterface = p_groupInterface
-    if(jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface) != 0,
+    if(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface) != 0,
         return 1
     ,
         return 0

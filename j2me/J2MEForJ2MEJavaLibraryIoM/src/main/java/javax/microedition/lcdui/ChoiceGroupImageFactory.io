@@ -95,7 +95,7 @@ ChoiceGroupImageFactory__m_getImageArray_0 := method(this,
     return 0
     0
 )
-ChoiceGroupImageFactory__m_init_1__pA := method(this, p_imageArray,
+ChoiceGroupImageFactory__m_init_1__pA__xImageA := method(this, p_imageArray,
     l_imageArray := 0
     l_imageArray = p_imageArray
     ChoiceGroupImageFactory__uset_imgMultiOff(this, jr_aget(l_imageArray, 0))

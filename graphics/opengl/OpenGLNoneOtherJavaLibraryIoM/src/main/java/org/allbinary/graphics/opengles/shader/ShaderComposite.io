@@ -89,7 +89,7 @@ ShaderComposite__new_8 := method(p_requiresOpenGLVersion, p_shaderArray, p_compo
     return this
     0
 )
-ShaderComposite__m_init_1__pO := method(this, p_gl,
+ShaderComposite__m_init_1__pO__xGL10 := method(this, p_gl,
     l_gl := 0
     l_gl = p_gl
     ShaderComposite__uset_programHandle(this, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jm_getArrayInstance_0(StringUtil__s_getInstance_0())))

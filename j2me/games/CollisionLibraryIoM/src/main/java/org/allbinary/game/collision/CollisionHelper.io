@@ -47,7 +47,7 @@ CollisionHelper__new_1 := method(p_sourceLayerInterface,
     return this
     0
 )
-CollisionHelper__m_isCollidable_1__pO := method(this, p_layerInterface,
+CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer := method(this, p_layerInterface,
     l_layerInterface := 0
     l_layerInterface = p_layerInterface
     return 1
@@ -59,7 +59,7 @@ CollisionHelper__m_getOwnerLayerInterface_0 := method(this,
     return 0
     0
 )
-CollisionHelper__m_setOwnerLayerInterface_1__pO := method(this, p_sourceLayerInterface,
+CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer := method(this, p_sourceLayerInterface,
     l_sourceLayerInterface := 0
     l_sourceLayerInterface = p_sourceLayerInterface
     CollisionHelper__uset_sourceLayerInterface(this, l_sourceLayerInterface)

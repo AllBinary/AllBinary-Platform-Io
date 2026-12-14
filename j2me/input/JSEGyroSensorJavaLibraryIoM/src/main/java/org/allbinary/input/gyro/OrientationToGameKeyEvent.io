@@ -53,7 +53,7 @@ OrientationToGameKeyEvent__new_0 := method(
     return this
     0
 )
-OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO := method(this, p_allBinaryGyroSensor,
+OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor := method(this, p_allBinaryGyroSensor,
     l_allBinaryGyroSensor := 0
     l_allBinaryGyroSensor = p_allBinaryGyroSensor
     OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, l_allBinaryGyroSensor)
@@ -69,7 +69,7 @@ OrientationToGameKeyEvent__m_process_0 := method(this,
     return 0
     0
 )
-OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII := method(this, p_orientation, p_yaw, p_pitch, p_roll,
+OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int := method(this, p_orientation, p_yaw, p_pitch, p_roll,
     l_orientation := 0; l_yaw := 0; l_pitch := 0; l_roll := 0
     l_orientation = p_orientation
     l_yaw = p_yaw

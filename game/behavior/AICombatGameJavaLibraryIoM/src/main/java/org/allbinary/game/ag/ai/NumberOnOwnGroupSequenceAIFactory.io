@@ -45,8 +45,8 @@ NumberOnOwnGroupSequenceAIFactory__new_0 := method(
     return this
     0
 )
-NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO := method(this, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput,
-    l_hashtable := 0; l_artificialIntelligenceInterface := 0; l_ownerLayerInterface := 0; l_gameInput := 0; l_integerArray := 0; l_list := 0; l_index := 0; jfirst_N71220 := 0; l_integerCanBeNull := 0; l_stringBuffer := 0; l_commonStrings := 0; l_numberOnSameTeam := 0; jfirst_N71984 := 0
+NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput := method(this, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput,
+    l_hashtable := 0; l_artificialIntelligenceInterface := 0; l_ownerLayerInterface := 0; l_gameInput := 0; l_integerArray := 0; l_list := 0; l_index := 0; jfirst_N71278 := 0; l_integerCanBeNull := 0; l_stringBuffer := 0; l_commonStrings := 0; l_numberOnSameTeam := 0; jfirst_N72042 := 0
     l_hashtable = p_hashtable
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface
     l_ownerLayerInterface = p_ownerLayerInterface
@@ -56,15 +56,15 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO := method(this, p_hash
     l_list = BasicArrayListD__new_0()
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N71220 = 1
+    jfirst_N71278 = 1
     while(true,
-        if((jfirst_N71220 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N71220 = 0
+        if((jfirst_N71278 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N71278 = 0
         if((if(l_index < jr_alen(l_integerArray), 1, 0) != 0) not, break)
-        l_integerCanBeNull = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index))
+        l_integerCanBeNull = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
         if(jexc != 0, break)
         if(if(l_integerCanBeNull == 0, 1, 0) != 0, break)
-        jm_add_1__hO(l_list, l_integerCanBeNull)
+        jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
@@ -95,10 +95,10 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO := method(this, p_hash
     l_numberOnSameTeam = jr_newArray(jm_size_0(l_list))
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N71984 = 1
+    jfirst_N72042 = 1
     while(true,
-        if((jfirst_N71984 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N71984 = 0
+        if((jfirst_N72042 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N72042 = 0
         if((if(l_index < jr_alen(l_numberOnSameTeam), 1, 0) != 0) not, break)
         jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index))
         if(jexc != 0, break)

@@ -72,11 +72,11 @@ DownKeyEventHandlerBase__new_0 := method(
     return this
     0
 )
-DownKeyEventHandlerBase__m_addListener_1__pO := method(this, p_playerGameInput,
+DownKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput := method(this, p_playerGameInput,
     l_playerGameInput := 0
     l_playerGameInput = p_playerGameInput
-    if(jnot(jm_contains_1__hO(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput)) != 0,
-        jm_add_1__hO(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput)
+    if(jnot(jm_contains_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput)) != 0,
+        jm_add_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput)
         if(jexc != 0, return 0)
     )
     return 0
@@ -90,27 +90,27 @@ DownKeyEventHandlerBase__m_removeAllListeners_0 := method(this,
     return 0
     0
 )
-DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO := method(this, p_eventListenerInterface,
+DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
     if(jexc != 0, return 0)
-    BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-DownKeyEventHandlerBase__m_removeListener_1__pO := method(this, p_eventListenerInterface,
+DownKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
     if(jexc != 0, return 0)
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-DownKeyEventHandlerBase__m_fireEventI_1__pO := method(this, p_eventObject,
+DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger := method(this, p_eventObject,
     l_eventObject := 0; l_index := 0; jfirst_N68394 := 0; l_playerGameInput := 0; l_e := 0; l_eventListenerInterface := 0
     l_eventObject = p_eventObject
     l_index = jm_size_0(DownKeyEventHandlerBase__uget_list(this))
@@ -121,7 +121,7 @@ DownKeyEventHandlerBase__m_fireEventI_1__pO := method(this, p_eventObject,
         while(true,
             l_playerGameInput = jr_aget(jgetf_objectArray(DownKeyEventHandlerBase__uget_list(this)), l_index)
             if(jexc != 0, break)
-            jm_onDownKey_1__hO(l_playerGameInput, l_eventObject)
+            jm_onDownKey_1__hO__xInteger(l_playerGameInput, l_eventObject)
             if(jexc != 0, break)
             break
         )
@@ -140,7 +140,7 @@ DownKeyEventHandlerBase__m_fireEventI_1__pO := method(this, p_eventObject,
         while(true,
             l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this), l_index)
             if(jexc != 0, break)
-            jm_processI_2__hOO(this, l_eventObject, l_eventListenerInterface)
+            jm_processI_2__hOO__xInteger_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
             if(jexc != 0, break)
             break
         )
@@ -157,7 +157,7 @@ DownKeyEventHandlerBase__m_fireEventI_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO := method(this, p_eventObject,
+DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEvent := method(this, p_eventObject,
     l_eventObject := 0; l_size := 0; l_index := 0; jfirst_N69144 := 0; l_playerGameInput := 0; l_e := 0; l_eventListenerInterface := 0
     l_eventObject = p_eventObject
     l_size = jm_size_0(DownKeyEventHandlerBase__uget_list(this))
@@ -170,7 +170,7 @@ DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO := method(this, p_even
         while(true,
             l_playerGameInput = jr_aget(jgetf_objectArray(DownKeyEventHandlerBase__uget_list(this)), l_index)
             if(jexc != 0, break)
-            jm_onDownKeyEvent_1__hO(l_playerGameInput, l_eventObject)
+            jm_onDownKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject)
             if(jexc != 0, break)
             break
         )
@@ -189,7 +189,7 @@ DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO := method(this, p_even
         while(true,
             l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this), l_index)
             if(jexc != 0, break)
-            jm_processEvent_2__hOO(this, l_eventObject, l_eventListenerInterface)
+            jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
             if(jexc != 0, break)
             break
         )
@@ -206,22 +206,22 @@ DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO := method(this, p_even
     return 0
     0
 )
-DownKeyEventHandlerBase__m_processI_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+DownKeyEventHandlerBase__m_processI_2__pOO__xInteger_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_downKeyEventListenerInterface := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_downKeyEventListenerInterface = l_eventListenerInterface
-    jm_onDownKey_1__hO(l_downKeyEventListenerInterface, l_eventObject)
+    jm_onDownKey_1__hO__xInteger(l_downKeyEventListenerInterface, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0
 )
-DownKeyEventHandlerBase__m_processEvent_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+DownKeyEventHandlerBase__m_processEvent_2__pOO__xGameKeyEvent_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_downKeyEventListenerInterface := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_downKeyEventListenerInterface = l_eventListenerInterface
-    jm_onDownKeyEvent_1__hO(l_downKeyEventListenerInterface, l_eventObject)
+    jm_onDownKeyEvent_1__hO__xGameKeyEvent(l_downKeyEventListenerInterface, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

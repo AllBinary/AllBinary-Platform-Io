@@ -42,7 +42,7 @@ NumberLayersSequenceAIFactory__new_0 := method(
     return this
     0
 )
-NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO := method(this, p_numberOfEnemiesLeft, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput,
+NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput := method(this, p_numberOfEnemiesLeft, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput,
     l_numberOfEnemiesLeft := 0; l_artificialIntelligenceInterface := 0; l_ownerLayerInterface := 0; l_gameInput := 0
     l_numberOfEnemiesLeft = p_numberOfEnemiesLeft
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface

@@ -62,7 +62,7 @@ PickupLayerCircularStaticPool__s_getInstance_0 := method(
     return 0
     0
 )
-PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII := method(this, p_pickedUpLayerInterfaceFactoryInterface, p_x, p_y, p_z,
+PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int := method(this, p_pickedUpLayerInterfaceFactoryInterface, p_x, p_y, p_z,
     l_pickedUpLayerInterfaceFactoryInterface := 0; l_x := 0; l_y := 0; l_z := 0; l_pickupLayer := 0
     l_pickedUpLayerInterfaceFactoryInterface = p_pickedUpLayerInterfaceFactoryInterface
     l_x = p_x

@@ -48,7 +48,7 @@ ImmutableBasicArrayList__new_2 := method(p_name, p_size,
     return this
     0
 )
-ImmutableBasicArrayList__m_add_1__pO := method(this, p_e,
+ImmutableBasicArrayList__m_add_1__pO__xAny := method(this, p_e,
     l_e := 0
     l_e = p_e
     ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this)
@@ -57,7 +57,7 @@ ImmutableBasicArrayList__m_add_1__pO := method(this, p_e,
     return 0
     0
 )
-ImmutableBasicArrayList__m_addAt_2__pIO := method(this, p_index, p_element,
+ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any := method(this, p_index, p_element,
     l_index := 0; l_element := 0
     l_index = p_index
     l_element = p_element

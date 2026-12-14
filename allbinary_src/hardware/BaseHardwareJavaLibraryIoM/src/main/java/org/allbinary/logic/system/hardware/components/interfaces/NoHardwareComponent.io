@@ -61,7 +61,7 @@ NoHardwareComponent__s_getInstance_0 := method(
     return 0
     0
 )
-NoHardwareComponent__m_compareTo_1__pO := method(this, p_componentInterface,
+NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface := method(this, p_componentInterface,
     l_componentInterface := 0
     l_componentInterface = p_componentInterface
     if(if(this == l_componentInterface, 1, 0) != 0, return 1)

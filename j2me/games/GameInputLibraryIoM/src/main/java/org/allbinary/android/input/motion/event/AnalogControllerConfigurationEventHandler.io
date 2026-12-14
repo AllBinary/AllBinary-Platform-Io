@@ -65,11 +65,11 @@ AnalogControllerConfigurationEventHandler__new_0 := method(
     return this
     0
 )
-AnalogControllerConfigurationEventHandler__m_addListener_1__pO := method(this, p_analogControllerConfigurationEventListenerInterface,
+AnalogControllerConfigurationEventHandler__m_addListener_1__pO__xAnalogControllerConfigurationEventListenerInterface := method(this, p_analogControllerConfigurationEventListenerInterface,
     l_analogControllerConfigurationEventListenerInterface := 0
     l_analogControllerConfigurationEventListenerInterface = p_analogControllerConfigurationEventListenerInterface
-    if(jnot(jm_contains_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface)) != 0,
-        jm_add_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface)
+    if(jnot(jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface)) != 0,
+        jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface)
         if(jexc != 0, return 0)
     )
     return 0
@@ -83,17 +83,17 @@ AnalogControllerConfigurationEventHandler__m_removeAllListeners_0 := method(this
     return 0
     0
 )
-AnalogControllerConfigurationEventHandler__m_removeListener_1__pO := method(this, p_eventListenerInterface,
+AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_eventListenerInterface)
     if(jexc != 0, return 0)
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
+AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0; l_index := 0; jfirst_N67668 := 0; l_playerGameInput := 0; l_e := 0
     l_eventObject = p_eventObject
     l_index = jm_size_0(AnalogControllerConfigurationEventHandler__uget_list(this))
@@ -104,7 +104,7 @@ AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO := method(this, p_e
         while(true,
             l_playerGameInput = jr_aget(jgetf_objectArray(AnalogControllerConfigurationEventHandler__uget_list(this)), l_index)
             if(jexc != 0, break)
-            jm_onAnalogControllerConfigurationEvent_1__hO(l_playerGameInput, l_eventObject)
+            jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent(l_playerGameInput, l_eventObject)
             if(jexc != 0, break)
             break
         )
@@ -117,17 +117,17 @@ AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO := method(this, p_e
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0
 )
-AnalogControllerConfigurationEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+AnalogControllerConfigurationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_analogControllerConfigurationEventListenerInterface := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_analogControllerConfigurationEventListenerInterface = (l_eventListenerInterface)
-    jm_onAnalogControllerConfigurationEvent_1__hO(l_analogControllerConfigurationEventListenerInterface, l_eventObject)
+    jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent(l_analogControllerConfigurationEventListenerInterface, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

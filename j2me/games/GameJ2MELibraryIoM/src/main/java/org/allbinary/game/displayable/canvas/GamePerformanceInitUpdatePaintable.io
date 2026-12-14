@@ -53,12 +53,12 @@ GamePerformanceInitUpdatePaintable__new_0 := method(
     return this
     0
 )
-GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if(jexc != 0, return 0)
-    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2))
+    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2))
     if(jexc != 0, return 0)
     GamePerformanceInitUpdatePaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
     if(jexc != 0, return 0)
@@ -75,10 +75,10 @@ GamePerformanceInitUpdatePaintable__m_update_0 := method(this,
     return 0
     0
 )
-GamePerformanceInitUpdatePaintable__m_paint_1__pO := method(this, p_graphics,
+GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_charArray := 0; l_charArray2 := 0; l_size2 := 0; l_size3 := 0; l_size := 0; l_index := 0; jfirst_N71240 := 0
     l_graphics = p_graphics
-    jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     jm_setColor_1__hI(l_graphics, GamePerformanceInitUpdatePaintable__uget_RED(this))
     if(jexc != 0, return 0)

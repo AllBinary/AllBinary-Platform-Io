@@ -42,26 +42,26 @@ LayerManagerLoggingBase__new_0 := method(
     return this
     0
 )
-LayerManagerLoggingBase__m_append_1__pO := method(this, p_layerInterface,
+LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer := method(this, p_layerInterface,
     l_layerInterface := 0
     l_layerInterface = p_layerInterface
     return 0
     0
 )
-LayerManagerLoggingBase__m_appendAt_2__pOI := method(this, p_layerInterface, p_index,
+LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int := method(this, p_layerInterface, p_index,
     l_layerInterface := 0; l_index := 0
     l_layerInterface = p_layerInterface
     l_index = p_index
     return 0
     0
 )
-LayerManagerLoggingBase__m_remove_1__pO := method(this, p_layerInterface,
+LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer := method(this, p_layerInterface,
     l_layerInterface := 0
     l_layerInterface = p_layerInterface
     return 0
     0
 )
-LayerManagerLoggingBase__m_removeResult_3__pOOZ := method(this, p_layerManager, p_layerInterface, p_result,
+LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean := method(this, p_layerManager, p_layerInterface, p_result,
     l_layerManager := 0; l_layerInterface := 0; l_result := 0
     l_layerManager = p_layerManager
     l_layerInterface = p_layerInterface

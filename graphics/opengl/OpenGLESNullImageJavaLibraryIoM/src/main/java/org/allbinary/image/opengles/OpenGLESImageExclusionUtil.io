@@ -64,7 +64,7 @@ OpenGLESImageExclusionUtil__s_getInstance_0 := method(
     return 0
     0
 )
-OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO := method(this, p_image,
+OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage := method(this, p_image,
     l_image := 0
     l_image = p_image
     return 0

@@ -63,7 +63,7 @@ BasicHud_1__init_4 := method(this, p_location, p_direction, p_bufferZone, p_basi
     if(jexc != 0, return 0)
     jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
     if(jexc != 0, return 0)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if(jexc != 0, return 0)
     BasicHud_1__uset_color(this, jm_intValue_0(l_basicColor))
     if(jexc != 0, return 0)
@@ -79,7 +79,7 @@ BasicHud_1__new_4 := method(p_location, p_direction, p_bufferZone, p_basicColor,
     return this
     0
 )
-BasicHud_1__m_updateMeasurement_1__pO := method(this, p_graphics,
+BasicHud_1__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_e := 0; l_commonStrings := 0
     l_graphics = p_graphics
     while(true,
@@ -171,7 +171,7 @@ BasicHud_1__m_getHudGraphicsPositionWH_4__pIIII := method(this, p_width, p_heigh
     return 0
     0
 )
-BasicHud_1__m_onEvent_1__pO := method(this, p_eventObject,
+BasicHud_1__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -179,7 +179,7 @@ BasicHud_1__m_onEvent_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-BasicHud_1__m_onDisplayChangeEvent_1__pO := method(this, p_displayChangeEvent,
+BasicHud_1__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent := method(this, p_displayChangeEvent,
     l_displayChangeEvent := 0
     l_displayChangeEvent = p_displayChangeEvent
     BasicHud_1__uset_myFontProcessor(this, BasicHud_1__uget_updateMyFontProcessor(this))
@@ -242,7 +242,7 @@ BasicHud_1__m_setX_1__pI := method(this, p_x,
     return 0
     0
 )
-BasicHud_1__m_setBasicColorP_1__pO := method(this, p_basicColor,
+BasicHud_1__m_setBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0
     l_basicColor = p_basicColor
     BasicHud_1__uset_basicColor(this, l_basicColor)
@@ -266,13 +266,13 @@ BasicHud_1__m_getY_0 := method(this,
     return 0
     0
 )
-BasicHud_1__m_paintSSO_4__pOSSI := method(this, p_graphics, p_string, p_string2, p_offset,
+BasicHud_1__m_paintSSO_4__pOSSI__xGraphics_String_String_int := method(this, p_graphics, p_string, p_string2, p_offset,
     l_graphics := 0; l_string := 0; l_string2 := 0; l_offset := 0
     l_graphics = p_graphics
     l_string = p_string
     l_string2 = p_string2
     l_offset = p_offset
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
     if(jexc != 0, return 0)
@@ -283,14 +283,14 @@ BasicHud_1__m_paintSSO_4__pOSSI := method(this, p_graphics, p_string, p_string2,
     return 0
     0
 )
-BasicHud_1__m_paintSSOO_5__pOSSII := method(this, p_graphics, p_string, p_string2, p_offset, p_offset2,
+BasicHud_1__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int := method(this, p_graphics, p_string, p_string2, p_offset, p_offset2,
     l_graphics := 0; l_string := 0; l_string2 := 0; l_offset := 0; l_offset2 := 0
     l_graphics = p_graphics
     l_string = p_string
     l_string2 = p_string2
     l_offset = p_offset
     l_offset2 = p_offset2
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     jm_setColor_1__hI(l_graphics, jm_getColor_0(this))
     if(jexc != 0, return 0)
@@ -301,7 +301,7 @@ BasicHud_1__m_paintSSOO_5__pOSSII := method(this, p_graphics, p_string, p_string
     return 0
     0
 )
-BasicHud_1__m_paintDXY_9__pOAIIAIIII := method(this, p_graphics, p_charArray, p_offset, p_len, p_charArray2, p_offset2, p_len2, p_xOffset, p_xOffset2,
+BasicHud_1__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int := method(this, p_graphics, p_charArray, p_offset, p_len, p_charArray2, p_offset2, p_len2, p_xOffset, p_xOffset2,
     l_graphics := 0; l_charArray := 0; l_offset := 0; l_len := 0; l_charArray2 := 0; l_offset2 := 0; l_len2 := 0; l_xOffset := 0; l_xOffset2 := 0; l_y := 0
     l_graphics = p_graphics
     l_charArray = p_charArray
@@ -312,7 +312,7 @@ BasicHud_1__m_paintDXY_9__pOAIIAIIII := method(this, p_graphics, p_charArray, p_
     l_len2 = p_len2
     l_xOffset = p_xOffset
     l_xOffset2 = p_xOffset2
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
     if(jexc != 0, return 0)
@@ -325,7 +325,7 @@ BasicHud_1__m_paintDXY_9__pOAIIAIIII := method(this, p_graphics, p_charArray, p_
     return 0
     0
 )
-BasicHud_1__m_paintDX_8__pOAIIAIII := method(this, p_graphics, p_charArray, p_offset, p_len, p_charArray2, p_offset2, p_len2, p_xOffset,
+BasicHud_1__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int := method(this, p_graphics, p_charArray, p_offset, p_len, p_charArray2, p_offset2, p_len2, p_xOffset,
     l_graphics := 0; l_charArray := 0; l_offset := 0; l_len := 0; l_charArray2 := 0; l_offset2 := 0; l_len2 := 0; l_xOffset := 0; l_y := 0
     l_graphics = p_graphics
     l_charArray = p_charArray
@@ -335,7 +335,7 @@ BasicHud_1__m_paintDX_8__pOAIIAIII := method(this, p_graphics, p_charArray, p_of
     l_offset2 = p_offset2
     l_len2 = p_len2
     l_xOffset = p_xOffset
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
     if(jexc != 0, return 0)
@@ -348,13 +348,13 @@ BasicHud_1__m_paintDX_8__pOAIIAIII := method(this, p_graphics, p_charArray, p_of
     return 0
     0
 )
-BasicHud_1__m_paintOffsetAndLength_4__pOAII := method(this, p_graphics, p_charArray, p_offset, p_len,
+BasicHud_1__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int := method(this, p_graphics, p_charArray, p_offset, p_len,
     l_graphics := 0; l_charArray := 0; l_offset := 0; l_len := 0; l_y := 0
     l_graphics = p_graphics
     l_charArray = p_charArray
     l_offset = p_offset
     l_len = p_len
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
     if(jexc != 0, return 0)
@@ -365,11 +365,11 @@ BasicHud_1__m_paintOffsetAndLength_4__pOAII := method(this, p_graphics, p_charAr
     return 0
     0
 )
-BasicHud_1__m_paintString_2__pOS := method(this, p_graphics, p_string,
+BasicHud_1__m_paintString_2__pOS__xGraphics_String := method(this, p_graphics, p_string,
     l_graphics := 0; l_string := 0; l_y := 0
     l_graphics = p_graphics
     l_string = p_string
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
     if(jexc != 0, return 0)

@@ -144,7 +144,7 @@ NullGL10__m_glColorMask_4__pZZZZ := method(this, p_red, p_green, p_blue, p_alpha
     return 0
     0
 )
-NullGL10__m_glColorPointer_4__pIIIO := method(this, p_size, p_type, p_stride, p_pointer,
+NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer := method(this, p_size, p_type, p_stride, p_pointer,
     l_size := 0; l_type := 0; l_stride := 0; l_pointer := 0
     l_size = p_size
     l_type = p_type
@@ -154,7 +154,7 @@ NullGL10__m_glColorPointer_4__pIIIO := method(this, p_size, p_type, p_stride, p_
     return 0
     0
 )
-NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO := method(this, p_target, p_level, p_internalformat, p_width, p_height, p_border, p_imageSize, p_data,
+NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer := method(this, p_target, p_level, p_internalformat, p_width, p_height, p_border, p_imageSize, p_data,
     l_target := 0; l_level := 0; l_internalformat := 0; l_width := 0; l_height := 0; l_border := 0; l_imageSize := 0; l_data := 0
     l_target = p_target
     l_level = p_level
@@ -168,7 +168,7 @@ NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO := method(this, p_target, p_leve
     return 0
     0
 )
-NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO := method(this, p_target, p_level, p_xoffset, p_yoffset, p_width, p_height, p_format, p_imageSize, p_data,
+NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer := method(this, p_target, p_level, p_xoffset, p_yoffset, p_width, p_height, p_format, p_imageSize, p_data,
     l_target := 0; l_level := 0; l_xoffset := 0; l_yoffset := 0; l_width := 0; l_height := 0; l_format := 0; l_imageSize := 0; l_data := 0
     l_target = p_target
     l_level = p_level
@@ -218,7 +218,7 @@ NullGL10__m_glCullFace_1__pI := method(this, p_mode,
     return 0
     0
 )
-NullGL10__m_glDeleteTextures_3__pIAI := method(this, p_n, p_textures, p_offset,
+NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int := method(this, p_n, p_textures, p_offset,
     l_n := 0; l_textures := 0; l_offset := 0
     l_n = p_n
     l_textures = p_textures
@@ -227,7 +227,7 @@ NullGL10__m_glDeleteTextures_3__pIAI := method(this, p_n, p_textures, p_offset,
     return 0
     0
 )
-NullGL10__m_glDeleteTextures_2__pIO := method(this, p_n, p_textures,
+NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer := method(this, p_n, p_textures,
     l_n := 0; l_textures := 0
     l_n = p_n
     l_textures = p_textures
@@ -280,7 +280,7 @@ NullGL10__m_glDrawArrays_3__pIII := method(this, p_mode, p_first, p_count,
     return 0
     0
 )
-NullGL10__m_glDrawElements_4__pIIIO := method(this, p_mode, p_count, p_type, p_indices,
+NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer := method(this, p_mode, p_count, p_type, p_indices,
     l_mode := 0; l_count := 0; l_type := 0; l_indices := 0
     l_mode = p_mode
     l_count = p_count
@@ -322,7 +322,7 @@ NullGL10__m_glFogf_2__pID := method(this, p_pname, p_param,
     return 0
     0
 )
-NullGL10__m_glFogfv_3__pIAI := method(this, p_pname, p_params, p_offset,
+NullGL10__m_glFogfv_3__pIAI__xint_floatA_int := method(this, p_pname, p_params, p_offset,
     l_pname := 0; l_params := 0; l_offset := 0
     l_pname = p_pname
     l_params = p_params
@@ -331,7 +331,7 @@ NullGL10__m_glFogfv_3__pIAI := method(this, p_pname, p_params, p_offset,
     return 0
     0
 )
-NullGL10__m_glFogfv_2__pIO := method(this, p_pname, p_params,
+NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer := method(this, p_pname, p_params,
     l_pname := 0; l_params := 0
     l_pname = p_pname
     l_params = p_params
@@ -358,7 +358,7 @@ NullGL10__m_glFrustumf_6__pDDDDDD := method(this, p_left, p_right, p_bottom, p_t
     return 0
     0
 )
-NullGL10__m_glGenTextures_3__pIAI := method(this, p_n, p_textures, p_offset,
+NullGL10__m_glGenTextures_3__pIAI__xint_intA_int := method(this, p_n, p_textures, p_offset,
     l_n := 0; l_textures := 0; l_offset := 0
     l_n = p_n
     l_textures = p_textures
@@ -367,7 +367,7 @@ NullGL10__m_glGenTextures_3__pIAI := method(this, p_n, p_textures, p_offset,
     return 0
     0
 )
-NullGL10__m_glGenTextures_2__pIO := method(this, p_n, p_textures,
+NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer := method(this, p_n, p_textures,
     l_n := 0; l_textures := 0
     l_n = p_n
     l_textures = p_textures
@@ -380,7 +380,7 @@ NullGL10__m_glGetError_0 := method(this,
     return 0
     0
 )
-NullGL10__m_glGetIntegerv_3__pIAI := method(this, p_pname, p_params, p_offset,
+NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int := method(this, p_pname, p_params, p_offset,
     l_pname := 0; l_params := 0; l_offset := 0
     l_pname = p_pname
     l_params = p_params
@@ -389,7 +389,7 @@ NullGL10__m_glGetIntegerv_3__pIAI := method(this, p_pname, p_params, p_offset,
     return 0
     0
 )
-NullGL10__m_glGetIntegerv_2__pIO := method(this, p_pname, p_params,
+NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer := method(this, p_pname, p_params,
     l_pname := 0; l_params := 0
     l_pname = p_pname
     l_params = p_params
@@ -420,7 +420,7 @@ NullGL10__m_glLightModelf_2__pID := method(this, p_pname, p_param,
     return 0
     0
 )
-NullGL10__m_glLightModelfv_3__pIAI := method(this, p_pname, p_params, p_offset,
+NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int := method(this, p_pname, p_params, p_offset,
     l_pname := 0; l_params := 0; l_offset := 0
     l_pname = p_pname
     l_params = p_params
@@ -429,7 +429,7 @@ NullGL10__m_glLightModelfv_3__pIAI := method(this, p_pname, p_params, p_offset,
     return 0
     0
 )
-NullGL10__m_glLightModelfv_2__pIO := method(this, p_pname, p_params,
+NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer := method(this, p_pname, p_params,
     l_pname := 0; l_params := 0
     l_pname = p_pname
     l_params = p_params
@@ -446,7 +446,7 @@ NullGL10__m_glLightf_3__pIID := method(this, p_light, p_pname, p_param,
     return 0
     0
 )
-NullGL10__m_glLightfv_4__pIIAI := method(this, p_light, p_pname, p_params, p_offset,
+NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int := method(this, p_light, p_pname, p_params, p_offset,
     l_light := 0; l_pname := 0; l_params := 0; l_offset := 0
     l_light = p_light
     l_pname = p_pname
@@ -456,7 +456,7 @@ NullGL10__m_glLightfv_4__pIIAI := method(this, p_light, p_pname, p_params, p_off
     return 0
     0
 )
-NullGL10__m_glLightfv_3__pIIO := method(this, p_light, p_pname, p_params,
+NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer := method(this, p_light, p_pname, p_params,
     l_light := 0; l_pname := 0; l_params := 0
     l_light = p_light
     l_pname = p_pname
@@ -477,7 +477,7 @@ NullGL10__m_glLoadIdentity_0 := method(this,
     return 0
     0
 )
-NullGL10__m_glLoadMatrixf_2__pAI := method(this, p_m, p_offset,
+NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int := method(this, p_m, p_offset,
     l_m := 0; l_offset := 0
     l_m = p_m
     l_offset = p_offset
@@ -485,7 +485,7 @@ NullGL10__m_glLoadMatrixf_2__pAI := method(this, p_m, p_offset,
     return 0
     0
 )
-NullGL10__m_glLoadMatrixf_1__pO := method(this, p_m,
+NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer := method(this, p_m,
     l_m := 0
     l_m = p_m
     return 0
@@ -508,7 +508,7 @@ NullGL10__m_glMaterialf_3__pIID := method(this, p_face, p_pname, p_param,
     return 0
     0
 )
-NullGL10__m_glMaterialfv_4__pIIAI := method(this, p_face, p_pname, p_params, p_offset,
+NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int := method(this, p_face, p_pname, p_params, p_offset,
     l_face := 0; l_pname := 0; l_params := 0; l_offset := 0
     l_face = p_face
     l_pname = p_pname
@@ -518,7 +518,7 @@ NullGL10__m_glMaterialfv_4__pIIAI := method(this, p_face, p_pname, p_params, p_o
     return 0
     0
 )
-NullGL10__m_glMaterialfv_3__pIIO := method(this, p_face, p_pname, p_params,
+NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer := method(this, p_face, p_pname, p_params,
     l_face := 0; l_pname := 0; l_params := 0
     l_face = p_face
     l_pname = p_pname
@@ -534,7 +534,7 @@ NullGL10__m_glMatrixMode_1__pI := method(this, p_mode,
     return 0
     0
 )
-NullGL10__m_glMultMatrixf_2__pAI := method(this, p_m, p_offset,
+NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int := method(this, p_m, p_offset,
     l_m := 0; l_offset := 0
     l_m = p_m
     l_offset = p_offset
@@ -542,7 +542,7 @@ NullGL10__m_glMultMatrixf_2__pAI := method(this, p_m, p_offset,
     return 0
     0
 )
-NullGL10__m_glMultMatrixf_1__pO := method(this, p_m,
+NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer := method(this, p_m,
     l_m := 0
     l_m = p_m
     return 0
@@ -569,7 +569,7 @@ NullGL10__m_glNormal3f_3__pDDD := method(this, p_nx, p_ny, p_nz,
     return 0
     0
 )
-NullGL10__m_glNormalPointer_3__pIIO := method(this, p_type, p_stride, p_pointer,
+NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer := method(this, p_type, p_stride, p_pointer,
     l_type := 0; l_stride := 0; l_pointer := 0
     l_type = p_type
     l_stride = p_stride
@@ -623,7 +623,7 @@ NullGL10__m_glPushMatrix_0 := method(this,
     return 0
     0
 )
-NullGL10__m_glReadPixels_7__pIIIIIIO := method(this, p_x, p_y, p_width, p_height, p_format, p_type, p_pixels,
+NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer := method(this, p_x, p_y, p_width, p_height, p_format, p_type, p_pixels,
     l_x := 0; l_y := 0; l_width := 0; l_height := 0; l_format := 0; l_type := 0; l_pixels := 0
     l_x = p_x
     l_y = p_y
@@ -724,7 +724,7 @@ NullGL10__m_glStencilOp_3__pIII := method(this, p_fail, p_zfail, p_zpass,
     return 0
     0
 )
-NullGL10__m_glTexCoordPointer_4__pIIIO := method(this, p_size, p_type, p_stride, p_pointer,
+NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer := method(this, p_size, p_type, p_stride, p_pointer,
     l_size := 0; l_type := 0; l_stride := 0; l_pointer := 0
     l_size = p_size
     l_type = p_type
@@ -743,7 +743,7 @@ NullGL10__m_glTexEnvf_3__pIID := method(this, p_target, p_pname, p_param,
     return 0
     0
 )
-NullGL10__m_glTexEnvfv_4__pIIAI := method(this, p_target, p_pname, p_params, p_offset,
+NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int := method(this, p_target, p_pname, p_params, p_offset,
     l_target := 0; l_pname := 0; l_params := 0; l_offset := 0
     l_target = p_target
     l_pname = p_pname
@@ -753,7 +753,7 @@ NullGL10__m_glTexEnvfv_4__pIIAI := method(this, p_target, p_pname, p_params, p_o
     return 0
     0
 )
-NullGL10__m_glTexEnvfv_3__pIIO := method(this, p_target, p_pname, p_params,
+NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer := method(this, p_target, p_pname, p_params,
     l_target := 0; l_pname := 0; l_params := 0
     l_target = p_target
     l_pname = p_pname
@@ -762,7 +762,7 @@ NullGL10__m_glTexEnvfv_3__pIIO := method(this, p_target, p_pname, p_params,
     return 0
     0
 )
-NullGL10__m_glTexImage2D_9__pIIIIIIIIO := method(this, p_target, p_level, p_internalformat, p_width, p_height, p_border, p_format, p_type, p_pixels,
+NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer := method(this, p_target, p_level, p_internalformat, p_width, p_height, p_border, p_format, p_type, p_pixels,
     l_target := 0; l_level := 0; l_internalformat := 0; l_width := 0; l_height := 0; l_border := 0; l_format := 0; l_type := 0; l_pixels := 0
     l_target = p_target
     l_level = p_level
@@ -795,7 +795,7 @@ NullGL10__m_glTexParameteri_3__pIII := method(this, p_target, p_pname, p_param,
     return 0
     0
 )
-NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO := method(this, p_target, p_level, p_xoffset, p_yoffset, p_width, p_height, p_format, p_type, p_pixels,
+NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer := method(this, p_target, p_level, p_xoffset, p_yoffset, p_width, p_height, p_format, p_type, p_pixels,
     l_target := 0; l_level := 0; l_xoffset := 0; l_yoffset := 0; l_width := 0; l_height := 0; l_format := 0; l_type := 0; l_pixels := 0
     l_target = p_target
     l_level = p_level
@@ -819,7 +819,7 @@ NullGL10__m_glTranslatef_3__pDDD := method(this, p_x, p_y, p_z,
     return 0
     0
 )
-NullGL10__m_glVertexPointer_4__pIIIO := method(this, p_size, p_type, p_stride, p_pointer,
+NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer := method(this, p_size, p_type, p_stride, p_pointer,
     l_size := 0; l_type := 0; l_stride := 0; l_pointer := 0
     l_size = p_size
     l_type = p_type

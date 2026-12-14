@@ -58,7 +58,7 @@ Visitor__new_0 := method(
     return this
     0
 )
-Visitor__m_visit_1__pO := method(this, p_anyType,
+Visitor__m_visit_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(this))

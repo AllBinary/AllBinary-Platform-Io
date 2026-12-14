@@ -101,7 +101,7 @@ NullGameCanvasRunnable__m_isGameOver_0 := method(this,
     return 0
     0
 )
-NullGameCanvasRunnable__m_initCommands_1__pO := method(this, p_cmdListener,
+NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener := method(this, p_cmdListener,
     l_cmdListener := 0
     l_cmdListener = p_cmdListener
     return 0
@@ -117,7 +117,7 @@ NullGameCanvasRunnable__m_getLoadStateHashtable_0 := method(this,
     return 0
     0
 )
-NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO := method(this, p_hashtable,
+NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable := method(this, p_hashtable,
     l_hashtable := 0
     l_hashtable = p_hashtable
     return 0
@@ -128,7 +128,7 @@ NullGameCanvasRunnable__m_getType_0 := method(this,
     return 0
     0
 )
-NullGameCanvasRunnable__m_setGameState_1__pO := method(this, p_gameState,
+NullGameCanvasRunnable__m_setGameState_1__pO__xGameState := method(this, p_gameState,
     l_gameState := 0
     l_gameState = p_gameState
     return 0
@@ -139,19 +139,19 @@ NullGameCanvasRunnable__m_getGameState_0 := method(this,
     return 0
     0
 )
-NullGameCanvasRunnable__m_itemStateChanged_1__pO := method(this, p_item,
+NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem := method(this, p_item,
     l_item := 0
     l_item = p_item
     return 0
     0
 )
-NullGameCanvasRunnable__m_paint_1__pO := method(this, p_graphics,
+NullGameCanvasRunnable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0
     0
 )
-NullGameCanvasRunnable__m_paintThreed_1__pO := method(this, p_graphics,
+NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0
@@ -168,7 +168,7 @@ NullGameCanvasRunnable__m_setRunning_1__pZ := method(this, p_isRunning,
     return 0
     0
 )
-NullGameCanvasRunnable__m_setThread_1__pO := method(this, p_thread,
+NullGameCanvasRunnable__m_setThread_1__pO__xThread := method(this, p_thread,
     l_thread := 0
     l_thread = p_thread
     return 0

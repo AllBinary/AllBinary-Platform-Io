@@ -68,7 +68,7 @@ MyFontProcessor__s_defaultStringWidth_2__pOI := method(p_font, p_size,
     MyFontProcessor__clinit()
     l_font = p_font
     l_size = p_size
-    return ji(jr_imul(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), l_size))
+    return ji(jr_imul(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), l_size))
     return 0
     0
 )
@@ -78,7 +78,7 @@ MyFontProcessor__s_getInstance_0 := method(
     return 0
     0
 )
-MyFontProcessor__m_process_1__pO := method(this, p_graphics,
+MyFontProcessor__m_process_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

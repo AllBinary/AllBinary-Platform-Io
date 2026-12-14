@@ -78,7 +78,7 @@ ExceptionUtil__new_0 := method(
     return this
     0
 )
-ExceptionUtil__m_getStackTrace_1__pO := method(this, p_e,
+ExceptionUtil__m_getStackTrace_1__pO__xThrowable := method(this, p_e,
     l_e := 0
     l_e = p_e
     jm_printStackTrace_0(l_e)

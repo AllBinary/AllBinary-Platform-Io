@@ -72,7 +72,7 @@ ShaderManager__new_2 := method(p_GL_VERTEX_SHADER, p_GL_FRAGMENT_SHADER,
     return this
     0
 )
-ShaderManager__m_load_4__pOSAI := method(this, p_gl, p_resource, p_shaderAsStringArray, p_shaderType,
+ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int := method(this, p_gl, p_resource, p_shaderAsStringArray, p_shaderType,
     l_gl := 0; l_resource := 0; l_shaderAsStringArray := 0; l_shaderType := 0
     l_gl = p_gl
     l_resource = p_resource
@@ -82,7 +82,7 @@ ShaderManager__m_load_4__pOSAI := method(this, p_gl, p_resource, p_shaderAsStrin
     return 0
     0
 )
-ShaderManager__m_loadShader_4__pOSOI := method(this, p_gl, p_resource, p_stringList, p_shaderType,
+ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int := method(this, p_gl, p_resource, p_stringList, p_shaderType,
     l_gl := 0; l_resource := 0; l_stringList := 0; l_shaderType := 0
     l_gl = p_gl
     l_resource = p_resource

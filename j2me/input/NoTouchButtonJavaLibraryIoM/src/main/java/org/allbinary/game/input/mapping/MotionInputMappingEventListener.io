@@ -42,7 +42,7 @@ MotionInputMappingEventListener__new_0 := method(
     return this
     0
 )
-MotionInputMappingEventListener__m_onEvent_1__pO := method(this, p_eventObject,
+MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -50,7 +50,7 @@ MotionInputMappingEventListener__m_onEvent_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-MotionInputMappingEventListener__m_onInputMappingEvent_1__pO := method(this, p_inputMappingEvent,
+MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent := method(this, p_inputMappingEvent,
     l_inputMappingEvent := 0
     l_inputMappingEvent = p_inputMappingEvent
     return 0

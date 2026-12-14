@@ -47,7 +47,7 @@ HighScoresHelperBase__new_0 := method(
     return this
     0
 )
-HighScoresHelperBase__m_setHighScoresArray_1__pA := method(this, p_highScoresArrayP,
+HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA := method(this, p_highScoresArrayP,
     l_highScoresArrayP := 0; l_commonStrings := 0
     l_highScoresArrayP = p_highScoresArrayP
     if(if(l_highScoresArrayP != 0, 1, 0) != 0,
@@ -76,7 +76,7 @@ HighScoresHelperBase__m_isAnyHighScores_0 := method(this,
     return 0
     0
 )
-HighScoresHelperBase__m_setSelectedHighScores_1__pO := method(this, p_selectedHighScores,
+HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores := method(this, p_selectedHighScores,
     l_selectedHighScores := 0
     l_selectedHighScores = p_selectedHighScores
     return 0

@@ -71,7 +71,7 @@ TimeStampUtil__m_getAsString_0 := method(this,
     if(jexc != 0, return 0)
     l_date = jm_getTime_0(l_calendar)
     if(jexc != 0, return 0)
-    return jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(this), l_date)
+    return jm_format_1__hO__xDate(TimeStampUtil__uget_simpleDataFormat(this), l_date)
     return 0
     0
 )

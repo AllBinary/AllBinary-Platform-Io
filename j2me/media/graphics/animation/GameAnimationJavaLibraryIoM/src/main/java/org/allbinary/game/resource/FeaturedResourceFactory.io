@@ -140,12 +140,12 @@ FeaturedResourceFactory__m_clear_0 := method(this,
     return 0
     0
 )
-FeaturedResourceFactory__m_add_1__pO := method(this, p_featureInterface,
+FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface := method(this, p_featureInterface,
     l_featureInterface := 0
     l_featureInterface = p_featureInterface
-    jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface))), this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(this)))
+    jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xGameFeatureControlledInterface(StringUtil__s_getInstance_0(), l_featureInterface))), this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(this)))
     if(jexc != 0, return 0)
-    jm_add_1__hO(FeaturedResourceFactory__uget_list(this), l_featureInterface)
+    jm_add_1__hO__xGameFeatureControlledInterface(FeaturedResourceFactory__uget_list(this), l_featureInterface)
     if(jexc != 0, return 0)
     return 0
     0

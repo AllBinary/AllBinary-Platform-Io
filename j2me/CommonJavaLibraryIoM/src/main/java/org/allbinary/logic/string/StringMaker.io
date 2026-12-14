@@ -57,7 +57,7 @@ StringMaker__m_appendchar_1__pC := method(this, p_c,
     return 0
     0
 )
-StringMaker__m_appendCharArray_3__pAII := method(this, p_charArray, p_start, p_end,
+StringMaker__m_appendCharArray_3__pAII__xcharA_int_int := method(this, p_charArray, p_start, p_end,
     l_charArray := 0; l_start := 0; l_end := 0; l_index := 0; jfirst_N67312 := 0
     l_charArray = p_charArray
     l_start = p_start

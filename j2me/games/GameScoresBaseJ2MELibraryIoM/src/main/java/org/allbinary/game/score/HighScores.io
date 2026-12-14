@@ -55,7 +55,7 @@ HighScores__new_3 := method(p_name, p_heading, p_columnTwoHeading,
     return this
     0
 )
-HighScores__m_setList_1__pO := method(this, p_orderedHighScoresList,
+HighScores__m_setList_1__pO__xBasicArrayList := method(this, p_orderedHighScoresList,
     l_orderedHighScoresList := 0
     l_orderedHighScoresList = p_orderedHighScoresList
     HighScores__uset_orderedHighScoresList(this, l_orderedHighScoresList)
@@ -77,10 +77,10 @@ HighScores__m_getTotal_0 := method(this,
     return 0
     0
 )
-HighScores__m_addHighScore_1__pO := method(this, p_newHighScore,
+HighScores__m_addHighScore_1__pO__xHighScore := method(this, p_newHighScore,
     l_newHighScore := 0
     l_newHighScore = p_newHighScore
-    jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
+    jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
     if(jexc != 0, return 0)
     return 0
     0
@@ -100,7 +100,7 @@ HighScores__m_getColumnTwoHeading_0 := method(this,
     return 0
     0
 )
-HighScores__m_isBestScore_1__pO := method(this, p_newHighScore,
+HighScores__m_isBestScore_1__pO__xHighScore := method(this, p_newHighScore,
     l_newHighScore := 0
     l_newHighScore = p_newHighScore
     return 0

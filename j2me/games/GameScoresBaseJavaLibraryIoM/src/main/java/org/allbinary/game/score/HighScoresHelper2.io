@@ -47,7 +47,7 @@ HighScoresHelper2__new_0 := method(
     return this
     0
 )
-HighScoresHelper2__m_setSelectedHighScores_1__pO := method(this, p_selectedHighScores,
+HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores := method(this, p_selectedHighScores,
     l_selectedHighScores := 0
     l_selectedHighScores = p_selectedHighScores
     HighScoresHelper2__uset_selectedHighScores(this, l_selectedHighScores)
@@ -59,7 +59,7 @@ HighScoresHelper2__m_getSelectedHighScores_0 := method(this,
     return 0
     0
 )
-HighScoresHelper2__m_setHighScoresArray_1__pA := method(this, p_highScoresArrayP,
+HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA := method(this, p_highScoresArrayP,
     l_highScoresArrayP := 0
     l_highScoresArrayP = p_highScoresArrayP
     HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP)
@@ -89,7 +89,7 @@ HighScoresHelper2__m_selectHighScores_0 := method(this,
         l_index = ji(l_index + 1)
     )
     if(jexc != 0, return 0)
-    jm_setSelectedHighScores_1__hO(this, l_highScores)
+    jm_setSelectedHighScores_1__hO__xHighScores(this, l_highScores)
     if(jexc != 0, return 0)
     return 0
     0

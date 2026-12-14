@@ -61,17 +61,17 @@ BasicLayerProcessor__new_0 := method(
     return this
     0
 )
-BasicLayerProcessor__m_add_1__pO := method(this, p_layerInterface,
+BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer := method(this, p_layerInterface,
     l_layerInterface := 0
     l_layerInterface = p_layerInterface
-    if(jnot(jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface)) != 0,
-        jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface)
+    if(jnot(jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface)) != 0,
+        jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface)
         if(jexc != 0, return 0)
     )
     return 0
     0
 )
-BasicLayerProcessor__m_process_1__pO := method(this, p_allBinaryLayerManager,
+BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))

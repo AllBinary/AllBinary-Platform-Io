@@ -45,12 +45,12 @@ SpecialAnalogLeftTriggerGameInputProcessor__new_1 := method(p_collidableDestroya
     return this
     0
 )
-SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI := method(this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue,
+SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int := method(this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue,
     l_allbinaryLayerManager := 0; l_gameKeyEvent := 0; l_yAnalogValue := 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     l_yAnalogValue = p_yAnalogValue
-    jm_leftTrigger_3__hOOI(SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
+    jm_leftTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
     if(jexc != 0, return 0)
     return 0
     0

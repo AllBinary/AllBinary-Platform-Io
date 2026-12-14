@@ -61,10 +61,10 @@ DataOutputStreamFactory__s_getInstance_0 := method(
     return 0
     0
 )
-DataOutputStreamFactory__m_getInstanceForAbFile_1__pO := method(this, p_file,
+DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile := method(this, p_file,
     l_file := 0; l_idFileOutputStream := 0; l_idOutData := 0
     l_file = p_file
-    l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+    l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     if(jexc != 0, return 0)
     l_idOutData = AbDataOutputStream__new_1(l_idFileOutputStream)
     if(jexc != 0, return 0)

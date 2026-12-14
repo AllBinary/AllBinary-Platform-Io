@@ -47,21 +47,21 @@ DemoCanvasBasicStartInputProcessor__new_2 := method(p_gameKeyEventList, p_gameCa
     0
 )
 DemoCanvasBasicStartInputProcessor__m_processInputList_0 := method(this,
-    l_list := 0; l_size := 0; l_gameKeyEvent := 0; l_index := 0; jfirst_N76742 := 0
+    l_list := 0; l_size := 0; l_gameKeyEvent := 0; l_index := 0; jfirst_N76820 := 0
     l_list = jm_getGameKeyEventList_0(this)
     if(jexc != 0, return 0)
     l_size = jm_size_0(l_list)
     if(jexc != 0, return 0)
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N76742 = 1
+    jfirst_N76820 = 1
     while(true,
-        if((jfirst_N76742 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N76742 = 0
+        if((jfirst_N76820 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N76820 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
         if(jexc != 0, break)
-        jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a4f2ceaccb466e7b"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()))
+        jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a4f2ceaccb466e7b"))), jm_toString_1__hO__xGameKeyEvent(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

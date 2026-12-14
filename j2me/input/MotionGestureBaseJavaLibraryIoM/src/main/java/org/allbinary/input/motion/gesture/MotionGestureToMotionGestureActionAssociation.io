@@ -54,7 +54,7 @@ MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0 := method(th
     return 0
     0
 )
-MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO := method(this, p_list,
+MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0
     l_list = p_list
     MotionGestureToMotionGestureActionAssociation__uset_list(this, l_list)
@@ -66,14 +66,14 @@ MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0 := method(th
     return 0
     0
 )
-MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO := method(this, p_commandAction,
+MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent := method(this, p_commandAction,
     l_commandAction := 0
     l_commandAction = p_commandAction
     MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this, l_commandAction)
     return 0
     0
 )
-MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO := method(this, p_aList,
+MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList := method(this, p_aList,
     l_aList := 0; l_size := 0; l_i := 0; jfirst_N67100 := 0
     l_aList = p_aList
     l_size = jm_size_0(l_aList)

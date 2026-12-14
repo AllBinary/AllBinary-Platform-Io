@@ -69,7 +69,7 @@ LogConfigTypeFactory__init_0 := method(this,
     Object__init_0(this)
     if(jexc != 0, return 0)
     LogConfigTypeFactory__initFields(this)
-    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this))
+    jm_add_1__hO__xLogConfigType(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this))
     if(jexc != 0, return 0)
     jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_FACTORYERROR(this))
     if(jexc != 0, return 0)

@@ -55,12 +55,12 @@ GameInput__new_2 := method(p_gameKeyEventList, p_removalGameKeyEventList,
     return this
     0
 )
-GameInput__m_add_1__pO := method(this, p_gameKeyEvent,
+GameInput__m_add_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0
     l_gameKeyEvent = p_gameKeyEvent
-    if(if((GameInput__uget_isRemoveDuplicateKeyPresses(this) != 0) and (jm_contains_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent) != 0), 1, 0) != 0, return 0)
+    if(if((GameInput__uget_isRemoveDuplicateKeyPresses(this) != 0) and (jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent) != 0), 1, 0) != 0, return 0)
     if(if(l_gameKeyEvent != 0, 1, 0) != 0,
-        jm_add_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
+        jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
         if(jexc != 0, return 0)
     ,
         jm_putF_3__hSOS(GameInput__uget_logUtil(this), jr_str(jr_lit("jls_ee8277e1d312862f")), this, jgetf_ADD(GameInput__uget_commonStrings(this)))
@@ -69,18 +69,18 @@ GameInput__m_add_1__pO := method(this, p_gameKeyEvent,
     return 0
     0
 )
-GameInput__m_addForRemoval_1__pO := method(this, p_gameKeyEvent,
+GameInput__m_addForRemoval_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0
     l_gameKeyEvent = p_gameKeyEvent
-    jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+    jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
     if(jexc != 0, return 0)
     return 0
     0
 )
-GameInput__m_isForRemoval_1__pO := method(this, p_gameKeyEvent,
+GameInput__m_isForRemoval_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0
     l_gameKeyEvent = p_gameKeyEvent
-    return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+    return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
     return 0
     0
 )

@@ -68,11 +68,11 @@ FileFactory__m_getInstance_1__pS := method(this, p_filePath,
     return 0
     0
 )
-FileFactory__m_getInstance_2__pOS := method(this, p_file, p_childFilePath,
+FileFactory__m_getInstance_2__pOS__xAbFile_String := method(this, p_file, p_childFilePath,
     l_file := 0; l_childFilePath := 0
     l_file = p_file
     l_childFilePath = p_childFilePath
-    return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath)
+    return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath)
     return 0
     0
 )

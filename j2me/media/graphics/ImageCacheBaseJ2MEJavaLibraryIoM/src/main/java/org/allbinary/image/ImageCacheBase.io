@@ -49,25 +49,25 @@ ImageCacheBase__initFields := method(this,
     0
 )
 ImageCacheBase__init_0 := method(this,
-    l_index := 0; jfirst_N74824 := 0; jfirst_N74966 := 0
+    l_index := 0; jfirst_N74894 := 0; jfirst_N75036 := 0
     Object__init_0(this)
     if(jexc != 0, return 0)
     ImageCacheBase__initFields(this)
     l_index = ji(jr_alen(ImageCacheBase__uget_listOfList(this)) - 1)
-    jfirst_N74824 = 1
+    jfirst_N74894 = 1
     while(true,
-        if((jfirst_N74824 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N74824 = 0
+        if((jfirst_N74894 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N74894 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         jr_aset(ImageCacheBase__uget_listOfList(this), l_index, BasicArrayListD__new_0())
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     l_index = ji(jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1)
-    jfirst_N74966 = 1
+    jfirst_N75036 = 1
     while(true,
-        if((jfirst_N74966 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N74966 = 0
+        if((jfirst_N75036 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N75036 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         jr_aset(ImageCacheBase__uget_availableListOfList(this), l_index, BasicArrayListD__new_0())
         if(jexc != 0, break)
@@ -85,10 +85,10 @@ ImageCacheBase__new_0 := method(
     return this
     0
 )
-ImageCacheBase__m_getImage_1__pO := method(this, p_resourceId,
+ImageCacheBase__m_getImage_1__pO__xAny := method(this, p_resourceId,
     l_resourceId := 0; l_imageCanBeNull := 0
     l_resourceId = p_resourceId
-    l_imageCanBeNull = jm_get_1__hO(ImageCacheBase__uget_hashtable(this), l_resourceId)
+    l_imageCanBeNull = jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(this), l_resourceId)
     if(jexc != 0, return 0)
     if(if(l_imageCanBeNull == 0, 1, 0) != 0, return NullImage__sget_NULL_IMAGE())
     return l_imageCanBeNull
@@ -96,12 +96,12 @@ ImageCacheBase__m_getImage_1__pO := method(this, p_resourceId,
     0
 )
 ImageCacheBase__m_releaseAll_0 := method(this,
-    l_index := 0; jfirst_N75322 := 0
+    l_index := 0; jfirst_N75392 := 0
     l_index = ji(jr_alen(ImageCacheBase__uget_listOfList(this)) - 1)
-    jfirst_N75322 = 1
+    jfirst_N75392 = 1
     while(true,
-        if((jfirst_N75322 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N75322 = 0
+        if((jfirst_N75392 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N75392 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         jm_clear_0(jr_aget(ImageCacheBase__uget_availableListOfList(this), l_index))
         if(jexc != 0, break)
@@ -115,16 +115,16 @@ ImageCacheBase__m_releaseAll_0 := method(this,
     0
 )
 ImageCacheBase__m_getIndexWH_2__pII := method(this, p_width, p_height,
-    l_width := 0; l_height := 0; l_foundIndex := 0; l_size := 0; l_index := 0; jfirst_N75701 := 0
+    l_width := 0; l_height := 0; l_foundIndex := 0; l_size := 0; l_index := 0; jfirst_N75771 := 0
     l_width = p_width
     l_height = p_height
     l_foundIndex = (0 - 1)
     l_size = jr_alen(ImageCacheBase__uget_widths(this))
     l_index = 0
-    jfirst_N75701 = 1
+    jfirst_N75771 = 1
     while(true,
-        if((jfirst_N75701 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N75701 = 0
+        if((jfirst_N75771 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N75771 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         if(if((if(jr_aget(ImageCacheBase__uget_widths(this), l_index) == l_width, 1, 0) != 0) and (if(jr_aget(ImageCacheBase__uget_heights(this), l_index) == l_height, 1, 0) != 0), 1, 0) != 0,
             l_foundIndex = l_index
@@ -162,7 +162,7 @@ ImageCacheBase__m_get_3__pSII := method(this, p_caller, p_width, p_height,
     return 0
     0
 )
-ImageCacheBase__m_getWithKey_1__pO := method(this, p_key,
+ImageCacheBase__m_getWithKey_1__pO__xAny := method(this, p_key,
     l_key := 0
     l_key = p_key
     jthrow(RuntimeException__new_0())
@@ -179,23 +179,23 @@ ImageCacheBase__m_createImage_3__pSII := method(this, p_caller, p_width, p_heigh
     return 0
     0
 )
-ImageCacheBase__m_createImageFromInputStream_2__pOO := method(this, p_key, p_inputStream,
+ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream := method(this, p_key, p_inputStream,
     l_key := 0; l_inputStream := 0
     l_key = p_key
     l_inputStream = p_inputStream
-    return jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
+    return jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
     return 0
     0
 )
 ImageCacheBase__m_toString_0 := method(this,
-    l_stringBuffer := 0; l_index := 0; jfirst_N76842 := 0; l_width := 0; l_height := 0; l_total := 0; l_totalAvailable := 0
+    l_stringBuffer := 0; l_index := 0; jfirst_N76912 := 0; l_width := 0; l_height := 0; l_total := 0; l_totalAvailable := 0
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)
     l_index = ji(ImageCacheBase__uget_nextIndex(this) - 1)
-    jfirst_N76842 = 1
+    jfirst_N76912 = 1
     while(true,
-        if((jfirst_N76842 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N76842 = 0
+        if((jfirst_N76912 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N76912 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         l_width = jr_aget(ImageCacheBase__uget_widths(this), l_index)
         if(jexc != 0, break)
@@ -234,7 +234,7 @@ ImageCacheBase__m_getHashtableP_0 := method(this,
     return 0
     0
 )
-ImageCacheBase__m_init_1__pO := method(this, p_image,
+ImageCacheBase__m_init_1__pO__xImage := method(this, p_image,
     l_image := 0
     l_image = p_image
     return 0

@@ -66,7 +66,7 @@ ThreadUtil__s_getInstance_0 := method(
     return 0
     0
 )
-ThreadUtil__m_isRunning_1__pO := method(this, p_thread,
+ThreadUtil__m_isRunning_1__pO__xThread := method(this, p_thread,
     l_thread := 0
     l_thread = p_thread
     if(if((if(l_thread != 0, 1, 0) != 0) and (jm_isAlive_0(l_thread) != 0), 1, 0) != 0,
@@ -77,10 +77,10 @@ ThreadUtil__m_isRunning_1__pO := method(this, p_thread,
     return 0
     0
 )
-ThreadUtil__m_join_1__pO := method(this, p_thread,
+ThreadUtil__m_join_1__pO__xThread := method(this, p_thread,
     l_thread := 0
     l_thread = p_thread
-    if(jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread) != 0,
+    if(jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread) != 0,
         jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_str(jr_lit("jls_2c3e22031e8f6cc5")), this, ThreadUtil__uget_JOIN(this))
         if(jexc != 0, return 0)
         jm_join_0(l_thread)

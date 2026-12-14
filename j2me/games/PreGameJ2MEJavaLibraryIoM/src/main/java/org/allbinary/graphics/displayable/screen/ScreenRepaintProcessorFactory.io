@@ -62,7 +62,7 @@ ScreenRepaintProcessorFactory__new_0 := method(
     return this
     0
 )
-ScreenRepaintProcessorFactory__m_create_1__pO := method(this, p_displayable,
+ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable := method(this, p_displayable,
     l_displayable := 0
     l_displayable = p_displayable
     if(jnot(J2MEUtil__s_isJ2ME_0()) != 0,

@@ -50,7 +50,7 @@ NumberOnOwnGroupSequenceAI__new_4 := method(p_numberOnSameTeam, p_artificialInte
     return this
     0
 )
-NumberOnOwnGroupSequenceAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0; l_layerInterface := 0; l_index := 0; l_size := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = jm_getOwnerLayerInterface_0(this)
@@ -58,14 +58,14 @@ NumberOnOwnGroupSequenceAI__m_processAI_1__pO := method(this, p_allBinaryLayerMa
     l_index = jm_getIndex_0(this)
     if(jexc != 0, return 0)
     if(if(jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index, 1, 0) != 0,
-        l_size = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
+        l_size = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
         if(jexc != 0, return 0)
         if(if(jm_intValue_0(jr_aget(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this), l_index)) > l_size, 1, 0) != 0,
             jm_next_0(this)
             if(jexc != 0, return 0)
         )
     )
-    SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     if(jexc != 0, return 0)
     return 0
     0

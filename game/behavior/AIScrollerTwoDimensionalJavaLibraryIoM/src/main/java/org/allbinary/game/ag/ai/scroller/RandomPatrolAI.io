@@ -58,7 +58,7 @@ RandomPatrolAI__m_updateRandomDistance_0 := method(this,
     return 0
     0
 )
-RandomPatrolAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     BasePatrolAI__m_update_0(this)

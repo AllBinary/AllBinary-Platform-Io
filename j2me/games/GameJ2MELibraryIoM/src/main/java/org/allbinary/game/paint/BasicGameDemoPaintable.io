@@ -73,10 +73,10 @@ BasicGameDemoPaintable__m_setState_1__pI := method(this, p_state,
     return 0
     0
 )
-BasicGameDemoPaintable__m_paint_1__pO := method(this, p_graphics,
+BasicGameDemoPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_paint_1__hO(jm_getCurrentStatePaintable_0(this), l_graphics)
+    jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
@@ -86,7 +86,7 @@ BasicGameDemoPaintable__m_getHelpPaintableInterface_0 := method(this,
     return 0
     0
 )
-BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO := method(this, p_currentStatePaintable,
+BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable := method(this, p_currentStatePaintable,
     l_currentStatePaintable := 0
     l_currentStatePaintable = p_currentStatePaintable
     BasicGameDemoPaintable__uset_currentStatePaintable(this, l_currentStatePaintable)

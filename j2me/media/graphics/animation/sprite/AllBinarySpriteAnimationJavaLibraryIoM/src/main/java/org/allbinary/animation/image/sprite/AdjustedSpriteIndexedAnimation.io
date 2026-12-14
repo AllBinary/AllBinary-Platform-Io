@@ -53,7 +53,7 @@ AdjustedSpriteIndexedAnimation__new_6 := method(p_sprite, p_image, p_basicColorA
     return this
     0
 )
-AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII := method(this, p_graphics, p_frame, p_x, p_y,
+AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int := method(this, p_graphics, p_frame, p_x, p_y,
     l_graphics := 0; l_frame := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_frame = p_frame
@@ -63,29 +63,29 @@ AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII := method(this, p_graphics
     if(jexc != 0, return 0)
     jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji(l_x + AdjustedSpriteIndexedAnimation__uget_dx(this)), ji(l_y + AdjustedSpriteIndexedAnimation__uget_dy(this)))
     if(jexc != 0, return 0)
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
 )
-AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII := method(this, p_g, p_x, p_y,
+AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_g, p_x, p_y,
     l_g := 0; l_x := 0; l_y := 0
     l_g = p_g
     l_x = p_x
     l_y = p_y
     jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji(l_x + AdjustedSpriteIndexedAnimation__uget_dx(this)), ji(l_y + AdjustedSpriteIndexedAnimation__uget_dy(this)))
     if(jexc != 0, return 0)
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g)
     if(jexc != 0, return 0)
     return 0
     0
 )
-AdjustedSpriteIndexedAnimation__m_paint_1__pO := method(this, p_g,
+AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics := method(this, p_g,
     l_g := 0
     l_g = p_g
     jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this))
     if(jexc != 0, return 0)
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g)
     if(jexc != 0, return 0)
     return 0
     0

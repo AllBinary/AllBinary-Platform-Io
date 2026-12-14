@@ -64,7 +64,7 @@ ScreenListenerHandler__s_getInstance_0 := method(
     return 0
     0
 )
-ScreenListenerHandler__m_setListener_1__pO := method(this, p_screenListenerInterface,
+ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface := method(this, p_screenListenerInterface,
     l_screenListenerInterface := 0
     l_screenListenerInterface = p_screenListenerInterface
     ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface)

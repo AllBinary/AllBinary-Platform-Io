@@ -61,7 +61,7 @@ ItemPaintableFactory__s_getInstance_0 := method(
     return 0
     0
 )
-ItemPaintableFactory__m_getInstanceItemPaintable_1__pO := method(this, p_paintableForm,
+ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm := method(this, p_paintableForm,
     l_paintableForm := 0
     l_paintableForm = p_paintableForm
     return ItemPaintableFactory__sget_instance()

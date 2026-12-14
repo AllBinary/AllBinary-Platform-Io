@@ -72,9 +72,9 @@ FileStreamFactory__m_getFileInputStreamInstance_2__pSS := method(this, p_path, p
     l_fileName = p_fileName
     l_FILEABPATH = AbPath__new_2(l_path, l_fileName)
     if(jexc != 0, return 0)
-    l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     if(jexc != 0, return 0)
-    return AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+    return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     return 0
     0
 )
@@ -84,7 +84,7 @@ FileStreamFactory__m_getFileOutputStreamInstance_2__pSS := method(this, p_path, 
     l_fileName = p_fileName
     l_FILEABPATH = AbPath__new_2(l_path, l_fileName)
     if(jexc != 0, return 0)
-    l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     if(jexc != 0, return 0)
     if(jm_exists_0(l_file) != 0,
         jm_delete_0(l_file)
@@ -92,7 +92,7 @@ FileStreamFactory__m_getFileOutputStreamInstance_2__pSS := method(this, p_path, 
         jm_createNewFile_0(l_file)
         if(jexc != 0, return 0)
     )
-    return AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+    return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     return 0
     0
 )
@@ -102,7 +102,7 @@ FileStreamFactory__m_delete_2__pSS := method(this, p_path, p_fileName,
     l_fileName = p_fileName
     l_FILEABPATH = AbPath__new_2(l_path, l_fileName)
     if(jexc != 0, return 0)
-    l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     if(jexc != 0, return 0)
     jm_delete_0(l_file)
     if(jexc != 0, return 0)

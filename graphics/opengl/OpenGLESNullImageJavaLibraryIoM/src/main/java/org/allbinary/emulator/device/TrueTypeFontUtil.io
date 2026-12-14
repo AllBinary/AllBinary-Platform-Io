@@ -81,7 +81,7 @@ TrueTypeFontUtil__m_getCellSize_1__pI := method(this, p_cellSize,
     return 0
     0
 )
-TrueTypeFontUtil__m_getFontBitmap_4__pSIIO := method(this, p_filename, p_fontSize, p_cellSize, p_basicColor,
+TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor := method(this, p_filename, p_fontSize, p_cellSize, p_basicColor,
     l_filename := 0; l_fontSize := 0; l_cellSize := 0; l_basicColor := 0
     l_filename = p_filename
     l_fontSize = p_fontSize
@@ -96,7 +96,7 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0 := method(this,
     return 0
     0
 )
-TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO := method(this, p_gl, p_filename, p_cellSize, p_basicColor,
+TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor := method(this, p_gl, p_filename, p_cellSize, p_basicColor,
     l_gl := 0; l_filename := 0; l_cellSize := 0; l_basicColor := 0
     l_gl = p_gl
     l_filename = p_filename

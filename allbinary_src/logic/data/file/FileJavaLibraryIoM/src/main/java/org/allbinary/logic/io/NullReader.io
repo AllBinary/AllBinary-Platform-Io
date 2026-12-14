@@ -60,7 +60,7 @@ NullReader__m_read_0 := method(this,
     return 0
     0
 )
-NullReader__m_read_3__pAII := method(this, p_cbuf, p_off, p_len,
+NullReader__m_read_3__pAII__xcharA_int_int := method(this, p_cbuf, p_off, p_len,
     l_cbuf := 0; l_off := 0; l_len := 0
     l_cbuf = p_cbuf
     l_off = p_off

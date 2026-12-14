@@ -61,7 +61,7 @@ ItemIndexDx__s_getInstance_0 := method(
     return 0
     0
 )
-ItemIndexDx__m_getDx_4__pIOII := method(this, p_index, p_item, p_dx, p_dy,
+ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int := method(this, p_index, p_item, p_dx, p_dy,
     l_index := 0; l_item := 0; l_dx := 0; l_dy := 0
     l_index = p_index
     l_item = p_item

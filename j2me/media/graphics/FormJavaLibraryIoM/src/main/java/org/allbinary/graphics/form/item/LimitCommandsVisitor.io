@@ -49,7 +49,7 @@ LimitCommandsVisitor__new_0 := method(
     return this
     0
 )
-LimitCommandsVisitor__m_visit_1__pO := method(this, p_anyType,
+LimitCommandsVisitor__m_visit_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0; l_command := 0; l_booleanFactory := 0
     l_anyType = p_anyType
     l_command = l_anyType

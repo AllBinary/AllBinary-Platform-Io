@@ -42,14 +42,14 @@ PlatformImage__new_0 := method(
     return this
     0
 )
-PlatformImage__m_getImage_1__pO := method(this, p_graphicsSurface2,
+PlatformImage__m_getImage_1__pO__xAny := method(this, p_graphicsSurface2,
     l_graphicsSurface2 := 0
     l_graphicsSurface2 = p_graphicsSurface2
     return NullImage__sget_NULL_IMAGE()
     return 0
     0
 )
-PlatformImage__m_getSurfaceWidth_2__pOI := method(this, p_graphicsSurface2, p_width,
+PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int := method(this, p_graphicsSurface2, p_width,
     l_graphicsSurface2 := 0; l_width := 0
     l_graphicsSurface2 = p_graphicsSurface2
     l_width = p_width
@@ -57,7 +57,7 @@ PlatformImage__m_getSurfaceWidth_2__pOI := method(this, p_graphicsSurface2, p_wi
     return 0
     0
 )
-PlatformImage__m_getSurfaceHeight_2__pOI := method(this, p_graphicsSurface2, p_height,
+PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int := method(this, p_graphicsSurface2, p_height,
     l_graphicsSurface2 := 0; l_height := 0
     l_graphicsSurface2 = p_graphicsSurface2
     l_height = p_height
@@ -65,7 +65,7 @@ PlatformImage__m_getSurfaceHeight_2__pOI := method(this, p_graphicsSurface2, p_h
     return 0
     0
 )
-PlatformImage__m_getWidth_2__pOI := method(this, p_image, p_width,
+PlatformImage__m_getWidth_2__pOI__xImage_int := method(this, p_image, p_width,
     l_image := 0; l_width := 0
     l_image = p_image
     l_width = p_width
@@ -73,7 +73,7 @@ PlatformImage__m_getWidth_2__pOI := method(this, p_image, p_width,
     return 0
     0
 )
-PlatformImage__m_getHeight_2__pOI := method(this, p_image, p_height,
+PlatformImage__m_getHeight_2__pOI__xImage_int := method(this, p_image, p_height,
     l_image := 0; l_height := 0
     l_image = p_image
     l_height = p_height
@@ -81,7 +81,7 @@ PlatformImage__m_getHeight_2__pOI := method(this, p_image, p_height,
     return 0
     0
 )
-PlatformImage__m_getGraphics_4__pOIIO := method(this, p_graphicsSurface, p_width, p_height, p_image,
+PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image := method(this, p_graphicsSurface, p_width, p_height, p_image,
     l_graphicsSurface := 0; l_width := 0; l_height := 0; l_image := 0
     l_graphicsSurface = p_graphicsSurface
     l_width = p_width
@@ -92,7 +92,7 @@ PlatformImage__m_getGraphics_4__pOIIO := method(this, p_graphicsSurface, p_width
     return 0
     0
 )
-PlatformImage__m_drawImage_6__pOIIIOO := method(this, p_image, p_x, p_y, p_anchor, p_g2, p_g,
+PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any := method(this, p_image, p_x, p_y, p_anchor, p_g2, p_g,
     l_image := 0; l_x := 0; l_y := 0; l_anchor := 0; l_g2 := 0; l_g := 0
     l_image = p_image
     l_x = p_x
@@ -103,7 +103,7 @@ PlatformImage__m_drawImage_6__pOIIIOO := method(this, p_image, p_x, p_y, p_ancho
     return 0
     0
 )
-PlatformImage__m_drawRegion_10__pOIIIIIIIIO := method(this, p_image, p_x_src, p_y_src, p_width, p_height, p_transform, p_x_dst, p_y_dst, p_anchor, p_g,
+PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics := method(this, p_image, p_x_src, p_y_src, p_width, p_height, p_transform, p_x_dst, p_y_dst, p_anchor, p_g,
     l_image := 0; l_x_src := 0; l_y_src := 0; l_width := 0; l_height := 0; l_transform := 0; l_x_dst := 0; l_y_dst := 0; l_anchor := 0; l_g := 0
     l_image = p_image
     l_x_src = p_x_src
@@ -118,7 +118,7 @@ PlatformImage__m_drawRegion_10__pOIIIIIIIIO := method(this, p_image, p_x_src, p_
     return 0
     0
 )
-PlatformImage__m_getRGB_8__pAIIIIIIO := method(this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image,
+PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image := method(this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image,
     l_argb := 0; l_offset := 0; l_scanlength := 0; l_x := 0; l_y := 0; l_width := 0; l_height := 0; l_image := 0
     l_argb = p_argb
     l_offset = p_offset
@@ -131,7 +131,7 @@ PlatformImage__m_getRGB_8__pAIIIIIIO := method(this, p_argb, p_offset, p_scanlen
     return 0
     0
 )
-PlatformImage__m_setRGB_8__pAIIIIIIO := method(this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image,
+PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image := method(this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image,
     l_argb := 0; l_offset := 0; l_scanlength := 0; l_x := 0; l_y := 0; l_width := 0; l_height := 0; l_image := 0
     l_argb = p_argb
     l_offset = p_offset
@@ -144,7 +144,7 @@ PlatformImage__m_setRGB_8__pAIIIIIIO := method(this, p_argb, p_offset, p_scanlen
     return 0
     0
 )
-PlatformImage__m_getData_1__pO := method(this, p_image,
+PlatformImage__m_getData_1__pO__xImage := method(this, p_image,
     l_image := 0
     l_image = p_image
     return jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0())

@@ -67,28 +67,28 @@ PathUtil__new_0 := method(
     return this
     0
 )
-PathUtil__m_getExtensionWithAbFilePath_1__pO := method(this, p_abFilePath,
+PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath := method(this, p_abFilePath,
     l_abFilePath := 0
     l_abFilePath = p_abFilePath
     return jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abFilePath))
     return 0
     0
 )
-PathUtil__m_getExtensionWithAbPath_1__pO := method(this, p_abPath,
+PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath := method(this, p_abPath,
     l_abPath := 0
     l_abPath = p_abPath
     return jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abPath))
     return 0
     0
 )
-PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO := method(this, p_abFilePath,
+PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath := method(this, p_abFilePath,
     l_abFilePath := 0
     l_abFilePath = p_abFilePath
     return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath))
     return 0
     0
 )
-PathUtil__m_getWithoutExtensionWithAbPath_1__pO := method(this, p_abPath,
+PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath := method(this, p_abPath,
     l_abPath := 0
     l_abPath = p_abPath
     return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath))

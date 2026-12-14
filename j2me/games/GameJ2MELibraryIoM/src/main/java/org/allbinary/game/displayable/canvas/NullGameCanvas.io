@@ -161,12 +161,12 @@ NullGameCanvas__m_unPause_0 := method(this,
     return 0
     0
 )
-NullGameCanvas__m_initCommands_1__pO := method(this, p_cmdListener,
+NullGameCanvas__m_initCommands_1__pO__xCommandListener := method(this, p_cmdListener,
     l_cmdListener := 0
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
     if(jexc != 0, return 0)
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if(jexc != 0, return 0)
     return 0
     0
@@ -177,7 +177,7 @@ NullGameCanvas__m_buildGameInit_1__pZ := method(this, p_isProgress,
     return 0
     0
 )
-NullGameCanvas__m_draw_1__pO := method(this, p_graphics,
+NullGameCanvas__m_draw_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

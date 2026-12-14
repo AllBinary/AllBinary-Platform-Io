@@ -54,7 +54,7 @@ HighScoresPaintable__new_0 := method(
     return this
     0
 )
-HighScoresPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -66,7 +66,7 @@ HighScoresPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
     return 0
     0
 )
-HighScoresPaintable__m_onEvent_1__pO := method(this, p_eventObject,
+HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0; l_colorChangeEvent := 0
     l_eventObject = p_eventObject
     l_colorChangeEvent = l_eventObject
@@ -75,10 +75,10 @@ HighScoresPaintable__m_onEvent_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-HighScoresPaintable__m_paint_1__pO := method(this, p_graphics,
+HighScoresPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_width := 0; l_height := 0; l_heading := 0; l_topScoresWidth := 0; l_charHeight := 0; l_columnTwoHeading := 0; l_columnTwoHeadingWidth := 0; l_index := 0; l_largestSecondColumnWidth := 0; l_list := 0; l_size := 0; l_vectorIndex := 0; l_highScore := 0; l_nextScoreWidth := 0
     l_graphics = p_graphics
-    jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     l_width = jm_getLastWidth_0(HighScoresPaintable__uget_displayInfoSingleton(this))
     if(jexc != 0, return 0)
@@ -133,7 +133,7 @@ HighScoresPaintable__m_paint_1__pO := method(this, p_graphics,
     return 0
     0
 )
-HighScoresPaintable__m_setBasicColorP_1__pO := method(this, p_basicColor,
+HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0
     l_basicColor = p_basicColor
     HighScoresPaintable__uset_basicColor(this, l_basicColor)
@@ -145,7 +145,7 @@ HighScoresPaintable__m_getBasicColorP_0 := method(this,
     return 0
     0
 )
-HighScoresPaintable__m_setHighScores_1__pO := method(this, p_highScores,
+HighScoresPaintable__m_setHighScores_1__pO__xHighScores := method(this, p_highScores,
     l_highScores := 0
     l_highScores = p_highScores
     HighScoresPaintable__uset_highScores(this, l_highScores)

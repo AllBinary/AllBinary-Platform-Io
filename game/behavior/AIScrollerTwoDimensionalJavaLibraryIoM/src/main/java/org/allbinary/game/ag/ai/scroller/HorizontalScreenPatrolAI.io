@@ -81,7 +81,7 @@ HorizontalScreenPatrolAI__new_3 := method(p_hashtable, p_ownerLayerInterface, p_
     return this
     0
 )
-HorizontalScreenPatrolAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0; l_layerInterface := 0; l_currentOwnerLayerX := 0; l_y := 0; l_gameLayerManager := 0; l_FIRE := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     BasicAI__m_processKeyAI_1__hI(this, HorizontalScreenPatrolAI__uget_keyDirection(this))

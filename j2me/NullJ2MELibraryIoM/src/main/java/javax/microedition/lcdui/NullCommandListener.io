@@ -41,7 +41,7 @@ NullCommandListener__new_0 := method(
     return this
     0
 )
-NullCommandListener__m_commandAction_2__pOO := method(this, p_c, p_d,
+NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable := method(this, p_c, p_d,
     l_c := 0; l_d := 0
     l_c = p_c
     l_d = p_d

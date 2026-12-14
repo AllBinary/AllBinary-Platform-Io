@@ -66,7 +66,7 @@ MakeCountedPartsSingletonArrayFactory__s_getInstance_0 := method(
     return 0
     0
 )
-MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA := method(this, p_partInterfaceArray,
+MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA := method(this, p_partInterfaceArray,
     l_partInterfaceArray := 0; l_index := 0; jfirst_N69594 := 0; l_countedBasicArrayList := 0; l_layerInterfaceFactoryInterface := 0; l_size := 0; jfirst_N69846 := 0; l_stringBuffer := 0; l_commonStrings := 0; l_newPartInterfaceArray := 0; l_newSize := 0; jfirst_N70449 := 0
     l_partInterfaceArray = p_partInterfaceArray
     MakeCountedPartsSingletonArrayFactory__uset_list(this, BasicArrayListD__new_0())
@@ -94,7 +94,7 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA := method(this, p_part
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index)
         if(jexc != 0, break)
-        jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
+        jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

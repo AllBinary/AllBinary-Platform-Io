@@ -56,7 +56,7 @@ CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO := method(p_title
     if(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_TOUCH_ENABLED(TouchFeatureFactory__s_getInstance_0())) != 0,
         l_scrollSelectionForm = CommandCurrentSelectionForm__new_6(l_title, l_items, l_border, l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor)
         if(jexc != 0, return 0)
-        jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+        jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
         if(jexc != 0, return 0)
         return l_scrollSelectionForm
     ,

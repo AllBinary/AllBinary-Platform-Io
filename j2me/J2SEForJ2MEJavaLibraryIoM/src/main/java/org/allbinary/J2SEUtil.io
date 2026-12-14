@@ -61,7 +61,7 @@ J2SEUtil__s_getInstance_0 := method(
     return 0
     0
 )
-J2SEUtil__m_getHashMapAsArray_1__pO := method(this, p_hashMap,
+J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap := method(this, p_hashMap,
     l_hashMap := 0; l_objectArray := 0
     l_hashMap = p_hashMap
     l_objectArray = jm_toArray_0(jm_keySet_0(l_hashMap))
@@ -70,7 +70,7 @@ J2SEUtil__m_getHashMapAsArray_1__pO := method(this, p_hashMap,
     return 0
     0
 )
-J2SEUtil__m_getMapAsArray_1__pO := method(this, p_map,
+J2SEUtil__m_getMapAsArray_1__pO__xMap := method(this, p_map,
     l_map := 0; l_objectArray := 0
     l_map = p_map
     l_objectArray = jm_toArray_0(jm_keySet_0(l_map))
@@ -79,7 +79,7 @@ J2SEUtil__m_getMapAsArray_1__pO := method(this, p_map,
     return 0
     0
 )
-J2SEUtil__m_getSetAsArray_1__pO := method(this, p_set,
+J2SEUtil__m_getSetAsArray_1__pO__xSet := method(this, p_set,
     l_set := 0; l_objectArray := 0
     l_set = p_set
     l_objectArray = jm_toArray_0(l_set)

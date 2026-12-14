@@ -61,7 +61,7 @@ BasicProjectileWeaponPart__new_6 := method(p_animationInterface, p_sourceLayerIn
     return this
     0
 )
-BasicProjectileWeaponPart__m_processScore_5__pOIIOO := method(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface,
+BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface := method(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface,
     l_allbinaryLayerManager := 0; l_angle := 0; l_otherAngle := 0; l_weaponProperties := 0; l_scoreableInterface := 0; l_weaponLayer := 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle

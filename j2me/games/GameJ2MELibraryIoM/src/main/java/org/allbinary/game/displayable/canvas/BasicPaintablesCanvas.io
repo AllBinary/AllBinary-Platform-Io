@@ -52,24 +52,24 @@ BasicPaintablesCanvas__new_4 := method(p_cmdListener, p_name, p_allBinaryGameLay
     return this
     0
 )
-BasicPaintablesCanvas__m_paint_1__pO := method(this, p_graphics,
-    l_graphics := 0; l_index := 0; jfirst_N78999 := 0
+BasicPaintablesCanvas__m_paint_1__pO__xGraphics := method(this, p_graphics,
+    l_graphics := 0; l_index := 0; jfirst_N79104 := 0
     l_graphics = p_graphics
-    jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
     if(jexc != 0, return 0)
     jm_setColor_1__hU(l_graphics, BasicPaintablesCanvas__uget_foregroundColor(this))
     if(jexc != 0, return 0)
     l_index = ji(jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1)
-    jfirst_N78999 = 1
+    jfirst_N79104 = 1
     while(true,
-        if((jfirst_N78999 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N78999 = 0
+        if((jfirst_N79104 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N79104 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
-        jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics)
+        jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     return 0
     0

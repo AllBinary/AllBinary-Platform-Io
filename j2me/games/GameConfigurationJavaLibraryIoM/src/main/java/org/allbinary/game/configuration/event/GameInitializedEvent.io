@@ -62,7 +62,7 @@ GameInitializedEvent__m_getLevel_0 := method(this,
     return 0
     0
 )
-GameInitializedEvent__m_setResourceLoadingLevel_1__pO := method(this, p_resourceLoadingLevel,
+GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel := method(this, p_resourceLoadingLevel,
     l_resourceLoadingLevel := 0
     l_resourceLoadingLevel = p_resourceLoadingLevel
     GameInitializedEvent__uset_resourceLoadingLevel(this, l_resourceLoadingLevel)

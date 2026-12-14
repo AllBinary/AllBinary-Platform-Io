@@ -43,7 +43,7 @@ IndexedAnimationToImageArrayUtil__new_0 := method(
     0
 )
 IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO := method(p_width, p_height, p_sequentialAnimationInterface,
-    l_width := 0; l_height := 0; l_sequentialAnimationInterface := 0; l_size := 0; l_imageArray := 0; l_index := 0; jfirst_N71234 := 0
+    l_width := 0; l_height := 0; l_sequentialAnimationInterface := 0; l_size := 0; l_imageArray := 0; l_index := 0; jfirst_N71261 := 0
     IndexedAnimationToImageArrayUtil__clinit()
     l_width = p_width
     l_height = p_height
@@ -53,14 +53,14 @@ IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO := method(p_width, p_hei
     l_imageArray = jr_newArray(l_size)
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N71234 = 1
+    jfirst_N71261 = 1
     while(true,
-        if((jfirst_N71234 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N71234 = 0
+        if((jfirst_N71261 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N71261 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         jm_setFrame_1__hI(l_sequentialAnimationInterface, l_index)
         if(jexc != 0, break)
-        jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
+        jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

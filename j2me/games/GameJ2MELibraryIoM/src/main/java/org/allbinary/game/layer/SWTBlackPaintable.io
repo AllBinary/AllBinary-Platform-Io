@@ -47,7 +47,7 @@ SWTBlackPaintable__new_0 := method(
     return this
     0
 )
-SWTBlackPaintable__m_paint_1__pO := method(this, p_graphics,
+SWTBlackPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this))

@@ -97,7 +97,7 @@ CustomTextAnimationFactory__m_getInstance_1__pI := method(this, p_instanceId,
     return 0
     0
 )
-CustomTextAnimationFactory__m_setInitialScale_1__pO := method(this, p_scaleProperties,
+CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties := method(this, p_scaleProperties,
     l_scaleProperties := 0
     l_scaleProperties = p_scaleProperties
     return 0

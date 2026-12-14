@@ -77,10 +77,10 @@ Points30kPickedUpLayerInterfaceFactory__s_getInstance_0 := method(
     return 0
     0
 )
-Points30kPickedUpLayerInterfaceFactory__m_process_1__pO := method(this, p_sourceLayerInterface,
+Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer := method(this, p_sourceLayerInterface,
     l_sourceLayerInterface := 0
     l_sourceLayerInterface = p_sourceLayerInterface
-    jm_visit_1__hO(Points30kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
+    jm_visit_1__hO__xAllBinaryLayer(Points30kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
     if(jexc != 0, return 0)
     return 0
     0

@@ -53,7 +53,7 @@ AllBinaryVisualDebugVibration__new_0 := method(
     return this
     0
 )
-AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO := method(this, p_graphics,
+AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -74,12 +74,12 @@ AllBinaryVisualDebugVibration__m_vibrate_3__pIII := method(this, p_duration, p_t
     return 0
     0
 )
-AllBinaryVisualDebugVibration__m_paint_1__pO := method(this, p_graphics,
+AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     if(jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this)) != 0,
         jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE())
-        jm_process_1__hO(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics)
         if(jexc != 0, return 0)
         jm_drawString_4__hSIII(l_graphics, AllBinaryVisualDebugVibration__uget_VIBRATING(this), ji(jm_getLastHalfWidth_0(AllBinaryVisualDebugVibration__uget_displayInfoSingleton(this)) - (jishr(AllBinaryVisualDebugVibration__uget_width(this), 1))), 0, AllBinaryVisualDebugVibration__uget_anchor(this))
         if(jexc != 0, return 0)

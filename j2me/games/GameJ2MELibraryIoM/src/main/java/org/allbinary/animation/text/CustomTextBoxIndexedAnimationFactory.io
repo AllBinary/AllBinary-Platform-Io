@@ -67,7 +67,7 @@ CustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI := method(this, p_inst
     return 0
     0
 )
-CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO := method(this, p_scaleProperties,
+CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties := method(this, p_scaleProperties,
     l_scaleProperties := 0; l_fontSize := 0
     l_scaleProperties = p_scaleProperties
     l_fontSize = jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this))

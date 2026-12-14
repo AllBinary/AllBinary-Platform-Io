@@ -38,7 +38,7 @@ CustomCustomItem__new_3 := method(p_label, p_backgroundBasicColor, p_foregroundB
     return this
     0
 )
-CustomCustomItem__m_updateMeasurement_1__pO := method(this, p_graphics,
+CustomCustomItem__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

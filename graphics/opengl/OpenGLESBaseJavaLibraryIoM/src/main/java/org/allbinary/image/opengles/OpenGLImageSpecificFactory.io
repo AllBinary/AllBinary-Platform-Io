@@ -66,7 +66,7 @@ OpenGLImageSpecificFactory__s_getInstance_0 := method(
     return 0
     0
 )
-OpenGLImageSpecificFactory__m_setImageFactory_1__pO := method(this, p_imageFactory,
+OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory := method(this, p_imageFactory,
     l_imageFactory := 0
     l_imageFactory = p_imageFactory
     OpenGLImageSpecificFactory__uset_imageFactory(this, l_imageFactory)

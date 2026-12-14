@@ -111,10 +111,10 @@ DownKeyEventHandler__m_removeAllListeners_0 := method(this,
     return 0
     0
 )
-DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO := method(this, p_eventListenerInterface,
+DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0; l_index := 0; jfirst_N67652 := 0
     l_eventListenerInterface = p_eventListenerInterface
-    DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+    DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if(jexc != 0, return 0)
     l_index = ji(jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1)
     jfirst_N67652 = 1
@@ -122,17 +122,17 @@ DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO := method(this, p_even
         if((jfirst_N67652 != 0) not, l_index = ji(l_index - 1))
         jfirst_N67652 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
-        jm_removeListenerSingleThreaded_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+        jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     return 0
     0
 )
-DownKeyEventHandler__m_removeListener_1__pO := method(this, p_eventListenerInterface,
+DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0; l_index := 0; jfirst_N67884 := 0
     l_eventListenerInterface = p_eventListenerInterface
-    DownKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface)
+    DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if(jexc != 0, return 0)
     l_index = ji(jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1)
     jfirst_N67884 = 1
@@ -140,7 +140,7 @@ DownKeyEventHandler__m_removeListener_1__pO := method(this, p_eventListenerInter
         if((jfirst_N67884 != 0) not, l_index = ji(l_index - 1))
         jfirst_N67884 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
-        jm_removeListener_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+        jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

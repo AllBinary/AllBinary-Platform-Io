@@ -42,7 +42,7 @@ ArtificialIntelligenceFactory__new_0 := method(
     return this
     0
 )
-ArtificialIntelligenceFactory__m_getInstance_1__pO := method(this, p_anyType,
+ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     jthrow(RuntimeException__new_0())

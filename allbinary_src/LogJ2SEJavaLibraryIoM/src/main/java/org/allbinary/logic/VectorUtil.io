@@ -61,7 +61,7 @@ VectorUtil__s_getInstance_0 := method(
     return 0
     0
 )
-VectorUtil__m_getSize_1__pO := method(this, p_anyType,
+VectorUtil__m_getSize_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0; l_vector := 0
     l_anyType = p_anyType
     l_vector = l_anyType
@@ -69,7 +69,7 @@ VectorUtil__m_getSize_1__pO := method(this, p_anyType,
     return 0
     0
 )
-VectorUtil__m_elementAt_2__pOI := method(this, p_anyType, p_index,
+VectorUtil__m_elementAt_2__pOI__xAny_int := method(this, p_anyType, p_index,
     l_anyType := 0; l_index := 0; l_vector := 0
     l_anyType = p_anyType
     l_index = p_index

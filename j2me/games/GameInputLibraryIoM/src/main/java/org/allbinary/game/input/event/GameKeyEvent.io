@@ -82,10 +82,10 @@ GameKeyEvent__new_6 := method(p_anyType, p_sourceId, p_originalKey, p_gameAction
     return this
     0
 )
-GameKeyEvent__m_init_1__pO := method(this, p_anyType,
+GameKeyEvent__m_init_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
-    jm_setSource_1__hO(this, l_anyType)
+    jm_setSource_1__hO__xAny(this, l_anyType)
     if(jexc != 0, return 0)
     return 0
     0

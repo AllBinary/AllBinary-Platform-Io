@@ -69,13 +69,13 @@ TestInputExample__m_strafeRight_0 := method(this,
     return 0
     0
 )
-TestInputExample__m_paint_1__pO := method(this, p_graphics,
+TestInputExample__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0
     0
 )
-TestInputExample__m_paintThreed_1__pO := method(this, p_graphics,
+TestInputExample__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

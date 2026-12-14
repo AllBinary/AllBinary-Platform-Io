@@ -119,7 +119,7 @@ SpriteIndexedAnimationFactory__m_getInstance_1__pI := method(this, p_instanceId,
     return 0
     0
 )
-SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO := method(this, p_animationInterface,
+SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation := method(this, p_animationInterface,
     l_animationInterface := 0
     l_animationInterface = p_animationInterface
     return jm_getInstance_1__hI(this, 0)

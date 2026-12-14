@@ -61,13 +61,13 @@ PlayerGameInputGameLayer__m_initInputProcessors_0 := method(this,
     return 0
     0
 )
-PlayerGameInputGameLayer__m_processInput_1__pO := method(this, p_myManager,
+PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager := method(this, p_myManager,
     l_myManager := 0
     l_myManager = p_myManager
     return 0
     0
 )
-PlayerGameInputGameLayer__m_paint_1__pO := method(this, p_graphics,
+PlayerGameInputGameLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

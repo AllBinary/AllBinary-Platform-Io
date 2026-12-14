@@ -100,7 +100,7 @@ BooleanUtil__m_isStringBoolean_1__pS := method(this, p_booleanString,
     return 0
     0
 )
-BooleanUtil__m_toStringFromBooleanArray_1__pA := method(this, p_booleanArray,
+BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA := method(this, p_booleanArray,
     l_booleanArray := 0; l_stringMaker := 0; l_size := 0; l_index := 0; jfirst_N67537 := 0
     l_booleanArray = p_booleanArray
     l_stringMaker = StringMaker__new_0()

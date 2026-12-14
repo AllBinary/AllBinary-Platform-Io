@@ -63,7 +63,7 @@
         <module>../../../../workio/j2me/media/graphics/FormJSEJavaLibraryIoM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryIoM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryIoM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryIoM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryIoM</module>-->
 

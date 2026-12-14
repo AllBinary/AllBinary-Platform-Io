@@ -47,7 +47,7 @@ ThirdPartyStore__new_1 := method(p_name,
     return this
     0
 )
-ThirdPartyStore__m_authorize_1__pO := method(this, p_clientInformationInterface,
+ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface := method(this, p_clientInformationInterface,
     l_clientInformationInterface := 0
     l_clientInformationInterface = p_clientInformationInterface
     return 0

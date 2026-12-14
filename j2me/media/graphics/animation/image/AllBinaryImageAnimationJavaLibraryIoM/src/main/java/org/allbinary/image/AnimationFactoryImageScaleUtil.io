@@ -64,7 +64,7 @@ AnimationFactoryImageScaleUtil__s_getInstance_0 := method(
     return 0
     0
 )
-AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII := method(this, p_image, p_width, p_height, p_scaleWidth, p_scaleHeight,
+AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int := method(this, p_image, p_width, p_height, p_scaleWidth, p_scaleHeight,
     l_image := 0; l_width := 0; l_height := 0; l_scaleWidth := 0; l_scaleHeight := 0; l_scaledImage := 0; l_scaleX := 0; l_scaleY := 0; l_scaledWidth := 0; l_scaledHeight := 0
     l_image = p_image
     l_width = p_width
@@ -80,7 +80,7 @@ AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII := method(this, p_image,
         ,
             l_scaledWidth = jr_d2i(jr_f32(l_scaleX * jr_f32(l_width)))
             l_scaledHeight = jr_d2i(jr_f32(l_scaleY * jr_f32(l_height)))
-            l_scaledImage = jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight)
+            l_scaledImage = jm_scale_3__hOII__xImage_int_int(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight)
             if(jexc != 0, return 0)
         )
     ,
@@ -90,7 +90,7 @@ AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII := method(this, p_image,
     return 0
     0
 )
-AnimationFactoryImageScaleUtil__m_processAdjust_1__pO := method(this, p_baseImageAnimationFactory,
+AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory := method(this, p_baseImageAnimationFactory,
     l_baseImageAnimationFactory := 0; l_scaleProperties := 0; l_animationFactoryInitializationVisitor := 0; l_scaleX := 0; l_scaleY := 0
     l_baseImageAnimationFactory = p_baseImageAnimationFactory
     l_scaleProperties = jm_getScalePropertiesP_0(l_baseImageAnimationFactory)

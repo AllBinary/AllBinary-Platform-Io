@@ -49,7 +49,7 @@ ConstantVelocityNotifyViewChangeMovement__new_0 := method(
     return this
     0
 )
-ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII := method(this, p_speedBasicDecimal, p_angle, p_otherAngle,
+ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int := method(this, p_speedBasicDecimal, p_angle, p_otherAngle,
     l_speedBasicDecimal := 0; l_angle := 0; l_otherAngle := 0; l_angleFactory := 0
     l_speedBasicDecimal = p_speedBasicDecimal
     l_angle = p_angle
@@ -62,7 +62,7 @@ ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII := method(this, p_speed
     return 0
     0
 )
-ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII := method(this, p_layer, p_radius, p_angle, p_otherAngle,
+ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int := method(this, p_layer, p_radius, p_angle, p_otherAngle,
     l_layer := 0; l_radius := 0; l_angle := 0; l_otherAngle := 0; l_scaleFactorValue := 0; l_xVector := 0; l_yVector := 0; l_zVector := 0
     l_layer = p_layer
     l_radius = p_radius
@@ -81,7 +81,7 @@ ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII := method
     return 0
     0
 )
-ConstantVelocityNotifyViewChangeMovement__m_process_1__pO := method(this, p_layer,
+ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer := method(this, p_layer,
     l_layer := 0; l_x := 0; l_y := 0; l_z := 0
     l_layer = p_layer
     l_x = jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this)))

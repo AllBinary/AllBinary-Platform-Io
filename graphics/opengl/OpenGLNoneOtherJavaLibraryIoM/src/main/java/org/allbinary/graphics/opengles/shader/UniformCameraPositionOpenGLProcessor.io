@@ -46,7 +46,7 @@ UniformCameraPositionOpenGLProcessor__new_2 := method(p_shaderComposite, p_handl
     return this
     0
 )
-UniformCameraPositionOpenGLProcessor__m_process_2__pOO := method(this, p_gl, p_anyType,
+UniformCameraPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any := method(this, p_gl, p_anyType,
     l_gl := 0; l_anyType := 0
     l_gl = p_gl
     l_anyType = p_anyType

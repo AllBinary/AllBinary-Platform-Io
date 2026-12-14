@@ -47,7 +47,7 @@ SingleSensorGameUpdateProcessor__new_0 := method(
     return this
     0
 )
-SingleSensorGameUpdateProcessor__m_process_1__pO := method(this, p_anyType,
+SingleSensorGameUpdateProcessor__m_process_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     jm_setNoSensors_0(this)
@@ -55,7 +55,7 @@ SingleSensorGameUpdateProcessor__m_process_1__pO := method(this, p_anyType,
     return 0
     0
 )
-SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO := method(this, p_anyType,
+SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     return 0

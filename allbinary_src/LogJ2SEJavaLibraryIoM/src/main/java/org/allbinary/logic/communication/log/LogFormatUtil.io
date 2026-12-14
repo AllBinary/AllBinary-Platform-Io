@@ -89,7 +89,7 @@ LogFormatUtil__new_0 := method(
     return this
     0
 )
-LogFormatUtil__m_get_4__pSSSO := method(this, p_className, p_functionName, p_specialMessage, p_exception,
+LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any := method(this, p_className, p_functionName, p_specialMessage, p_exception,
     l_className := 0; l_functionName := 0; l_specialMessage := 0; l_exception := 0; l_stringBuffer := 0
     l_className = p_className
     l_functionName = p_functionName
@@ -97,7 +97,7 @@ LogFormatUtil__m_get_4__pSSSO := method(this, p_className, p_functionName, p_spe
     l_exception = p_exception
     l_stringBuffer = jm_getF_2__hSS(this, l_className, l_functionName)
     if(jexc != 0, return 0)
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO(this, l_exception)))
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)))
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this))
     if(jexc != 0, return 0)
@@ -148,7 +148,7 @@ LogFormatUtil__m_getF_2__pSS := method(this, p_className, p_functionName,
     return 0
     0
 )
-LogFormatUtil__m_getO_1__pO := method(this, p_exception,
+LogFormatUtil__m_getO_1__pO__xAny := method(this, p_exception,
     l_exception := 0; l_stringBuffer := 0; l_exceptionAsString := 0
     l_exception = p_exception
     if(if(l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)), 1, 0) != 0,
@@ -163,7 +163,7 @@ LogFormatUtil__m_getO_1__pO := method(this, p_exception,
         jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_STACK_TRACE(this))
         if(jexc != 0, return 0)
         if(if(l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)), 1, 0) != 0,
-            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(this), l_exception))
+            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception))
             if(jexc != 0, return 0)
         ,
             jm_append_1__hS(l_stringBuffer, jgetf_NULL_STRING(LogFormatUtil__uget_stringUtil(this)))

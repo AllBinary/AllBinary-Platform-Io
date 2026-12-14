@@ -42,7 +42,7 @@ DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0 := method(
     return this
     0
 )
-DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO := method(this, p_diveBombAI,
+DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI := method(this, p_diveBombAI,
     l_diveBombAI := 0
     l_diveBombAI = p_diveBombAI
     return Visitor__s_getInstance_0()

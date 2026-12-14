@@ -47,7 +47,7 @@ PaintableComposite__new_1 := method(p_paintableArray,
     return this
     0
 )
-PaintableComposite__m_paint_1__pO := method(this, p_graphics,
+PaintableComposite__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_index := 0; jfirst_N66519 := 0
     l_graphics = p_graphics
     l_index = ji(jr_alen(PaintableComposite__uget_paintableArray(this)) - 1)
@@ -56,14 +56,14 @@ PaintableComposite__m_paint_1__pO := method(this, p_graphics,
         if((jfirst_N66519 != 0) not, l_index = ji(l_index - 1))
         jfirst_N66519 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
-        jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
+        jm_paint_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     return 0
     0
 )
-PaintableComposite__m_paintThreed_1__pO := method(this, p_graphics,
+PaintableComposite__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_index := 0; jfirst_N66722 := 0
     l_graphics = p_graphics
     l_index = ji(jr_alen(PaintableComposite__uget_paintableArray(this)) - 1)
@@ -72,7 +72,7 @@ PaintableComposite__m_paintThreed_1__pO := method(this, p_graphics,
         if((jfirst_N66722 != 0) not, l_index = ji(l_index - 1))
         jfirst_N66722 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
-        jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
+        jm_paintThreed_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

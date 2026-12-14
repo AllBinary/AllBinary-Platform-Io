@@ -49,7 +49,7 @@ BasicArrayListResetablePool__m_clear_0 := method(this,
     return 0
     0
 )
-BasicArrayListResetablePool__m_remove_1__pO := method(this, p_key,
+BasicArrayListResetablePool__m_remove_1__pO__xAny := method(this, p_key,
     l_key := 0; l_size := 0
     l_key = p_key
     l_size = jm_size_0(BasicArrayListResetablePool__uget_buffers(this))
@@ -57,7 +57,7 @@ BasicArrayListResetablePool__m_remove_1__pO := method(this, p_key,
     if(if(l_size > 0, 1, 0) != 0,
         return jm_removeAt_1__hI(BasicArrayListResetablePool__uget_buffers(this), ji(l_size - 1))
     ,
-        return jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key)
+        return jm_getInstance_1__hO__xAny(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key)
     )
     return 0
     0

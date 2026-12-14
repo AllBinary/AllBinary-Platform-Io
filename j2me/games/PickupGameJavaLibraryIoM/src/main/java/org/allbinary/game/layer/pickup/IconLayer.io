@@ -62,7 +62,7 @@ IconLayer__new_3 := method(p_animationInterface, p_width, p_height,
     return this
     0
 )
-IconLayer__m_paint_1__pO := method(this, p_graphics,
+IconLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this))
@@ -70,7 +70,7 @@ IconLayer__m_paint_1__pO := method(this, p_graphics,
     return 0
     0
 )
-IconLayer__m_paintThreed_1__pO := method(this, p_graphics,
+IconLayer__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this))

@@ -42,7 +42,7 @@ DemoSetup__new_0 := method(
     return this
     0
 )
-DemoSetup__m_init_1__pO := method(this, p_gameMidlet,
+DemoSetup__m_init_1__pO__xGameMidlet := method(this, p_gameMidlet,
     l_gameMidlet := 0
     l_gameMidlet = p_gameMidlet
     return 0

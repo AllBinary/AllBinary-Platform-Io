@@ -74,7 +74,7 @@ TimeUtil__s_getInstance_0 := method(
     return 0
     0
 )
-TimeUtil__m_setCalendar_5__pOSSSS := method(this, p_calendar, p_yearString, p_monthString, p_dayString, p_hourString,
+TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String := method(this, p_calendar, p_yearString, p_monthString, p_dayString, p_hourString,
     l_calendar := 0; l_yearString := 0; l_monthString := 0; l_dayString := 0; l_hourString := 0; l_year := 0; l_month := 0; l_day := 0; l_hour := 0
     l_calendar = p_calendar
     l_yearString = p_yearString
@@ -94,7 +94,7 @@ TimeUtil__m_setCalendar_5__pOSSSS := method(this, p_calendar, p_yearString, p_mo
     return 0
     0
 )
-TimeUtil__m_setCalendarWithTime_7__pOSSSSSS := method(this, p_calendar, p_yearString, p_monthString, p_dayString, p_hourString, p_minuteString, p_secondString,
+TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String := method(this, p_calendar, p_yearString, p_monthString, p_dayString, p_hourString, p_minuteString, p_secondString,
     l_calendar := 0; l_yearString := 0; l_monthString := 0; l_dayString := 0; l_hourString := 0; l_minuteString := 0; l_secondString := 0; l_year := 0; l_month := 0; l_day := 0; l_hour := 0; l_minute := 0; l_second := 0
     l_calendar = p_calendar
     l_yearString = p_yearString
@@ -120,7 +120,7 @@ TimeUtil__m_setCalendarWithTime_7__pOSSSSSS := method(this, p_calendar, p_yearSt
     return 0
     0
 )
-TimeUtil__m_setExpirationCalendar_7__pOSSSSSS := method(this, p_calendar, p_yearsString, p_monthsString, p_daysString, p_hoursString, p_minutesString, p_secondsString,
+TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String := method(this, p_calendar, p_yearsString, p_monthsString, p_daysString, p_hoursString, p_minutesString, p_secondsString,
     l_calendar := 0; l_yearsString := 0; l_monthsString := 0; l_daysString := 0; l_hoursString := 0; l_minutesString := 0; l_secondsString := 0; l_year := 0; l_month := 0; l_day := 0; l_hour := 0; l_minute := 0; l_second := 0
     l_calendar = p_calendar
     l_yearsString = p_yearsString

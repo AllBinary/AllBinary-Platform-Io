@@ -41,7 +41,7 @@ GameInputMapping__init_2 := method(this, p_name, p_gameKey,
     GameInputMapping__initFields(this)
     jm_setName_1__hS(this, l_name)
     if(jexc != 0, return 0)
-    jm_setGameKey_1__hO(this, l_gameKey)
+    jm_setGameKey_1__hO__xGameKey(this, l_gameKey)
     if(jexc != 0, return 0)
     return 0
     0
@@ -55,7 +55,7 @@ GameInputMapping__new_2 := method(p_name, p_gameKey,
     return this
     0
 )
-GameInputMapping__m_setGameKey_1__pO := method(this, p_gameKey,
+GameInputMapping__m_setGameKey_1__pO__xGameKey := method(this, p_gameKey,
     l_gameKey := 0
     l_gameKey = p_gameKey
     GameInputMapping__uset_gameKey(this, l_gameKey)

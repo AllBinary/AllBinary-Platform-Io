@@ -90,7 +90,7 @@ ImageArrayAnimation__m_getSize_0 := method(this,
     return 0
     0
 )
-ImageArrayAnimation__m_setSequence_1__pA := method(this, p_sequence,
+ImageArrayAnimation__m_setSequence_1__pA__xintA := method(this, p_sequence,
     l_sequence := 0
     l_sequence = p_sequence
     return 0
@@ -113,7 +113,7 @@ ImageArrayAnimation__m_getImageArray_0 := method(this,
     return 0
     0
 )
-ImageArrayAnimation__m_setImageArray_1__pA := method(this, p_imageArray,
+ImageArrayAnimation__m_setImageArray_1__pA__xImageA := method(this, p_imageArray,
     l_imageArray := 0
     l_imageArray = p_imageArray
     ImageArrayAnimation__uset_imageArray(this, l_imageArray)
@@ -123,7 +123,7 @@ ImageArrayAnimation__m_setImageArray_1__pA := method(this, p_imageArray,
     return 0
     0
 )
-ImageArrayAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_x = p_x

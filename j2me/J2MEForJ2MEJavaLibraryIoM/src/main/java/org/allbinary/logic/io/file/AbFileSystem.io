@@ -96,7 +96,7 @@ AbFileSystem__m_readAsString_1__pS := method(this, p_fileName,
     return 0
     0
 )
-AbFileSystem__m_readAsString_2__pSA := method(this, p_fileName, p_bytes,
+AbFileSystem__m_readAsString_2__pSA__xString_byteA := method(this, p_fileName, p_bytes,
     l_fileName := 0; l_bytes := 0
     l_fileName = p_fileName
     l_bytes = p_bytes
@@ -104,7 +104,7 @@ AbFileSystem__m_readAsString_2__pSA := method(this, p_fileName, p_bytes,
     return 0
     0
 )
-AbFileSystem__m_close_1__pO := method(this, p_closeable,
+AbFileSystem__m_close_1__pO__xAny := method(this, p_closeable,
     l_closeable := 0; l_inputStream := 0; l_e := 0
     l_closeable = p_closeable
     while(true,

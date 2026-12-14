@@ -61,7 +61,7 @@ AnalogInputBuilder__s_getInstance_0 := method(
     return 0
     0
 )
-AnalogInputBuilder__m_disable_2__pAO := method(this, p_inputProcessorArray, p_collidableDestroyableDamageableLayer,
+AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer := method(this, p_inputProcessorArray, p_collidableDestroyableDamageableLayer,
     l_inputProcessorArray := 0; l_collidableDestroyableDamageableLayer := 0
     l_inputProcessorArray = p_inputProcessorArray
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
@@ -80,7 +80,7 @@ AnalogInputBuilder__m_disable_2__pAO := method(this, p_inputProcessorArray, p_co
     return 0
     0
 )
-AnalogInputBuilder__m_enable_2__pAO := method(this, p_inputProcessorArray, p_collidableDestroyableDamageableLayer,
+AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer := method(this, p_inputProcessorArray, p_collidableDestroyableDamageableLayer,
     l_inputProcessorArray := 0; l_collidableDestroyableDamageableLayer := 0
     l_inputProcessorArray = p_inputProcessorArray
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer

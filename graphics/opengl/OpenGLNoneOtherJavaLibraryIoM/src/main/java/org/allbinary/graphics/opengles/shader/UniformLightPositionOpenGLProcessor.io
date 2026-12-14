@@ -46,7 +46,7 @@ UniformLightPositionOpenGLProcessor__new_2 := method(p_shaderComposite, p_handle
     return this
     0
 )
-UniformLightPositionOpenGLProcessor__m_process_2__pOO := method(this, p_gl, p_unused,
+UniformLightPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any := method(this, p_gl, p_unused,
     l_gl := 0; l_unused := 0
     l_gl = p_gl
     l_unused = p_unused

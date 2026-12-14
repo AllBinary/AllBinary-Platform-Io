@@ -63,7 +63,7 @@ TextAnimation__new_2 := method(p_text, p_animationBehavior,
     return this
     0
 )
-TextAnimation__m_updateMeasurement_1__pO := method(this, p_graphics,
+TextAnimation__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0; l_adjustedFontHeight := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -86,19 +86,19 @@ TextAnimation__m_nextFrame_0 := method(this,
     return 0
     0
 )
-TextAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+TextAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(TextAnimation__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(TextAnimation__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
-    jm_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y)
+    jm_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if(jexc != 0, return 0)
     return 0
     0
 )
-TextAnimation__m_paintXYNoUpdate_3__pOII := method(this, p_graphics, p_x, p_y,
+TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0; l_size := 0; l_index := 0; jfirst_N77363 := 0
     l_graphics = p_graphics
     l_x = p_x
@@ -119,7 +119,7 @@ TextAnimation__m_paintXYNoUpdate_3__pOII := method(this, p_graphics, p_x, p_y,
     return 0
     0
 )
-TextAnimation__m_setTextWithOnMeasure_2__pSO := method(this, p_text, p_textChangeListener,
+TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener := method(this, p_text, p_textChangeListener,
     l_text := 0; l_textChangeListener := 0
     l_text = p_text
     l_textChangeListener = p_textChangeListener

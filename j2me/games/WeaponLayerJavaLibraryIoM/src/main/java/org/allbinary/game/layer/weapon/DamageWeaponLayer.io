@@ -43,7 +43,7 @@ DamageWeaponLayer__init_11 := method(this, p_name, p_remoteInfo, p_movement, p_a
     WeaponLayer__init_8(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition)
     if(jexc != 0, return 0)
     DamageWeaponLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableDamageWeaponBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior(this, CollidableDamageWeaponBehavior__new_1(1))
     if(jexc != 0, return 0)
     return 0
     0

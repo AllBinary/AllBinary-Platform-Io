@@ -50,7 +50,7 @@ AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO := method(p_image, p_
     AllBinarySpriteRotationAnimationFactory__clinit()
     l_image = p_image
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory)
+    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(l_image, 0, 0, l_animationBehaviorFactory)
     return 0
     0
 )
@@ -163,7 +163,7 @@ AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI := method(this, p_i
     return 0
     0
 )
-AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO := method(this, p_animationInterface,
+AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation := method(this, p_animationInterface,
     l_animationInterface := 0
     l_animationInterface = p_animationInterface
     return jm_getInstance_1__hI(this, 0)

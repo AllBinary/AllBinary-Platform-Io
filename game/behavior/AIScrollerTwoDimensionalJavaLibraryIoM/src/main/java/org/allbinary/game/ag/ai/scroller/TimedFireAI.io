@@ -64,7 +64,7 @@ TimedFireAI__new_3 := method(p_delay, p_ownerLayerInterface, p_gameInput,
     return this
     0
 )
-TimedFireAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+TimedFireAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0; l_timeFiredInterface := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_timeFiredInterface = jm_getOwnerLayerInterface_0(this)

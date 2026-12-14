@@ -65,7 +65,7 @@ BasicPopupMenuPaintable__init_3 := method(this, p_rectangle, p_backgroundBasicCo
         BasicPopupMenuPaintable__uset_animationInterface(this, RectangleFilledAnimation__new_3(jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(this)), jm_getHeight_0(BasicPopupMenuPaintable__uget_rectangle(this)), jgetf_TRANSPARENT_GREY(BasicColorFactory__s_getInstance_0())))
         if(jexc != 0, return 0)
     )
-    jm_init_1__hO(this, l_rectangle)
+    jm_init_1__hO__xRectangle(this, l_rectangle)
     if(jexc != 0, return 0)
     return 0
     0
@@ -79,7 +79,7 @@ BasicPopupMenuPaintable__new_3 := method(p_rectangle, p_backgroundBasicColor, p_
     return this
     0
 )
-BasicPopupMenuPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0; l_features := 0; l_isOpenGL := 0; l_BORDER := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -88,18 +88,18 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
     if(jexc != 0, return 0)
     l_isOpenGL = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
     if(jexc != 0, return 0)
-    jm_updateMeasurement_2__hOS(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this))
+    jm_updateMeasurement_2__hOS__xGraphics_String(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this))
     if(jexc != 0, return 0)
     l_BORDER = 0
     if(if((J2MEUtil__s_isHTML_0() != 0) or (l_isOpenGL != 0), 1, 0) != 0,
-        l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), 2)
+        l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), 2)
         if(jexc != 0, return 0)
     ,
         if(if((if((AndroidUtil__s_isAndroid_0() != 0) or (J2MEUtil__s_isJ2SE_0() != 0), 1, 0) != 0) or (SWTUtil__sget_isSWT() != 0), 1, 0) != 0,
-            l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO(l_font)
+            l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)
             if(jexc != 0, return 0)
         ,
-            l_BORDER = ji(jr_imul(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), 2))
+            l_BORDER = ji(jr_imul(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), 2))
             if(jexc != 0, return 0)
         )
     )
@@ -124,7 +124,7 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
     return 0
     0
 )
-BasicPopupMenuPaintable__m_init_1__pO := method(this, p_rectangle,
+BasicPopupMenuPaintable__m_init_1__pO__xRectangle := method(this, p_rectangle,
     l_rectangle := 0; l_width := 0; l_height := 0; l_rectangleFilledAnimation := 0
     l_rectangle = p_rectangle
     BasicPopupMenuPaintable__uset_rectangle(this, l_rectangle)
@@ -144,10 +144,10 @@ BasicPopupMenuPaintable__m_init_1__pO := method(this, p_rectangle,
     return 0
     0
 )
-BasicPopupMenuPaintable__m_paint_1__pO := method(this, p_graphics,
+BasicPopupMenuPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_point := 0; l_x := 0; l_y := 0; l_width := 0; l_height := 0
     l_graphics = p_graphics
-    jm_process_1__hO(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     l_point = jm_getPoint_0(BasicPopupMenuPaintable__uget_rectangle(this))
     if(jexc != 0, return 0)
@@ -159,11 +159,11 @@ BasicPopupMenuPaintable__m_paint_1__pO := method(this, p_graphics,
     if(jexc != 0, return 0)
     l_height = jm_getHeight_0(BasicPopupMenuPaintable__uget_rectangle(this))
     if(jexc != 0, return 0)
-    jm_paintXY_3__hOII(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y)
     if(jexc != 0, return 0)
     jm_setBasicColorP_2__hOO(BasicPopupMenuPaintable__uget_basicSetColorUtil(this), l_graphics, BasicPopupMenuPaintable__uget_foregroundBasicColor(this))
     if(jexc != 0, return 0)
-    jm_paintVerticle_5__hOSIII(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), ji(l_x + BasicPopupMenuPaintable__uget_BORDER(this)), ji(l_y + BasicPopupMenuPaintable__uget_offset(this)), 0)
+    jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), ji(l_x + BasicPopupMenuPaintable__uget_BORDER(this)), ji(l_y + BasicPopupMenuPaintable__uget_offset(this)), 0)
     if(jexc != 0, return 0)
     jm_drawRect_4__hIIII(l_graphics, l_x, l_y, l_width, l_height)
     if(jexc != 0, return 0)

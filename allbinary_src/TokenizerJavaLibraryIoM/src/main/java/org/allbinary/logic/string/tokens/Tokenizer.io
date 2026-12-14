@@ -98,7 +98,7 @@ Tokenizer__m_getInsideSep_1__pS := method(this, p_string,
     return 0
     0
 )
-Tokenizer__m_getTokensFromString_2__pSO := method(this, p_string, p_tokenVector,
+Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList := method(this, p_string, p_tokenVector,
     l_string := 0; l_tokenVector := 0; l_index := 0; l_end := 0
     l_string = p_string
     l_tokenVector = p_tokenVector
@@ -123,8 +123,8 @@ Tokenizer__m_getTokensFromString_2__pSO := method(this, p_string, p_tokenVector,
     return 0
     0
 )
-Tokenizer__m_getTokens_1__pO := method(this, p_stringVector,
-    l_stringVector := 0; l_tokenHashtable := 0; l_string := 0; l_end := 0; l_size := 0; l_index := 0; jfirst_N69647 := 0
+Tokenizer__m_getTokens_1__pO__xBasicArrayList := method(this, p_stringVector,
+    l_stringVector := 0; l_tokenHashtable := 0; l_string := 0; l_end := 0; l_size := 0; l_index := 0; jfirst_N70873 := 0
     l_stringVector = p_stringVector
     l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
     if(jexc != 0, return 0)
@@ -134,10 +134,10 @@ Tokenizer__m_getTokens_1__pO := method(this, p_stringVector,
     l_size = jm_size_0(l_stringVector)
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N69647 = 1
+    jfirst_N70873 = 1
     while(true,
-        if((jfirst_N69647 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N69647 = 0
+        if((jfirst_N70873 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N70873 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_string = jr_aget(jgetf_objectArray(l_stringVector), l_index)
         if(jexc != 0, break)

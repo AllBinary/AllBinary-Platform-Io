@@ -48,7 +48,7 @@ ColorChangeEvent__new_1 := method(p_anyType,
     return this
     0
 )
-ColorChangeEvent__m_setBasicColorP_1__pO := method(this, p_basicColor,
+ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0
     l_basicColor = p_basicColor
     ColorChangeEvent__uset_basicColor(this, l_basicColor)

@@ -31,14 +31,14 @@ OpenGLObject3dProcessor__new_0 := method(
     return this
     0
 )
-OpenGLObject3dProcessor__m_process_2__pOO := method(this, p_gl, p_object3d,
+OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any := method(this, p_gl, p_object3d,
     l_gl := 0; l_object3d := 0
     l_gl = p_gl
     l_object3d = p_object3d
     return 0
     0
 )
-OpenGLObject3dProcessor__m_process_3__pOOI := method(this, p_gl, p_object3d, p_index,
+OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int := method(this, p_gl, p_object3d, p_index,
     l_gl := 0; l_object3d := 0; l_index := 0
     l_gl = p_gl
     l_object3d = p_object3d

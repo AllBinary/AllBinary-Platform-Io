@@ -121,7 +121,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0 := method(this,
             if(jexc != 0, break)
             jr_println(jm_toString_0(l_log))
             if(jexc != 0, break)
-            jm_putL_1__hO(OperatingSystemFactory__uget_logUtil(this), l_log)
+            jm_putL_1__hO__xLog(OperatingSystemFactory__uget_logUtil(this), l_log)
             if(jexc != 0, break)
         )
         return OperatingSystemFactory__uget_genericOperatingSystem(this)

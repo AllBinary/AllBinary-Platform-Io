@@ -61,7 +61,7 @@ NotificationUtil__s_getInstance_0 := method(
     return 0
     0
 )
-NotificationUtil__m_notify_3__pOSS := method(this, p_command, p_resource, p_message,
+NotificationUtil__m_notify_3__pOSS__xCommand_String_String := method(this, p_command, p_resource, p_message,
     l_command := 0; l_resource := 0; l_message := 0
     l_command = p_command
     l_resource = p_resource

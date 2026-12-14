@@ -87,7 +87,7 @@ GameKeyCompleteMotionGestureInputEvent__m_update_0 := method(this,
     return 0
     0
 )
-GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO := method(this, p_gameKeyEvent,
+GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0
     l_gameKeyEvent = p_gameKeyEvent
     GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, l_gameKeyEvent)
@@ -99,7 +99,7 @@ GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 := method(this,
     return 0
     0
 )
-GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO := method(this, p_gameKey,
+GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey := method(this, p_gameKey,
     l_gameKey := 0
     l_gameKey = p_gameKey
     GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, l_gameKey)

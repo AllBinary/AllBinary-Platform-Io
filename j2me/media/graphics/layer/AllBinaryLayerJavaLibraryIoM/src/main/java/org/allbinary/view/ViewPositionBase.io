@@ -75,7 +75,7 @@ ViewPositionBase__m_getZ2_0 := method(this,
     return 0
     0
 )
-ViewPositionBase__m_setAllbinaryLayer_1__pO := method(this, p_allbinaryLayer,
+ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny := method(this, p_allbinaryLayer,
     l_allbinaryLayer := 0
     l_allbinaryLayer = p_allbinaryLayer
     return 0

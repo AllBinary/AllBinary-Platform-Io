@@ -67,7 +67,7 @@ CountedPickedUpLayerInterfaceFactory__new_3 := method(p_pickeUpLayerType, p_icon
     return this
     0
 )
-CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII := method(this, p_hashtable, p_x, p_y, p_z,
+CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int := method(this, p_hashtable, p_x, p_y, p_z,
     l_hashtable := 0; l_x := 0; l_y := 0; l_z := 0
     l_hashtable = p_hashtable
     l_x = p_x

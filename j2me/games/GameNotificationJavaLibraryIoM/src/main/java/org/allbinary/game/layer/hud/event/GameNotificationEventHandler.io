@@ -70,7 +70,7 @@ GameNotificationEventHandler__m_removeAllListeners_0 := method(this,
     BasicEventHandler__m_removeAllListeners_0(this)
     if(jexc != 0, return 0)
     if(if(l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER(), 1, 0) != 0,
-        jm_addListenerInterface_1__hO(this, l_eventListenerInterface)
+        jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if(jexc != 0, return 0)
     )
     return 0
@@ -82,13 +82,13 @@ GameNotificationEventHandler__s_getInstance_0 := method(
     return 0
     0
 )
-GameNotificationEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_gameNotificationListenerInterface := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     if(jnot(GameNotificationEventHandler__uget_enabled(this)) != 0, return 0)
     l_gameNotificationListenerInterface = l_eventListenerInterface
-    jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface, l_eventObject)
+    jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(l_gameNotificationListenerInterface, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

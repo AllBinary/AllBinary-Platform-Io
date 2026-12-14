@@ -70,7 +70,7 @@ CompositeShaderUpdater__new_4 := method(p_uniformBlockArray, p_uniformArray, p_a
     return this
     0
 )
-CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI := method(this, p_gl, p_eglConfig, p_programHandle,
+CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int := method(this, p_gl, p_eglConfig, p_programHandle,
     l_gl := 0; l_eglConfig := 0; l_programHandle := 0
     l_gl = p_gl
     l_eglConfig = p_eglConfig
@@ -78,7 +78,7 @@ CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI := method(this, p_gl, p_eglCo
     return 0
     0
 )
-CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO := method(this, p_gl,
+CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 := method(this, p_gl,
     l_gl := 0
     l_gl = p_gl
     return 0

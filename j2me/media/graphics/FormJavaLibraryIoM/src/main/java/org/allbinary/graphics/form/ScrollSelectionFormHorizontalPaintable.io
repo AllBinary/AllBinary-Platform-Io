@@ -47,14 +47,14 @@ ScrollSelectionFormHorizontalPaintable__new_1 := method(p_scrollSelectionForm,
     return this
     0
 )
-ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII := method(this, p_graphics, p_index, p_item, p_dx, p_dy,
+ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int := method(this, p_graphics, p_index, p_item, p_dx, p_dy,
     l_graphics := 0; l_index := 0; l_item := 0; l_dx := 0; l_dy := 0
     l_graphics = p_graphics
     l_index = p_index
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return jm_paintItemHorizontal_5__hOIOII(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy)
+    return jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy)
     return 0
     0
 )

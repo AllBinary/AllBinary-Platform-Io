@@ -49,7 +49,7 @@ LurchAI__new_2 := method(p_ownerLayerInterface, p_gameInput,
     return this
     0
 )
-LurchAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+LurchAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0; l_ownerLayerInterface := 0; l_x := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     if(if(LurchAI__uget_currentSpeed(this) == (0 - 1), 1, 0) != 0,

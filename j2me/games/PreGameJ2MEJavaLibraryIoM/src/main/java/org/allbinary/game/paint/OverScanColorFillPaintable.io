@@ -45,7 +45,7 @@ OverScanColorFillPaintable__new_1 := method(p_basicColor,
     return this
     0
 )
-OverScanColorFillPaintable__m_paint_1__pO := method(this, p_graphics,
+OverScanColorFillPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     jm_setColor_1__hU(l_graphics, OverScanColorFillPaintable__uget_colorP(this))

@@ -67,7 +67,7 @@ DamageUtil__new_0 := method(
     return this
     0
 )
-DamageUtil__m_process_2__pOO := method(this, p_damageableInterface, p_damageableInterface2,
+DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface := method(this, p_damageableInterface, p_damageableInterface2,
     l_damageableInterface := 0; l_damageableInterface2 := 0
     l_damageableInterface = p_damageableInterface
     l_damageableInterface2 = p_damageableInterface2
@@ -76,7 +76,7 @@ DamageUtil__m_process_2__pOO := method(this, p_damageableInterface, p_damageable
     return 0
     0
 )
-DamageUtil__m_debugDamage_2__pOO := method(this, p_collidableInterfaceCompositeInterface1, p_collidableInterfaceCompositeInterface,
+DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_collidableInterfaceCompositeInterface1, p_collidableInterfaceCompositeInterface,
     l_collidableInterfaceCompositeInterface1 := 0; l_collidableInterfaceCompositeInterface := 0; l_collidableDestroyableDamageableLayer := 0; l_damage := 0; l_stringBuffer := 0
     l_collidableInterfaceCompositeInterface1 = p_collidableInterfaceCompositeInterface1
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
@@ -98,7 +98,7 @@ DamageUtil__m_debugDamage_2__pOO := method(this, p_collidableInterfaceCompositeI
         if(jexc != 0, return 0)
         jm_appendint_1__hI(l_stringBuffer, l_damage)
         if(jexc != 0, return 0)
-        jm_putF_3__hSOS(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this))
+        jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this))
         if(jexc != 0, return 0)
     )
     return 0

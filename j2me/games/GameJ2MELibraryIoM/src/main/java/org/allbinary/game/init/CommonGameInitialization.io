@@ -49,12 +49,12 @@ CommonGameInitialization__new_2 := method(p_resourceInitializationArray, p_porti
     return this
     0
 )
-CommonGameInitialization__m_init_3__pOOI := method(this, p_abeClientInformation, p_commandListener, p_level,
+CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int := method(this, p_abeClientInformation, p_commandListener, p_level,
     l_abeClientInformation := 0; l_commandListener := 0; l_level := 0; l_resourceLoadingLevelFactory := 0; l_progressCanvas := 0
     l_abeClientInformation = p_abeClientInformation
     l_commandListener = p_commandListener
     l_level = p_level
-    BaseGameInitialization__m_init_3__hOOI(this, l_abeClientInformation, l_commandListener, l_level)
+    BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(this, l_abeClientInformation, l_commandListener, l_level)
     if(jexc != 0, return 0)
     l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0()
     if(jexc != 0, return 0)

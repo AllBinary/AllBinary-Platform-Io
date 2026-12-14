@@ -94,7 +94,7 @@ BaseImageAnimationFactory__m_getSequenceArray_0 := method(this,
     return 0
     0
 )
-BaseImageAnimationFactory__m_setInitialScale_1__pO := method(this, p_scaleProperties,
+BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties := method(this, p_scaleProperties,
     l_scaleProperties := 0
     l_scaleProperties = p_scaleProperties
     BaseImageAnimationFactory__uset_scaleProperties(this, l_scaleProperties)

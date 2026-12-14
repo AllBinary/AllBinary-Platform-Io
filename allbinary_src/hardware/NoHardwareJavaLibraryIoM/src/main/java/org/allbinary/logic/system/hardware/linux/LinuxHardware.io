@@ -144,14 +144,14 @@ LinuxHardware__m_toString_0 := method(this,
     return 0
     0
 )
-LinuxHardware__m_compareTo_1__pO := method(this, p_hardwareInterface,
+LinuxHardware__m_compareTo_1__pO__xHardwareInterface := method(this, p_hardwareInterface,
     l_hardwareInterface := 0
     l_hardwareInterface = p_hardwareInterface
     return 1
     return 0
     0
 )
-LinuxHardware__m_difference_1__pO := method(this, p_hardwareInterface,
+LinuxHardware__m_difference_1__pO__xHardwareInterface := method(this, p_hardwareInterface,
     l_hardwareInterface := 0
     l_hardwareInterface = p_hardwareInterface
     return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())

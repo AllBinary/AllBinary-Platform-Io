@@ -38,12 +38,12 @@ FillAnimation__new_4 := method(p_pixelBuffer, p_width, p_height, p_animationBeha
     return this
     0
 )
-FillAnimation__m_setBasicColorP_1__pO := method(this, p_basicColor,
+FillAnimation__m_setBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0; l_changed := 0
     l_basicColor = p_basicColor
     l_changed = 0
     if(if((if(jm_getBasicColorP_0(this) == 0, 1, 0) != 0) or (if(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor), 1, 0) != 0), 1, 0) != 0, l_changed = 1)
-    IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if(jexc != 0, return 0)
     if(l_changed != 0,
         jm_updateModifiers_0(this)
@@ -52,12 +52,12 @@ FillAnimation__m_setBasicColorP_1__pO := method(this, p_basicColor,
     return 0
     0
 )
-FillAnimation__m_changeBasicColor_1__pO := method(this, p_basicColor,
+FillAnimation__m_changeBasicColor_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0; l_changed := 0
     l_basicColor = p_basicColor
     l_changed = 0
     if(if((if(jm_getChangeBasicColor_0(this) == 0, 1, 0) != 0) or (if(jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor), 1, 0) != 0), 1, 0) != 0, l_changed = 1)
-    IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor)
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor)
     if(jexc != 0, return 0)
     if(l_changed != 0,
         jm_updateModifiers_0(this)
@@ -98,7 +98,7 @@ FillAnimation__m_updateModifiers_0 := method(this,
     return 0
     0
 )
-FillAnimation__m_paint_1__pO := method(this, p_g,
+FillAnimation__m_paint_1__pO__xGraphics := method(this, p_g,
     l_g := 0
     l_g = p_g
     jm_drawRGB_8__hAIIIIIIZ(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1)

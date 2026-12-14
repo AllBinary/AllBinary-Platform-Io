@@ -70,7 +70,7 @@ InGameOptionsFormFactory__s_getInstance_0 := method(
     return 0
     0
 )
-InGameOptionsFormFactory__m_init_5__pOOSOO := method(this, p_commandListener, p_initInterface, p_title, p_backgrounBasicColor, p_foregroundBasicColor,
+InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor := method(this, p_commandListener, p_initInterface, p_title, p_backgrounBasicColor, p_foregroundBasicColor,
     l_commandListener := 0; l_initInterface := 0; l_title := 0; l_backgrounBasicColor := 0; l_foregroundBasicColor := 0; l_e := 0; l_commonStrings := 0
     l_commandListener = p_commandListener
     l_initInterface = p_initInterface

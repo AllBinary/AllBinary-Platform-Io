@@ -46,7 +46,7 @@ XmlRpcClient__m_setBasicAuthentication_2__pSS := method(this, p_user, p_password
     return 0
     0
 )
-XmlRpcClient__m_execute_2__pSO := method(this, p_method, p_params,
+XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList := method(this, p_method, p_params,
     l_method := 0; l_params := 0
     l_method = p_method
     l_params = p_params
@@ -54,7 +54,7 @@ XmlRpcClient__m_execute_2__pSO := method(this, p_method, p_params,
     return 0
     0
 )
-XmlRpcClient__m_executeWithCrypt_3__pSOO := method(this, p_method, p_params, p_cryptInterface,
+XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface := method(this, p_method, p_params, p_cryptInterface,
     l_method := 0; l_params := 0; l_cryptInterface := 0
     l_method = p_method
     l_params = p_params

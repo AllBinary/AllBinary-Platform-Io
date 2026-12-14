@@ -43,7 +43,7 @@ CollidableAlwaysPickupNeverCollideBehavior__new_0 := method(
     return this
     0
 )
-CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO := method(this, p_layerInterface,
+CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer := method(this, p_layerInterface,
     l_layerInterface := 0
     l_layerInterface = p_layerInterface
     return jgetf_PICKUP(CollisionTypeFactory__s_getInstance_0())

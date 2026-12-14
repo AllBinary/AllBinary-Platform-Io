@@ -56,7 +56,7 @@ PopupMenuInputProcessor__new_4 := method(p_gameKeyEventList, p_playerInputId, p_
     return this
     0
 )
-PopupMenuInputProcessor__m_init_1__pO := method(this, p_rectangle,
+PopupMenuInputProcessor__m_init_1__pO__xRectangle := method(this, p_rectangle,
     l_rectangle := 0
     l_rectangle = p_rectangle
     PopupMenuInputProcessor__uset_rectangle(this, l_rectangle)
@@ -78,7 +78,7 @@ PopupMenuInputProcessor__m_processInput_1__pI := method(this, p_key,
     0
 )
 PopupMenuInputProcessor__m_processInputList_0 := method(this,
-    l_motionInputsIndex := 0; l_list := 0; l_size := 0; l_key := 0; l_gameKeyEvent := 0; l_index := 0; jfirst_N82819 := 0; l_e := 0
+    l_motionInputsIndex := 0; l_list := 0; l_size := 0; l_key := 0; l_gameKeyEvent := 0; l_index := 0; jfirst_N82909 := 0; l_e := 0
     while(true,
         l_motionInputsIndex = jm_processMotionInputs_0(this)
         if(jexc != 0, break)
@@ -89,10 +89,10 @@ PopupMenuInputProcessor__m_processInputList_0 := method(this,
         l_key = 0
         l_gameKeyEvent = 0
         l_index = 0
-        jfirst_N82819 = 1
+        jfirst_N82909 = 1
         while(true,
-            if((jfirst_N82819 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N82819 = 0
+            if((jfirst_N82909 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N82909 = 0
             if((if(l_index < l_size, 1, 0) != 0) not, break)
             l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
             if(jexc != 0, break)
@@ -130,7 +130,7 @@ PopupMenuInputProcessor__m_processMotionInputs_0 := method(this,
     if(if(l_lastIndex >= 0, 1, 0) != 0,
         l_motionGestureEvent = jr_aget(jgetf_objectArray(PopupMenuInputProcessor__uget_motionGestureEventList(this)), l_lastIndex)
         if(jexc != 0, return 0)
-        jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+        jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
         if(jexc != 0, return 0)
     )
     jm_clear_0(PopupMenuInputProcessor__uget_motionGestureEventList(this))
@@ -139,7 +139,7 @@ PopupMenuInputProcessor__m_processMotionInputs_0 := method(this,
     return 0
     0
 )
-PopupMenuInputProcessor__m_processMotionInput_1__pO := method(this, p_motionGestureEvent,
+PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent := method(this, p_motionGestureEvent,
     l_motionGestureEvent := 0; l_touchMotionGestureFactory := 0; l_motionGestureInput := 0; l_point := 0; l_rectPoint := 0; l_gameCanvas := 0
     l_motionGestureEvent = p_motionGestureEvent
     if(if(l_motionGestureEvent == 0, 1, 0) != 0,

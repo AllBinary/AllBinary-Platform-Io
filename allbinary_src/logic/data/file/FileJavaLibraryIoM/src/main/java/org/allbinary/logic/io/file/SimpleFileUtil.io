@@ -92,7 +92,7 @@ SimpleFileUtil__s_nullReader_0 := method(
     return 0
     0
 )
-SimpleFileUtil__m_loadFileAsList_3__pOIA := method(this, p_inputStream, p_max, p_byteArray1,
+SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA := method(this, p_inputStream, p_max, p_byteArray1,
     l_inputStream := 0; l_max := 0; l_byteArray1 := 0
     l_inputStream = p_inputStream
     l_max = p_max
@@ -101,7 +101,7 @@ SimpleFileUtil__m_loadFileAsList_3__pOIA := method(this, p_inputStream, p_max, p
     return 0
     0
 )
-SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI := method(this, p_inputStream, p_max, p_byteArray1, p_includeReturnLine,
+SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int := method(this, p_inputStream, p_max, p_byteArray1, p_includeReturnLine,
     l_inputStream := 0; l_max := 0; l_byteArray1 := 0; l_includeReturnLine := 0; l_stringList := 0; l_byteArray := 0; l_outputStream2 := 0; l_e := 0; l_size := 0; l_index := 0; l_startIndex := 0; l_returnLine := 0; l_s := 0
     l_inputStream = p_inputStream
     l_max = p_max
@@ -116,14 +116,14 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI := method(this, p_inputStrea
         if(jexc != 0, break)
         l_byteArray = jm_getByteArray_3__hOOA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1)
         if(jexc != 0, break)
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
         if(jexc != 0, break)
         break
     )
     if((jexc != 0) and ((jr_catch(jcid_Exception)) != 0),
         l_e = jexc
         jexc = 0
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
         if(jexc != 0, return 0)
         jm_put_4__hSOSU(SimpleFileUtil__uget_logUtil(this), jgetf_EXCEPTION(SimpleFileUtil__uget_commonStrings(this)), this, jgetf_ADD(SimpleFileUtil__uget_commonStrings(this)), l_e)
         if(jexc != 0, return 0)
@@ -158,17 +158,17 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI := method(this, p_inputStrea
     return 0
     0
 )
-SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA := method(this, p_stringArray,
-    l_stringArray := 0; l_stringMaker := 0; l_size := 0; l_index := 0; jfirst_N71858 := 0
+SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA := method(this, p_stringArray,
+    l_stringArray := 0; l_stringMaker := 0; l_size := 0; l_index := 0; jfirst_N73413 := 0
     l_stringArray = p_stringArray
     l_stringMaker = StringMaker__new_0()
     if(jexc != 0, return 0)
     l_size = jr_alen(l_stringArray)
     l_index = 0
-    jfirst_N71858 = 1
+    jfirst_N73413 = 1
     while(true,
-        if((jfirst_N71858 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N71858 = 0
+        if((jfirst_N73413 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N73413 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         jm_append_1__hS(l_stringMaker, jr_aget(l_stringArray, l_index))
         if(jexc != 0, break)

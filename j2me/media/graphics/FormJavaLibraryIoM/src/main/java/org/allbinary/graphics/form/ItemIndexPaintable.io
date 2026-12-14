@@ -61,7 +61,7 @@ ItemIndexPaintable__s_getInstance_0 := method(
     return 0
     0
 )
-ItemIndexPaintable__m_paint_5__pOIOII := method(this, p_graphics, p_index, p_item, p_dx, p_dy,
+ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int := method(this, p_graphics, p_index, p_item, p_dx, p_dy,
     l_graphics := 0; l_index := 0; l_item := 0; l_dx := 0; l_dy := 0
     l_graphics = p_graphics
     l_index = p_index

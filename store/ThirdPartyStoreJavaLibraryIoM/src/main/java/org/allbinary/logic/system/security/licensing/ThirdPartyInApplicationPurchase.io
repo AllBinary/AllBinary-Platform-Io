@@ -42,14 +42,14 @@ ThirdPartyInApplicationPurchase__new_0 := method(
     return this
     0
 )
-ThirdPartyInApplicationPurchase__m_isPurchased_1__pO := method(this, p_lockableFeature,
+ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature := method(this, p_lockableFeature,
     l_lockableFeature := 0
     l_lockableFeature = p_lockableFeature
     return 0
     return 0
     0
 )
-ThirdPartyInApplicationPurchase__m_onCreate_2__pOO := method(this, p_anyType, p_stateObject,
+ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any := method(this, p_anyType, p_stateObject,
     l_anyType := 0; l_stateObject := 0
     l_anyType = p_anyType
     l_stateObject = p_stateObject
@@ -64,7 +64,7 @@ ThirdPartyInApplicationPurchase__m_onStart_0 := method(this,
     return 0
     0
 )
-ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO := method(this, p_requestCode, p_resultCode, p_dataObject,
+ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any := method(this, p_requestCode, p_resultCode, p_dataObject,
     l_requestCode := 0; l_resultCode := 0; l_dataObject := 0
     l_requestCode = p_requestCode
     l_resultCode = p_resultCode
@@ -72,7 +72,7 @@ ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO := method(this, p_re
     return 0
     0
 )
-ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO := method(this, p_anyType,
+ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
     return 0
@@ -82,7 +82,7 @@ ThirdPartyInApplicationPurchase__m_onStop_0 := method(this,
     return 0
     0
 )
-ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO := method(this, p_lockableFeature,
+ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature := method(this, p_lockableFeature,
     l_lockableFeature := 0
     l_lockableFeature = p_lockableFeature
     return 0
@@ -92,7 +92,7 @@ ThirdPartyInApplicationPurchase__m_requestReceipts_0 := method(this,
     return 0
     0
 )
-ThirdPartyInApplicationPurchase__m_add_1__pO := method(this, p_lockableFeature,
+ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature := method(this, p_lockableFeature,
     l_lockableFeature := 0
     l_lockableFeature = p_lockableFeature
     return 0

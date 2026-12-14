@@ -75,7 +75,7 @@ ArtificialIntelligence__new_0 := method(
     return this
     0
 )
-ArtificialIntelligence__m_processAI_1__pO := method(this, p_layerManager,
+ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_layerManager,
     l_layerManager := 0
     l_layerManager = p_layerManager
     return 0

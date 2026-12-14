@@ -52,14 +52,14 @@ AllBinaryAdjustedSpriteRotationAnimation__new_5 := method(p_sprite, p_image, p_d
     return this
     0
 )
-AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII := method(this, p_g, p_x, p_y,
+AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_g, p_x, p_y,
     l_g := 0; l_x := 0; l_y := 0
     l_g = p_g
     l_x = p_x
     l_y = p_y
     jm_setPosition_2__hII(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(this), ji(l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(this)), ji(l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(this)))
     if(jexc != 0, return 0)
-    jm_paint_1__hO(this, l_g)
+    jm_paint_1__hO__xGraphics(this, l_g)
     if(jexc != 0, return 0)
     return 0
     0

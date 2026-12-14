@@ -65,7 +65,7 @@ AllBinaryEventObject__m_getSource_0 := method(this,
     return 0
     0
 )
-AllBinaryEventObject__m_setSource_1__pO := method(this, p_source,
+AllBinaryEventObject__m_setSource_1__pO__xAny := method(this, p_source,
     l_source := 0
     l_source = p_source
     AllBinaryEventObject__uset_source(this, l_source)

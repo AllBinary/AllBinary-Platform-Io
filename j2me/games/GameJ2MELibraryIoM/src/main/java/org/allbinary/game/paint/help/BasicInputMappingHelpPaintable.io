@@ -52,7 +52,7 @@ BasicInputMappingHelpPaintable__new_2 := method(p_gameInputMappingArray, p_basic
     return this
     0
 )
-BasicInputMappingHelpPaintable__m_update_2__pOO := method(this, p_selectedGameKey, p_selectedInput,
+BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input := method(this, p_selectedGameKey, p_selectedInput,
     l_selectedGameKey := 0; l_selectedInput := 0; l_gameKeyMapping := 0; l_EQUAL := 0; l_stringMaker := 0; l_size := 0; l_keyInfo := 0; l_gameInputMapping := 0; l_gameKey := 0; l_list := 0; l_index := 0; jfirst_N69665 := 0
     l_selectedGameKey = p_selectedGameKey
     l_selectedInput = p_selectedInput
@@ -77,11 +77,11 @@ BasicInputMappingHelpPaintable__m_update_2__pOO := method(this, p_selectedGameKe
         if(jexc != 0, break)
         l_gameKey = jm_getGameKey_0(l_gameInputMapping)
         if(jexc != 0, break)
-        l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
+        l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
         if(jexc != 0, break)
         jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
         if(jexc != 0, break)
-        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO(this, l_list)))))
+        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
@@ -90,7 +90,7 @@ BasicInputMappingHelpPaintable__m_update_2__pOO := method(this, p_selectedGameKe
     return 0
     0
 )
-BasicInputMappingHelpPaintable__m_get_1__pO := method(this, p_keyList,
+BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList := method(this, p_keyList,
     l_keyList := 0; l_commonSeps := 0; l_stringBuffer := 0; l_AND := 0; l_key := 0; l_size := 0; l_index := 0; jfirst_N70340 := 0
     l_keyList = p_keyList
     l_commonSeps = CommonSeps__s_getInstance_0()

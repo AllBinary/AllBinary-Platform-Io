@@ -53,7 +53,7 @@ SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI := met
     return 0
     0
 )
-SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA := method(this, p_animationArray,
+SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA := method(this, p_animationArray,
     l_animationArray := 0
     l_animationArray = p_animationArray
     return SimultaneousCompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))

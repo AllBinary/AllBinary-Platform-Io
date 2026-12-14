@@ -62,7 +62,7 @@ GameNotification__new_0 := method(
     return this
     0
 )
-GameNotification__m_add_3__pSOO := method(this, p_string, p_seconds, p_basicColor,
+GameNotification__m_add_3__pSOO__xString_Integer_BasicColor := method(this, p_string, p_seconds, p_basicColor,
     l_string := 0; l_seconds := 0; l_basicColor := 0
     l_string = p_string
     l_seconds = p_seconds
@@ -70,9 +70,9 @@ GameNotification__m_add_3__pSOO := method(this, p_string, p_seconds, p_basicColo
     if(jnot(jm_contains_1__hS(GameNotification__uget_stringList(this), l_string)) != 0,
         jm_add_1__hS(GameNotification__uget_stringList(this), l_string)
         if(jexc != 0, return 0)
-        jm_add_1__hO(GameNotification__uget_timeList(this), l_seconds)
+        jm_add_1__hO__xInteger(GameNotification__uget_timeList(this), l_seconds)
         if(jexc != 0, return 0)
-        jm_add_1__hO(GameNotification__uget_colorList(this), l_basicColor)
+        jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this), l_basicColor)
         if(jexc != 0, return 0)
     )
     return 0

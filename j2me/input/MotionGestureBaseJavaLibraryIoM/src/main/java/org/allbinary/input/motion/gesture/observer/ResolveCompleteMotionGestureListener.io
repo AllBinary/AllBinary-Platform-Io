@@ -39,7 +39,7 @@ ResolveCompleteMotionGestureListener__init_0 := method(this,
     if(jexc != 0, return 0)
     jm_putF_3__hSOS(ResolveCompleteMotionGestureListener__uget_logUtil(this), jr_str(jr_lit("jls_0c968e9e561d2786")), this, jgetf_CONSTRUCTOR(l_commonStrings))
     if(jexc != 0, return 0)
-    jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
+    jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
     if(jexc != 0, return 0)
     return 0
     0
@@ -53,7 +53,7 @@ ResolveCompleteMotionGestureListener__new_0 := method(
     return this
     0
 )
-ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO := method(this, p_list,
+ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0; l_configuration := 0; l_commandActionsList := 0; l_size := 0; l_index := 0; jfirst_N69522 := 0; l_association := 0; l_completeMotionGestureInputEvent := 0
     l_list = p_list
     l_configuration = MotionGestureConfigurationFactory__s_getInstance_0()
@@ -70,10 +70,10 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO := method
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         l_association = jr_aget(jgetf_objectArray(l_commandActionsList), l_index)
         if(jexc != 0, break)
-        if(if(jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1, 1, 0) != 0,
+        if(if(jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) == 1, 1, 0) != 0,
             l_completeMotionGestureInputEvent = jm_getCommandAction_0(l_association)
             if(jexc != 0, break)
-            jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent)
+            jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent)
             if(jexc != 0, break)
             break
         )

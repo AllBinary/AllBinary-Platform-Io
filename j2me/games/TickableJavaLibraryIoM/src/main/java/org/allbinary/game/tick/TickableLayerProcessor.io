@@ -43,18 +43,18 @@ TickableLayerProcessor__new_0 := method(
     return this
     0
 )
-TickableLayerProcessor__m_processAt_3__pOOI := method(this, p_allBinaryLayerManager, p_layerInterface, p_index,
+TickableLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int := method(this, p_allBinaryLayerManager, p_layerInterface, p_index,
     l_allBinaryLayerManager := 0; l_layerInterface := 0; l_index := 0; l_tickableInterface := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = p_layerInterface
     l_index = p_index
     l_tickableInterface = l_layerInterface
-    jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager)
+    jm_processTick_1__hO__xAllBinaryLayerManager(l_tickableInterface, l_allBinaryLayerManager)
     if(jexc != 0, return 0)
     return 0
     0
 )
-TickableLayerProcessor__m_isProcessorLayer_1__pO := method(this, p_layerInterface,
+TickableLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer := method(this, p_layerInterface,
     l_layerInterface := 0
     l_layerInterface = p_layerInterface
     if(jm_implmentsTickableInterface_0(l_layerInterface) != 0,

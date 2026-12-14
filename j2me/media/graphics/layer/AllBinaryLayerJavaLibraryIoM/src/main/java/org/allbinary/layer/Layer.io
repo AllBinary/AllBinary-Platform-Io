@@ -143,7 +143,7 @@ Layer__m_isVisible_0 := method(this,
     return 0
     0
 )
-Layer__m_paint_1__pO := method(this, p_graphics,
+Layer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_commonStrings := 0; l_canvasStrings := 0
     l_graphics = p_graphics
     l_commonStrings = CommonStrings__s_getInstance_0()
@@ -177,7 +177,7 @@ Layer__m_setLayerHeight_1__pI := method(this, p_height,
     return 0
     0
 )
-Layer__m_toStringAppend_1__pO := method(this, p_stringBuffer,
+Layer__m_toStringAppend_1__pO__xStringMaker := method(this, p_stringBuffer,
     l_stringBuffer := 0
     l_stringBuffer = p_stringBuffer
     return 0

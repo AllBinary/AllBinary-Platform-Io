@@ -42,7 +42,7 @@ OpenGLVUtilBase__new_0 := method(
     return this
     0
 )
-OpenGLVUtilBase__m_glTexEnvix_4__pOIII := method(this, p_gl, p_target, p_pname, p_param,
+OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int := method(this, p_gl, p_target, p_pname, p_param,
     l_gl := 0; l_target := 0; l_pname := 0; l_param := 0
     l_gl = p_gl
     l_target = p_target
@@ -51,7 +51,7 @@ OpenGLVUtilBase__m_glTexEnvix_4__pOIII := method(this, p_gl, p_target, p_pname, 
     return 0
     0
 )
-OpenGLVUtilBase__m_glTexParameterix_4__pOIII := method(this, p_gl, p_target, p_pname, p_param,
+OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int := method(this, p_gl, p_target, p_pname, p_param,
     l_gl := 0; l_target := 0; l_pname := 0; l_param := 0
     l_gl = p_gl
     l_target = p_target
@@ -60,7 +60,7 @@ OpenGLVUtilBase__m_glTexParameterix_4__pOIII := method(this, p_gl, p_target, p_p
     return 0
     0
 )
-OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ := method(this, p_gl, p_textureId, p_target, p_generateMipMap,
+OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean := method(this, p_gl, p_textureId, p_target, p_generateMipMap,
     l_gl := 0; l_textureId := 0; l_target := 0; l_generateMipMap := 0
     l_gl = p_gl
     l_textureId = p_textureId

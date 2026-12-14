@@ -69,7 +69,7 @@ MIDPUtil__m_createImageWH_2__pII := method(this, p_width, p_height,
     return 0
     0
 )
-MIDPUtil__m_createImageFromByteArray_3__pAII := method(this, p_imageData, p_imageOffset, p_imageLength,
+MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int := method(this, p_imageData, p_imageOffset, p_imageLength,
     l_imageData := 0; l_imageOffset := 0; l_imageLength := 0
     l_imageData = p_imageData
     l_imageOffset = p_imageOffset
@@ -78,14 +78,14 @@ MIDPUtil__m_createImageFromByteArray_3__pAII := method(this, p_imageData, p_imag
     return 0
     0
 )
-MIDPUtil__m_createImageFromInputStream_1__pO := method(this, p_inputStream,
+MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream := method(this, p_inputStream,
     l_inputStream := 0
     l_inputStream = p_inputStream
     return Image__s_createImageFromInputStream_1(l_inputStream)
     return 0
     0
 )
-MIDPUtil__m_createPlayerFromInputStream_2__pOS := method(this, p_inputStream, p_type,
+MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String := method(this, p_inputStream, p_type,
     l_inputStream := 0; l_type := 0
     l_inputStream = p_inputStream
     l_type = p_type
@@ -93,7 +93,7 @@ MIDPUtil__m_createPlayerFromInputStream_2__pOS := method(this, p_inputStream, p_
     return 0
     0
 )
-MIDPUtil__m_appendItem_2__pOO := method(this, p_form, p_item,
+MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem := method(this, p_form, p_item,
     l_form := 0; l_item := 0
     l_form = p_form
     l_item = p_item

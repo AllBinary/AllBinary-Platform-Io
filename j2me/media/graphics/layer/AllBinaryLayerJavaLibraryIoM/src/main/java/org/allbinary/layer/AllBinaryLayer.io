@@ -151,21 +151,21 @@ AllBinaryLayer__m_isVisible_0 := method(this,
     return 0
     0
 )
-AllBinaryLayer__m_paint_1__pO := method(this, p_graphics,
+AllBinaryLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    Layer__m_paint_1__hO(this, l_graphics)
+    Layer__m_paint_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
 )
-AllBinaryLayer__m_onChangeEvent_1__pO := method(this, p_layerManagerEvent,
+AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent := method(this, p_layerManagerEvent,
     l_layerManagerEvent := 0
     l_layerManagerEvent = p_layerManagerEvent
     return 0
     0
 )
-AllBinaryLayer__m_paintThreed_1__pO := method(this, p_graphics,
+AllBinaryLayer__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0
@@ -225,7 +225,7 @@ AllBinaryLayer__m_getViewPosition_0 := method(this,
     return 0
     0
 )
-AllBinaryLayer__m_setViewPosition_1__pO := method(this, p_viewPosition,
+AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase := method(this, p_viewPosition,
     l_viewPosition := 0
     l_viewPosition = p_viewPosition
     AllBinaryLayer__uset_viewPosition(this, l_viewPosition)
@@ -272,7 +272,7 @@ AllBinaryLayer__m_getMultiPlayerType_0 := method(this,
     return 0
     0
 )
-AllBinaryLayer__m_toStringAppend_1__pO := method(this, p_stringBuffer,
+AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker := method(this, p_stringBuffer,
     l_stringBuffer := 0; l_commonSeps := 0; l_positionStrings := 0; l_commonLabels := 0
     l_stringBuffer = p_stringBuffer
     l_commonSeps = CommonSeps__s_getInstance_0()
@@ -326,7 +326,7 @@ AllBinaryLayer__m_toString_0 := method(this,
     l_stringBuffer := 0
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)
-    jm_toStringAppend_1__hO(this, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if(jexc != 0, return 0)
     return jm_toString_0(l_stringBuffer)
     return 0

@@ -43,13 +43,13 @@ HealLayer__new_0 := method(
     return this
     0
 )
-HealLayer__m_paint_1__pO := method(this, p_graphics,
+HealLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0
     0
 )
-HealLayer__m_visit_1__pO := method(this, p_healthInterface,
+HealLayer__m_visit_1__pO__xHealthInterface := method(this, p_healthInterface,
     l_healthInterface := 0
     l_healthInterface = p_healthInterface
     if(jm_isAlive_0(l_healthInterface) != 0,

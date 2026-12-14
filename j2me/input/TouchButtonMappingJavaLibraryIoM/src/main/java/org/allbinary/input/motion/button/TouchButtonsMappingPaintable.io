@@ -76,7 +76,7 @@ TouchButtonsMappingPaintable__m_init_0 := method(this,
     0
 )
 TouchButtonsMappingPaintable__m_createPaintableTable_0 := method(this,
-    l_totalColumns := 0; l_totalRows := 0; l_paintableTable := 0; l_cellPositionFactory := 0; l_commonButtons := 0; l_index := 0; jfirst_N70377 := 0; l_rowIndex := 0; jfirst_N70385 := 0
+    l_totalColumns := 0; l_totalRows := 0; l_paintableTable := 0; l_cellPositionFactory := 0; l_commonButtons := 0; l_index := 0; jfirst_N70404 := 0; l_rowIndex := 0; jfirst_N70412 := 0
     l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
     if(jexc != 0, return 0)
     l_totalRows = jm_getTotalRows_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
@@ -88,16 +88,16 @@ TouchButtonsMappingPaintable__m_createPaintableTable_0 := method(this,
     l_commonButtons = CommonButtons__s_getInstance_0()
     if(jexc != 0, return 0)
     l_index = ji(l_totalColumns - 1)
-    jfirst_N70377 = 1
+    jfirst_N70404 = 1
     while(true,
-        if((jfirst_N70377 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N70377 = 0
+        if((jfirst_N70404 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N70404 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         l_rowIndex = ji(l_totalRows - 1)
-        jfirst_N70385 = 1
+        jfirst_N70412 = 1
         while(true,
-            if((jfirst_N70385 != 0) not, l_rowIndex = ji(l_rowIndex - 1))
-            jfirst_N70385 = 0
+            if((jfirst_N70412 != 0) not, l_rowIndex = ji(l_rowIndex - 1))
+            jfirst_N70412 = 0
             if((if(l_rowIndex >= 0, 1, 0) != 0) not, break)
             jr_aset(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex, TouchButton__s_createButton_6__hUUUUII(jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonBlankResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jm_getInstanceColRow_2__hII(l_cellPositionFactory, l_index, l_rowIndex), jm_getColumnsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this)), jm_getRowsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))))
             if(jexc != 0, break)
@@ -109,26 +109,26 @@ TouchButtonsMappingPaintable__m_createPaintableTable_0 := method(this,
     return 0
     0
 )
-TouchButtonsMappingPaintable__m_paint_1__pO := method(this, p_graphics,
-    l_graphics := 0; l_totalColumns := 0; l_totalRows := 0; l_index := 0; jfirst_N70882 := 0; l_rowIndex := 0; jfirst_N70890 := 0
+TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
+    l_graphics := 0; l_totalColumns := 0; l_totalRows := 0; l_index := 0; jfirst_N70909 := 0; l_rowIndex := 0; jfirst_N70917 := 0
     l_graphics = p_graphics
     l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
     if(jexc != 0, return 0)
     l_totalRows = jm_getTotalRows_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
     if(jexc != 0, return 0)
     l_index = ji(l_totalColumns - 1)
-    jfirst_N70882 = 1
+    jfirst_N70909 = 1
     while(true,
-        if((jfirst_N70882 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N70882 = 0
+        if((jfirst_N70909 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N70909 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         l_rowIndex = ji(l_totalRows - 1)
-        jfirst_N70890 = 1
+        jfirst_N70917 = 1
         while(true,
-            if((jfirst_N70890 != 0) not, l_rowIndex = ji(l_rowIndex - 1))
-            jfirst_N70890 = 0
+            if((jfirst_N70917 != 0) not, l_rowIndex = ji(l_rowIndex - 1))
+            jfirst_N70917 = 0
             if((if(l_rowIndex >= 0, 1, 0) != 0) not, break)
-            jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
+            jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
             if(jexc != 0, break)
         )
         if(jexc != 0, break)

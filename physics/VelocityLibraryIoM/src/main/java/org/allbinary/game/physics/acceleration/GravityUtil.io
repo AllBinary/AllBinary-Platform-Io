@@ -66,7 +66,7 @@ GravityUtil__s_getInstance_0 := method(
     return 0
     0
 )
-GravityUtil__m_process_2__pOI := method(this, p_velocityProperties, p_customGravity,
+GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int := method(this, p_velocityProperties, p_customGravity,
     l_velocityProperties := 0; l_customGravity := 0
     l_velocityProperties = p_velocityProperties
     l_customGravity = p_customGravity

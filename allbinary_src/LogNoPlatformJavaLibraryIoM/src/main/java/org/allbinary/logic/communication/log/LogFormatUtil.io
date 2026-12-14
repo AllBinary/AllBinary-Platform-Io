@@ -62,7 +62,7 @@ LogFormatUtil__new_0 := method(
     return this
     0
 )
-LogFormatUtil__m_get_4__pSSSO := method(this, p_className, p_functionName, p_specialMessage, p_exception,
+LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any := method(this, p_className, p_functionName, p_specialMessage, p_exception,
     l_className := 0; l_functionName := 0; l_specialMessage := 0; l_exception := 0
     l_className = p_className
     l_functionName = p_functionName
@@ -83,7 +83,7 @@ LogFormatUtil__m_getS_3__pSSS := method(this, p_className, p_functionName, p_spe
     return 0
     0
 )
-LogFormatUtil__m_getO_1__pO := method(this, p_exception,
+LogFormatUtil__m_getO_1__pO__xAny := method(this, p_exception,
     l_exception := 0
     l_exception = p_exception
     jthrow(RuntimeException__new_0())

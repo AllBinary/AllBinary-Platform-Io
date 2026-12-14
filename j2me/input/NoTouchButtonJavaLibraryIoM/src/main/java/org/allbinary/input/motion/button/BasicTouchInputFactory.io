@@ -94,7 +94,7 @@ BasicTouchInputFactory__s_getInstance_0 := method(
     return 0
     0
 )
-BasicTouchInputFactory__m_init_1__pO := method(this, p_inputToGameKeyMapping,
+BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping := method(this, p_inputToGameKeyMapping,
     l_inputToGameKeyMapping := 0
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
     if(jnot(BasicTouchInputFactory__uget_initialized(this)) != 0,
@@ -107,17 +107,17 @@ BasicTouchInputFactory__m_init_1__pO := method(this, p_inputToGameKeyMapping,
         if(jexc != 0, return 0)
         jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_DOWN(this))
         if(jexc != 0, return 0)
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this))
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this))
         if(jexc != 0, return 0)
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this))
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this))
         if(jexc != 0, return 0)
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this))
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this))
         if(jexc != 0, return 0)
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this))
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this))
         if(jexc != 0, return 0)
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this))
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this))
         if(jexc != 0, return 0)
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this))
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this))
         if(jexc != 0, return 0)
         jm_updateAllList_2__hOO(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping)
         if(jexc != 0, return 0)
@@ -125,7 +125,7 @@ BasicTouchInputFactory__m_init_1__pO := method(this, p_inputToGameKeyMapping,
     return 0
     0
 )
-BasicTouchInputFactory__m_updateAll_1__pO := method(this, p_inputToGameKeyMapping,
+BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping := method(this, p_inputToGameKeyMapping,
     l_inputToGameKeyMapping := 0
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
     jm_updateAllList_2__hOO(this, jm_getList_0(this), l_inputToGameKeyMapping)
@@ -133,7 +133,7 @@ BasicTouchInputFactory__m_updateAll_1__pO := method(this, p_inputToGameKeyMappin
     return 0
     0
 )
-BasicTouchInputFactory__m_updateAllList_2__pOO := method(this, p_list, p_inputToGameKeyMapping,
+BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMapping := method(this, p_list, p_inputToGameKeyMapping,
     l_list := 0; l_inputToGameKeyMapping := 0; l_index := 0; jfirst_N71159 := 0; l_touchButtonInput := 0
     l_list = p_list
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
@@ -147,7 +147,7 @@ BasicTouchInputFactory__m_updateAllList_2__pOO := method(this, p_list, p_inputTo
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         l_touchButtonInput = jm_get_1__hI(l_list, l_index)
         if(jexc != 0, break)
-        jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping)
+        jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput, l_inputToGameKeyMapping)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

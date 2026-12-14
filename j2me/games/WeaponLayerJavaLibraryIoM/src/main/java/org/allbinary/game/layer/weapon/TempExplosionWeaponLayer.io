@@ -42,7 +42,7 @@ TempExplosionWeaponLayer__new_6 := method(p_name, p_movement, p_animationInterfa
     return this
     0
 )
-TempExplosionWeaponLayer__m_processTick_1__pO := method(this, p_allBinaryLayerManager,
+TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     if(jm_isTime_1__hL(TempExplosionWeaponLayer__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0,
@@ -51,7 +51,7 @@ TempExplosionWeaponLayer__m_processTick_1__pO := method(this, p_allBinaryLayerMa
         TempExplosionWeaponLayer__uset_totalDamage(this, ji(jm_getInitDamage_0(this) + 1))
         if(jexc != 0, return 0)
     )
-    SimpleWeaponLayer__m_processTick_1__hO(this, l_allBinaryLayerManager)
+    SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     if(jexc != 0, return 0)
     return 0
     0

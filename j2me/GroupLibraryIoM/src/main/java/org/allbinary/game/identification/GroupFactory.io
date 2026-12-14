@@ -90,7 +90,7 @@ GroupFactory__m_getNextGroupByName_1__pS := method(this, p_name,
     return 0
     0
 )
-GroupFactory__m_init_2__pIA := method(this, p_groups, p_nameArray,
+GroupFactory__m_init_2__pIA__xshort_StringA := method(this, p_groups, p_nameArray,
     l_groups := 0; l_nameArray := 0; l_stringMaker := 0; l_stringUtil := 0; l_TEAM := 0; l_size := 0; l_name := 0
     l_groups = p_groups
     l_nameArray = p_nameArray
@@ -116,7 +116,7 @@ GroupFactory__m_init_2__pIA := method(this, p_groups, p_nameArray,
             l_name = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, l_TEAM), l_size))
             if(jexc != 0, break)
         )
-        jm_add_1__hO(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16(ji(l_size + 3))))
+        jm_add_1__hO__xGroup(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16(ji(l_size + 3))))
         if(jexc != 0, break)
         l_size = ji(l_size + 1)
     )

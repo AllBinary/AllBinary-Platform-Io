@@ -55,7 +55,7 @@ ImageArrayRotationAnimationInfo__new_5 := method(p_imageArray, p_angleIncrement,
     return this
     0
 )
-ImageArrayRotationAnimationInfo__m_setImageArray_1__pA := method(this, p_imageArray,
+ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA := method(this, p_imageArray,
     l_imageArray := 0
     l_imageArray = p_imageArray
     ImageArrayRotationAnimationInfo__uset_imageArray(this, l_imageArray)

@@ -218,10 +218,10 @@ AbFile__m_list_0 := method(this,
     return 0
     0
 )
-AbFile__m_listWithFilter_1__pO := method(this, p_filter,
+AbFile__m_listWithFilter_1__pO__xFilenameFilter := method(this, p_filter,
     l_filter := 0
     l_filter = p_filter
-    return jm_list_1__hO(AbFile__uget_file(this), l_filter)
+    return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
     return 0
     0
 )
@@ -230,17 +230,17 @@ AbFile__m_listFiles_0 := method(this,
     return 0
     0
 )
-AbFile__m_listFilesFileNameFilter_1__pO := method(this, p_filter,
+AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter := method(this, p_filter,
     l_filter := 0
     l_filter = p_filter
-    return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+    return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
     return 0
     0
 )
-AbFile__m_listFilesFileFilter_1__pO := method(this, p_filter,
+AbFile__m_listFilesFileFilter_1__pO__xFileFilter := method(this, p_filter,
     l_filter := 0
     l_filter = p_filter
-    return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+    return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter)
     return 0
     0
 )
@@ -254,7 +254,7 @@ AbFile__m_mkdirs_0 := method(this,
     return 0
     0
 )
-AbFile__m_renameTo_1__pO := method(this, p_dest,
+AbFile__m_renameTo_1__pO__xAbFile := method(this, p_dest,
     l_dest := 0
     l_dest = p_dest
     return jm_renameTo_1__hO(AbFile__uget_file(this), jm_getFile_0(l_dest))
@@ -338,14 +338,14 @@ AbFile__m_getUsableSpace_0 := method(this,
     return 0
     0
 )
-AbFile__m_compareTo_1__pO := method(this, p_pathname,
+AbFile__m_compareTo_1__pO__xFile := method(this, p_pathname,
     l_pathname := 0
     l_pathname = p_pathname
-    return jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname)
+    return jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname)
     return 0
     0
 )
-AbFile__m_equals_1__pO := method(this, p_obj,
+AbFile__m_equals_1__pO__xAny := method(this, p_obj,
     l_obj := 0
     l_obj = p_obj
     return jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj)

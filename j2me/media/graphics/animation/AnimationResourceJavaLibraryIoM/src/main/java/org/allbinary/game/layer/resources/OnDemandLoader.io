@@ -51,7 +51,7 @@ OnDemandLoader__new_3 := method(p_onDemandResourcesFactory, p_gameLayerPlacement
     return this
     0
 )
-OnDemandLoader__m_init_3__pOIS := method(this, p_imageCache, p_level, p_loadingString,
+OnDemandLoader__m_init_3__pOIS__xImageCache_int_String := method(this, p_imageCache, p_level, p_loadingString,
     l_imageCache := 0; l_level := 0; l_loadingString := 0; l_resourceLoadingLevelFactory := 0; l_layerPlacementInterfaceBasicArrayListFactoryInterface := 0
     l_imageCache = p_imageCache
     l_level = p_level
@@ -60,30 +60,30 @@ OnDemandLoader__m_init_3__pOIS := method(this, p_imageCache, p_level, p_loadingS
     if(jexc != 0, return 0)
     if(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0())) != 0,
         if(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this)) != 0, return 0)
-        jm_initAll_2__hOS(this, l_imageCache, l_loadingString)
+        jm_initAll_2__hOS__xImageCache_String(this, l_imageCache, l_loadingString)
         if(jexc != 0, return 0)
     ,
         if(if(l_level != jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)), 1, 0) != 0,
             l_layerPlacementInterfaceBasicArrayListFactoryInterface = jm_getInstance_1__hI(OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this), l_level)
             if(jexc != 0, return 0)
-            jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
+            jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
             if(jexc != 0, return 0)
         )
     )
     return 0
     0
 )
-OnDemandLoader__m_initAll_2__pOS := method(this, p_imageCache, p_loadingString,
-    l_imageCache := 0; l_loadingString := 0; l_index := 0; l_portion := 0; l_onDemandResources := 0; l_onDemandIndex := 0; jfirst_N70714 := 0
+OnDemandLoader__m_initAll_2__pOS__xImageCache_String := method(this, p_imageCache, p_loadingString,
+    l_imageCache := 0; l_loadingString := 0; l_index := 0; l_portion := 0; l_onDemandResources := 0; l_onDemandIndex := 0; jfirst_N70819 := 0
     l_imageCache = p_imageCache
     l_loadingString = p_loadingString
     l_index = 0
     l_portion = 120
     l_onDemandResources = 0
     l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this))
-    jfirst_N70714 = 1
+    jfirst_N70819 = 1
     while(true,
-        jfirst_N70714 = 0
+        jfirst_N70819 = 0
         if((if((l_onDemandIndex = ji(l_onDemandIndex - 1)) >= 0, 1, 0) != 0) not, break)
         l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
         if(jexc != 0, break)
@@ -96,8 +96,8 @@ OnDemandLoader__m_initAll_2__pOS := method(this, p_imageCache, p_loadingString,
     return 0
     0
 )
-OnDemandLoader__m_initLevel_4__pOOIS := method(this, p_layerPlacementInterfaceBasicArrayListFactoryInterface, p_imageCache, p_level, p_loadingString,
-    l_layerPlacementInterfaceBasicArrayListFactoryInterface := 0; l_imageCache := 0; l_level := 0; l_loadingString := 0; l_commonStrings := 0; l_portion := 0; l_index := 0; l_onDemandArray := 0; l_onDemandResources := 0; l_onDemandIndex := 0; jfirst_N71338 := 0
+OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String := method(this, p_layerPlacementInterfaceBasicArrayListFactoryInterface, p_imageCache, p_level, p_loadingString,
+    l_layerPlacementInterfaceBasicArrayListFactoryInterface := 0; l_imageCache := 0; l_level := 0; l_loadingString := 0; l_commonStrings := 0; l_portion := 0; l_index := 0; l_onDemandArray := 0; l_onDemandResources := 0; l_onDemandIndex := 0; jfirst_N71443 := 0
     l_layerPlacementInterfaceBasicArrayListFactoryInterface = p_layerPlacementInterfaceBasicArrayListFactoryInterface
     l_imageCache = p_imageCache
     l_level = p_level
@@ -112,9 +112,9 @@ OnDemandLoader__m_initLevel_4__pOOIS := method(this, p_layerPlacementInterfaceBa
     if(jexc != 0, return 0)
     l_onDemandResources = 0
     l_onDemandIndex = jr_alen(l_onDemandArray)
-    jfirst_N71338 = 1
+    jfirst_N71443 = 1
     while(true,
-        jfirst_N71338 = 0
+        jfirst_N71443 = 0
         if((if((l_onDemandIndex = ji(l_onDemandIndex - 1)) >= 0, 1, 0) != 0) not, break)
         l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
         if(jexc != 0, break)

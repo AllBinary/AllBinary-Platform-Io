@@ -75,13 +75,13 @@ ABTextFieldItem__m_getFontHeight_0 := method(this,
     return 0
     0
 )
-ABTextFieldItem__m_setBackgroundBasicColorP_1__pO := method(this, p_basicColor,
+ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0
     l_basicColor = p_basicColor
     return 0
     0
 )
-ABTextFieldItem__m_setForegroundBasicColorP_1__pO := method(this, p_basicColor,
+ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0
     l_basicColor = p_basicColor
     return 0

@@ -66,7 +66,7 @@ LockedUtil__m_isLocked_0 := method(this,
     return 0
     0
 )
-LockedUtil__m_isLockedFeature_1__pO := method(this, p_lockableFeatrue,
+LockedUtil__m_isLockedFeature_1__pO__xLockableFeature := method(this, p_lockableFeatrue,
     l_lockableFeatrue := 0
     l_lockableFeatrue = p_lockableFeatrue
     return 1

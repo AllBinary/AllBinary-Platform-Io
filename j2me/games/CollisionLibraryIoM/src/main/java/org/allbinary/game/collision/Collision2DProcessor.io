@@ -28,7 +28,7 @@ Collision2DProcessor__new_0 := method(
     return this
     0
 )
-Collision2DProcessor__m_isCollision_2__pOO := method(this, p_myLayer, p_myLayer2,
+Collision2DProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer := method(this, p_myLayer, p_myLayer2,
     l_myLayer := 0; l_myLayer2 := 0
     l_myLayer = p_myLayer
     l_myLayer2 = p_myLayer2

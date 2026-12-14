@@ -54,14 +54,14 @@ SingletonAnimationInterfaceFactory__m_getInstance_1__pI := method(this, p_instan
     return 0
     0
 )
-SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO := method(this, p_animationInterface,
+SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation := method(this, p_animationInterface,
     l_animationInterface := 0
     l_animationInterface = p_animationInterface
     return SingletonAnimationInterfaceFactory__uget_animationInterface(this)
     return 0
     0
 )
-SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO := method(this, p_scaleProperties,
+SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties := method(this, p_scaleProperties,
     l_scaleProperties := 0
     l_scaleProperties = p_scaleProperties
     return 0

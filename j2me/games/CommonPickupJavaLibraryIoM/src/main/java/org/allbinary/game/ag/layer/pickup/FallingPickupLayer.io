@@ -58,7 +58,7 @@ FallingPickupLayer__new_1 := method(p_remoteInfo,
     return this
     0
 )
-FallingPickupLayer__m_processTick_1__pO := method(this, p_allBinaryLayerManager,
+FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jm_setPosition_3__hUUU(this, FallingPickupLayer__uget_x(this), ji(FallingPickupLayer__uget_y(this) + 1), FallingPickupLayer__uget_z(this))

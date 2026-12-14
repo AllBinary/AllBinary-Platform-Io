@@ -92,7 +92,7 @@ OpenGLCapabilities__m_isInitialized_0 := method(this,
     return 0
     0
 )
-OpenGLCapabilities__m_initCapabilities_1__pO := method(this, p_gl,
+OpenGLCapabilities__m_initCapabilities_1__pO__xAny := method(this, p_gl,
     l_gl := 0
     l_gl = p_gl
     return 0

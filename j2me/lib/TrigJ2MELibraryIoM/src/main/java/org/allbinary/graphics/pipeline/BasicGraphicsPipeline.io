@@ -49,7 +49,7 @@ BasicGraphicsPipeline__new_1 := method(p_points,
     return this
     0
 )
-BasicGraphicsPipeline__m_setInitMatrix_1__pO := method(this, p_points,
+BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList := method(this, p_points,
     l_points := 0
     l_points = p_points
     BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points)
@@ -83,7 +83,7 @@ BasicGraphicsPipeline__m_translate_2__pII := method(this, p_x, p_y,
             jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji(jm_getX_0(l_secondPoint) + l_x), ji(jm_getY_0(l_secondPoint) + l_y)))
             if(jexc != 0, break)
         ,
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
             if(jexc != 0, break)
         )
     )
@@ -92,7 +92,7 @@ BasicGraphicsPipeline__m_translate_2__pII := method(this, p_x, p_y,
     return 0
     0
 )
-BasicGraphicsPipeline__m_rotateToAngle_1__pO := method(this, p_angle,
+BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle := method(this, p_angle,
     l_angle := 0
     l_angle = p_angle
     jm_rotate_1__hI(this, jm_getValue_0(l_angle))
@@ -137,10 +137,10 @@ BasicGraphicsPipeline__m_rotate_1__pI := method(this, p_angle,
             if(jexc != 0, break)
             l_point = jm_createXY_2__hII(l_pointFactory, jidiv(ji(l_secondX), 10000), jidiv(ji(l_secondY), 10000))
             if(jexc != 0, break)
-            jm_add_1__hO(l_newBasicArrayList, l_point)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
             if(jexc != 0, break)
         ,
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
             if(jexc != 0, break)
         )
     )
@@ -181,10 +181,10 @@ BasicGraphicsPipeline__m_mirror_1__pI := method(this, p_width,
             )
             l_point = jm_createXY_2__hII(l_pointFactory, l_newX, jm_getY_0(l_secondPoint))
             if(jexc != 0, break)
-            jm_add_1__hO(l_newBasicArrayList, l_point)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
             if(jexc != 0, break)
         ,
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
             if(jexc != 0, break)
         )
     )

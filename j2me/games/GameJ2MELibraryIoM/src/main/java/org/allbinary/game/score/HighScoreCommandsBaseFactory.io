@@ -49,14 +49,14 @@ HighScoreCommandsBaseFactory__new_1 := method(p_HIGH_SCORE_COMMANDS,
     return this
     0
 )
-HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO := method(this, p_command,
-    l_command := 0; l_index := 0; jfirst_N69092 := 0
+HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand := method(this, p_command,
+    l_command := 0; l_index := 0; jfirst_N69178 := 0
     l_command = p_command
     l_index = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)
-    jfirst_N69092 = 1
+    jfirst_N69178 = 1
     while(true,
-        if((jfirst_N69092 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N69092 = 0
+        if((jfirst_N69178 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N69178 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         if(if(l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index), 1, 0) != 0, return 1)
     )
@@ -65,14 +65,14 @@ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO := method(this, p_comma
     return 0
     0
 )
-HighScoreCommandsBaseFactory__m_getIndex_1__pO := method(this, p_command,
-    l_command := 0; l_index := 0; jfirst_N69295 := 0
+HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand := method(this, p_command,
+    l_command := 0; l_index := 0; jfirst_N69381 := 0
     l_command = p_command
     l_index = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)
-    jfirst_N69295 = 1
+    jfirst_N69381 = 1
     while(true,
-        if((jfirst_N69295 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N69295 = 0
+        if((jfirst_N69381 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N69381 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         if(if(l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index), 1, 0) != 0, return l_index)
     )

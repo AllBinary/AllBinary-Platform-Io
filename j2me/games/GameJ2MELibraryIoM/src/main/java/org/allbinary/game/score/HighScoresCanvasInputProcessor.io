@@ -55,37 +55,37 @@ HighScoresCanvasInputProcessor__m_close_0 := method(this,
     return 0
     0
 )
-HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO := method(this, p_gameKeyEvent,
+HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if(jexc != 0, return 0)
     jm_update_0(this)
     if(jexc != 0, return 0)
     return 0
     0
 )
-HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO := method(this, p_gameKeyEvent,
+HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if(jexc != 0, return 0)
     jm_update_0(this)
     if(jexc != 0, return 0)
     return 0
     0
 )
-HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO := method(this, p_gameKeyEvent,
+HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent := method(this, p_gameKeyEvent,
     l_gameKeyEvent := 0
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if(jexc != 0, return 0)
     jm_update_0(this)
     if(jexc != 0, return 0)
     return 0
     0
 )
-HighScoresCanvasInputProcessor__m_paint_1__pO := method(this, p_graphics,
+HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

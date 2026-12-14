@@ -102,7 +102,7 @@ AdjustedCircleAnimation__m_init_1__pI := method(this, p_innerWidth,
     return 0
     0
 )
-AdjustedCircleAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_x = p_x

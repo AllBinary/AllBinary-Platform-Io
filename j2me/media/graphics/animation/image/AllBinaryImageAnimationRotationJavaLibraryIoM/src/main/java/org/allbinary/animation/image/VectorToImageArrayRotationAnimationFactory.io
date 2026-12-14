@@ -79,7 +79,7 @@ VectorToImageArrayRotationAnimationFactory__m_getAngleIncrement_0 := method(this
     return 0
     0
 )
-VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO := method(this, p_scaleProperties,
+VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties := method(this, p_scaleProperties,
     l_scaleProperties := 0
     l_scaleProperties = p_scaleProperties
     return 0

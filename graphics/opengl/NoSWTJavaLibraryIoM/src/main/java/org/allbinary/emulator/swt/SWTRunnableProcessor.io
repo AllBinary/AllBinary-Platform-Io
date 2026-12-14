@@ -61,7 +61,7 @@ SWTRunnableProcessor__s_getInstance_0 := method(
     return 0
     0
 )
-SWTRunnableProcessor__m_process_1__pO := method(this, p_display,
+SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay := method(this, p_display,
     l_display := 0
     l_display = p_display
     return 0

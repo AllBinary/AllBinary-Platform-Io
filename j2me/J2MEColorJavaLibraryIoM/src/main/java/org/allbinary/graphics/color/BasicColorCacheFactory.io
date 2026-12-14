@@ -65,23 +65,23 @@ BasicColorCacheFactory__new_0 := method(
     return this
     0
 )
-BasicColorCacheFactory__m_add_1__pO := method(this, p_basicDefaultColor,
+BasicColorCacheFactory__m_add_1__pO__xBasicColor := method(this, p_basicDefaultColor,
     l_basicDefaultColor := 0
     l_basicDefaultColor = p_basicDefaultColor
-    jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
+    jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
     if(jexc != 0, return 0)
     return 0
     0
 )
-BasicColorCacheFactory__m_getAndOrCreate_1__pO := method(this, p_integer,
+BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger := method(this, p_integer,
     l_integer := 0; l_basicColor := 0
     l_integer = p_integer
-    l_basicColor = jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(this), l_integer)
+    l_basicColor = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this), l_integer)
     if(jexc != 0, return 0)
     if(if(l_basicColor == 0, 1, 0) != 0,
         l_basicColor = jm_createInstance_1__hI(BasicColorFactory__s_getInstance_0(), jm_intValue_0(l_integer))
         if(jexc != 0, return 0)
-        jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor)
+        jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor)
         if(jexc != 0, return 0)
     )
     return l_basicColor

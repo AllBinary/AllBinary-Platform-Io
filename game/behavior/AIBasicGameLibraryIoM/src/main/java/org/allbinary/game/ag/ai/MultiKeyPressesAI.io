@@ -54,24 +54,24 @@ MultiKeyPressesAI__new_3 := method(p_hashtable, p_ownerLayerInterface, p_gameInp
     return this
     0
 )
-MultiKeyPressesAI__m_processAI_1__pO := method(this, p_allBinaryLayerManager,
+MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0
     0
 )
 MultiKeyPressesAI__m_update_0 := method(this,
-    l_gameInput := 0; l_keys := 0; l_size := 0; l_index := 0; jfirst_N71785 := 0; l_key := 0; jfirst_N71564 := 0
+    l_gameInput := 0; l_keys := 0; l_size := 0; l_index := 0; jfirst_N71843 := 0; l_key := 0; jfirst_N71622 := 0
     l_gameInput = jm_getGameInput_0(this)
     if(jexc != 0, return 0)
     l_keys = MultiKeyPressesAI__uget_keys(this)
     l_size = jr_alen(l_keys)
     if(jm_isOn_0(this) != 0,
         l_index = 0
-        jfirst_N71785 = 1
+        jfirst_N71843 = 1
         while(true,
-            if((jfirst_N71785 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N71785 = 0
+            if((jfirst_N71843 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N71843 = 0
             if((if(l_index < l_size, 1, 0) != 0) not, break)
             l_key = jm_intValue_0(jr_aget(l_keys, l_index))
             if(jexc != 0, break)
@@ -83,10 +83,10 @@ MultiKeyPressesAI__m_update_0 := method(this,
         if(jexc != 0, return 0)
     ,
         l_index = 0
-        jfirst_N71564 = 1
+        jfirst_N71622 = 1
         while(true,
-            if((jfirst_N71564 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N71564 = 0
+            if((jfirst_N71622 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N71622 = 0
             if((if(l_index < l_size, 1, 0) != 0) not, break)
             l_key = jm_intValue_0(jr_aget(l_keys, l_index))
             if(jexc != 0, break)

@@ -43,7 +43,7 @@ AllBinaryLayerCircularPool__new_0 := method(
     return this
     0
 )
-AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI := method(this, p_allbinaryLayerFactoryInterface, p_total,
+AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int := method(this, p_allbinaryLayerFactoryInterface, p_total,
     l_allbinaryLayerFactoryInterface := 0; l_total := 0; l_localIndex := 0; jfirst_N66933 := 0
     l_allbinaryLayerFactoryInterface = p_allbinaryLayerFactoryInterface
     l_total = p_total

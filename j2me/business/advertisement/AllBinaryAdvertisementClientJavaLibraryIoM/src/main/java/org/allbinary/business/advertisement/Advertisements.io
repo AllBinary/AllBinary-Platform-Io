@@ -49,11 +49,11 @@ Advertisements__new_0 := method(
     return this
     0
 )
-Advertisements__m_addPage_1__pO := method(this, p_advertisementProcessorInterface,
+Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface := method(this, p_advertisementProcessorInterface,
     l_advertisementProcessorInterface := 0
     l_advertisementProcessorInterface = p_advertisementProcessorInterface
-    if(jnot(jm_contains_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)) != 0,
-        jm_add_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)
+    if(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)) != 0,
+        jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)
         if(jexc != 0, return 0)
     )
     return 0
@@ -107,11 +107,11 @@ Advertisements__m_stopAllPage_0 := method(this,
     return 0
     0
 )
-Advertisements__m_addBanner_1__pO := method(this, p_advertisementProcessorInterface,
+Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface := method(this, p_advertisementProcessorInterface,
     l_advertisementProcessorInterface := 0
     l_advertisementProcessorInterface = p_advertisementProcessorInterface
-    if(jnot(jm_contains_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)) != 0,
-        jm_add_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)
+    if(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)) != 0,
+        jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)
         if(jexc != 0, return 0)
     )
     return 0

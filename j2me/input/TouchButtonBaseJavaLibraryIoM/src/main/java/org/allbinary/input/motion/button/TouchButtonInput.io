@@ -59,7 +59,7 @@ TouchButtonInput__new_2 := method(p_id, p_name,
     return this
     0
 )
-TouchButtonInput__m_update_1__pO := method(this, p_inputToGameKeyMapping,
+TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping := method(this, p_inputToGameKeyMapping,
     l_inputToGameKeyMapping := 0; l_gameKey := 0; l_e := 0; l_commonStrings := 0
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
     while(true,
