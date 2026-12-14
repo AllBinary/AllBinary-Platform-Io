@@ -122,8 +122,8 @@ AllBinaryMediaManager__s_createPlayer_1__pS := method(p_resource,
     l_resource := 0; l_inputStream := 0; l_bufferedInputStream := 0; l_e := 0; l_logUtil := 0; l_commonString := 0
     AllBinaryMediaManager__clinit()
     l_resource = p_resource
-    if(jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) != 0,
-        return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())))
+    if(if((if((if(l_resource != 0, 1, 0) != 0) and (if(Manager__sget_TONE_DEVICE_LOCATOR() != 0, 1, 0) != 0), 1, 0) != 0) and (jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) != 0), 1, 0) != 0,
+        return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())))
     ,
         if(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0,
             while(true,

@@ -61,7 +61,7 @@ TiledLayerUtil__s_getInstance_0 := method(
     return 0
     0
 )
-TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII := method(this, p_terrainTiledLayer, p_x, p_width, p_mapBorderBufferWidth,
+TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int := method(this, p_terrainTiledLayer, p_x, p_width, p_mapBorderBufferWidth,
     l_terrainTiledLayer := 0; l_x := 0; l_width := 0; l_mapBorderBufferWidth := 0; l_newX := 0; l_maxRight := 0
     l_terrainTiledLayer = p_terrainTiledLayer
     l_x = p_x
@@ -76,7 +76,7 @@ TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII := method(this, p_terrainTiledLayer
     return 0
     0
 )
-TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII := method(this, p_terrainTiledLayer, p_y, p_height, p_mapBorderBufferHeight,
+TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int := method(this, p_terrainTiledLayer, p_y, p_height, p_mapBorderBufferHeight,
     l_terrainTiledLayer := 0; l_y := 0; l_height := 0; l_mapBorderBufferHeight := 0; l_newY := 0; l_maxBottom := 0
     l_terrainTiledLayer = p_terrainTiledLayer
     l_y = p_y
@@ -91,7 +91,7 @@ TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII := method(this, p_terrainTiledLayer
     return 0
     0
 )
-TiledLayerUtil__m_keepOnMapX_3__pOII := method(this, p_terrainTiledLayer, p_x, p_width,
+TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int := method(this, p_terrainTiledLayer, p_x, p_width,
     l_terrainTiledLayer := 0; l_x := 0; l_width := 0; l_newX := 0; l_maxRight := 0
     l_terrainTiledLayer = p_terrainTiledLayer
     l_x = p_x
@@ -105,7 +105,7 @@ TiledLayerUtil__m_keepOnMapX_3__pOII := method(this, p_terrainTiledLayer, p_x, p
     return 0
     0
 )
-TiledLayerUtil__m_keepOnMapY_3__pOII := method(this, p_terrainTiledLayer, p_y, p_height,
+TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int := method(this, p_terrainTiledLayer, p_y, p_height,
     l_terrainTiledLayer := 0; l_y := 0; l_height := 0; l_newY := 0; l_maxBottom := 0
     l_terrainTiledLayer = p_terrainTiledLayer
     l_y = p_y

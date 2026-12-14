@@ -61,20 +61,20 @@ FullScreenUtil__s_getInstance_0 := method(
     return 0
     0
 )
-FullScreenUtil__m_initOnRun_2__pOO := method(this, p_fullScreenInterface, p_commandListener,
+FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener := method(this, p_fullScreenInterface, p_commandListener,
     l_fullScreenInterface := 0; l_commandListener := 0
     l_fullScreenInterface = p_fullScreenInterface
     l_commandListener = p_commandListener
     jm_waitOnNotify_1__hI(l_fullScreenInterface, 0)
     if(jexc != 0, return 0)
     if(if(l_commandListener != 0, 1, 0) != 0,
-        jm_init_1__hO(this, l_fullScreenInterface)
+        jm_init_1__hO__xCanvas(this, l_fullScreenInterface)
         if(jexc != 0, return 0)
     )
     return 0
     0
 )
-FullScreenUtil__m_init_1__pO := method(this, p_fullScreenInterface,
+FullScreenUtil__m_init_1__pO__xCanvas := method(this, p_fullScreenInterface,
     l_fullScreenInterface := 0; l_mainFeatureFactory := 0; l_features := 0
     l_fullScreenInterface = p_fullScreenInterface
     l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
@@ -103,7 +103,7 @@ FullScreenUtil__m_isScreenChange_1__pZ := method(this, p_isFullScreen,
     return 0
     0
 )
-FullScreenUtil__m_isScreenChangeCanvas_1__pO := method(this, p_fullScreenInterface,
+FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas := method(this, p_fullScreenInterface,
     l_fullScreenInterface := 0
     l_fullScreenInterface = p_fullScreenInterface
     return jm_isScreenChange_1__hZ(this, jm_isFullScreenMode_0(l_fullScreenInterface))

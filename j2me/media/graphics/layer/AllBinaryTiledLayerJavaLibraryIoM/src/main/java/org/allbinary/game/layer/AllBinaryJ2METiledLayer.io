@@ -55,15 +55,15 @@ AllBinaryJ2METiledLayer__new_4 := method(p_dataId, p_tiledLayer, p_mapTwoDArray,
     return this
     0
 )
-AllBinaryJ2METiledLayer__m_paint_1__pO := method(this, p_graphics,
+AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_paint_1__hO(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
 )
-AllBinaryJ2METiledLayer__m_paintDebug_1__pO := method(this, p_graphics,
+AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0; l_x := 0; l_y := 0; l_firstColumn := 0; l_firstRow := 0; l_totalColumns := 0; l_totalRows := 0; l_x0 := 0; l_tile := 0; l_tileHeight := 0; l_tileWidth := 0; l_commonSeps := 0; l_stringMaker := 0; l_rowIndex := 0; jfirst_N70553 := 0; l_columnIndex := 0; jfirst_N70586 := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -127,7 +127,7 @@ AllBinaryJ2METiledLayer__m_paintDebug_1__pO := method(this, p_graphics,
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
-    jm_setFont_1__hO(l_graphics, l_font)
+    jm_setFont_1__hO__xFont(l_graphics, l_font)
     if(jexc != 0, return 0)
     return 0
     0

@@ -60,7 +60,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII := method(this, p_ma
             if((jfirst_N66640 != 0) not, l_index = ji(l_index - 1))
             jfirst_N66640 = 0
             if((if(l_index >= BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths(this), 1, 0) != 0) not, break)
-            jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths))
+            jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths))
             if(jexc != 0, break)
         )
         if(jexc != 0, return 0)
@@ -79,7 +79,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0 := method(this,
     return 0
     0
 )
-BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO := method(this, p_list,
+BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0; l_index := 0; jfirst_N67035 := 0
     l_list = p_list
     l_index = ji(jm_size_0(l_list) - 1)
@@ -88,13 +88,13 @@ BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO := method(this, p_
         if((jfirst_N67035 != 0) not, l_index = ji(l_index - 1))
         jfirst_N67035 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
-        jm_release_1__hO(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list, l_index))
+        jm_release_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list, l_index))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     jm_clear_0(l_list)
     if(jexc != 0, return 0)
-    jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), l_list)
+    jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), l_list)
     if(jexc != 0, return 0)
     return 0
     0

@@ -63,7 +63,7 @@ RTSLayerCostAnimation__new_2 := method(p_image, p_layerInterfaceFactoryInterface
     return this
     0
 )
-RTSLayerCostAnimation__m_updateMeasurement_1__pO := method(this, p_graphics,
+RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -77,7 +77,7 @@ RTSLayerCostAnimation__m_updateMeasurement_1__pO := method(this, p_graphics,
     return 0
     0
 )
-RTSLayerCostAnimation__m_onEvent_1__pO := method(this, p_event,
+RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_event,
     l_event := 0
     l_event = p_event
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -85,7 +85,7 @@ RTSLayerCostAnimation__m_onEvent_1__pO := method(this, p_event,
     return 0
     0
 )
-RTSLayerCostAnimation__m_onTechEvent_1__pO := method(this, p_event,
+RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject := method(this, p_event,
     l_event := 0; l_e := 0; l_commonStrings := 0
     l_event = p_event
     while(true,
@@ -114,14 +114,14 @@ RTSLayerCostAnimation__m_update_0 := method(this,
     return 0
     0
 )
-RTSLayerCostAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0; l_adjustedCostY := 0; l_xa := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(RTSLayerCostAnimation__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(RTSLayerCostAnimation__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
-    Animation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    Animation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if(jexc != 0, return 0)
     l_adjustedCostY = ji(jm_getHeight_0(RTSLayerCostAnimation__uget_image(this)) - RTSLayerCostAnimation__uget_fontHeight(this))
     if(jexc != 0, return 0)

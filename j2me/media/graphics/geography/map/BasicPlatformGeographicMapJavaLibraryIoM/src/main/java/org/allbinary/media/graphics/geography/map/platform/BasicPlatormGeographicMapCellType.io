@@ -83,7 +83,7 @@ BasicPlatormGeographicMapCellType__new_1 := method(p_types,
     return this
     0
 )
-BasicPlatormGeographicMapCellType__m_isType_1__pO := method(this, p_type,
+BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType := method(this, p_type,
     l_type := 0
     l_type = p_type
     return jm_hasType_1__hI(this, jm_getType_0(l_type))

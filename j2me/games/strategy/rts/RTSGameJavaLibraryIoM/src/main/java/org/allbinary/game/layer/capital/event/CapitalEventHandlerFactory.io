@@ -29,16 +29,16 @@ CapitalEventHandlerFactory__sset_capitalEventHandlerArray := method(v,
     0
 )
 CapitalEventHandlerFactory__clinit := method(
-    l_index := 0; jfirst_N67645 := 0
+    l_index := 0; jfirst_N68855 := 0
     if(CapitalEventHandlerFactory__sinit != 0, return 0)
     CapitalEventHandlerFactory__sinit = 1
     Object__clinit()
     CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10)
     l_index = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1)
-    jfirst_N67645 = 1
+    jfirst_N68855 = 1
     while(true,
-        if((jfirst_N67645 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N67645 = 0
+        if((jfirst_N68855 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N68855 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         jr_aset(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index, CapitalEventHandler__new_0())
         if(jexc != 0, break)
@@ -77,13 +77,13 @@ CapitalEventHandlerFactory__s_getInstance_1__pO := method(p_groupInterface,
     0
 )
 CapitalEventHandlerFactory__s_removeAll_0 := method(
-    l_index := 0; jfirst_N67944 := 0
+    l_index := 0; jfirst_N69154 := 0
     CapitalEventHandlerFactory__clinit()
     l_index = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1)
-    jfirst_N67944 = 1
+    jfirst_N69154 = 1
     while(true,
-        if((jfirst_N67944 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N67944 = 0
+        if((jfirst_N69154 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N69154 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         jm_removeAllListeners_0(jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index))
         if(jexc != 0, break)

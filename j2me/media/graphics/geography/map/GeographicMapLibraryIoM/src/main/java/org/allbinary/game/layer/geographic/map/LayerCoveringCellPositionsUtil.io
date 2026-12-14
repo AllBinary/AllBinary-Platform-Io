@@ -64,7 +64,7 @@ LayerCoveringCellPositionsUtil__s_getInstance_0 := method(
     return 0
     0
 )
-LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO := method(this, p_geographicMapInterface, p_layerInterface, p_x, p_y, p_reusableList,
+LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList := method(this, p_geographicMapInterface, p_layerInterface, p_x, p_y, p_reusableList,
     l_geographicMapInterface := 0; l_layerInterface := 0; l_x := 0; l_y := 0; l_reusableList := 0; l_topLeftGeographicMapCellPosition := 0
     l_geographicMapInterface = p_geographicMapInterface
     l_layerInterface = p_layerInterface
@@ -73,11 +73,11 @@ LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO := method(this, p_geographi
     l_reusableList = p_reusableList
     l_topLeftGeographicMapCellPosition = jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, l_x, l_y)
     if(jexc != 0, return 0)
-    return jm_getAll_4__hOOOO(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
+    return jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
     return 0
     0
 )
-LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO := method(this, p_geographicMapInterface, p_topLeftGeographicMapCellPosition, p_layerInterface, p_reusableList,
+LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList := method(this, p_geographicMapInterface, p_topLeftGeographicMapCellPosition, p_layerInterface, p_reusableList,
     l_geographicMapInterface := 0; l_topLeftGeographicMapCellPosition := 0; l_layerInterface := 0; l_reusableList := 0; l_columns := 0; l_rows := 0
     l_geographicMapInterface = p_geographicMapInterface
     l_topLeftGeographicMapCellPosition = p_topLeftGeographicMapCellPosition
@@ -91,7 +91,7 @@ LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO := method(this, p_geographicMa
     if(jexc != 0, return 0)
     if(if(l_columns == 0, 1, 0) != 0, l_columns = 1)
     if(if(l_rows == 0, 1, 0) != 0, l_rows = 1)
-    return jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
+    return jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
     return 0
     0
 )

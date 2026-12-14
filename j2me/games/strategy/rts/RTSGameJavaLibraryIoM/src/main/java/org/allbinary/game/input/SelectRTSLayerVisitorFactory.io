@@ -62,7 +62,7 @@ SelectRTSLayerVisitorFactory__new_0 := method(
     return this
     0
 )
-SelectRTSLayerVisitorFactory__m_create_1__pO := method(this, p_selectedRTSLayersPlayerGameInput,
+SelectRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput := method(this, p_selectedRTSLayersPlayerGameInput,
     l_selectedRTSLayersPlayerGameInput := 0
     l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput
     return SelectRTSLayerVisitor__new_0()

@@ -49,7 +49,7 @@ EmulatorCustomRenderer__new_0 := method(
     return this
     0
 )
-EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO := method(this, p_gl, p_eglConfig,
+EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig := method(this, p_gl, p_eglConfig,
     l_gl := 0; l_eglConfig := 0; l_initEmulatorFactory := 0; l_WAIT_FOR_EMULATOR := 0; l_e := 0
     l_gl = p_gl
     l_eglConfig = p_eglConfig

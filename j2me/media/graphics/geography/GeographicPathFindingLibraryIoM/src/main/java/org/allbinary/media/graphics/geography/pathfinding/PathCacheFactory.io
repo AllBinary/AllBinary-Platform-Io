@@ -72,19 +72,19 @@ PathCacheFactory__m_getSize_0 := method(this,
     return 0
     0
 )
-PathCacheFactory__m_add_2__pOO := method(this, p_pathId, p_list,
+PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList := method(this, p_pathId, p_list,
     l_pathId := 0; l_list := 0
     l_pathId = p_pathId
     l_list = p_list
-    jm_put_2__hOO(PathCacheFactory__uget_hashtable(this), l_pathId, l_list)
+    jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(this), l_pathId, l_list)
     if(jexc != 0, return 0)
     return 0
     0
 )
-PathCacheFactory__m_remove_1__pO := method(this, p_pathId,
+PathCacheFactory__m_remove_1__pO__xInteger := method(this, p_pathId,
     l_pathId := 0
     l_pathId = p_pathId
-    jm_remove_1__hO(PathCacheFactory__uget_hashtable(this), l_pathId)
+    jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathId)
     if(jexc != 0, return 0)
     return 0
     0
@@ -99,10 +99,10 @@ PathCacheFactory__m_removeAll_0 := method(this,
     return 0
     0
 )
-PathCacheFactory__m_getOrCreate_1__pO := method(this, p_pathIdInteger,
+PathCacheFactory__m_getOrCreate_1__pO__xInteger := method(this, p_pathIdInteger,
     l_pathIdInteger := 0; l_listCanBeNull := 0
     l_pathIdInteger = p_pathIdInteger
-    l_listCanBeNull = jm_get_1__hO(PathCacheFactory__uget_hashtable(this), l_pathIdInteger)
+    l_listCanBeNull = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathIdInteger)
     if(jexc != 0, return 0)
     if(if(l_listCanBeNull == 0, 1, 0) != 0,
         l_listCanBeNull = jm_getImmutableInstance_0(PathCacheFactory__uget_basicArrayListUtil(this))

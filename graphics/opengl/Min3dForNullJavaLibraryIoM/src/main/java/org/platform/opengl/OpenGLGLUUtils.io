@@ -47,7 +47,7 @@ OpenGLGLUUtils__s_getInstance_0 := method(
     return 0
     0
 )
-OpenGLGLUUtils__m_makeByteBuffer_2__pOZ := method(this, p_bmp, p_flip,
+OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean := method(this, p_bmp, p_flip,
     l_bmp := 0; l_flip := 0
     l_bmp = p_bmp
     l_flip = p_flip
@@ -56,7 +56,7 @@ OpenGLGLUUtils__m_makeByteBuffer_2__pOZ := method(this, p_bmp, p_flip,
     return 0
     0
 )
-OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ := method(this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_openGLESImage, p_border, p_flip,
+OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean := method(this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_openGLESImage, p_border, p_flip,
     l_gl := 0; l_glVersion := 0; l_target := 0; l_level := 0; l_generateMipMap := 0; l_openGLESImage := 0; l_border := 0; l_flip := 0
     l_gl = p_gl
     l_glVersion = p_glVersion
@@ -71,7 +71,7 @@ OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ := method(this, p_gl, p_glVersion, p_t
     return 0
     0
 )
-OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ := method(this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_bitmap, p_border, p_flip,
+OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean := method(this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_bitmap, p_border, p_flip,
     l_gl := 0; l_glVersion := 0; l_target := 0; l_level := 0; l_generateMipMap := 0; l_bitmap := 0; l_border := 0; l_flip := 0
     l_gl = p_gl
     l_glVersion = p_glVersion

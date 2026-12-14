@@ -64,7 +64,7 @@ BasicGeographicMapUtil__s_getInstance_0 := method(
     return 0
     0
 )
-BasicGeographicMapUtil__m_getBorderingRow_2__pIO := method(this, p_direction, p_oldGeographicMapCellPosition,
+BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition := method(this, p_direction, p_oldGeographicMapCellPosition,
     l_direction := 0; l_oldGeographicMapCellPosition := 0; l_LOCATION_CHANGE := 0; jcont_N69721 := 0; jswitch_N69721 := 0
     l_direction = p_direction
     l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition
@@ -96,7 +96,7 @@ BasicGeographicMapUtil__m_getBorderingRow_2__pIO := method(this, p_direction, p_
     return 0
     0
 )
-BasicGeographicMapUtil__m_getBorderingColumn_2__pIO := method(this, p_direction, p_oldGeographicMapCellPosition,
+BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition := method(this, p_direction, p_oldGeographicMapCellPosition,
     l_direction := 0; l_oldGeographicMapCellPosition := 0; l_LOCATION_CHANGE := 0; jcont_N70056 := 0; jswitch_N70056 := 0
     l_direction = p_direction
     l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition
@@ -128,7 +128,7 @@ BasicGeographicMapUtil__m_getBorderingColumn_2__pIO := method(this, p_direction,
     return 0
     0
 )
-BasicGeographicMapUtil__m_isSameCellPosition_2__pOO := method(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition,
+BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition := method(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition,
     l_fromGeographicMapCellPosition := 0; l_toGeographicMapCellPosition := 0; l_fromColumn := 0; l_fromRow := 0; l_goColumn := 0; l_goRow := 0
     l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition
     l_toGeographicMapCellPosition = p_toGeographicMapCellPosition
@@ -148,7 +148,7 @@ BasicGeographicMapUtil__m_isSameCellPosition_2__pOO := method(this, p_fromGeogra
     return 0
     0
 )
-BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA := method(this, p_geographicMapInterfaceArray,
+BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA := method(this, p_geographicMapInterfaceArray,
     l_geographicMapInterfaceArray := 0; l_tiledLayerArray := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_tiledLayerArray = jr_newArray(jr_alen(l_geographicMapInterfaceArray))
@@ -157,7 +157,7 @@ BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA := method(this, p
     return 0
     0
 )
-BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI := method(this, p_geographicMapInterfaceArray, p_tiledLayerArray, p_startIndex,
+BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int := method(this, p_geographicMapInterfaceArray, p_tiledLayerArray, p_startIndex,
     l_geographicMapInterfaceArray := 0; l_tiledLayerArray := 0; l_startIndex := 0; l_geographicMapInterface := 0; l_size := 0; l_count := 0; l_index := 0; jfirst_N70989 := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_tiledLayerArray = p_tiledLayerArray
@@ -180,7 +180,7 @@ BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI := method(this, p_
     return 0
     0
 )
-BasicGeographicMapUtil__m_move_3__pAII := method(this, p_geographicMapInterfaceArray, p_dx, p_dy,
+BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int := method(this, p_geographicMapInterfaceArray, p_dx, p_dy,
     l_geographicMapInterfaceArray := 0; l_dx := 0; l_dy := 0; l_geographicMapInterface := 0; l_size := 0; l_index := 0; jfirst_N71357 := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_dx = p_dx
@@ -201,7 +201,7 @@ BasicGeographicMapUtil__m_move_3__pAII := method(this, p_geographicMapInterfaceA
     return 0
     0
 )
-BasicGeographicMapUtil__m_setPosition_3__pAII := method(this, p_geographicMapInterfaceArray, p_x, p_y,
+BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int := method(this, p_geographicMapInterfaceArray, p_x, p_y,
     l_geographicMapInterfaceArray := 0; l_x := 0; l_y := 0; l_geographicMapInterface := 0; l_size := 0; l_index := 0; jfirst_N71678 := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_x = p_x

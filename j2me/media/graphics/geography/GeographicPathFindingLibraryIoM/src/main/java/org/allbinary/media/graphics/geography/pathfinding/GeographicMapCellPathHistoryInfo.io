@@ -58,7 +58,7 @@ GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0 := me
     return 0
     0
 )
-GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO := method(this, p_previousGeographicMapCellPosition,
+GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition := method(this, p_previousGeographicMapCellPosition,
     l_previousGeographicMapCellPosition := 0
     l_previousGeographicMapCellPosition = p_previousGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_previousGeographicMapCellPosition(this, l_previousGeographicMapCellPosition)
@@ -70,7 +70,7 @@ GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPosition_0
     return 0
     0
 )
-GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO := method(this, p_previousOnPathGeographicMapCellPosition,
+GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition := method(this, p_previousOnPathGeographicMapCellPosition,
     l_previousOnPathGeographicMapCellPosition := 0
     l_previousOnPathGeographicMapCellPosition = p_previousOnPathGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_previousOnPathGeographicMapCellPosition(this, l_previousOnPathGeographicMapCellPosition)
@@ -82,7 +82,7 @@ GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellPosit
     return 0
     0
 )
-GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO := method(this, p_nextUnvisitedOnPathGeographicMapCellPosition,
+GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition := method(this, p_nextUnvisitedOnPathGeographicMapCellPosition,
     l_nextUnvisitedOnPathGeographicMapCellPosition := 0
     l_nextUnvisitedOnPathGeographicMapCellPosition = p_nextUnvisitedOnPathGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_nextUnvisitedOnPathGeographicMapCellPosition(this, l_nextUnvisitedOnPathGeographicMapCellPosition)
@@ -94,7 +94,7 @@ GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0 := 
     return 0
     0
 )
-GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO := method(this, p_nextOnPathGeographicMapCellPosition,
+GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition := method(this, p_nextOnPathGeographicMapCellPosition,
     l_nextOnPathGeographicMapCellPosition := 0
     l_nextOnPathGeographicMapCellPosition = p_nextOnPathGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_nextOnPathGeographicMapCellPosition(this, l_nextOnPathGeographicMapCellPosition)
@@ -106,7 +106,7 @@ GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPosition
     return 0
     0
 )
-GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO := method(this, p_nextChosenOnPathGeographicMapCellPosition,
+GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition := method(this, p_nextChosenOnPathGeographicMapCellPosition,
     l_nextChosenOnPathGeographicMapCellPosition := 0
     l_nextChosenOnPathGeographicMapCellPosition = p_nextChosenOnPathGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_nextChosenOnPathGeographicMapCellPosition(this, l_nextChosenOnPathGeographicMapCellPosition)

@@ -61,10 +61,10 @@ GeologicalResourceInfoHudPaintable__new_0 := method(
     return this
     0
 )
-GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
-    WaypointInfoHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     l_font = jm_getFont_0(l_graphics)
     if(jexc != 0, return 0)
@@ -74,7 +74,7 @@ GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO := method(this, p_
     0
 )
 GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 := method(this,
-    l_rtsLayer := 0; l_list := 0; l_total := 0; l_index := 0; jfirst_N77123 := 0; l_geographicMapCellPosition := 0
+    l_rtsLayer := 0; l_list := 0; l_total := 0; l_index := 0; jfirst_N77138 := 0; l_geographicMapCellPosition := 0
     WaypointInfoHudPaintable__m_updateSelectionInfo_0(this)
     if(jexc != 0, return 0)
     l_rtsLayer = GeologicalResourceInfoHudPaintable__uget_rtsLayerP(this)
@@ -82,9 +82,9 @@ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 := method(this,
     if(jexc != 0, return 0)
     l_total = 0
     l_index = jm_size_0(l_list)
-    jfirst_N77123 = 1
+    jfirst_N77138 = 1
     while(true,
-        jfirst_N77123 = 0
+        jfirst_N77138 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         l_geographicMapCellPosition = jm_get_1__hI(l_list, l_index)
         if(jexc != 0, break)
@@ -97,10 +97,10 @@ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 := method(this,
     return 0
     0
 )
-GeologicalResourceInfoHudPaintable__m_paint_1__pO := method(this, p_graphics,
+GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    WaypointInfoHudPaintable__m_paint_1__hO(this, l_graphics)
+    WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     jm_paint_2__hOU(GeologicalResourceInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, ji(GeologicalResourceInfoHudPaintable__uget_y(this) + GeologicalResourceInfoHudPaintable__uget_fontHeight(this)))
     if(jexc != 0, return 0)

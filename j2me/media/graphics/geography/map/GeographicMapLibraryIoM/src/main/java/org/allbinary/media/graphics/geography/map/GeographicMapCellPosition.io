@@ -71,7 +71,7 @@ GeographicMapCellPosition__m_getMidPoint_0 := method(this,
     return 0
     0
 )
-GeographicMapCellPosition__m_setMidPoint_1__pO := method(this, p_midPoint,
+GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint := method(this, p_midPoint,
     l_midPoint := 0
     l_midPoint = p_midPoint
     GeographicMapCellPosition__uset_midPoint(this, l_midPoint)

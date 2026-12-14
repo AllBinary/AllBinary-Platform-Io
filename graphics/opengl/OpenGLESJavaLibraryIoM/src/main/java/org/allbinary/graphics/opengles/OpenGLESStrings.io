@@ -42,7 +42,7 @@ OpenGLESStrings__new_0 := method(
     return this
     0
 )
-OpenGLESStrings__m_set_1__pO := method(this, p_gl,
+OpenGLESStrings__m_set_1__pO__xGL10 := method(this, p_gl,
     l_gl := 0
     l_gl = p_gl
     jthrow(RuntimeException__new_0())
@@ -50,7 +50,7 @@ OpenGLESStrings__m_set_1__pO := method(this, p_gl,
     return 0
     0
 )
-OpenGLESStrings__m_initFont_3__pOII := method(this, p_gl, p_width, p_height,
+OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int := method(this, p_gl, p_width, p_height,
     l_gl := 0; l_width := 0; l_height := 0
     l_gl = p_gl
     l_width = p_width
@@ -60,7 +60,7 @@ OpenGLESStrings__m_initFont_3__pOII := method(this, p_gl, p_width, p_height,
     return 0
     0
 )
-OpenGLESStrings__m_update_3__pOII := method(this, p_gl, p_width, p_height,
+OpenGLESStrings__m_update_3__pOII__xGL10_int_int := method(this, p_gl, p_width, p_height,
     l_gl := 0; l_width := 0; l_height := 0
     l_gl = p_gl
     l_width = p_width
@@ -70,7 +70,7 @@ OpenGLESStrings__m_update_3__pOII := method(this, p_gl, p_width, p_height,
     return 0
     0
 )
-OpenGLESStrings__m_drawChar_6__pOOCIII := method(this, p_gl, p_graphics, p_character, p_x, p_y, p_anchor,
+OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int := method(this, p_gl, p_graphics, p_character, p_x, p_y, p_anchor,
     l_gl := 0; l_graphics := 0; l_character := 0; l_x := 0; l_y := 0; l_anchor := 0
     l_gl = p_gl
     l_graphics = p_graphics
@@ -83,7 +83,7 @@ OpenGLESStrings__m_drawChar_6__pOOCIII := method(this, p_gl, p_graphics, p_chara
     return 0
     0
 )
-OpenGLESStrings__m_drawChars_8__pOOAIIIII := method(this, p_gl, p_graphics, p_data, p_offset, p_length, p_x, p_y, p_anchor,
+OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int := method(this, p_gl, p_graphics, p_data, p_offset, p_length, p_x, p_y, p_anchor,
     l_gl := 0; l_graphics := 0; l_data := 0; l_offset := 0; l_length := 0; l_x := 0; l_y := 0; l_anchor := 0
     l_gl = p_gl
     l_graphics = p_graphics
@@ -98,7 +98,7 @@ OpenGLESStrings__m_drawChars_8__pOOAIIIII := method(this, p_gl, p_graphics, p_da
     return 0
     0
 )
-OpenGLESStrings__m_drawString_6__pOOSIII := method(this, p_gl, p_graphics, p_string, p_x, p_y, p_anchor,
+OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int := method(this, p_gl, p_graphics, p_string, p_x, p_y, p_anchor,
     l_gl := 0; l_graphics := 0; l_string := 0; l_x := 0; l_y := 0; l_anchor := 0
     l_gl = p_gl
     l_graphics = p_graphics
@@ -111,7 +111,7 @@ OpenGLESStrings__m_drawString_6__pOOSIII := method(this, p_gl, p_graphics, p_str
     return 0
     0
 )
-OpenGLESStrings__m_drawSubstring_8__pOOSIIIII := method(this, p_gl, p_graphics, p_string, p_offset, p_len, p_x, p_y, p_anchor,
+OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int := method(this, p_gl, p_graphics, p_string, p_offset, p_len, p_x, p_y, p_anchor,
     l_gl := 0; l_graphics := 0; l_string := 0; l_offset := 0; l_len := 0; l_x := 0; l_y := 0; l_anchor := 0
     l_gl = p_gl
     l_graphics = p_graphics
@@ -134,7 +134,7 @@ OpenGLESStrings__m_charWidth_1__pC := method(this, p_ch,
     return 0
     0
 )
-OpenGLESStrings__m_charsWidth_3__pAII := method(this, p_ch, p_offset, p_length,
+OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int := method(this, p_ch, p_offset, p_length,
     l_ch := 0; l_offset := 0; l_length := 0
     l_ch = p_ch
     l_offset = p_offset

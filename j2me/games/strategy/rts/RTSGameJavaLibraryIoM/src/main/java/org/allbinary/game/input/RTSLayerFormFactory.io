@@ -42,7 +42,7 @@ RTSLayerFormFactory__new_0 := method(
     return this
     0
 )
-RTSLayerFormFactory__m_getInstance_1__pO := method(this, p_rtsLayer,
+RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer := method(this, p_rtsLayer,
     l_rtsLayer := 0
     l_rtsLayer = p_rtsLayer
     jthrow(RuntimeException__new_0())

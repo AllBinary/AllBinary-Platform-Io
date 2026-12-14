@@ -60,10 +60,10 @@ AdvancedRTSLayerUtil__s_getInstance_0 := method(
     return 0
     0
 )
-AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO := method(this, p_baseRaceTrackGeographicMap,
+AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap := method(this, p_baseRaceTrackGeographicMap,
     l_baseRaceTrackGeographicMap := 0; l_hashtable := 0
     l_baseRaceTrackGeographicMap = p_baseRaceTrackGeographicMap
-    l_hashtable = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
+    l_hashtable = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
     if(jexc != 0, return 0)
     jm_put_2__hUU(l_hashtable, WorkWaypoint__sget_ID(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 50))
     if(jexc != 0, return 0)

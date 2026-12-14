@@ -64,7 +64,7 @@ UnitItemArrayFactory__new_1 := method(p_resources,
     return this
     0
 )
-UnitItemArrayFactory__m_createFlagItem_2__pOO := method(this, p_flagResources, p_layerInterfaceFactoryInterface,
+UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface := method(this, p_flagResources, p_layerInterfaceFactoryInterface,
     l_flagResources := 0; l_layerInterfaceFactoryInterface := 0; l_name := 0; l_index := 0
     l_flagResources = p_flagResources
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
@@ -75,11 +75,11 @@ UnitItemArrayFactory__m_createFlagItem_2__pOO := method(this, p_flagResources, p
         l_name = jm_substring_1__hI(l_name, l_index)
         if(jexc != 0, return 0)
     )
-    return jm_createNamedFlagItem_3__hOSO(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
+    return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
     return 0
     0
 )
-UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO := method(this, p_flagResources, p_name, p_layerInterfaceFactoryInterface,
+UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface := method(this, p_flagResources, p_name, p_layerInterfaceFactoryInterface,
     l_flagResources := 0; l_name := 0; l_layerInterfaceFactoryInterface := 0; l_IMAGE_CACHE := 0; l_image := 0; l_item := 0
     l_flagResources = p_flagResources
     l_name = p_name
@@ -104,14 +104,14 @@ UnitItemArrayFactory__m_getResources_0 := method(this,
     return 0
     0
 )
-UnitItemArrayFactory__m_indexOf_1__pO := method(this, p_basicGameResources,
-    l_basicGameResources := 0; l_index := 0; jfirst_N78789 := 0
+UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources := method(this, p_basicGameResources,
+    l_basicGameResources := 0; l_index := 0; jfirst_N79033 := 0
     l_basicGameResources = p_basicGameResources
     l_index = ji(jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1)
-    jfirst_N78789 = 1
+    jfirst_N79033 = 1
     while(true,
-        if((jfirst_N78789 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N78789 = 0
+        if((jfirst_N79033 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N79033 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         if(if(jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) == l_basicGameResources, 1, 0) != 0, return l_index)
     )

@@ -68,7 +68,7 @@ WaypointSelectedLogHelper__s_getInstance_0 := method(
     return 0
     0
 )
-WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO := method(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer,
+WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface := method(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer,
     l_associatedAdvancedRTSGameLayer := 0; l_advancedRTSGameLayer := 0; l_stringBuffer := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_advancedRTSGameLayer = p_advancedRTSGameLayer
@@ -91,7 +91,7 @@ WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO := method(this, p_associated
     return 0
     0
 )
-WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO := method(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer,
+WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface := method(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer,
     l_associatedAdvancedRTSGameLayer := 0; l_advancedRTSGameLayer := 0; l_stringBuffer := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_advancedRTSGameLayer = p_advancedRTSGameLayer
@@ -114,7 +114,7 @@ WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO := method(this, p_as
     return 0
     0
 )
-WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO := method(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer, p_list,
+WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList := method(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer, p_list,
     l_associatedAdvancedRTSGameLayer := 0; l_advancedRTSGameLayer := 0; l_list := 0; l_stringBuffer := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_advancedRTSGameLayer = p_advancedRTSGameLayer
@@ -125,14 +125,14 @@ WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO := method(this,
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c224e63ad3726758")))
     if(jexc != 0, return 0)
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_list))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(this), l_list))
     if(jexc != 0, return 0)
     jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_4e75f45b62d2ed25")))
     if(jexc != 0, return 0)
     return 0
     0
 )
-WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS := method(this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName,
+WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String := method(this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName,
     l_associatedAdvancedRTSGameLayer := 0; l_index := 0; l_rtsLayer := 0; l_waypointName := 0; l_stringBuffer := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_index = p_index
@@ -157,7 +157,7 @@ WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS := method(this, p_associate
     return 0
     0
 )
-WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO := method(this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName, p_list,
+WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList := method(this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName, p_list,
     l_associatedAdvancedRTSGameLayer := 0; l_index := 0; l_rtsLayer := 0; l_waypointName := 0; l_list := 0; l_stringBuffer := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_index = p_index
@@ -178,14 +178,14 @@ WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO := method(this, p_asso
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c224e63ad3726758")))
     if(jexc != 0, return 0)
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_list))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(this), l_list))
     if(jexc != 0, return 0)
     jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_383bc1686e9952e1")))
     if(jexc != 0, return 0)
     return 0
     0
 )
-WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO := method(this, p_associatedAdvancedRTSGameLayer, p_pathsList,
+WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList := method(this, p_associatedAdvancedRTSGameLayer, p_pathsList,
     l_associatedAdvancedRTSGameLayer := 0; l_pathsList := 0; l_size := 0; l_stringBuffer := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_pathsList = p_pathsList
@@ -203,14 +203,14 @@ WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO := met
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_18039b2621ea34e1")))
     if(jexc != 0, return 0)
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_pathsList))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(this), l_pathsList))
     if(jexc != 0, return 0)
     jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_8ecd8681bb330e28")))
     if(jexc != 0, return 0)
     return 0
     0
 )
-WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO := method(this, p_associatedAdvancedRTSGameLayer,
+WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface := method(this, p_associatedAdvancedRTSGameLayer,
     l_associatedAdvancedRTSGameLayer := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_1fa9f0bba3b89cf7")))), this, jr_str(jr_lit("jls_07cc3caf467a9715")))
@@ -218,7 +218,7 @@ WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO := method(this, p_associ
     return 0
     0
 )
-WaypointSelectedLogHelper__m_needToMove_2__pOO := method(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior,
+WaypointSelectedLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase := method(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior,
     l_associatedAdvancedRTSGameLayer := 0; l_unitWaypointBehavior := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior = p_unitWaypointBehavior
@@ -227,7 +227,7 @@ WaypointSelectedLogHelper__m_needToMove_2__pOO := method(this, p_associatedAdvan
     return 0
     0
 )
-WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO := method(this, p_associatedAdvancedRTSGameLayer,
+WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface := method(this, p_associatedAdvancedRTSGameLayer,
     l_associatedAdvancedRTSGameLayer := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_a0673b833c00c289")))), this, jr_str(jr_lit("jls_fe6572601e45ecc9")))
@@ -235,25 +235,25 @@ WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO := method(t
     return 0
     0
 )
-WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO := method(this, p_associatedAdvancedRTSGameLayer, p_existingCurrentPathGeographicMapCellPosition, p_currentPathGeographicMapCellPosition,
+WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition := method(this, p_associatedAdvancedRTSGameLayer, p_existingCurrentPathGeographicMapCellPosition, p_currentPathGeographicMapCellPosition,
     l_associatedAdvancedRTSGameLayer := 0; l_existingCurrentPathGeographicMapCellPosition := 0; l_currentPathGeographicMapCellPosition := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_existingCurrentPathGeographicMapCellPosition = p_existingCurrentPathGeographicMapCellPosition
     l_currentPathGeographicMapCellPosition = p_currentPathGeographicMapCellPosition
     if(if(l_existingCurrentPathGeographicMapCellPosition == 0, 1, 0) != 0,
-        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_a61697f7b41498b8"))), jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_currentPathGeographicMapCellPosition))), this, jr_str(jr_lit("jls_0f86d03219a12bd5")))
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_a61697f7b41498b8"))), jm_toString_1__hO__xGeographicMapCellPosition(WaypointSelectedLogHelper__uget_stringUtil(this), l_currentPathGeographicMapCellPosition))), this, jr_str(jr_lit("jls_0f86d03219a12bd5")))
         if(jexc != 0, return 0)
     )
     return 0
     0
 )
-WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO := method(this, p_associatedAdvancedRTSGameLayer, p_existingNextUnvisitedPathGeographicMapCellPosition, p_nextUnvisitedPathGeographicMapCellPosition,
+WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition := method(this, p_associatedAdvancedRTSGameLayer, p_existingNextUnvisitedPathGeographicMapCellPosition, p_nextUnvisitedPathGeographicMapCellPosition,
     l_associatedAdvancedRTSGameLayer := 0; l_existingNextUnvisitedPathGeographicMapCellPosition := 0; l_nextUnvisitedPathGeographicMapCellPosition := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_existingNextUnvisitedPathGeographicMapCellPosition = p_existingNextUnvisitedPathGeographicMapCellPosition
     l_nextUnvisitedPathGeographicMapCellPosition = p_nextUnvisitedPathGeographicMapCellPosition
     if(if(l_existingNextUnvisitedPathGeographicMapCellPosition != l_nextUnvisitedPathGeographicMapCellPosition, 1, 0) != 0,
-        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_ca8e8b4d2f6f9a44"))), jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_nextUnvisitedPathGeographicMapCellPosition))), this, jr_str(jr_lit("jls_a666d1a104af84a9")))
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_ca8e8b4d2f6f9a44"))), jm_toString_1__hO__xGeographicMapCellPosition(WaypointSelectedLogHelper__uget_stringUtil(this), l_nextUnvisitedPathGeographicMapCellPosition))), this, jr_str(jr_lit("jls_a666d1a104af84a9")))
         if(jexc != 0, return 0)
     )
     return 0

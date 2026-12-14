@@ -66,7 +66,7 @@ ShaderUpdater__s_getInstance_0 := method(
     return 0
     0
 )
-ShaderUpdater__m_onSurfaceCreated_2__pOO := method(this, p_gl, p_eglConfig,
+ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig := method(this, p_gl, p_eglConfig,
     l_gl := 0; l_eglConfig := 0
     l_gl = p_gl
     l_eglConfig = p_eglConfig

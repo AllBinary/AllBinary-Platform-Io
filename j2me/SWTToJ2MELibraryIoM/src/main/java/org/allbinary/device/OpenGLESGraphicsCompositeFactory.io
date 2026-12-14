@@ -64,7 +64,7 @@ OpenGLESGraphicsCompositeFactory__s_getInstance_0 := method(
     return 0
     0
 )
-OpenGLESGraphicsCompositeFactory__m_set_1__pO := method(this, p_openGLESGraphicsFactory,
+OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory := method(this, p_openGLESGraphicsFactory,
     l_openGLESGraphicsFactory := 0
     l_openGLESGraphicsFactory = p_openGLESGraphicsFactory
     OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this, l_openGLESGraphicsFactory)

@@ -47,8 +47,8 @@ PropsTileMapPlacementVisitor__new_0 := method(
     return this
     0
 )
-PropsTileMapPlacementVisitor__m_visit_2__pOA := method(this, p_lastMap, p_mapData,
-    l_lastMap := 0; l_mapData := 0; l_layerIndex := 0; l_tileLayer := 0; l_mapArray := 0; l_size := 0; l_size2 := 0; l_index := 0; jfirst_N70340 := 0; l_index2 := 0; jfirst_N70348 := 0; l_randomInt := 0
+PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA := method(this, p_lastMap, p_mapData,
+    l_lastMap := 0; l_mapData := 0; l_layerIndex := 0; l_tileLayer := 0; l_mapArray := 0; l_size := 0; l_size2 := 0; l_index := 0; jfirst_N70367 := 0; l_index2 := 0; jfirst_N70375 := 0; l_randomInt := 0
     l_lastMap = p_lastMap
     l_mapData = p_mapData
     l_layerIndex = 0
@@ -60,16 +60,16 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA := method(this, p_lastMap, p_mapDat
     l_size2 = jr_alen(jr_aget(l_mapData, 0))
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N70340 = 1
+    jfirst_N70367 = 1
     while(true,
-        if((jfirst_N70340 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N70340 = 0
+        if((jfirst_N70367 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N70367 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_index2 = 0
-        jfirst_N70348 = 1
+        jfirst_N70375 = 1
         while(true,
-            if((jfirst_N70348 != 0) not, l_index2 = ji(l_index2 + 1))
-            jfirst_N70348 = 0
+            if((jfirst_N70375 != 0) not, l_index2 = ji(l_index2 + 1))
+            jfirst_N70375 = 0
             if((if(l_index2 < l_size2, 1, 0) != 0) not, break)
             if(if(jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 14, 1, 0) != 0,
                 nil
@@ -148,8 +148,8 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA := method(this, p_lastMap, p_mapDat
     return 0
     0
 )
-PropsTileMapPlacementVisitor__m_visit2_4__pAAII := method(this, p_mapArray, p_mapData, p_index, p_index2,
-    l_mapArray := 0; l_mapData := 0; l_index := 0; l_index2 := 0; l_commonStrings := 0; l_countX := 0; l_countY := 0; l_index3 := 0; l_index4 := 0; jfirst_N71962 := 0; l_index5 := 0; jfirst_N72182 := 0; l_index6 := 0; jfirst_N72190 := 0; l_x := 0; l_y := 0
+PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int := method(this, p_mapArray, p_mapData, p_index, p_index2,
+    l_mapArray := 0; l_mapData := 0; l_index := 0; l_index2 := 0; l_commonStrings := 0; l_countX := 0; l_countY := 0; l_index3 := 0; l_index4 := 0; jfirst_N71989 := 0; l_index5 := 0; jfirst_N72209 := 0; l_index6 := 0; jfirst_N72217 := 0; l_x := 0; l_y := 0
     l_mapArray = p_mapArray
     l_mapData = p_mapData
     l_index = p_index
@@ -160,26 +160,26 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII := method(this, p_mapArray, p_ma
     l_countY = 0
     l_index3 = ji(l_index - 1)
     l_index4 = ji(l_index2 - 1)
-    jfirst_N71962 = 1
+    jfirst_N71989 = 1
     while(true,
-        if((jfirst_N71962 != 0) not, l_index4 = ji(l_index4 - 1))
-        jfirst_N71962 = 0
+        if((jfirst_N71989 != 0) not, l_index4 = ji(l_index4 - 1))
+        jfirst_N71989 = 0
         if((if(l_index4 > 0, 1, 0) != 0) not, break)
         l_index3 = ji(l_index3 - 1)
         if(if((if(l_index3 < 0, 1, 0) != 0) or (if(l_index4 < 0, 1, 0) != 0), 1, 0) != 0, return 0)
         if(if((if(jr_aget(jr_aget(l_mapArray, l_index3), l_index4) != 14, 1, 0) != 0) or (if(jr_aget(jr_aget(l_mapData, l_index3), l_index4) != 0, 1, 0) != 0), 1, 0) != 0,
             if(if((if(l_countX > 10, 1, 0) != 0) and (if(l_countY > 10, 1, 0) != 0), 1, 0) != 0,
                 l_index5 = ji(l_index3 + 1)
-                jfirst_N72182 = 1
+                jfirst_N72209 = 1
                 while(true,
-                    if((jfirst_N72182 != 0) not, l_index5 = ji(l_index5 + 1))
-                    jfirst_N72182 = 0
+                    if((jfirst_N72209 != 0) not, l_index5 = ji(l_index5 + 1))
+                    jfirst_N72209 = 0
                     if((if(l_index5 < ji(l_index - 1), 1, 0) != 0) not, break)
                     l_index6 = ji(l_index4 + 1)
-                    jfirst_N72190 = 1
+                    jfirst_N72217 = 1
                     while(true,
-                        if((jfirst_N72190 != 0) not, l_index6 = ji(l_index6 + 1))
-                        jfirst_N72190 = 0
+                        if((jfirst_N72217 != 0) not, l_index6 = ji(l_index6 + 1))
+                        jfirst_N72217 = 0
                         if((if(l_index6 < ji(l_index2 - 1), 1, 0) != 0) not, break)
                         if(if((if(jr_aget(jr_aget(l_mapArray, l_index5), l_index6) != 14, 1, 0) != 0) or (if(jr_aget(jr_aget(l_mapData, l_index5), l_index6) != 0, 1, 0) != 0), 1, 0) != 0, return 0)
                     )

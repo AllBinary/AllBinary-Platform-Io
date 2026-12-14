@@ -47,7 +47,7 @@ PolygonRasterizer__s_getInstance_0 := method(
     return 0
     0
 )
-PolygonRasterizer__m_getPixelBuffer_6__pSAAAII := method(this, p_svgPath, p_pathX, p_pathY, p_pixelBuffer, p_width, p_height,
+PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int := method(this, p_svgPath, p_pathX, p_pathY, p_pixelBuffer, p_width, p_height,
     l_svgPath := 0; l_pathX := 0; l_pathY := 0; l_pixelBuffer := 0; l_width := 0; l_height := 0; l_pointCount := 0; l_i := 0; jfirst_N66157 := 0
     l_svgPath = p_svgPath
     l_pathX = p_pathX
@@ -73,7 +73,7 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII := method(this, p_svgPath, p_path
     return 0
     0
 )
-PolygonRasterizer__m_fillPolygon_7__pAAIAIII := method(this, p_polyX, p_polyY, p_numPoints, p_buffer, p_width, p_height, p_colorRGB,
+PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int := method(this, p_polyX, p_polyY, p_numPoints, p_buffer, p_width, p_height, p_colorRGB,
     l_polyX := 0; l_polyY := 0; l_numPoints := 0; l_buffer := 0; l_width := 0; l_height := 0; l_colorRGB := 0; l_fixedPoint := 0; l_x := 0; l_y := 0; l_minY := 0; l_maxY := 0; l_i := 0; jfirst_N66767 := 0; l_scanlineX := 0; l_scanY := 0; jfirst_N67285 := 0; l_intersectCount := 0; jfirst_N67320 := 0; l_next := 0; l_x1 := 0; l_y1 := 0; l_x2 := 0; l_y2 := 0; l_interX := 0; jfirst_N67922 := 0; l_j := 0; jfirst_N67930 := 0; l_temp := 0; jfirst_N68281 := 0; l_startX := 0; l_endX := 0; l_rowOffset := 0; l_pixelX := 0; jfirst_N68566 := 0
     l_polyX = p_polyX
     l_polyY = p_polyY
@@ -199,7 +199,7 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII := method(this, p_polyX, p_polyY, p
     return 0
     0
 )
-PolygonRasterizer__m_main_1__pA := method(this, p_args,
+PolygonRasterizer__m_main_1__pA__xStringA := method(this, p_args,
     l_args := 0; l_width := 0; l_height := 0; l_pathX := 0; l_pathY := 0; l_pixelBuffer := 0; l_svgPath := 0
     l_args = p_args
     l_width = 100

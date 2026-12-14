@@ -45,19 +45,19 @@ CollidableRTSBehavior__new_1 := method(p_collidable,
     return this
     0
 )
-CollidableRTSBehavior__m_isCollision_2__pOO := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
+CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
     l_ownerLayer := 0; l_collidableInterfaceCompositeInterface := 0; l_collisionTypeFactory := 0; l_collisionType := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
     l_collisionTypeFactory = CollisionTypeFactory__s_getInstance_0()
     if(jexc != 0, return 0)
-    l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
     if(jexc != 0, return 0)
     if(if(l_collisionType == jgetf_PICKUP(l_collisionTypeFactory), 1, 0) != 0,
         nil
     ,
         if(if(l_collisionType == jgetf_COLLISION(l_collisionTypeFactory), 1, 0) != 0,
-            return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+            return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         ,
             if(if((if((if((if(jm_getX2_0(l_collidableInterfaceCompositeInterface) <= jm_getXP_0(l_ownerLayer), 1, 0) != 0) or (if(jm_getY2_0(l_collidableInterfaceCompositeInterface) <= jm_getYP_0(l_ownerLayer), 1, 0) != 0), 1, 0) != 0) or (if(jm_getYP_0(l_collidableInterfaceCompositeInterface) >= jm_getY2_0(l_ownerLayer), 1, 0) != 0), 1, 0) != 0) or (if(jm_getXP_0(l_collidableInterfaceCompositeInterface) >= jm_getX2_0(l_ownerLayer), 1, 0) != 0), 1, 0) != 0,
                 return 0
@@ -70,29 +70,29 @@ CollidableRTSBehavior__m_isCollision_2__pOO := method(this, p_ownerLayer, p_coll
     return 0
     0
 )
-CollidableRTSBehavior__m_collide_2__pOO := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
+CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
     l_ownerLayer := 0; l_collidableInterfaceCompositeInterface := 0; l_collisionTypeFactory := 0; l_collisionType := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
     l_collisionTypeFactory = CollisionTypeFactory__s_getInstance_0()
     if(jexc != 0, return 0)
-    l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
     if(jexc != 0, return 0)
     if(if(l_collisionType == jgetf_PICKUP(l_collisionTypeFactory), 1, 0) != 0,
         nil
     ,
         if(if(l_collisionType == jgetf_COLLISION(l_collisionTypeFactory), 1, 0) != 0,
-            CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+            CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
             if(jexc != 0, return 0)
         ,
-            jm_collideNone_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+            jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
             if(jexc != 0, return 0)
         )
     )
     return 0
     0
 )
-CollidableRTSBehavior__m_collideNone_2__pOO := method(this, p_ownerLayer, p_collidableInterface,
+CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_ownerLayer, p_collidableInterface,
     l_ownerLayer := 0; l_collidableInterface := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterface = p_collidableInterface

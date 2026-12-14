@@ -55,7 +55,7 @@ SimpleGeographicMapCellPositionFactory__new_0 := method(
     return this
     0
 )
-SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII := method(this, p_geographicMapInterface, p_i_column, p_i_row, p_columns, p_rows, p_width, p_height,
+SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int := method(this, p_geographicMapInterface, p_i_column, p_i_row, p_columns, p_rows, p_width, p_height,
     l_geographicMapInterface := 0; l_i_column := 0; l_i_row := 0; l_columns := 0; l_rows := 0; l_width := 0; l_height := 0
     l_geographicMapInterface = p_geographicMapInterface
     l_i_column = p_i_column

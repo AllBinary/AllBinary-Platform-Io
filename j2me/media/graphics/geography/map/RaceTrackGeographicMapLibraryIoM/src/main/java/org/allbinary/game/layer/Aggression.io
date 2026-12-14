@@ -42,11 +42,11 @@ Aggression__init_3 := method(this, p_ram, p_projectile, p_drops,
     Object__init_0(this)
     if(jexc != 0, return 0)
     Aggression__initFields(this)
-    jm_setRam_1__hO(this, l_ram)
+    jm_setRam_1__hO__xInteger(this, l_ram)
     if(jexc != 0, return 0)
-    jm_setProjectile_1__hO(this, l_projectile)
+    jm_setProjectile_1__hO__xInteger(this, l_projectile)
     if(jexc != 0, return 0)
-    jm_setDrops_1__hO(this, l_drops)
+    jm_setDrops_1__hO__xInteger(this, l_drops)
     if(jexc != 0, return 0)
     return 0
     0
@@ -65,7 +65,7 @@ Aggression__m_getRam_0 := method(this,
     return 0
     0
 )
-Aggression__m_setRam_1__pO := method(this, p_ram,
+Aggression__m_setRam_1__pO__xInteger := method(this, p_ram,
     l_ram := 0
     l_ram = p_ram
     Aggression__uset_ram(this, l_ram)
@@ -77,7 +77,7 @@ Aggression__m_getProjectile_0 := method(this,
     return 0
     0
 )
-Aggression__m_setProjectile_1__pO := method(this, p_projectile,
+Aggression__m_setProjectile_1__pO__xInteger := method(this, p_projectile,
     l_projectile := 0
     l_projectile = p_projectile
     Aggression__uset_projectile(this, l_projectile)
@@ -89,7 +89,7 @@ Aggression__m_getDrops_0 := method(this,
     return 0
     0
 )
-Aggression__m_setDrops_1__pO := method(this, p_drops,
+Aggression__m_setDrops_1__pO__xInteger := method(this, p_drops,
     l_drops := 0
     l_drops = p_drops
     Aggression__uset_drops(this, l_drops)

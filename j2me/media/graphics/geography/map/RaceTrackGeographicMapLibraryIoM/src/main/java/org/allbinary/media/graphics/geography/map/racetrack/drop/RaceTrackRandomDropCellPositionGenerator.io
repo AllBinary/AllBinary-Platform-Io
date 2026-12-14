@@ -73,11 +73,11 @@ RaceTrackRandomDropCellPositionGenerator__new_0 := method(
     return this
     0
 )
-RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO := method(this, p_allBinaryGameLayerManager, p_geographicMapInterface,
+RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap := method(this, p_allBinaryGameLayerManager, p_geographicMapInterface,
     l_allBinaryGameLayerManager := 0; l_geographicMapInterface := 0; l_tiledLayer := 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     l_geographicMapInterface = p_geographicMapInterface
-    RaceTrackDropCellPositionGenerator__m_update_2__hOO(this, l_allBinaryGameLayerManager, l_geographicMapInterface)
+    RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, l_allBinaryGameLayerManager, l_geographicMapInterface)
     if(jexc != 0, return 0)
     l_tiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
     if(jexc != 0, return 0)
@@ -88,7 +88,7 @@ RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO := method(this, p_allB
     return 0
     0
 )
-RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI := method(this, p_allBinaryLayerManager, p_index,
+RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int := method(this, p_allBinaryLayerManager, p_index,
     l_allBinaryLayerManager := 0; l_index := 0; l_geographicMapCellPosition := 0; l_point := 0; l_randomCell := 0; l_row := 0; l_column := 0; l_x := 0; l_y := 0; l_pickedUpLayerInterfaceFactory := 0; l_tiledLayer := 0; l_pickupLayer := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_index = p_index
@@ -110,9 +110,9 @@ RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI := method(this, p_allBin
     if(jexc != 0, return 0)
     l_tiledLayer = jm_getAllBinaryTiledLayer_0(RaceTrackRandomDropCellPositionGenerator__uget_raceTrackGeographicMap(this))
     if(jexc != 0, return 0)
-    l_pickupLayer = jm_getInstanceXYZ_4__hOIII(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, ji(jm_getZP_0(l_tiledLayer) + 3))
+    l_pickupLayer = jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, ji(jm_getZP_0(l_tiledLayer) + 3))
     if(jexc != 0, return 0)
-    jm_setTiledLayer_1__hO(l_pickupLayer, l_tiledLayer)
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_pickupLayer, l_tiledLayer)
     if(jexc != 0, return 0)
     jm_append_1(l_allBinaryLayerManager, jr_strOf(l_pickupLayer))
     if(jexc != 0, return 0)

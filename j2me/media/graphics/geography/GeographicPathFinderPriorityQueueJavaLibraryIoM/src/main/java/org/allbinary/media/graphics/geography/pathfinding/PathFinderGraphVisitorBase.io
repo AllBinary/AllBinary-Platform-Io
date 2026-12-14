@@ -42,7 +42,7 @@ PathFinderGraphVisitorBase__new_0 := method(
     return this
     0
 )
-PathFinderGraphVisitorBase__m_visit_3__pOOO := method(this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList,
+PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList := method(this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList,
     l_graph := 0; l_startPathFindingNodeList := 0; l_endPathFindingNodeList := 0
     l_graph = p_graph
     l_startPathFindingNodeList = p_startPathFindingNodeList
@@ -52,7 +52,7 @@ PathFinderGraphVisitorBase__m_visit_3__pOOO := method(this, p_graph, p_startPath
     return 0
     0
 )
-PathFinderGraphVisitorBase__m_fixPath_3__pOOO := method(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList,
+PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList := method(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList,
     l_startPathFindingNodeList := 0; l_endPathFindingNodeList := 0; l_pathList := 0
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
@@ -62,7 +62,7 @@ PathFinderGraphVisitorBase__m_fixPath_3__pOOO := method(this, p_startPathFinding
     return 0
     0
 )
-PathFinderGraphVisitorBase__m_isValid_1__pO := method(this, p_graphPath,
+PathFinderGraphVisitorBase__m_isValid_1__pO__xAny := method(this, p_graphPath,
     l_graphPath := 0
     l_graphPath = p_graphPath
     jthrow(RuntimeException__new_0())
@@ -70,7 +70,7 @@ PathFinderGraphVisitorBase__m_isValid_1__pO := method(this, p_graphPath,
     return 0
     0
 )
-PathFinderGraphVisitorBase__m_getInvalidReason_1__pO := method(this, p_graphPath,
+PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny := method(this, p_graphPath,
     l_graphPath := 0
     l_graphPath = p_graphPath
     jthrow(RuntimeException__new_0())

@@ -50,14 +50,14 @@ PreGameLockablePaintable__new_2 := method(p_paintableForm, p_lockedIndex,
     return this
     0
 )
-PreGameLockablePaintable__m_paint_4__pOIII := method(this, p_graphics, p_currentIndex, p_x, p_y,
+PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int := method(this, p_graphics, p_currentIndex, p_x, p_y,
     l_graphics := 0; l_currentIndex := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_currentIndex = p_currentIndex
     l_x = p_x
     l_y = p_y
     if(if((jm_isLocked_0(LockedUtil__s_getInstance_0()) != 0) and (if(jm_getSelectedIndex_0(jm_getPaintableForm_0(this)) >= jm_getLockedIndex_0(this), 1, 0) != 0), 1, 0) != 0,
-        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, ji(jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this)), ji(jm_getDy_0(jm_getPaintableForm_0(this)) + 34))
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, ji(jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this)), ji(jm_getDy_0(jm_getPaintableForm_0(this)) + 34))
         if(jexc != 0, return 0)
     )
     return 0

@@ -75,7 +75,7 @@ TrueTypeFontUtil__new_0 := method(
     return this
     0
 )
-TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO := method(this, p_gl, p_filename, p_cellSize, p_basicColor,
+TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor := method(this, p_gl, p_filename, p_cellSize, p_basicColor,
     l_gl := 0; l_filename := 0; l_cellSize := 0; l_basicColor := 0; l_canvasStrings := 0; l_openGLCapabilities := 0; l_FONT_ATLAS_1024 := 0; l_image := 0; l_FONT_ATLAS_512 := 0; l_e := 0; l_commonStrings := 0
     l_gl = p_gl
     l_filename = p_filename
@@ -93,7 +93,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO := method(this, p_gl, p_filename, p
                 if(jexc != 0, break)
                 jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings))
                 if(jexc != 0, break)
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                 if(jexc != 0, break)
             ,
                 if(jm_isTextureSizeValid_1__hI(l_openGLCapabilities, 512) != 0,
@@ -102,7 +102,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO := method(this, p_gl, p_filename, p
                     if(jexc != 0, break)
                     jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings))
                     if(jexc != 0, break)
-                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                     if(jexc != 0, break)
                 ,
                     l_FONT_ATLAS_512 = jr_str(jr_lit("jls_d12bda80f506ad82"))
@@ -110,7 +110,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO := method(this, p_gl, p_filename, p
                     if(jexc != 0, break)
                     jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings))
                     if(jexc != 0, break)
-                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                     if(jexc != 0, break)
                 )
             )
@@ -135,7 +135,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO := method(this, p_gl, p_filename, p
     0
 )
 TrueTypeFontUtil__m_saveFontAtlasAsFile_0 := method(this,
-    l_image := 0; l_imageLoader := 0; l_width := 0; l_height := 0; l_pixels := 0; l_imageData := 0; l_index := 0; jfirst_N81788 := 0; l_row := 0; jfirst_N81903 := 0
+    l_image := 0; l_imageLoader := 0; l_width := 0; l_height := 0; l_pixels := 0; l_imageData := 0; l_index := 0; jfirst_N81920 := 0; l_row := 0; jfirst_N82035 := 0
     l_image = jm_getFontBitmap_3__hNUU(this, 0, TrueTypeFontUtil__uget_cellSize(this), jgetf_WHITE(BasicColorFactory__s_getInstance_0()))
     if(jexc != 0, return 0)
     l_imageLoader = ImageLoader__new_0()
@@ -151,20 +151,20 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0 := method(this,
     l_imageData = ImageData__new_4(l_width, l_height, 32, PaletteData__new_3(16711680, 65280, 255))
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N81788 = 1
+    jfirst_N81920 = 1
     while(true,
-        if((jfirst_N81788 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N81788 = 0
+        if((jfirst_N81920 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N81920 = 0
         if((if(l_index < jr_alen(l_pixels), 1, 0) != 0) not, break)
         jr_aset(l_pixels, l_index, jr_and(jr_aget(l_pixels, l_index), 16777215))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     l_row = 0
-    jfirst_N81903 = 1
+    jfirst_N82035 = 1
     while(true,
-        if((jfirst_N81903 != 0) not, l_row = ji(l_row + 1))
-        jfirst_N81903 = 0
+        if((jfirst_N82035 != 0) not, l_row = ji(l_row + 1))
+        jfirst_N82035 = 0
         if((if(l_row < l_height, 1, 0) != 0) not, break)
         jm_setPixels_5__hIIIAI(l_imageData, 0, l_row, l_width, l_pixels, ji(jr_imul(l_row, l_width)))
         if(jexc != 0, break)
@@ -179,8 +179,8 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0 := method(this,
     return 0
     0
 )
-TrueTypeFontUtil__m_getFontBitmap_3__pSIO := method(this, p_filename, p_cellSize, p_basicColor,
-    l_filename := 0; l_cellSize := 0; l_basicColor := 0; l_cellsPerRow2 := 0; l_cellsPerRow3 := 0; l_cellsPerRow4 := 0; l_cellsPerRow5 := 0; l_cellsPerRow6 := 0; l_cellsPerRow7 := 0; l_image := 0; l_graphics := 0; l_biggestHeight := 0; l_bounds := 0; l_x := 0; l_y := 0; l_index := 0; jfirst_N82923 := 0
+TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor := method(this, p_filename, p_cellSize, p_basicColor,
+    l_filename := 0; l_cellSize := 0; l_basicColor := 0; l_cellsPerRow2 := 0; l_cellsPerRow3 := 0; l_cellsPerRow4 := 0; l_cellsPerRow5 := 0; l_cellsPerRow6 := 0; l_cellsPerRow7 := 0; l_image := 0; l_graphics := 0; l_biggestHeight := 0; l_bounds := 0; l_x := 0; l_y := 0; l_index := 0; jfirst_N83055 := 0
     l_filename = p_filename
     l_cellSize = p_cellSize
     l_basicColor = p_basicColor
@@ -202,10 +202,10 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO := method(this, p_filename, p_cellSize
     l_x = 0
     l_y = 0
     l_index = 0
-    jfirst_N82923 = 1
+    jfirst_N83055 = 1
     while(true,
-        if((jfirst_N82923 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N82923 = 0
+        if((jfirst_N83055 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N83055 = 0
         if((if(l_index < TrueTypeFontUtil__uget_size(this), 1, 0) != 0) not, break)
         jr_aset(TrueTypeFontUtil__uget_characterArray(this), 0, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(this), l_index))
         if(jexc != 0, break)
@@ -238,16 +238,16 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO := method(this, p_filename, p_cellSize
     0
 )
 TrueTypeFontUtil__m_getFontWidths_2__pSI := method(this, p_filename, p_fontSize,
-    l_filename := 0; l_fontSize := 0; l_commonStrings := 0; l_index := 0; jfirst_N84071 := 0; l_shortPatternIndex := 0; l_w := 0
+    l_filename := 0; l_fontSize := 0; l_commonStrings := 0; l_index := 0; jfirst_N84203 := 0; l_shortPatternIndex := 0; l_w := 0
     l_filename = p_filename
     l_fontSize = p_fontSize
     l_commonStrings = CommonStrings__s_getInstance_0()
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N84071 = 1
+    jfirst_N84203 = 1
     while(true,
-        if((jfirst_N84071 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N84071 = 0
+        if((jfirst_N84203 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N84203 = 0
         if((if(l_index < TrueTypeFontUtil__uget_size(this), 1, 0) != 0) not, break)
         jr_aset(TrueTypeFontUtil__uget_characterArray(this), 0, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(this), l_index))
         if(jexc != 0, break)

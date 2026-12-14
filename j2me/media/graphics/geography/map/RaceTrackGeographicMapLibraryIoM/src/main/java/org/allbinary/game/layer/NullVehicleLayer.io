@@ -221,7 +221,7 @@ NullVehicleLayer__m_getRotationAnimationInterface_0 := method(this,
     return 0
     0
 )
-NullVehicleLayer__m_setRotationAnimationInterface_1__pO := method(this, p_animationInterface,
+NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation := method(this, p_animationInterface,
     l_animationInterface := 0
     l_animationInterface = p_animationInterface
     jthrow(RuntimeException__new_0())
@@ -265,7 +265,7 @@ NullVehicleLayer__m_getGeographicMapCellHistoryArray_0 := method(this,
     return 0
     0
 )
-NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA := method(this, p_geographicMapCellHistory,
+NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA := method(this, p_geographicMapCellHistory,
     l_geographicMapCellHistory := 0
     l_geographicMapCellHistory = p_geographicMapCellHistory
     jthrow(RuntimeException__new_0())
@@ -273,13 +273,13 @@ NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA := method(this, p_geo
     return 0
     0
 )
-NullVehicleLayer__m_paint_1__pO := method(this, p_graphics,
+NullVehicleLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0
     0
 )
-NullVehicleLayer__m_paintThreed_1__pO := method(this, p_graphics,
+NullVehicleLayer__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

@@ -73,7 +73,7 @@ BasicGeographicMap__new_9 := method(p_id, p_name, p_cellTypeIdToGeographicMapCel
     return this
     0
 )
-BasicGeographicMap__m_getCellPosition_2__pIO := method(this, p_direction, p_oldGeographicMapCellPosition,
+BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition := method(this, p_direction, p_oldGeographicMapCellPosition,
     l_direction := 0; l_oldGeographicMapCellPosition := 0; jcont_N69613 := 0; jswitch_N69613 := 0
     l_direction = p_direction
     l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition
@@ -104,7 +104,7 @@ BasicGeographicMap__m_getCellPosition_2__pIO := method(this, p_direction, p_oldG
     return 0
     0
 )
-BasicGeographicMap__m_getCellPositionNoThrow_2__pIO := method(this, p_direction, p_oldGeographicMapCellPosition,
+BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition := method(this, p_direction, p_oldGeographicMapCellPosition,
     l_direction := 0; l_oldGeographicMapCellPosition := 0; jcont_N70084 := 0; jswitch_N70084 := 0
     l_direction = p_direction
     l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition
@@ -150,7 +150,7 @@ BasicGeographicMap__m_getCellPositionNoThrow_2__pIO := method(this, p_direction,
     return 0
     0
 )
-BasicGeographicMap__m_isOfFourDirections_2__pOO := method(this, p_oldGeographicMapCellPosition, p_newGeographicMapCellPosition,
+BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition := method(this, p_oldGeographicMapCellPosition, p_newGeographicMapCellPosition,
     l_oldGeographicMapCellPosition := 0; l_newGeographicMapCellPosition := 0; l_index := 0; jfirst_N70866 := 0
     l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition
     l_newGeographicMapCellPosition = p_newGeographicMapCellPosition
@@ -160,7 +160,7 @@ BasicGeographicMap__m_isOfFourDirections_2__pOO := method(this, p_oldGeographicM
         if((jfirst_N70866 != 0) not, l_index = ji(l_index + 1))
         jfirst_N70866 = 0
         if((if(l_index < 4, 1, 0) != 0) not, break)
-        if(if(l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO(this, l_index, l_oldGeographicMapCellPosition), 1, 0) != 0, return 1)
+        if(if(l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition), 1, 0) != 0, return 1)
     )
     if(jexc != 0, return 0)
     return 0
@@ -208,7 +208,7 @@ BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII := method(this, p_x, p_y
     return 0
     0
 )
-BasicGeographicMap__m_isOnMap_1__pO := method(this, p_geographicMapCellPosition,
+BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition := method(this, p_geographicMapCellPosition,
     l_geographicMapCellPosition := 0; l_allBinaryTiledLayer := 0; l_i_column := 0; l_i_row := 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_allBinaryTiledLayer = jm_getAllBinaryTiledLayer_0(this)
@@ -225,7 +225,7 @@ BasicGeographicMap__m_isOnMap_1__pO := method(this, p_geographicMapCellPosition,
     return 0
     0
 )
-BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO := method(this, p_x, p_y, p_x2, p_y2, p_geographicMapCellPositionList,
+BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList := method(this, p_x, p_y, p_x2, p_y2, p_geographicMapCellPositionList,
     l_x := 0; l_y := 0; l_x2 := 0; l_y2 := 0; l_geographicMapCellPositionList := 0; l_allBinaryTiledLayer := 0; l_i_columnMin := 0; l_i_rowMin := 0; l_i_columnMax := 0; l_i_rowMax := 0; l_columnIndex := 0; jfirst_N72639 := 0; l_rowIndex := 0; jfirst_N72647 := 0
     l_x = p_x
     l_y = p_y
@@ -268,7 +268,7 @@ BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO := method(this, p_x, p_
     return 0
     0
 )
-BasicGeographicMap__m_getCellPositionsAt_3__pOAA := method(this, p_layer, p_currentCellPositionArray, p_cellPositionArray,
+BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA := method(this, p_layer, p_currentCellPositionArray, p_cellPositionArray,
     l_layer := 0; l_currentCellPositionArray := 0; l_cellPositionArray := 0; l_hasChanged := 0; l_size := 0; l_size2 := 0; l_xPortion := 0; l_yPortion := 0; l_index := 0; jfirst_N73361 := 0; l_index2 := 0; jfirst_N73369 := 0; l_x := 0; l_y := 0
     l_layer = p_layer
     l_currentCellPositionArray = p_currentCellPositionArray
@@ -312,7 +312,7 @@ BasicGeographicMap__m_getCellTypeAtXY_2__pII := method(this, p_x, p_y,
     l_y = p_y
     l_cellPosition = jm_getCellPositionAtXY_2__hII(this, l_x, l_y)
     if(jexc != 0, return 0)
-    return jm_getCellTypeAt_1__hO(this, l_cellPosition)
+    return jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
     return 0
     0
 )
@@ -359,10 +359,10 @@ BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI := method(this, p_cell
     return 0
     0
 )
-BasicGeographicMap__m_getCellTypeAt_1__pO := method(this, p_cellPosition,
+BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition := method(this, p_cellPosition,
     l_cellPosition := 0
     l_cellPosition = p_cellPosition
-    return SimpleGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition)
+    return SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
     return 0
     0
 )

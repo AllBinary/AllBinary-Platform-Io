@@ -62,10 +62,10 @@ RTSGameLayerPositionFinder__new_0 := method(
     return this
     0
 )
-RTSGameLayerPositionFinder__m_getLayerInterface_1__pO := method(this, p_geographicMapCellPosition,
+RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition := method(this, p_geographicMapCellPosition,
     l_geographicMapCellPosition := 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+    return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
     return 0
     0
 )

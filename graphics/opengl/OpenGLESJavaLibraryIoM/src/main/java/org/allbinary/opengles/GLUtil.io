@@ -83,7 +83,7 @@ GLUtil__m_makeFloatBuffer3_3__pDDD := method(this, p_p_a, p_p_b, p_p_c,
     if(jexc != 0, return 0)
     jm_put_1__hD(l_buffer, l_p_c)
     if(jexc != 0, return 0)
-    jm_position_2__hOI(this, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
     if(jexc != 0, return 0)
     return l_buffer
     return 0
@@ -109,13 +109,13 @@ GLUtil__m_makeFloatBuffer4_4__pDDDD := method(this, p_p_a, p_p_b, p_p_c, p_p_d,
     if(jexc != 0, return 0)
     jm_put_1__hD(l_buffer, l_p_d)
     if(jexc != 0, return 0)
-    jm_position_2__hOI(this, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
     if(jexc != 0, return 0)
     return l_buffer
     return 0
     0
 )
-GLUtil__m_makeFloatBuffer_1__pO := method(this, p_byteBuffer,
+GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer := method(this, p_byteBuffer,
     l_byteBuffer := 0; l_b := 0; l_buffer := 0; l_unsigned := 0; l_v := 0
     l_byteBuffer = p_byteBuffer
     l_b = ByteBuffer__s_allocateDirect_1__hU(ji(jr_imul(jm_limit_0(l_byteBuffer), GLUtil__uget_BYTES_PER_FLOAT(this))))
@@ -134,13 +134,13 @@ GLUtil__m_makeFloatBuffer_1__pO := method(this, p_byteBuffer,
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
-    jm_position_2__hOI(this, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
     if(jexc != 0, return 0)
     return l_buffer
     return 0
     0
 )
-GLUtil__m_position_2__pOI := method(this, p_buffer, p_newPosition,
+GLUtil__m_position_2__pOI__xBuffer_int := method(this, p_buffer, p_newPosition,
     l_buffer := 0; l_newPosition := 0
     l_buffer = p_buffer
     l_newPosition = p_newPosition
@@ -148,7 +148,7 @@ GLUtil__m_position_2__pOI := method(this, p_buffer, p_newPosition,
     return 0
     0
 )
-GLUtil__m_rotateUVs_4__pADDD := method(this, p_uvs, p_angleDegrees, p_pivotU, p_pivotV,
+GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float := method(this, p_uvs, p_angleDegrees, p_pivotU, p_pivotV,
     l_uvs := 0; l_angleDegrees := 0; l_pivotU := 0; l_pivotV := 0; l_angleRad := 0; l_cosA := 0; l_sinA := 0; l_i := 0; jfirst_N67646 := 0; l_u := 0; l_v := 0; l_du := 0; l_dv := 0; l_ru := 0; l_rv := 0
     l_uvs = p_uvs
     l_angleDegrees = p_angleDegrees

@@ -47,7 +47,7 @@ OpenGLGLU__s_getInstance_0 := method(
     return 0
     0
 )
-OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD := method(this, p_gl, p_eyeX, p_eyeY, p_eyeZ, p_centerX, p_centerY, p_centerZ, p_upX, p_upY, p_upZ,
+OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float := method(this, p_gl, p_eyeX, p_eyeY, p_eyeZ, p_centerX, p_centerY, p_centerZ, p_upX, p_upY, p_upZ,
     l_gl := 0; l_eyeX := 0; l_eyeY := 0; l_eyeZ := 0; l_centerX := 0; l_centerY := 0; l_centerZ := 0; l_upX := 0; l_upY := 0; l_upZ := 0
     l_gl = p_gl
     l_eyeX = p_eyeX
@@ -64,7 +64,7 @@ OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD := method(this, p_gl, p_eyeX, p_eyeY, p_e
     return 0
     0
 )
-OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI := method(this, p_gl, p_objX, p_objY, p_objZ, p_model, p_modelOffset, p_project, p_projectOffset, p_view, p_viewOffset, p_win, p_winOffset,
+OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int := method(this, p_gl, p_objX, p_objY, p_objZ, p_model, p_modelOffset, p_project, p_projectOffset, p_view, p_viewOffset, p_win, p_winOffset,
     l_gl := 0; l_objX := 0; l_objY := 0; l_objZ := 0; l_model := 0; l_modelOffset := 0; l_project := 0; l_projectOffset := 0; l_view := 0; l_viewOffset := 0; l_win := 0; l_winOffset := 0
     l_gl = p_gl
     l_objX = p_objX
@@ -83,7 +83,7 @@ OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI := method(this, p_gl, p_objX, p_objY, 
     return 0
     0
 )
-OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI := method(this, p_gl, p_winX, p_winY, p_winZ, p_model, p_modelOffset, p_project, p_projectOffset, p_view, p_viewOffset, p_obj, p_objOffset,
+OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int := method(this, p_gl, p_winX, p_winY, p_winZ, p_model, p_modelOffset, p_project, p_projectOffset, p_view, p_viewOffset, p_obj, p_objOffset,
     l_gl := 0; l_winX := 0; l_winY := 0; l_winZ := 0; l_model := 0; l_modelOffset := 0; l_project := 0; l_projectOffset := 0; l_view := 0; l_viewOffset := 0; l_obj := 0; l_objOffset := 0
     l_gl = p_gl
     l_winX = p_winX
@@ -102,7 +102,7 @@ OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI := method(this, p_gl, p_winX, p_winY
     return 0
     0
 )
-OpenGLGLU__m_glFrustumf_7__pODDDDDD := method(this, p_gl, p_lt, p_rt, p_btm, p_top, p_zNear, p_zFar,
+OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float := method(this, p_gl, p_lt, p_rt, p_btm, p_top, p_zNear, p_zFar,
     l_gl := 0; l_lt := 0; l_rt := 0; l_btm := 0; l_top := 0; l_zNear := 0; l_zFar := 0
     l_gl = p_gl
     l_lt = p_lt

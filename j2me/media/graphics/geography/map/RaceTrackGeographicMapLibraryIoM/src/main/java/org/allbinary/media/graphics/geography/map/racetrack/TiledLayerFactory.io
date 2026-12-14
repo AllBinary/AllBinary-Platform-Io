@@ -42,7 +42,7 @@ TiledLayerFactory__new_0 := method(
     return this
     0
 )
-TiledLayerFactory__m_getInstance_1__pO := method(this, p_raceTrackData,
+TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData := method(this, p_raceTrackData,
     l_raceTrackData := 0; l_mapArray := 0
     l_raceTrackData = p_raceTrackData
     l_mapArray = jm_getMapArray_0(l_raceTrackData)
@@ -51,7 +51,7 @@ TiledLayerFactory__m_getInstance_1__pO := method(this, p_raceTrackData,
     return 0
     0
 )
-TiledLayerFactory__m_getMiniInstance_1__pO := method(this, p_raceTrackData,
+TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData := method(this, p_raceTrackData,
     l_raceTrackData := 0; l_mapArray := 0
     l_raceTrackData = p_raceTrackData
     l_mapArray = jm_getMapArray_0(l_raceTrackData)

@@ -63,7 +63,7 @@ GeographicMapCellPositionArea__new_1 := method(p_layerInterface,
     return this
     0
 )
-GeographicMapCellPositionArea__m_update_1__pO := method(this, p_geographicMapInterface,
+GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap := method(this, p_geographicMapInterface,
     l_geographicMapInterface := 0
     l_geographicMapInterface = p_geographicMapInterface
     GeographicMapCellPositionArea__uset_occupyingGeographicMapCellPositionList(this, jm_getAllXY_5__hOOIIO(GeographicMapCellPositionArea__uget_layerCoveringCellPositionsUtil(this), l_geographicMapInterface, GeographicMapCellPositionArea__uget_layerInterface(this), jm_getXP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), jm_getYP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), GeographicMapCellPositionArea__uget_reusableOccupyingGeographicMapCellPositionList(this)))

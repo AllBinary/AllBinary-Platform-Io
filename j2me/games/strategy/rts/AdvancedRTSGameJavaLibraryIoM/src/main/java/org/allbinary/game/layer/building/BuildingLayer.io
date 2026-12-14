@@ -63,9 +63,9 @@ BuildingLayer__init_17 := method(this, p_remoteInfo, p_buildingPropertiesFactory
     AdvancedRTSGameLayer__init_18(this, l_remoteInfo, NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER(), l_advancedRTSProperties, l_groupInterface, l_rootName, l_name, l_healthInterface, l_rtsFormInput, l_animationInterfaceFactoryInterface, l_emptyAnimationInterfaceFactoryInterface, l_baseAnimationInterfaceFactoryInterface, l_buildAnimationInterfaceFactoryInterface, l_verticleBuildAnimationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y, TileLayerPositionIntoViewPosition__new_0())
     if(jexc != 0, return 0)
     BuildingLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableRTSBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableRTSBehavior(this, CollidableRTSBehavior__new_1(1))
     if(jexc != 0, return 0)
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, SelectSound__s_getInstance_0()))
+    jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, SelectSound__s_getInstance_0()))
     if(jexc != 0, return 0)
     BuildingLayer__uset_damageFloaters(this, jm_getDamageFloaters_1__hO(l_buildingPropertiesFactory, this))
     if(jexc != 0, return 0)
@@ -99,7 +99,7 @@ BuildingLayer__new_17 := method(p_remoteInfo, p_buildingPropertiesFactory, p_adv
     return this
     0
 )
-BuildingLayer__m_initVisibility_1__pO := method(this, p_rtsPlayerLayerInterface,
+BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface := method(this, p_rtsPlayerLayerInterface,
     l_rtsPlayerLayerInterface := 0; l_advancedRTSPlayerLayerInterface := 0
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_advancedRTSPlayerLayerInterface = l_rtsPlayerLayerInterface
@@ -110,22 +110,22 @@ BuildingLayer__m_initVisibility_1__pO := method(this, p_rtsPlayerLayerInterface,
     ,
         BuildingLayer__uset_local(this, 0)
     )
-    AdvancedRTSGameLayer__m_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+    AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-BuildingLayer__m_construct_1__pO := method(this, p_rtsPlayerLayerInterface,
+BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface := method(this, p_rtsPlayerLayerInterface,
     l_rtsPlayerLayerInterface := 0
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
-    AdvancedRTSGameLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface)
+    AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if(jexc != 0, return 0)
     jm_addListenerInterface_1__hO(TrackingEventHandler__s_getInstance_0(), this)
     if(jexc != 0, return 0)
     return 0
     0
 )
-BuildingLayer__m_onMovement_1__pO := method(this, p_trackingEvent,
+BuildingLayer__m_onMovement_1__pO__xTrackingEvent := method(this, p_trackingEvent,
     l_trackingEvent := 0; l_layerInterface := 0; l_e := 0
     l_trackingEvent = p_trackingEvent
     while(true,
@@ -147,7 +147,7 @@ BuildingLayer__m_onMovement_1__pO := method(this, p_trackingEvent,
     return 0
     0
 )
-BuildingLayer__m_processBuiltTick_1__pO := method(this, p_allBinaryLayerManager,
+BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0; l_currentFrame := 0; l_size := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     if(jm_isDamaged_0(jm_getHealthInterface_0(this)) != 0,
@@ -184,7 +184,7 @@ BuildingLayer__m_processBuiltTick_1__pO := method(this, p_allBinaryLayerManager,
             if(jexc != 0, return 0)
         )
     ,
-        AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this, l_allBinaryLayerManager)
+        AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         if(jexc != 0, return 0)
     )
     jm_nextFrame_0(BuildingLayer__uget_indexedButShouldBeRotationAnimationInterface(this))
@@ -284,7 +284,7 @@ BuildingLayer__m_setEfficiency_1__pI := method(this, p_efficiency,
     0
 )
 BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 := method(this,
-    l_occupyList := 0; l_surroundList := 0; l_NO_DIRECTION := 0; l_geographicMapDirectionUtil := 0; l_pathsList := 0; l_occupyGeographicMapCellPosition := 0; l_surroundGeographicMapCellPosition := 0; l_list := 0; l_index2 := 0; jfirst_N90315 := 0; l_index := 0; jfirst_N90408 := 0
+    l_occupyList := 0; l_surroundList := 0; l_NO_DIRECTION := 0; l_geographicMapDirectionUtil := 0; l_pathsList := 0; l_occupyGeographicMapCellPosition := 0; l_surroundGeographicMapCellPosition := 0; l_list := 0; l_index2 := 0; jfirst_N91561 := 0; l_index := 0; jfirst_N91654 := 0
     l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this))
     if(jexc != 0, return 0)
     l_surroundList = jm_getSurroundingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this))
@@ -298,44 +298,44 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 := method(this,
     l_surroundGeographicMapCellPosition = 0
     l_list = 0
     l_index2 = ji(jm_size_0(l_occupyList) - 1)
-    jfirst_N90315 = 1
+    jfirst_N91561 = 1
     while(true,
-        if((jfirst_N90315 != 0) not, l_index2 = ji(l_index2 - 1))
-        jfirst_N90315 = 0
+        if((jfirst_N91561 != 0) not, l_index2 = ji(l_index2 - 1))
+        jfirst_N91561 = 0
         if((if(l_index2 >= 0, 1, 0) != 0) not, break)
         l_pathsList = BasicArrayListD__new_0()
         if(jexc != 0, break)
         l_occupyGeographicMapCellPosition = jm_get_1__hI(l_occupyList, l_index2)
         if(jexc != 0, break)
         l_index = ji(jm_size_0(l_surroundList) - 1)
-        jfirst_N90408 = 1
+        jfirst_N91654 = 1
         while(true,
-            if((jfirst_N90408 != 0) not, l_index = ji(l_index - 1))
-            jfirst_N90408 = 0
+            if((jfirst_N91654 != 0) not, l_index = ji(l_index - 1))
+            jfirst_N91654 = 0
             if((if(l_index >= 0, 1, 0) != 0) not, break)
             l_surroundGeographicMapCellPosition = jm_get_1__hI(l_surroundList, l_index)
             if(jexc != 0, break)
-            if(if(jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) != l_NO_DIRECTION, 1, 0) != 0,
+            if(if(jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) != l_NO_DIRECTION, 1, 0) != 0,
                 l_list = BasicArrayListS__new_1(1)
                 if(jexc != 0, break)
-                jm_add_1__hO(l_list, l_surroundGeographicMapCellPosition)
+                jm_add_1__hO__xGeographicMapCellPosition(l_list, l_surroundGeographicMapCellPosition)
                 if(jexc != 0, break)
-                jm_add_1__hO(l_pathsList, l_list)
+                jm_add_1__hO__xBasicArrayList(l_pathsList, l_list)
                 if(jexc != 0, break)
             )
         )
         if(jexc != 0, break)
-        jm_put_2__hOO(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList)
+        jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     return 0
     0
 )
-BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO := method(this, p_geographicMapCellPosition,
+BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition := method(this, p_geographicMapCellPosition,
     l_geographicMapCellPosition := 0; l_pathsList := 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    l_pathsList = jm_get_1__hO(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition)
+    l_pathsList = jm_get_1__hO__xGeographicMapCellPosition(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition)
     if(jexc != 0, return 0)
     return l_pathsList
     return 0
@@ -351,15 +351,15 @@ BuildingLayer__m_shouldHandleStartSameAsEnd_0 := method(this,
     return 0
     0
 )
-BuildingLayer__m_paint_1__pO := method(this, p_graphics,
+BuildingLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     if(jm_isVisible_0(this) != 0,
-        AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
         if(jexc != 0, return 0)
-        jm_paint_1__hO(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics)
         if(jexc != 0, return 0)
-        jm_paint_1__hO(BuildingLayer__uget_healthBar(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingLayer__uget_healthBar(this), l_graphics)
         if(jexc != 0, return 0)
     )
     return 0
@@ -392,11 +392,11 @@ BuildingLayer__m_addVisibility_0 := method(this,
     l_geographicMapCellPositionArea = BuildingLayer__uget_geographicMapCellPositionAreaBase(this)
     l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
     if(jexc != 0, return 0)
-    jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
+    jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
     if(jexc != 0, return 0)
     l_surroundList = jm_getSurroundingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
     if(jexc != 0, return 0)
-    jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
+    jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
     if(jexc != 0, return 0)
     return 0
     0
@@ -405,11 +405,11 @@ BuildingLayer__m_removeVisibility_0 := method(this,
     l_occupyList := 0; l_surroundList := 0
     l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this))
     if(jexc != 0, return 0)
-    jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
+    jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
     if(jexc != 0, return 0)
     l_surroundList = jm_getSurroundingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this))
     if(jexc != 0, return 0)
-    jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
+    jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
     if(jexc != 0, return 0)
     return 0
     0

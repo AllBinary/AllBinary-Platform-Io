@@ -50,14 +50,14 @@ FixedPoint__s_getInstance_0 := method(
     return 0
     0
 )
-FixedPoint__m_toFixed_1__pD := method(this, p_val,
+FixedPoint__m_toFixed_1__pD__xdouble := method(this, p_val,
     l_val := 0
     l_val = p_val
     return jr_d2i(l_val * 65536.0)
     return 0
     0
 )
-FixedPoint__m_toFixed_1__pD := method(this, p_val,
+FixedPoint__m_toFixed_1__pD__xfloat := method(this, p_val,
     l_val := 0
     l_val = p_val
     return jr_d2i(jr_f32(l_val * 65536.0))

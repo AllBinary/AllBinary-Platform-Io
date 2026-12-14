@@ -45,7 +45,7 @@ PathFindingNodeCostInfoFactory__new_1 := method(p_max,
     return this
     0
 )
-PathFindingNodeCostInfoFactory__m_create_5__pOOOLL := method(this, p_geographicMapInterface, p_goingToGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd,
+PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long := method(this, p_geographicMapInterface, p_goingToGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd,
     l_geographicMapInterface := 0; l_goingToGeographicMapCellPosition := 0; l_geographicMapCellPosition := 0; l_costFromStart := 0; l_costToEnd := 0
     l_geographicMapInterface = p_geographicMapInterface
     l_goingToGeographicMapCellPosition = p_goingToGeographicMapCellPosition
@@ -55,14 +55,14 @@ PathFindingNodeCostInfoFactory__m_create_5__pOOOLL := method(this, p_geographicM
     return 0
     0
 )
-PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO := method(this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition,
+PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition := method(this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition,
     l_geographicMapInterface := 0; l_comingFromGeographicMapCellPosition := 0; l_geographicMapCellPosition := 0; l_geographicMapCellType := 0; l_geographicMapCellType2 := 0; l_raceTrackGeographicMapCellType := 0; l_raceTrackGeographicMapCellType2 := 0
     l_geographicMapInterface = p_geographicMapInterface
     l_comingFromGeographicMapCellPosition = p_comingFromGeographicMapCellPosition
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    l_geographicMapCellType = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_comingFromGeographicMapCellPosition)
+    l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_comingFromGeographicMapCellPosition)
     if(jexc != 0, return 0)
-    l_geographicMapCellType2 = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_geographicMapCellPosition)
+    l_geographicMapCellType2 = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_geographicMapCellPosition)
     if(jexc != 0, return 0)
     l_raceTrackGeographicMapCellType = l_geographicMapCellType
     l_raceTrackGeographicMapCellType2 = l_geographicMapCellType2

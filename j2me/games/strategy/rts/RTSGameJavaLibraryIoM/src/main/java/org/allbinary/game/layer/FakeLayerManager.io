@@ -54,7 +54,7 @@ FakeLayerManager__m_getGeographicMapInterface_0 := method(this,
     return 0
     0
 )
-FakeLayerManager__m_setGeographicMapInterface_1__pA := method(this, p_geographicMapInterfaceArray,
+FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA := method(this, p_geographicMapInterfaceArray,
     l_geographicMapInterfaceArray := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     FakeLayerManager__uset_geographicMapInterfaceArray(this, l_geographicMapInterfaceArray)

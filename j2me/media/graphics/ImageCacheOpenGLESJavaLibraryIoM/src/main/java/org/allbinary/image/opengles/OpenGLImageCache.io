@@ -56,27 +56,27 @@ OpenGLImageCache__new_0 := method(
     return this
     0
 )
-OpenGLImageCache__m_addListener_1__pO := method(this, p_renderer,
+OpenGLImageCache__m_addListener_1__pO__xAny := method(this, p_renderer,
     l_renderer := 0
     l_renderer = p_renderer
     OpenGLImageCache__uset_renderer(this, l_renderer)
     return 0
     0
 )
-OpenGLImageCache__m_update_1__pO := method(this, p_gl,
-    l_gl := 0; l_index := 0; jfirst_N77471 := 0; l_openGLESImage := 0
+OpenGLImageCache__m_update_1__pO__xGL10 := method(this, p_gl,
+    l_gl := 0; l_index := 0; jfirst_N77576 := 0; l_openGLESImage := 0
     l_gl = p_gl
     OpenGLImageCache__uset_gl(this, l_gl)
     l_index = ji(jm_size_0(OpenGLImageCache__uget_list(this)) - 1)
-    jfirst_N77471 = 1
+    jfirst_N77576 = 1
     while(true,
-        if((jfirst_N77471 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N77471 = 0
+        if((jfirst_N77576 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N77576 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         l_openGLESImage = (jr_aget(jgetf_objectArray(OpenGLImageCache__uget_list(this)), l_index))
         if(jexc != 0, break)
         if(if(l_openGLESImage != OpenGLESImage__sget_NULL_OPENGL_IMAGE(), 1, 0) != 0,
-            jm_set_1__hO(l_openGLESImage, l_gl)
+            jm_set_1__hO__xGL10(l_openGLESImage, l_gl)
             if(jexc != 0, break)
         )
     )
@@ -98,26 +98,26 @@ OpenGLImageCache__m_createImage_3__pSII := method(this, p_caller, p_width, p_hei
     l_height = l_textureSize
     l_image2 = jm_get_3__hSII(OpenGLImageCache__uget_imageCache(this), l_caller, l_width, l_height)
     if(jexc != 0, return 0)
-    l_image = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2)
+    l_image = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2)
     if(jexc != 0, return 0)
     if(if(l_image != NullImage__sget_NULL_IMAGE(), 1, 0) != 0,
-        jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
         if(jexc != 0, return 0)
     )
     return l_image
     return 0
     0
 )
-OpenGLImageCache__m_createImageFromInputStream_2__pOO := method(this, p_key, p_inputStream,
+OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream := method(this, p_key, p_inputStream,
     l_key := 0; l_inputStream := 0; l_cachedImage := 0; l_image := 0
     l_key = p_key
     l_inputStream = p_inputStream
-    l_cachedImage = jm_getWithKey_1__hO(OpenGLImageCache__uget_imageCache(this), l_key)
+    l_cachedImage = jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key)
     if(jexc != 0, return 0)
-    l_image = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage)
+    l_image = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage)
     if(jexc != 0, return 0)
     if(if(l_image != NullImage__sget_NULL_IMAGE(), 1, 0) != 0,
-        jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
         if(jexc != 0, return 0)
     )
     return l_image
@@ -129,17 +129,17 @@ OpenGLImageCache__m_getGlP_0 := method(this,
     return 0
     0
 )
-OpenGLImageCache__m_init_1__pO := method(this, p_image,
+OpenGLImageCache__m_init_1__pO__xImage := method(this, p_image,
     l_image := 0; l_e := 0
     l_image = p_image
     while(true,
-        if(jm_contains_1__hO(OpenGLImageCache__uget_list(this), l_image) != 0,
+        if(jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image) != 0,
             jthrow(RuntimeException__new_0())
             if(jexc != 0, break)
         )
-        jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
         if(jexc != 0, break)
-        jm_add_1__hO(OpenGLImageCache__uget_renderer(this), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_renderer(this), l_image)
         if(jexc != 0, break)
         break
     )

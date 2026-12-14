@@ -93,7 +93,7 @@ BasicTopViewGeographicMapCellType__new_3 := method(p_name, p_types, p_cost,
     return this
     0
 )
-BasicTopViewGeographicMapCellType__m_isType_1__pO := method(this, p_type,
+BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType := method(this, p_type,
     l_type := 0
     l_type = p_type
     return jm_hasType_1__hI(this, jm_getType_0(l_type))

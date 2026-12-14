@@ -120,7 +120,7 @@ OpenGLCapabilities__m_requireInitialization_0 := method(this,
     return 0
     0
 )
-OpenGLCapabilities__m_initCapabilities_1__pO := method(this, p_gl,
+OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 := method(this, p_gl,
     l_gl := 0; l_METHOD_NAME := 0; l_features := 0; l_openGLFeatureFactory := 0; l_openGLImageSpecificFactory := 0; l_stringBuffer := 0; l_GL_SHADING_LANGUAGE_VERSION := 0; l_startIndex := 0; l_e := 0; l_commonStrings := 0; l_stringUtil := 0; l_maxTextureSizeArray := 0
     l_gl = p_gl
     l_METHOD_NAME = jr_str(jr_lit("jls_bbe89c68f33dede6"))
@@ -224,7 +224,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO := method(this, p_gl,
         if(jexc != 0, break)
         if(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)) != 0,
             if(OpenGLCapabilities__uget_vertexBufferObjectSupport(this) != 0,
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
+                jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
                 if(jexc != 0, break)
             ,
                 jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_da8ac71ae325840a")))
@@ -235,7 +235,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO := method(this, p_gl,
                 if(jexc != 0, break)
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
                 if(jexc != 0, break)
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+                jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
                 if(jexc != 0, break)
             )
         ,
@@ -245,7 +245,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO := method(this, p_gl,
             if(jexc != 0, break)
             PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
             if(jexc != 0, break)
-            jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+            jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
             if(jexc != 0, break)
         )
         l_maxTextureSizeArray = jr_newArray(1)
@@ -269,7 +269,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO := method(this, p_gl,
     return 0
     0
 )
-OpenGLCapabilities__m_isExtension_1__pO := method(this, p_gameFeature,
+OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature := method(this, p_gameFeature,
     l_gameFeature := 0; l_index := 0
     l_gameFeature = p_gameFeature
     l_index = jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), jm_getName_0(l_gameFeature))
@@ -354,7 +354,7 @@ OpenGLCapabilities__m_isTextureSizeValid_1__pI := method(this, p_widthAndHeight,
     0
 )
 OpenGLCapabilities__m_toString_0 := method(this,
-    l_commonSeps := 0; l_stringBuffer := 0; l_tokenizer := 0; l_list := 0; l_size := 0; l_index := 0; jfirst_N79144 := 0; l_e := 0; l_commonStrings := 0
+    l_commonSeps := 0; l_stringBuffer := 0; l_tokenizer := 0; l_list := 0; l_size := 0; l_index := 0; jfirst_N80327 := 0; l_e := 0; l_commonStrings := 0
     l_commonSeps = CommonSeps__s_getInstance_0()
     if(jexc != 0, return 0)
     l_stringBuffer = StringMaker__new_0()
@@ -400,15 +400,15 @@ OpenGLCapabilities__m_toString_0 := method(this,
     while(true,
         l_tokenizer = Tokenizer__new_1(jgetf_SPACE(l_commonSeps))
         if(jexc != 0, break)
-        l_list = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
+        l_list = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
         if(jexc != 0, break)
         l_size = jm_size_0(l_list)
         if(jexc != 0, break)
         l_index = 0
-        jfirst_N79144 = 1
+        jfirst_N80327 = 1
         while(true,
-            if((jfirst_N79144 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N79144 = 0
+            if((jfirst_N80327 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N80327 = 0
             if((if(l_index < l_size, 1, 0) != 0) not, break)
             jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
             if(jexc != 0, break)

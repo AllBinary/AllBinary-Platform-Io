@@ -68,7 +68,7 @@ AdvancedRTSLayerFormFactory__new_2 := method(p_label, p_itemArrayFactoryInterfac
     return this
     0
 )
-AdvancedRTSLayerFormFactory__m_getInstance_1__pO := method(this, p_rtsLayer,
+AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer := method(this, p_rtsLayer,
     l_rtsLayer := 0
     l_rtsLayer = p_rtsLayer
     return AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this)

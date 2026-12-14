@@ -45,7 +45,7 @@ GeographicMapTopViewLayerBehavior__new_1 := method(p_maxGravityActionIndex,
     return this
     0
 )
-GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y,
+GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y,
     l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_velocityProperties := 0; l_layer := 0; l_x := 0; l_y := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
@@ -57,7 +57,7 @@ GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlock
     return 0
     0
 )
-GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer,
+GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer,
     l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_geographicMapCellPosition := 0; l_velocityProperties := 0; l_layer := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
@@ -68,7 +68,7 @@ GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlock
     return 0
     0
 )
-GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPositionList, p_velocityProperties, p_layer,
+GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPositionList, p_velocityProperties, p_layer,
     l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_geographicMapCellPositionList := 0; l_velocityProperties := 0; l_layer := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
@@ -79,7 +79,7 @@ GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSo
     return 0
     0
 )
-GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO := method(this, p_velocityProperties, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition,
+GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition := method(this, p_velocityProperties, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition,
     l_velocityProperties := 0; l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_geographicMapCellPosition := 0
     l_velocityProperties = p_velocityProperties
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
@@ -88,7 +88,7 @@ GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO := method(this, p_velocity
     return 0
     0
 )
-GeographicMapTopViewLayerBehavior__m_left_4__pAAOO := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer,
+GeographicMapTopViewLayerBehavior__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer,
     l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_velocityProperties := 0; l_layer := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
@@ -97,7 +97,7 @@ GeographicMapTopViewLayerBehavior__m_left_4__pAAOO := method(this, p_geographicM
     return 0
     0
 )
-GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y,
+GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y,
     l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_velocityProperties := 0; l_layer := 0; l_x := 0; l_y := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
@@ -109,7 +109,7 @@ GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII := method(this, p_geographi
     return 0
     0
 )
-GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer, p_x, p_y,
+GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer, p_x, p_y,
     l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_geographicMapCellPosition := 0; l_velocityProperties := 0; l_layer := 0; l_x := 0; l_y := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
@@ -121,7 +121,7 @@ GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII := method(this, p_g
     return 0
     0
 )
-GeographicMapTopViewLayerBehavior__m_right_4__pAAOO := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer,
+GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer,
     l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_velocityProperties := 0; l_layer := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
@@ -130,17 +130,17 @@ GeographicMapTopViewLayerBehavior__m_right_4__pAAOO := method(this, p_geographic
     return 0
     0
 )
-GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray,
-    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_size := 0; l_basicTopViewGeographicMapCellTypeFactory := 0; l_index := 0; jfirst_N72557 := 0
+GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray,
+    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_size := 0; l_basicTopViewGeographicMapCellTypeFactory := 0; l_index := 0; jfirst_N72572 := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
     l_size = jr_alen(l_geographicMapInterfaceArray)
     l_basicTopViewGeographicMapCellTypeFactory = 0
     l_index = 0
-    jfirst_N72557 = 1
+    jfirst_N72572 = 1
     while(true,
-        if((jfirst_N72557 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N72557 = 0
+        if((jfirst_N72572 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N72572 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
         if(jexc != 0, break)
@@ -151,17 +151,17 @@ GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA := method(this, p_geog
     return 0
     0
 )
-GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray,
-    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_size := 0; l_basicTopViewGeographicMapCellTypeFactory := 0; l_index := 0; jfirst_N72922 := 0
+GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA := method(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray,
+    l_geographicMapInterfaceArray := 0; l_geographicMapCellTypeArray := 0; l_size := 0; l_basicTopViewGeographicMapCellTypeFactory := 0; l_index := 0; jfirst_N72937 := 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
     l_size = jr_alen(l_geographicMapInterfaceArray)
     l_basicTopViewGeographicMapCellTypeFactory = 0
     l_index = 0
-    jfirst_N72922 = 1
+    jfirst_N72937 = 1
     while(true,
-        if((jfirst_N72922 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N72922 = 0
+        if((jfirst_N72937 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N72937 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
         if(jexc != 0, break)

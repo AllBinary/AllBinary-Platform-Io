@@ -90,7 +90,7 @@ HumanRTSPlayerGameInput__new_8 := method(p_gameCanvas, p_inputList, p_playerInpu
     return this
     0
 )
-HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO := method(this, p_allBinaryGameLayerManager,
+HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager := method(this, p_allBinaryGameLayerManager,
     l_allBinaryGameLayerManager := 0; l_geographicMapCompositeInterface := 0; l_geographicMapInterface := 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     l_geographicMapCompositeInterface = l_allBinaryGameLayerManager
@@ -101,7 +101,7 @@ HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO := method(this, p_
     return 0
     0
 )
-HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO := method(this, p_layerManager,
+HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager := method(this, p_layerManager,
     l_layerManager := 0; l_motionGestureEvent := 0; l_motionGestureInput := 0; l_rtsFormInput := 0; l_point := 0; l_previousRtsFormInput := 0
     l_layerManager = p_layerManager
     l_motionGestureEvent = jm_get_1__hI(jm_getMotionGestureInputList_0(this), ji(jm_size_0(jm_getMotionGestureInputList_0(this)) - 1))
@@ -113,7 +113,7 @@ HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO := method(this, p_la
     if(if(l_motionGestureInput == HumanRTSPlayerGameInput__uget_PRESSED(this), 1, 0) != 0,
         l_point = jm_getCurrentPoint_0(l_motionGestureEvent)
         if(jexc != 0, return 0)
-        if(jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point) != 0,
+        if(jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point) != 0,
             HumanRTSPlayerGameInput__uset_isDragging(this, jm_processSticky_4__hOUOO(l_rtsFormInput, jm_getSelectedRtsLayer_0(this), jm_getRtsPlayerLayerInterface_0(this), l_layerManager, l_point))
             if(jexc != 0, return 0)
         )
@@ -121,13 +121,13 @@ HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO := method(this, p_la
         if(if(l_motionGestureInput == HumanRTSPlayerGameInput__uget_RELEASED(this), 1, 0) != 0,
             l_point = jm_getCurrentPoint_0(l_motionGestureEvent)
             if(jexc != 0, return 0)
-            if(jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point) != 0,
+            if(jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point) != 0,
                 jm_processAtPoint_4__hOUOO(l_rtsFormInput, jm_getSelectedRtsLayer_0(this), jm_getRtsPlayerLayerInterface_0(this), l_layerManager, l_point)
                 if(jexc != 0, return 0)
             ,
                 if(jm_isStickyItemSelected_0(l_rtsFormInput) != 0,
                     l_previousRtsFormInput = l_rtsFormInput
-                    jm_select_1__hO(this, l_motionGestureEvent)
+                    jm_select_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
                     if(jexc != 0, return 0)
                     jm_selectAllPreselected_0(jm_getSelectedBuildingPlayerGameInput_0(this))
                     if(jexc != 0, return 0)
@@ -136,7 +136,7 @@ HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO := method(this, p_la
                     jm_deselectAllPreselected_0(jm_getSelectedBuildingPlayerGameInput_0(this))
                     if(jexc != 0, return 0)
                 ,
-                    jm_select_1__hO(this, l_motionGestureEvent)
+                    jm_select_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
                     if(jexc != 0, return 0)
                 )
             )
@@ -154,7 +154,7 @@ HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO := method(this, p_la
     0
 )
 HumanRTSPlayerGameInput__m_makeSelection_0 := method(this,
-    l_rtsLayerList := 0; l_rectX1 := 0; l_rectY1 := 0; l_rectX2 := 0; l_rectY2 := 0; l_stringBuffer := 0; l_rtsLayer := 0; l_index := 0; jfirst_N100889 := 0; l_viewPosition := 0; l_gameLayer := 0; l_lastRTSLayer := 0
+    l_rtsLayerList := 0; l_rectX1 := 0; l_rectY1 := 0; l_rectX2 := 0; l_rectY2 := 0; l_stringBuffer := 0; l_rtsLayer := 0; l_index := 0; jfirst_N101017 := 0; l_viewPosition := 0; l_gameLayer := 0; l_lastRTSLayer := 0
     l_rtsLayerList = jgetf_rtsLayerList(jm_getPlayerOwnedRTSLayers_0(jm_getRtsPlayerLayerInterface_0(this)))
     if(jexc != 0, return 0)
     l_rectX1 = jm_getX_0(HumanRTSPlayerGameInput__uget_startPoint(this))
@@ -197,10 +197,10 @@ HumanRTSPlayerGameInput__m_makeSelection_0 := method(this,
     if(jexc != 0, return 0)
     l_rtsLayer = 0
     l_index = ji(jm_size_0(l_rtsLayerList) - 1)
-    jfirst_N100889 = 1
+    jfirst_N101017 = 1
     while(true,
-        if((jfirst_N100889 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N100889 = 0
+        if((jfirst_N101017 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N101017 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         l_rtsLayer = jm_get_1__hI(l_rtsLayerList, l_index)
         if(jexc != 0, break)
@@ -229,7 +229,7 @@ HumanRTSPlayerGameInput__m_makeSelection_0 := method(this,
             if(jexc != 0, break)
             jm_select_0(l_rtsLayer)
             if(jexc != 0, break)
-            jm_addSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer)
+            jm_addSelectedRTSLayer_1__hO__xRTSLayer(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer)
             if(jexc != 0, break)
         )
     )
@@ -241,7 +241,7 @@ HumanRTSPlayerGameInput__m_makeSelection_0 := method(this,
         if(if(jm_getScrollSelectionForm_0(l_lastRTSLayer) != ScrollSelectionForm__s_getNullScrollSelectionForm_0(), 1, 0) != 0,
             jm_updateForm_2__hUU(this, jm_getScrollSelectionForm_0(l_lastRTSLayer), jm_getRTSFormInput_0(l_lastRTSLayer))
             if(jexc != 0, return 0)
-            jm_setSelectedRtsLayer_1__hO(this, l_lastRTSLayer)
+            jm_setSelectedRtsLayer_1__hO__xRTSLayer(this, l_lastRTSLayer)
             if(jexc != 0, return 0)
         )
     )
@@ -250,14 +250,14 @@ HumanRTSPlayerGameInput__m_makeSelection_0 := method(this,
     return 0
     0
 )
-HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO := method(this, p_layerManager,
-    l_layerManager := 0; l_index := 0; jfirst_N102105 := 0; l_motionGestureEvent := 0; l_motionGestureInput := 0; l_point := 0
+HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager := method(this, p_layerManager,
+    l_layerManager := 0; l_index := 0; jfirst_N102233 := 0; l_motionGestureEvent := 0; l_motionGestureInput := 0; l_point := 0
     l_layerManager = p_layerManager
     l_index = ji(jm_size_0(jm_getMotionGestureInputList_0(this)) - 1)
-    jfirst_N102105 = 1
+    jfirst_N102233 = 1
     while(true,
-        if((jfirst_N102105 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N102105 = 0
+        if((jfirst_N102233 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N102233 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         l_motionGestureEvent = jm_get_1__hI(jm_getMotionGestureInputList_0(this), l_index)
         if(jexc != 0, break)
@@ -286,14 +286,14 @@ HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO := method(this, 
     return 0
     0
 )
-HumanRTSPlayerGameInput__m_processMotionInput_1__pO := method(this, p_layerManager,
+HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager := method(this, p_layerManager,
     l_layerManager := 0; l_endDrag := 0
     l_layerManager = p_layerManager
     if(if(jm_size_0(jm_getMotionGestureInputList_0(this)) > 0, 1, 0) != 0,
-        l_endDrag = jm_processDraggingMotionInput_1__hO(this, l_layerManager)
+        l_endDrag = jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager)
         if(jexc != 0, return 0)
         if(jnot(HumanRTSPlayerGameInput__uget_isDragging(this)) != 0,
-            jm_processSelectionBoxMotionInput_1__hO(this, l_layerManager)
+            jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager)
             if(jexc != 0, return 0)
         )
         if(l_endDrag != 0, HumanRTSPlayerGameInput__uset_isDragging(this, 0))
@@ -303,21 +303,21 @@ HumanRTSPlayerGameInput__m_processMotionInput_1__pO := method(this, p_layerManag
     return 0
     0
 )
-HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO := method(this, p_selectedRtsFormInput,
+HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput := method(this, p_selectedRtsFormInput,
     l_selectedRtsFormInput := 0; l_logUtil := 0
     l_selectedRtsFormInput = p_selectedRtsFormInput
     l_logUtil = LogUtil__s_getInstance_0()
     if(jexc != 0, return 0)
-    jm_putF_3__hSOS(HumanRTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str(jr_lit("jls_998441f6eff93c42")))
+    jm_putF_3__hSOS(HumanRTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xRTSFormInput(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str(jr_lit("jls_998441f6eff93c42")))
     if(jexc != 0, return 0)
-    RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO(this, l_selectedRtsFormInput)
+    RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput(this, l_selectedRtsFormInput)
     if(jexc != 0, return 0)
     jm_setSelectedRtsLayer_1__hU(this, CollidableDestroyableDamageableLayer__s_getNullInstance_0())
     if(jexc != 0, return 0)
     return 0
     0
 )
-HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO := method(this, p_rtsLayer,
+HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer := method(this, p_rtsLayer,
     l_rtsLayer := 0; l_scrollSelectionForm := 0
     l_rtsLayer = p_rtsLayer
     l_scrollSelectionForm = jm_getScrollSelectionForm_0(l_rtsLayer)
@@ -327,7 +327,7 @@ HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO := method(this, p_rtsLayer,
         if(jexc != 0, return 0)
         jm_setSelectedRTSLayer_1__hU(jm_getSelectedBuildingPlayerGameInput_0(this), CollidableDestroyableDamageableLayer__s_getNullInstance_0())
         if(jexc != 0, return 0)
-        jm_setSelectedRtsLayer_1__hO(this, l_rtsLayer)
+        jm_setSelectedRtsLayer_1__hO__xRTSLayer(this, l_rtsLayer)
         if(jexc != 0, return 0)
     ,
         jm_setCurrentScrollSelectionForm_1__hU(jm_getRtsPlayerLayerInterface_0(this), jm_getBuildingScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)))
@@ -340,18 +340,18 @@ HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO := method(this, p_rtsLayer,
     return 0
     0
 )
-HumanRTSPlayerGameInput__m_updateForm_2__pOO := method(this, p_scrollSelectionForm, p_rtfFormInput,
+HumanRTSPlayerGameInput__m_updateForm_2__pOO__xScrollSelectionForm_RTSFormInput := method(this, p_scrollSelectionForm, p_rtfFormInput,
     l_scrollSelectionForm := 0; l_rtfFormInput := 0
     l_scrollSelectionForm = p_scrollSelectionForm
     l_rtfFormInput = p_rtfFormInput
-    jm_setCurrentScrollSelectionForm_1__hO(jm_getRtsPlayerLayerInterface_0(this), l_scrollSelectionForm)
+    jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm(jm_getRtsPlayerLayerInterface_0(this), l_scrollSelectionForm)
     if(jexc != 0, return 0)
-    jm_setSelectedRtsFormInput_1__hO(this, l_rtfFormInput)
+    jm_setSelectedRtsFormInput_1__hO__xRTSFormInput(this, l_rtfFormInput)
     if(jexc != 0, return 0)
     return 0
     0
 )
-HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO := method(this, p_rtSLayer, p_geographicMapCellPosition,
+HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition := method(this, p_rtSLayer, p_geographicMapCellPosition,
     l_rtSLayer := 0; l_geographicMapCellPosition := 0; l_gameCanvas := 0; l_rtsLayer := 0; l_endLevelTouchButtonsBuilder := 0; l_endLevelNoBuildingSelectedTouchButtonsBuilder := 0
     l_rtSLayer = p_rtSLayer
     l_geographicMapCellPosition = p_geographicMapCellPosition
@@ -370,14 +370,14 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO := method(this, p_rtSLayer
         l_rtsLayer = l_rtSLayer
         jm_select_0(l_rtsLayer)
         if(jexc != 0, return 0)
-        jm_updateFormForLayer_1__hO(this, l_rtsLayer)
+        jm_updateFormForLayer_1__hO__xRTSLayer(this, l_rtsLayer)
         if(jexc != 0, return 0)
         if(if(jm_getGameState_0(l_gameCanvas) == jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this)), 1, 0) != 0,
             if(jm_isSelfUpgradeable_0(l_rtsLayer) != 0,
-                jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, RTSTouchButtonsBuilder__new_0())
+                jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder(l_gameCanvas, RTSTouchButtonsBuilder__new_0())
                 if(jexc != 0, return 0)
             ,
-                jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0())
+                jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0())
                 if(jexc != 0, return 0)
             )
         ,
@@ -387,7 +387,7 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO := method(this, p_rtSLayer
                 jm_add_1__hU(l_endLevelTouchButtonsBuilder, jm_getInstance_0(HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory(this)))
                 if(jexc != 0, return 0)
             )
-            jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, l_endLevelTouchButtonsBuilder)
+            jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder(l_gameCanvas, l_endLevelTouchButtonsBuilder)
             if(jexc != 0, return 0)
         )
     ,
@@ -400,7 +400,7 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO := method(this, p_rtSLayer
         jm_setSelectedRTSLayer_1__hU(jm_getSelectedBuildingPlayerGameInput_0(this), CollidableDestroyableDamageableLayer__s_getNullInstance_0())
         if(jexc != 0, return 0)
         if(if(jm_getGameState_0(l_gameCanvas) == jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this)), 1, 0) != 0,
-            jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0())
+            jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0())
             if(jexc != 0, return 0)
         ,
             l_endLevelNoBuildingSelectedTouchButtonsBuilder = EndLevelNoBuildingSelectedTouchButtonsBuilder__new_0()
@@ -409,13 +409,13 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO := method(this, p_rtSLayer
                 jm_add_1__hU(l_endLevelNoBuildingSelectedTouchButtonsBuilder, jm_getInstance_0(HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory(this)))
                 if(jexc != 0, return 0)
             )
-            jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, l_endLevelNoBuildingSelectedTouchButtonsBuilder)
+            jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas, l_endLevelNoBuildingSelectedTouchButtonsBuilder)
             if(jexc != 0, return 0)
         )
     )
-    jm_setSelectedGeographicCellPosition_1__hO(jm_getSelectedRtsFormInput_0(this), l_geographicMapCellPosition)
+    jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition(jm_getSelectedRtsFormInput_0(this), l_geographicMapCellPosition)
     if(jexc != 0, return 0)
-    jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtSLayer)
+    jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtSLayer)
     if(jexc != 0, return 0)
     jm_updatePaintable_0(this)
     if(jexc != 0, return 0)
@@ -433,7 +433,7 @@ HumanRTSPlayerGameInput__m_updatePaintable_0 := method(this,
         if(jexc != 0, return 0)
         jm_setBasicColorP_1__hU(HumanRTSPlayerGameInput__uget_multiSelectPaintable(this), jm_getForegroundBasicColor_0(l_geographicMapInterface))
         if(jexc != 0, return 0)
-        jm_update_1__hO(HumanRTSPlayerGameInput__uget_multiSelectPaintable(this), l_list)
+        jm_update_1__hO__xBasicArrayList(HumanRTSPlayerGameInput__uget_multiSelectPaintable(this), l_list)
         if(jexc != 0, return 0)
         jm_updateRTSLayerInfoSelection_1__hO(jm_getRTSLayerInfoPaintable_0(this), HumanRTSPlayerGameInput__uget_multiSelectPaintable(this))
         if(jexc != 0, return 0)
@@ -451,10 +451,10 @@ HumanRTSPlayerGameInput__m_updatePaintable_0 := method(this,
     return 0
     0
 )
-HumanRTSPlayerGameInput__m_paint_1__pO := method(this, p_graphics,
+HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_rectX1 := 0; l_rectY1 := 0; l_rectX2 := 0; l_rectY2 := 0
     l_graphics = p_graphics
-    RTSPlayerGameInput__m_paint_1__hO(this, l_graphics)
+    RTSPlayerGameInput__m_paint_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     if(if((if(HumanRTSPlayerGameInput__uget_startPoint(this) != jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 1, 0) != 0) and (if(HumanRTSPlayerGameInput__uget_endPoint(this) != jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 1, 0) != 0), 1, 0) != 0,
         jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0())))
@@ -483,15 +483,15 @@ HumanRTSPlayerGameInput__m_paint_1__pO := method(this, p_graphics,
     return 0
     0
 )
-HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO := method(this, p_motionGestureEvent,
+HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO__xMotionGestureEvent := method(this, p_motionGestureEvent,
     l_motionGestureEvent := 0
     l_motionGestureEvent = p_motionGestureEvent
-    jm_add_1__hO(jm_getMotionGestureInputList_0(this), l_motionGestureEvent)
+    jm_add_1__hO__xMotionGestureEvent(jm_getMotionGestureInputList_0(this), l_motionGestureEvent)
     if(jexc != 0, return 0)
     return 0
     0
 )
-HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO := method(this, p_motionGestureEvent,
+HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent := method(this, p_motionGestureEvent,
     l_motionGestureEvent := 0
     l_motionGestureEvent = p_motionGestureEvent
     return 0
@@ -502,7 +502,7 @@ HumanRTSPlayerGameInput__m_getSelectedRtsLayer_0 := method(this,
     return 0
     0
 )
-HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO := method(this, p_selectedRtsLayer,
+HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO__xCollidableDestroyableDamageableLayer := method(this, p_selectedRtsLayer,
     l_selectedRtsLayer := 0
     l_selectedRtsLayer = p_selectedRtsLayer
     HumanRTSPlayerGameInput__uset_selectedRtsLayer(this, l_selectedRtsLayer)

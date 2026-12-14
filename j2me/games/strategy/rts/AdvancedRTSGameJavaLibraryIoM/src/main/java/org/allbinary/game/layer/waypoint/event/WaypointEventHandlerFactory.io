@@ -66,13 +66,13 @@ WaypointEventHandlerFactory__s_getInstance_1__pO := method(p_groupInterface,
     0
 )
 WaypointEventHandlerFactory__s_removeAll_0 := method(
-    l_index := 0; jfirst_N67895 := 0
+    l_index := 0; jfirst_N69105 := 0
     WaypointEventHandlerFactory__clinit()
     l_index = ji(jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1)
-    jfirst_N67895 = 1
+    jfirst_N69105 = 1
     while(true,
-        if((jfirst_N67895 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N67895 = 0
+        if((jfirst_N69105 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N69105 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         jm_removeAllListeners_0(jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_index))
         if(jexc != 0, break)

@@ -67,7 +67,7 @@ ImageRotationUtil__new_0 := method(
     return this
     0
 )
-ImageRotationUtil__m_rotateImage_3__pOOI := method(this, p_originalImage, p_image, p_totalAngle,
+ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int := method(this, p_originalImage, p_image, p_totalAngle,
     l_originalImage := 0; l_image := 0; l_totalAngle := 0; l_originalImage2 := 0; l_openGLESImage := 0; l_originalSwtImage := 0; l_gc := 0; l_copySwtImage := 0; l_swtImage := 0
     l_originalImage = p_originalImage
     l_image = p_image
@@ -75,7 +75,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI := method(this, p_originalImage, p_imag
     l_originalImage2 = l_originalImage
     if(jm_isFeature_1__hU(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0,
         if(if(jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE(), 1, 0) != 0,
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
             if(jexc != 0, return 0)
             jsetf_angle(jgetf_openGLESImageProperties(l_openGLESImage), l_totalAngle)
             return 0
@@ -94,7 +94,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI := method(this, p_originalImage, p_imag
         if(jexc != 0, return 0)
         l_gc = jm_getGc_0(l_swtImage)
         if(jexc != 0, return 0)
-        jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
+        jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
         if(jexc != 0, return 0)
     ,
         PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("jls_d7e2dea8601c1bb7")), jm_toString_0(l_image)), this, jr_str(jr_lit("jls_6f8419cba30b520d")))
@@ -103,7 +103,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI := method(this, p_originalImage, p_imag
     return 0
     0
 )
-ImageRotationUtil__m_createRotatedImage_2__pOI := method(this, p_originalImage, p_rotationInDegrees,
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int := method(this, p_originalImage, p_rotationInDegrees,
     l_originalImage := 0; l_rotationInDegrees := 0
     l_originalImage = p_originalImage
     l_rotationInDegrees = p_rotationInDegrees

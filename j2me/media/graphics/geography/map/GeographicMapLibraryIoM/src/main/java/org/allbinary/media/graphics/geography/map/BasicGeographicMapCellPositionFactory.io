@@ -93,7 +93,7 @@ BasicGeographicMapCellPositionFactory__m_init_0 := method(this,
     return 0
     0
 )
-BasicGeographicMapCellPositionFactory__m_visit_1__pO := method(this, p_geographicMapCelPositionFactoryInitVisitorInterface,
+BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface := method(this, p_geographicMapCelPositionFactoryInitVisitorInterface,
     l_geographicMapCelPositionFactoryInitVisitorInterface := 0; l_tiledLayer := 0; l_columns := 0; l_rows := 0; l_cellPosition := 0; l_column := 0; jfirst_N70970 := 0; l_row := 0; jfirst_N70978 := 0; l_e := 0; l_commonSeps := 0
     l_geographicMapCelPositionFactoryInitVisitorInterface = p_geographicMapCelPositionFactoryInitVisitorInterface
     l_tiledLayer = BasicGeographicMapCellPositionFactory__uget_tiledLayer(this)
@@ -117,7 +117,7 @@ BasicGeographicMapCellPositionFactory__m_visit_1__pO := method(this, p_geographi
                 if((if(l_row < l_rows, 1, 0) != 0) not, break)
                 l_cellPosition = jm_getAt_2__hII(this, l_column, l_row)
                 if(jexc != 0, break)
-                jm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
+                jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
                 if(jexc != 0, break)
             )
             if(jexc != 0, break)
@@ -147,7 +147,7 @@ BasicGeographicMapCellPositionFactory__m_getAt_2__pII := method(this, p_i_column
     return 0
     0
 )
-BasicGeographicMapCellPositionFactory__m_getInstance_1__pO := method(this, p_anotherMapGeographicMapCellPosition,
+BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition := method(this, p_anotherMapGeographicMapCellPosition,
     l_anotherMapGeographicMapCellPosition := 0
     l_anotherMapGeographicMapCellPosition = p_anotherMapGeographicMapCellPosition
     return jm_getAt_2__hII(this, jm_getColumn_0(l_anotherMapGeographicMapCellPosition), jm_getRow_0(l_anotherMapGeographicMapCellPosition))

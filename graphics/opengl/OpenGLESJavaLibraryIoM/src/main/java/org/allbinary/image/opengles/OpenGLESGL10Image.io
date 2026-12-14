@@ -78,11 +78,11 @@ OpenGLESGL10Image__m_initVertices_0 := method(this,
     return 0
     0
 )
-OpenGLESGL10Image__m_set_1__pO := method(this, p_gl,
+OpenGLESGL10Image__m_set_1__pO__xGL := method(this, p_gl,
     l_gl := 0; l_gl10 := 0
     l_gl = p_gl
     l_gl10 = l_gl
-    if(OpenGLESImage__m_initTexture_1__hO(this, l_gl10) != 0,
+    if(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10) != 0,
         jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
         if(jexc != 0, return 0)
         jm_glDisable_1__hI(l_gl10, GL10__sget_GL_TEXTURE_2D())
@@ -94,7 +94,7 @@ OpenGLESGL10Image__m_set_1__pO := method(this, p_gl,
     return 0
     0
 )
-OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII := method(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,
+OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int := method(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,
     l_gl := 0; l_viewHeight := 0; l_x_src := 0; l_y_src := 0; l_width := 0; l_height := 0; l_x := 0; l_y := 0; l_z := 0
     l_gl = p_gl
     l_viewHeight = p_viewHeight
@@ -105,18 +105,18 @@ OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII := method(this, p_gl, p_viewHeight
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z)
+    jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z)
     if(jexc != 0, return 0)
     return 0
     0
 )
-OpenGLESGL10Image__m_draw_4__pOIII := method(this, p_gl, p_x, p_y, p_z,
+OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int := method(this, p_gl, p_x, p_y, p_z,
     l_gl := 0; l_x := 0; l_y := 0; l_z := 0
     l_gl = p_gl
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z)
+    jm_draw_4__hOIII__xGL10_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z)
     if(jexc != 0, return 0)
     return 0
     0
@@ -159,7 +159,7 @@ OpenGLESGL10Image_1__new_1 := method(p_jouter,
     return this
     0
 )
-OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII := method(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,
+OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int := method(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,
     l_gl := 0; l_viewHeight := 0; l_x_src := 0; l_y_src := 0; l_width := 0; l_height := 0; l_x := 0; l_y := 0; l_z := 0; l_imageWidth := 0; l_imageHeight := 0; l_u_center := 0; l_v_center := 0; l_imageProcessor := 0
     l_gl = p_gl
     l_viewHeight = p_viewHeight
@@ -213,9 +213,9 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII := method(this, p_gl, p_viewHeig
     l_imageProcessor = OpenGLESGL10Image_1__uget_imageProcessor(this)
     jm_translate_4__hUODD(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jr_f32(l_x), jr_f32(ji(0 - l_y)))
     if(jexc != 0, return 0)
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     if(jexc != 0, return 0)
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     if(jexc != 0, return 0)
     jm_translate2_2__hUO(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this))
     if(jexc != 0, return 0)
@@ -252,7 +252,7 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII := method(this, p_gl, p_viewHeig
     return 0
     0
 )
-OpenGLESGL10Image_1__m_draw_4__pOIII := method(this, p_gl, p_x, p_y, p_z,
+OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int := method(this, p_gl, p_x, p_y, p_z,
     l_gl := 0; l_x := 0; l_y := 0; l_z := 0; l_width := 0; l_height := 0; l_imageProcessor := 0
     l_gl = p_gl
     l_x = p_x
@@ -295,9 +295,9 @@ OpenGLESGL10Image_1__m_draw_4__pOIII := method(this, p_gl, p_x, p_y, p_z,
     jm_translate_4__hUODD(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jr_f32(l_x), jr_f32(ji(0 - l_y)))
     if(jexc != 0, return 0)
     l_imageProcessor = OpenGLESGL10Image_1__uget_imageProcessor(this)
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     if(jexc != 0, return 0)
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     if(jexc != 0, return 0)
     jm_translate2_2__hUO(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this))
     if(jexc != 0, return 0)

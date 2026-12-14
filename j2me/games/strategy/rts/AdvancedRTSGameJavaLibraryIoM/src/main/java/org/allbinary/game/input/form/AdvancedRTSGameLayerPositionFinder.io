@@ -62,13 +62,13 @@ AdvancedRTSGameLayerPositionFinder__new_0 := method(
     return this
     0
 )
-AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO := method(this, p_geographicMapCellPosition,
+AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition := method(this, p_geographicMapCellPosition,
     l_geographicMapCellPosition := 0; l_layerInterface := 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    l_layerInterface = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+    l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
     if(jexc != 0, return 0)
     if(if(l_layerInterface == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER(), 1, 0) != 0,
-        l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+        l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
         if(jexc != 0, return 0)
     )
     return l_layerInterface

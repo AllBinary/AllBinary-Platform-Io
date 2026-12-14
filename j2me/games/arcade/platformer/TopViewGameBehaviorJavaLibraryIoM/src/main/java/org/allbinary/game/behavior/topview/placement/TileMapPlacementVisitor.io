@@ -42,7 +42,7 @@ TileMapPlacementVisitor__new_0 := method(
     return this
     0
 )
-TileMapPlacementVisitor__m_visit_2__pOA := method(this, p_lastMap, p_mapData,
+TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA := method(this, p_lastMap, p_mapData,
     l_lastMap := 0; l_mapData := 0
     l_lastMap = p_lastMap
     l_mapData = p_mapData

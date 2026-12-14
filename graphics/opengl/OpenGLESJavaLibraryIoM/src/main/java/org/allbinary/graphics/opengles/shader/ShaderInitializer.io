@@ -64,7 +64,7 @@ ShaderInitializer__s_getInstance_0 := method(
     return 0
     0
 )
-ShaderInitializer__m_init_3__pOAA := method(this, p_gl, p_shader, p_attributeArray,
+ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA := method(this, p_gl, p_shader, p_attributeArray,
     l_gl := 0; l_shader := 0; l_attributeArray := 0
     l_gl = p_gl
     l_shader = p_shader

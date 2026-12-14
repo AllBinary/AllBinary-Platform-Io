@@ -70,7 +70,7 @@ PrimaryWaypointHelper__m_getWaypointLayer_0 := method(this,
     return 0
     0
 )
-PrimaryWaypointHelper__m_setWaypointLayer_1__pO := method(this, p_waypointLayer,
+PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer := method(this, p_waypointLayer,
     l_waypointLayer := 0
     l_waypointLayer = p_waypointLayer
     PrimaryWaypointHelper__uset_waypointLayer(this, l_waypointLayer)

@@ -58,7 +58,7 @@ FullScreenPaintable__new_0 := method(
     return this
     0
 )
-FullScreenPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+FullScreenPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -72,10 +72,10 @@ FullScreenPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
     return 0
     0
 )
-FullScreenPaintable__m_paint_1__pO := method(this, p_graphics,
+FullScreenPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_halfWidth := 0; l_height := 0
     l_graphics = p_graphics
-    jm_process_1__hO(FullScreenPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(FullScreenPaintable__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     l_halfWidth = jm_getLastHalfWidth_0(FullScreenPaintable__uget_displayInfo(this))
     if(jexc != 0, return 0)

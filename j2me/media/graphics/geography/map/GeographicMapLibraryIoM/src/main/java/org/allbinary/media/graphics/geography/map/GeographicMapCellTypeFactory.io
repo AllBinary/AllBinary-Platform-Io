@@ -96,7 +96,7 @@ GeographicMapCellTypeFactory__m_getEmptyType_0 := method(this,
     return 0
     0
 )
-GeographicMapCellTypeFactory__m_isPath_1__pO := method(this, p_cellType,
+GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType := method(this, p_cellType,
     l_cellType := 0
     l_cellType = p_cellType
     jthrow(RuntimeException__new_0())

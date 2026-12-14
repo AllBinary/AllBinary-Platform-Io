@@ -42,9 +42,9 @@ WaypointLayer__init_10 := method(this, p_remoteInfo, p_parentLayer, p_groupInter
     AdvancedRTSGameLayer__init_18(this, l_remoteInfo, l_parentLayer, AdvancedRTSProperties__s_createProperties_0(), l_groupInterface, l_rootName, l_name, Health__new_1(1000), NullRTSFormInputFactory__s_getInstance_0(), l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y, TileLayerPositionIntoViewPosition__new_0())
     if(jexc != 0, return 0)
     WaypointLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableWaypointBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this, CollidableWaypointBehavior__new_1(1))
     if(jexc != 0, return 0)
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
+    jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
     if(jexc != 0, return 0)
     jm_setAnimationInterface_1__hU(this, WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface(this))
     if(jexc != 0, return 0)
@@ -60,26 +60,26 @@ WaypointLayer__new_10 := method(p_remoteInfo, p_parentLayer, p_groupInterface, p
     return this
     0
 )
-WaypointLayer__m_construct_1__pO := method(this, p_rtsPlayerLayerInterface,
+WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface := method(this, p_rtsPlayerLayerInterface,
     l_rtsPlayerLayerInterface := 0
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     WaypointLayer__uset_percentCompleteP(this, 100)
-    jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-WaypointLayer__m_paint_1__pO := method(this, p_graphics,
+WaypointLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     if(jm_isVisible_0(this) != 0,
-        AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
         if(jexc != 0, return 0)
     )
     return 0
     0
 )
-WaypointLayer__m_processTick_1__pO := method(this, p_allBinaryLayerManager,
+WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0; l_e := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     while(true,

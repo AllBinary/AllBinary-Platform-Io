@@ -45,7 +45,7 @@ SelectedRTSLayersPlayerUpgradeGameInputProcessor__new_1 := method(p_selectedRTSL
     return this
     0
 )
-SelectedRTSLayersPlayerUpgradeGameInputProcessor__m_processEvent_2__pOO := method(this, p_allbinaryLayerManager, p_gameKeyEvent,
+SelectedRTSLayersPlayerUpgradeGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent := method(this, p_allbinaryLayerManager, p_gameKeyEvent,
     l_allbinaryLayerManager := 0; l_gameKeyEvent := 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent

@@ -42,12 +42,12 @@ AllBinaryTiledLayerFactory__new_0 := method(
     return this
     0
 )
-AllBinaryTiledLayerFactory__m_getInstance_2__pOO := method(this, p_raceTrackInfo, p_raceTrackData,
+AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData := method(this, p_raceTrackInfo, p_raceTrackData,
     l_raceTrackInfo := 0; l_raceTrackData := 0; l_allbinaryTiledLayer := 0; l_tiledLayer := 0
     l_raceTrackInfo = p_raceTrackInfo
     l_raceTrackData = p_raceTrackData
     l_allbinaryTiledLayer = 0
-    l_tiledLayer = jm_getInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData)
+    l_tiledLayer = jm_getInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData)
     if(jexc != 0, return 0)
     l_allbinaryTiledLayer = AllBinaryJ2METiledLayer__new_4(jm_getId_0(l_raceTrackData), l_tiledLayer, jm_getMapArray_0(l_raceTrackData), jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0())))
     if(jexc != 0, return 0)
@@ -57,12 +57,12 @@ AllBinaryTiledLayerFactory__m_getInstance_2__pOO := method(this, p_raceTrackInfo
     return 0
     0
 )
-AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO := method(this, p_raceTrackData,
+AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData := method(this, p_raceTrackData,
     l_raceTrackData := 0; l_smallIntegerSingletonFactory := 0; l_tiledLayer := 0; l_allbinaryTiledLayer := 0
     l_raceTrackData = p_raceTrackData
     l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
     if(jexc != 0, return 0)
-    l_tiledLayer = jm_getMiniInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData)
+    l_tiledLayer = jm_getMiniInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData)
     if(jexc != 0, return 0)
     l_allbinaryTiledLayer = AllBinaryJ2METiledLayer__new_4(jm_getAt_1__hI(l_smallIntegerSingletonFactory, ji(ji(jm_intValue_0(jm_getId_0(l_raceTrackData)) + 100) + 1)), l_tiledLayer, jm_getMapArray_0(l_raceTrackData), jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0())))
     if(jexc != 0, return 0)

@@ -95,7 +95,7 @@ NullShaderComposite_1__new_9 := method(p_jouter, a1, a2, a3, a4, a5, a6, a7, a8,
     return this
     0
 )
-NullShaderComposite_1__m_init_1__pO := method(this, p_gl,
+NullShaderComposite_1__m_init_1__pO__xGL10 := method(this, p_gl,
     l_gl := 0
     l_gl = p_gl
     return 0

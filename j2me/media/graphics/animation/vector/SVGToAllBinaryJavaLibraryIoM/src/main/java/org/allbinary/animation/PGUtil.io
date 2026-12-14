@@ -47,7 +47,7 @@ PGUtil__s_getInstance_0 := method(
     return 0
     0
 )
-PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI := method(this, p_x0, p_y0, p_x1, p_y1, p_x2, p_y2, p_x3, p_y3, p_outX, p_outY, p_count, p_maxPoints,
+PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int := method(this, p_x0, p_y0, p_x1, p_y1, p_x2, p_y2, p_x3, p_y3, p_outX, p_outY, p_count, p_maxPoints,
     l_x0 := 0; l_y0 := 0; l_x1 := 0; l_y1 := 0; l_x2 := 0; l_y2 := 0; l_x3 := 0; l_y3 := 0; l_outX := 0; l_outY := 0; l_count := 0; l_maxPoints := 0; l_fixedPoint := 0; l_steps := 0; l_i := 0; jfirst_N65848 := 0; l_t := 0; l_mt := 0; l_mt3 := 0; l_mt2t3 := 0; l_mtt23 := 0; l_t3 := 0; l_x := 0; l_y := 0
     l_x0 = p_x0
     l_y0 = p_y0

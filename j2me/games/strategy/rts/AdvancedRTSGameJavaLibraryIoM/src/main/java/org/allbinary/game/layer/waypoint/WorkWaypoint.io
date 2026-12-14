@@ -58,8 +58,8 @@ WorkWaypoint__new_1 := method(p_ownerLayer,
     return this
     0
 )
-WorkWaypoint__m_visit_1__pO := method(this, p_unitLayer,
-    l_unitLayer := 0; l_size := 0; l_occupyList := 0; l_outOfResources := 0; l_geologicalGeographicMapCellPosition := 0; l_geologicalResource := 0; l_index := 0; jfirst_N79331 := 0; l_maxResourceLoad := 0; l_waypointInfoHudPaintable := 0; l_unitWaypointBehavior := 0; l_rtsLayer := 0
+WorkWaypoint__m_visit_1__pO__xUnitLayer := method(this, p_unitLayer,
+    l_unitLayer := 0; l_size := 0; l_occupyList := 0; l_outOfResources := 0; l_geologicalGeographicMapCellPosition := 0; l_geologicalResource := 0; l_index := 0; jfirst_N79346 := 0; l_maxResourceLoad := 0; l_waypointInfoHudPaintable := 0; l_unitWaypointBehavior := 0; l_rtsLayer := 0
     l_unitLayer = p_unitLayer
     if(if(jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this)), 0), 1, 0) != 0, return 0)
     l_size = jm_size_0(jm_getConnectedWaypointList_0(this))
@@ -71,9 +71,9 @@ WorkWaypoint__m_visit_1__pO := method(this, p_unitLayer,
         l_geologicalGeographicMapCellPosition = 0
         l_geologicalResource = 0
         l_index = jm_size_0(l_occupyList)
-        jfirst_N79331 = 1
+        jfirst_N79346 = 1
         while(true,
-            jfirst_N79331 = 0
+            jfirst_N79346 = 0
             if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
             l_geologicalGeographicMapCellPosition = jm_get_1__hI(l_occupyList, l_index)
             if(jexc != 0, break)
@@ -104,10 +104,10 @@ WorkWaypoint__m_visit_1__pO := method(this, p_unitLayer,
                 l_rtsLayer = jm_get_1__hI(jm_getConnectedWaypointList_0(this), 0)
                 if(jexc != 0, break)
                 if(jm_isDestroyed_0(l_rtsLayer) != 0,
-                    jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer)
+                    jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer)
                     if(jexc != 0, break)
                 ,
-                    jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
+                    jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior, 0, l_rtsLayer)
                     if(jexc != 0, break)
                     break
                 )

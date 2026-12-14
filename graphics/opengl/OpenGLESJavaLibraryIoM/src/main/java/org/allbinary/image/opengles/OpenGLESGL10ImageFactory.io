@@ -42,7 +42,7 @@ OpenGLESGL10ImageFactory__new_0 := method(
     return this
     0
 )
-OpenGLESGL10ImageFactory__m_getInstance_3__pOOO := method(this, p_image, p_bitmapFactory, p_textureFactory,
+OpenGLESGL10ImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory := method(this, p_image, p_bitmapFactory, p_textureFactory,
     l_image := 0; l_bitmapFactory := 0; l_textureFactory := 0
     l_image = p_image
     l_bitmapFactory = p_bitmapFactory

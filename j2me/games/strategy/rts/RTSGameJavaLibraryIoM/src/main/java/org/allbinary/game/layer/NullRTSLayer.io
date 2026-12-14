@@ -61,7 +61,7 @@ NullRTSLayer__m_getName_0 := method(this,
     return 0
     0
 )
-NullRTSLayer__m_processInput_1__pO := method(this, p_layerManager,
+NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager := method(this, p_layerManager,
     l_layerManager := 0
     l_layerManager = p_layerManager
     jthrow(RuntimeException__new_0())
@@ -87,7 +87,7 @@ NullRTSLayer__m_getCurrentScrollSelectionForm_0 := method(this,
     return 0
     0
 )
-NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO := method(this, p_currentScrollSelectionForm,
+NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm := method(this, p_currentScrollSelectionForm,
     l_currentScrollSelectionForm := 0
     l_currentScrollSelectionForm = p_currentScrollSelectionForm
     jthrow(RuntimeException__new_0())
@@ -107,7 +107,7 @@ NullRTSLayer__m_getPlayerGameInput_0 := method(this,
     return 0
     0
 )
-NullRTSLayer__m_onEvent_1__pO := method(this, p_eventObject,
+NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     jthrow(RuntimeException__new_0())
@@ -115,7 +115,7 @@ NullRTSLayer__m_onEvent_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-NullRTSLayer__m_onDestroyed_1__pO := method(this, p_destroyedEvent,
+NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent := method(this, p_destroyedEvent,
     l_destroyedEvent := 0
     l_destroyedEvent = p_destroyedEvent
     jthrow(RuntimeException__new_0())
@@ -123,7 +123,7 @@ NullRTSLayer__m_onDestroyed_1__pO := method(this, p_destroyedEvent,
     return 0
     0
 )
-NullRTSLayer__m_processTick_1__pO := method(this, p_allBinaryLayerManager,
+NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jthrow(RuntimeException__new_0())
@@ -142,7 +142,7 @@ NullRTSLayer__m_getRTSFormInput_0 := method(this,
     return 0
     0
 )
-NullRTSLayer__m_add_1__pO := method(this, p_sound,
+NullRTSLayer__m_add_1__pO__xSound := method(this, p_sound,
     l_sound := 0
     l_sound = p_sound
     jthrow(RuntimeException__new_0())

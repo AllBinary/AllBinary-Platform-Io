@@ -68,14 +68,14 @@ WebCommandProcessor__s_getInstance_0 := method(
     return 0
     0
 )
-WebCommandProcessor__m_process_3__pOOO := method(this, p_midletCommandListener, p_command, p_canvas,
+WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas := method(this, p_midletCommandListener, p_command, p_canvas,
     l_midletCommandListener := 0; l_command := 0; l_canvas := 0; l_e := 0; l_commonStrings := 0
     l_midletCommandListener = p_midletCommandListener
     l_command = p_command
     l_canvas = p_canvas
     while(true,
         if(if((Desktop__s_isDesktopSupported_0() != 0) and (jm_isSupported_1__hU(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action())) != 0), 1, 0) != 0,
-            jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)))
+            jm_browse_1__hO__xURI(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)))
             if(jexc != 0, break)
         )
         break

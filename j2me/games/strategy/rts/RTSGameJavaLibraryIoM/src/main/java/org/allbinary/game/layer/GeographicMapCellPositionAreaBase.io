@@ -73,7 +73,7 @@ GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPositionList
     return 0
     0
 )
-GeographicMapCellPositionAreaBase__m_update_1__pO := method(this, p_geographicMapInterface,
+GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap := method(this, p_geographicMapInterface,
     l_geographicMapInterface := 0
     l_geographicMapInterface = p_geographicMapInterface
     jthrow(RuntimeException__new_0())

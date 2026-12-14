@@ -42,7 +42,7 @@ RaceTracksPathPrinter__new_0 := method(
     return this
     0
 )
-RaceTracksPathPrinter__m_printPath_1__pO := method(this, p_list,
+RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0; l_size := 0; l_index := 0; jfirst_N67053 := 0; l_anyType := 0
     l_list = p_list
     l_size = jm_size_0(l_list)
@@ -62,7 +62,7 @@ RaceTracksPathPrinter__m_printPath_1__pO := method(this, p_list,
     return 0
     0
 )
-RaceTracksPathPrinter__m_printPaths_1__pO := method(this, p_list,
+RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList := method(this, p_list,
     l_list := 0; l_size := 0; l_index := 0; jfirst_N67383 := 0
     l_list = p_list
     l_size = jm_size_0(l_list)
@@ -75,7 +75,7 @@ RaceTracksPathPrinter__m_printPaths_1__pO := method(this, p_list,
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5284c16307c97675"))), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))))
         if(jexc != 0, break)
-        jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index))
+        jm_printPath_1__hO__xBasicArrayList(this, jm_get_1__hI(l_list, l_index))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

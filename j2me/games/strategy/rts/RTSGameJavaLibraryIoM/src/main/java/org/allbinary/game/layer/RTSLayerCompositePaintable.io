@@ -55,7 +55,7 @@ RTSLayerCompositePaintable__new_1 := method(p_upgradableRTSLayerHudPaintable,
     return this
     0
 )
-RTSLayerCompositePaintable__m_update_1__pO := method(this, p_rtsLayer,
+RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer := method(this, p_rtsLayer,
     l_rtsLayer := 0
     l_rtsLayer = p_rtsLayer
     if(jm_isUpgradeable_0(l_rtsLayer) != 0,
@@ -75,7 +75,7 @@ RTSLayerCompositePaintable__m_update_1__pO := method(this, p_rtsLayer,
     return 0
     0
 )
-RTSLayerCompositePaintable__m_paint_1__pO := method(this, p_graphics,
+RTSLayerCompositePaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     jm_drawString_4__hOIII(l_graphics, jm_getDownGradeCost_0(this), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY1(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), 0)

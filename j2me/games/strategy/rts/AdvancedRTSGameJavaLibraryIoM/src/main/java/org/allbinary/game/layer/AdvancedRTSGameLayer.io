@@ -68,12 +68,12 @@ AdvancedRTSGameLayer__init_18 := method(this, p_remoteInfo, p_parentLayer, p_adv
     AdvancedRTSGameLayer__initFields(this)
     jm_setVisible_1__hZ(this, 0)
     if(jexc != 0, return 0)
-    jm_setWaypointBehavior_1__hO(this, WaypointBehaviorBase__new_0())
+    jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(this, WaypointBehaviorBase__new_0())
     if(jexc != 0, return 0)
     AdvancedRTSGameLayer__uset_shakeListener(this, jgetf_shakeListener(l_advancedRTSProperties))
     AdvancedRTSGameLayer__uset_vibration(this, jgetf_vibration(l_advancedRTSProperties))
     AdvancedRTSGameLayer__uset_duration(this, jgetf_duration(l_advancedRTSProperties))
-    jm_setParentLayer_1__hO(this, l_parentLayer)
+    jm_setParentLayer_1__hO__xPathFindingLayerInterface(this, l_parentLayer)
     if(jexc != 0, return 0)
     return 0
     0
@@ -87,17 +87,17 @@ AdvancedRTSGameLayer__new_18 := method(p_remoteInfo, p_parentLayer, p_advancedRT
     return this
     0
 )
-AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO := method(this, p_geographicMapInterface,
+AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap := method(this, p_geographicMapInterface,
     l_geographicMapInterface := 0
     l_geographicMapInterface = p_geographicMapInterface
-    RTSLayer__m_updateWaypointBehavior_1__hO(this, l_geographicMapInterface)
+    RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface)
     if(jexc != 0, return 0)
     jm_setAllBinaryGameLayerManager_1__hU(jm_getWaypoint_0(jm_getWaypointBehavior_0(this)), AdvancedRTSGameLayer__uget_allBinaryGameLayerManagerP(this))
     if(jexc != 0, return 0)
     return 0
     0
 )
-AdvancedRTSGameLayer__m_initVisibility_1__pO := method(this, p_rtsPlayerLayerInterface,
+AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface := method(this, p_rtsPlayerLayerInterface,
     l_rtsPlayerLayerInterface := 0; l_advancedRTSPlayerLayerInterface := 0
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_advancedRTSPlayerLayerInterface = l_rtsPlayerLayerInterface
@@ -111,12 +111,12 @@ AdvancedRTSGameLayer__m_initVisibility_1__pO := method(this, p_rtsPlayerLayerInt
     return 0
     0
 )
-AdvancedRTSGameLayer__m_construct_1__pO := method(this, p_rtsPlayerLayerInterface,
+AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface := method(this, p_rtsPlayerLayerInterface,
     l_rtsPlayerLayerInterface := 0
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
-    RTSLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface)
+    RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if(jexc != 0, return 0)
-    jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if(jexc != 0, return 0)
     jm_addListenerInterface_1__hU(BuildingEventHandler__s_getInstance_0(), jm_getWaypoint_0(jm_getWaypointBehavior_0(this)))
     if(jexc != 0, return 0)
@@ -146,7 +146,7 @@ AdvancedRTSGameLayer__m_getParentLayer_0 := method(this,
     return 0
     0
 )
-AdvancedRTSGameLayer__m_setParentLayer_1__pO := method(this, p_parentLayer,
+AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface := method(this, p_parentLayer,
     l_parentLayer := 0
     l_parentLayer = p_parentLayer
     AdvancedRTSGameLayer__uset_parentLayer(this, l_parentLayer)
@@ -158,7 +158,7 @@ AdvancedRTSGameLayer__m_getWaypointBehavior_0 := method(this,
     return 0
     0
 )
-AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO := method(this, p_unitWaypointHelper,
+AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase := method(this, p_unitWaypointHelper,
     l_unitWaypointHelper := 0
     l_unitWaypointHelper = p_unitWaypointHelper
     AdvancedRTSGameLayer__uset_waypointBehaviorBase(this, l_unitWaypointHelper)
@@ -196,13 +196,13 @@ AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0 := method(this,
     return 0
     0
 )
-AdvancedRTSGameLayer__m_buildingChase_2__pOO := method(this, p_allbinaryLayer, p_cellPosition,
+AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition := method(this, p_allbinaryLayer, p_cellPosition,
     l_allbinaryLayer := 0; l_cellPosition := 0; l_geographicMapCellPosition := 0; l_buildingDirection := 0; l_angleInfo := 0; l_angle := 0; l_gameKeyEventFactory := 0
     l_allbinaryLayer = p_allbinaryLayer
     l_cellPosition = p_cellPosition
     l_geographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(this)
     if(jexc != 0, return 0)
-    l_buildingDirection = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
+    l_buildingDirection = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
     if(jexc != 0, return 0)
     l_angleInfo = jm_getAngleInfoP_0(jm_getRotationAnimationInterface_0(this))
     if(jexc != 0, return 0)
@@ -292,7 +292,7 @@ AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0 := method(
     l_geographicMapCompositeInterface = AdvancedRTSGameLayer__uget_allBinaryGameLayerManagerP(this)
     l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
     if(jexc != 0, return 0)
-    jm_update_1__hO(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
+    jm_update_1__hO__xBasicGeographicMap(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
     if(jexc != 0, return 0)
     return jm_getSurroundingGeographicMapCellPositionList_0(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this))
     return 0
@@ -323,7 +323,7 @@ AdvancedRTSGameLayer__m_setSelected_1__pZ := method(this, p_selected,
     return 0
     0
 )
-AdvancedRTSGameLayer__m_onDestroyed_1__pO := method(this, p_destroyedEvent,
+AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent := method(this, p_destroyedEvent,
     l_destroyedEvent := 0; l_layerInterface := 0; l_waypoint := 0; l_e := 0
     l_destroyedEvent = p_destroyedEvent
     while(true,

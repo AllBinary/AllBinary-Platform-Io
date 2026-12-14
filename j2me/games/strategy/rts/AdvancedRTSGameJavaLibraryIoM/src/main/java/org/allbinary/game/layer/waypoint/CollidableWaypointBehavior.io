@@ -45,7 +45,7 @@ CollidableWaypointBehavior__new_1 := method(p_collidable,
     return this
     0
 )
-CollidableWaypointBehavior__m_isCollision_2__pOO := method(this, p_ownerLayer, p_collisionLayer,
+CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_ownerLayer, p_collisionLayer,
     l_ownerLayer := 0; l_collisionLayer := 0
     l_ownerLayer = p_ownerLayer
     l_collisionLayer = p_collisionLayer
@@ -53,14 +53,14 @@ CollidableWaypointBehavior__m_isCollision_2__pOO := method(this, p_ownerLayer, p
     return 0
     0
 )
-CollidableWaypointBehavior__m_collide_2__pOO := method(this, p_ownerLayer, p_collisionLayer,
+CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_ownerLayer, p_collisionLayer,
     l_ownerLayer := 0; l_collisionLayer := 0
     l_ownerLayer = p_ownerLayer
     l_collisionLayer = p_collisionLayer
     return 0
     0
 )
-CollidableWaypointBehavior__m_isCollisionInterface_2__pOO := method(this, p_ownerLayer, p_collidableInterface,
+CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface := method(this, p_ownerLayer, p_collidableInterface,
     l_ownerLayer := 0; l_collidableInterface := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterface = p_collidableInterface
@@ -68,7 +68,7 @@ CollidableWaypointBehavior__m_isCollisionInterface_2__pOO := method(this, p_owne
     return 0
     0
 )
-CollidableWaypointBehavior__m_collideInterface_2__pOO := method(this, p_ownerLayer, p_collidableInterface,
+CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface := method(this, p_ownerLayer, p_collidableInterface,
     l_ownerLayer := 0; l_collidableInterface := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterface = p_collidableInterface

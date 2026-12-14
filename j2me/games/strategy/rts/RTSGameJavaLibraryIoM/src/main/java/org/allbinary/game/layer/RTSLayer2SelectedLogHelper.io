@@ -68,7 +68,7 @@ RTSLayer2SelectedLogHelper__s_getInstance_0 := method(
     return 0
     0
 )
-RTSLayer2SelectedLogHelper__m_steeringUp_1__pO := method(this, p_pathFindingLayerInterface,
+RTSLayer2SelectedLogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface := method(this, p_pathFindingLayerInterface,
     l_pathFindingLayerInterface := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit("jls_295eda4cbb79cb07")))), this, RTSLayer2SelectedLogHelper__uget_TRACK_TO_FIRE_OR_MOVE(this))
@@ -76,7 +76,7 @@ RTSLayer2SelectedLogHelper__m_steeringUp_1__pO := method(this, p_pathFindingLaye
     return 0
     0
 )
-RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO := method(this, p_pathFindingLayerInterface,
+RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface := method(this, p_pathFindingLayerInterface,
     l_pathFindingLayerInterface := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit("jls_8caafe48e942aef2")))), this, RTSLayer2SelectedLogHelper__uget_TRACK_TO_FIRE_OR_MOVE(this))
@@ -84,7 +84,7 @@ RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO := method(this, p_pathFin
     return 0
     0
 )
-RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO := method(this, p_pathFindingLayerInterface,
+RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface := method(this, p_pathFindingLayerInterface,
     l_pathFindingLayerInterface := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit("jls_ef6684c8ad586b69")))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this))
@@ -92,7 +92,7 @@ RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO := method(this, p_pathFindingL
     return 0
     0
 )
-RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI := method(this, p_pathFindingLayerInterface, p_angle,
+RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int := method(this, p_pathFindingLayerInterface, p_angle,
     l_pathFindingLayerInterface := 0; l_angle := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     l_angle = p_angle
@@ -101,7 +101,7 @@ RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI := method(this, p_pathFin
     return 0
     0
 )
-RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI := method(this, p_pathFindingLayerInterface, p_angle,
+RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int := method(this, p_pathFindingLayerInterface, p_angle,
     l_pathFindingLayerInterface := 0; l_angle := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     l_angle = p_angle
@@ -110,7 +110,7 @@ RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI := method(this, p_pathFi
     return 0
     0
 )
-RTSLayer2SelectedLogHelper__m_buildingDown_1__pO := method(this, p_pathFindingLayerInterface,
+RTSLayer2SelectedLogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface := method(this, p_pathFindingLayerInterface,
     l_pathFindingLayerInterface := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit("jls_7c42d2961ef3ed7a")))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this))
@@ -118,7 +118,7 @@ RTSLayer2SelectedLogHelper__m_buildingDown_1__pO := method(this, p_pathFindingLa
     return 0
     0
 )
-RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI := method(this, p_pathFindingLayerInterface, p_angle,
+RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int := method(this, p_pathFindingLayerInterface, p_angle,
     l_pathFindingLayerInterface := 0; l_angle := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     l_angle = p_angle
@@ -127,7 +127,7 @@ RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI := method(this, p_pathFin
     return 0
     0
 )
-RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI := method(this, p_pathFindingLayerInterface, p_angle,
+RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int := method(this, p_pathFindingLayerInterface, p_angle,
     l_pathFindingLayerInterface := 0; l_angle := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     l_angle = p_angle
@@ -136,7 +136,7 @@ RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI := method(this, p_pathFindi
     return 0
     0
 )
-RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO := method(this, p_pathFindingLayerInterface,
+RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO__xPathFindingLayerInterface := method(this, p_pathFindingLayerInterface,
     l_pathFindingLayerInterface := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit("jls_125e961aade413e4")))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this))
@@ -144,7 +144,7 @@ RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO := method(this, p_pathFindingLa
     return 0
     0
 )
-RTSLayer2SelectedLogHelper__m_buildingRight_1__pO := method(this, p_pathFindingLayerInterface,
+RTSLayer2SelectedLogHelper__m_buildingRight_1__pO__xPathFindingLayerInterface := method(this, p_pathFindingLayerInterface,
     l_pathFindingLayerInterface := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit("jls_7e8b07062440bde4")))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this))

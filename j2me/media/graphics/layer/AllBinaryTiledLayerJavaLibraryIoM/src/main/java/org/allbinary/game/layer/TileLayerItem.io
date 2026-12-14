@@ -52,7 +52,7 @@ TileLayerItem__new_6 := method(p_label, p_tiledLayer, p_layout, p_altText, p_bac
     return this
     0
 )
-TileLayerItem__m_setOwner_1__pO := method(this, p_owner,
+TileLayerItem__m_setOwner_1__pO__xScreen := method(this, p_owner,
     l_owner := 0
     l_owner = p_owner
     return 0
@@ -92,19 +92,19 @@ TileLayerItem__m_getPrefContentWidth_1__pI := method(this, p_height,
     return 0
     0
 )
-TileLayerItem__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
     jm_setPosition_3__hIII(TileLayerItem__uget_tiledLayer(this), l_x, l_y, jm_getZP_0(TileLayerItem__uget_tiledLayer(this)))
     if(jexc != 0, return 0)
-    jm_paint_1__hO(TileLayerItem__uget_tiledLayer(this), l_graphics)
+    jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(this), l_graphics)
     if(jexc != 0, return 0)
     return 0
     0
 )
-TileLayerItem__m_paintUnselected_3__pOII := method(this, p_graphics, p_x, p_y,
+TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0
     l_graphics = p_graphics
     l_x = p_x

@@ -67,10 +67,10 @@ RTSLayerHudPaintable__new_0 := method(
     return this
     0
 )
-RTSLayerHudPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     l_font = jm_getFont_0(l_graphics)
     if(jexc != 0, return 0)
@@ -97,17 +97,17 @@ RTSLayerHudPaintable__m_updateSelectionInfo_0 := method(this,
     return 0
     0
 )
-RTSLayerHudPaintable__m_paint_1__pO := method(this, p_graphics,
-    l_graphics := 0; l_size := 0; l_index := 0; jfirst_N77858 := 0
+RTSLayerHudPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
+    l_graphics := 0; l_size := 0; l_index := 0; jfirst_N77873 := 0
     l_graphics = p_graphics
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     l_size = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this))
     l_index = 0
-    jfirst_N77858 = 1
+    jfirst_N77873 = 1
     while(true,
-        if((jfirst_N77858 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N77858 = 0
+        if((jfirst_N77873 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N77873 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         jm_drawString_4__hSUUI(l_graphics, jr_aget(RTSLayerHudPaintable__uget_weaponProperties(this), l_index), RTSLayerHudPaintable__uget_textX(this), ji(RTSLayerHudPaintable__uget_y(this) + (ji(jr_imul(ji(l_index + 1), RTSLayerHudPaintable__uget_fontHeight(this))))), 0)
         if(jexc != 0, break)
@@ -116,7 +116,7 @@ RTSLayerHudPaintable__m_paint_1__pO := method(this, p_graphics,
     return 0
     0
 )
-RTSLayerHudPaintable__m_setRtsLayer_1__pO := method(this, p_rtsLayer,
+RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer := method(this, p_rtsLayer,
     l_rtsLayer := 0
     l_rtsLayer = p_rtsLayer
     RTSLayerHudPaintable__uset_rtsLayer(this, l_rtsLayer)

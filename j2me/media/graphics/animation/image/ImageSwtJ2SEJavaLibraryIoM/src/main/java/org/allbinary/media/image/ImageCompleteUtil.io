@@ -61,7 +61,7 @@ ImageCompleteUtil__s_getInstance_0 := method(
     return 0
     0
 )
-ImageCompleteUtil__m_waitForImage_2__pOS := method(this, p_image, p_name,
+ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String := method(this, p_image, p_name,
     l_image := 0; l_name := 0
     l_image = p_image
     l_name = p_name

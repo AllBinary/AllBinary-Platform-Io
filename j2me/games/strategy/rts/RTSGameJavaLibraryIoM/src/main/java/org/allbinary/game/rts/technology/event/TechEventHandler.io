@@ -61,12 +61,12 @@ TechEventHandler__s_getInstance_0 := method(
     return 0
     0
 )
-TechEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+TechEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_techEventListenerInterface := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_techEventListenerInterface = (l_eventListenerInterface)
-    jm_onTechEvent_1__hO(l_techEventListenerInterface, l_eventObject)
+    jm_onTechEvent_1__hO__xAllBinaryEventObject(l_techEventListenerInterface, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

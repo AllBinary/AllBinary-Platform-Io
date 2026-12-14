@@ -51,9 +51,9 @@ SimpleGeographicMap__init_6 := method(this, p_id, p_name, p_cellTypeIdToGeograph
     SimpleGeographicMap__uset_name(this, l_name)
     SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType(this, l_cellTypeIdToGeographicMapCellType)
     SimpleGeographicMap__uset_tiledLayer(this, l_tiledLayer)
-    jm_setBackgroundBasicColor_1__hO(this, l_backgroundBasicColor)
+    jm_setBackgroundBasicColor_1__hO__xBasicColor(this, l_backgroundBasicColor)
     if(jexc != 0, return 0)
-    jm_setForegroundBasicColor_1__hO(this, l_foregroundBasicColor)
+    jm_setForegroundBasicColor_1__hO__xBasicColor(this, l_foregroundBasicColor)
     if(jexc != 0, return 0)
     return 0
     0
@@ -86,7 +86,7 @@ SimpleGeographicMap__m_getAllBinaryTiledLayer_0 := method(this,
     return 0
     0
 )
-SimpleGeographicMap__m_getCellTypeAt_1__pO := method(this, p_cellPosition,
+SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition := method(this, p_cellPosition,
     l_cellPosition := 0; l_i_column := 0; l_i_row := 0; l_cellTypeId := 0
     l_cellPosition = p_cellPosition
     l_i_column = jm_getColumn_0(l_cellPosition)
@@ -115,7 +115,7 @@ SimpleGeographicMap__m_getForegroundBasicColor_0 := method(this,
     return 0
     0
 )
-SimpleGeographicMap__m_setForegroundBasicColor_1__pO := method(this, p_foregroundBasicColor,
+SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor := method(this, p_foregroundBasicColor,
     l_foregroundBasicColor := 0
     l_foregroundBasicColor = p_foregroundBasicColor
     SimpleGeographicMap__uset_foregroundBasicColor(this, l_foregroundBasicColor)
@@ -127,7 +127,7 @@ SimpleGeographicMap__m_getBackgroundBasicColor_0 := method(this,
     return 0
     0
 )
-SimpleGeographicMap__m_setBackgroundBasicColor_1__pO := method(this, p_backgroundBasicColor,
+SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor := method(this, p_backgroundBasicColor,
     l_backgroundBasicColor := 0
     l_backgroundBasicColor = p_backgroundBasicColor
     SimpleGeographicMap__uset_backgroundBasicColor(this, l_backgroundBasicColor)

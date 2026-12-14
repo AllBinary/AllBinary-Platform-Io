@@ -56,7 +56,7 @@ LapWidget__new_3 := method(p_location, p_direction, p_basicColor,
     return this
     0
 )
-LapWidget__m_update_1__pO := method(this, p_lapInfo,
+LapWidget__m_update_1__pO__xLapInfo := method(this, p_lapInfo,
     l_lapInfo := 0; l_stringBuffer := 0
     l_lapInfo = p_lapInfo
     l_stringBuffer = StringMaker__new_0()
@@ -76,10 +76,10 @@ LapWidget__m_update_1__pO := method(this, p_lapInfo,
     return 0
     0
 )
-LapWidget__m_paint_1__pO := method(this, p_graphics,
+LapWidget__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this))
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, LapWidget__uget_string(this))
     if(jexc != 0, return 0)
     return 0
     0

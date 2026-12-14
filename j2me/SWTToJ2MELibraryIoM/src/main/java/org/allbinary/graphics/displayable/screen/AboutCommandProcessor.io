@@ -61,12 +61,12 @@ AboutCommandProcessor__s_getInstance_0 := method(
     return 0
     0
 )
-AboutCommandProcessor__m_process_3__pOOO := method(this, p_midletCommandListener, p_command, p_canvas,
+AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas := method(this, p_midletCommandListener, p_command, p_canvas,
     l_midletCommandListener := 0; l_command := 0; l_canvas := 0
     l_midletCommandListener = p_midletCommandListener
     l_command = p_command
     l_canvas = p_canvas
-    jm_commandAction_2__hOO(l_midletCommandListener, l_command, l_canvas)
+    jm_commandAction_2__hOO__xCommand_Canvas(l_midletCommandListener, l_command, l_canvas)
     if(jexc != 0, return 0)
     return 0
     0

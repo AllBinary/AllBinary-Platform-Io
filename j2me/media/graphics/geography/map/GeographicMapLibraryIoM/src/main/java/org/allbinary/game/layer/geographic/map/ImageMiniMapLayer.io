@@ -62,12 +62,12 @@ ImageMiniMapLayer__m_init_0 := method(this,
     return 0
     0
 )
-ImageMiniMapLayer__m_paint_1__pO := method(this, p_graphics,
+ImageMiniMapLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     jm_drawImage_4__hOUUI(l_graphics, ImageMiniMapLayer__uget_image(this), ImageMiniMapLayer__uget_x(this), ImageMiniMapLayer__uget_y(this), ImageMiniMapLayer__uget_anchor(this))
     if(jexc != 0, return 0)
-    jm_paintDots_1__hO(this, l_graphics)
+    jm_paintDots_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     return 0
     0

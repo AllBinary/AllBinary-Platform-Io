@@ -59,19 +59,19 @@ LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0 := method(
     return 0
     0
 )
-LayerInterfaceFactoryImageItem__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
-    l_graphics := 0; l_x := 0; l_y := 0; l_index := 0; jfirst_N75991 := 0
+LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
+    l_graphics := 0; l_x := 0; l_y := 0; l_index := 0; jfirst_N76026 := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if(jexc != 0, return 0)
     l_index = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this))
-    jfirst_N75991 = 1
+    jfirst_N76026 = 1
     while(true,
-        jfirst_N75991 = 0
+        jfirst_N76026 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
-        jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)

@@ -61,7 +61,7 @@ DecalAnimationInterfaceFactory__s_getInstance_0 := method(
     return 0
     0
 )
-DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO := method(this, p_basicGameResources, p_basicColor,
+DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor := method(this, p_basicGameResources, p_basicColor,
     l_basicGameResources := 0; l_basicColor := 0; l_animationInterfaceFactoryInterface := 0
     l_basicGameResources = p_basicGameResources
     l_basicColor = p_basicColor

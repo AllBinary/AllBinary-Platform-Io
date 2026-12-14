@@ -47,21 +47,21 @@ BaseDropCellPositionGenerator__m_getName_0 := method(this,
     return 0
     0
 )
-BaseDropCellPositionGenerator__m_update_2__pOO := method(this, p_allBinaryGameLayerManager, p_geographicMapInterface,
+BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap := method(this, p_allBinaryGameLayerManager, p_geographicMapInterface,
     l_allBinaryGameLayerManager := 0; l_geographicMapInterface := 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     l_geographicMapInterface = p_geographicMapInterface
     return 0
     0
 )
-BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO := method(this, p_geographicMapCellPosition,
+BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition := method(this, p_geographicMapCellPosition,
     l_geographicMapCellPosition := 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
     return 1
     return 0
     0
 )
-BaseDropCellPositionGenerator__m_processTick_1__pO := method(this, p_allBinaryLayerManager,
+BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0

@@ -59,7 +59,7 @@ PathAnimation__new_2 := method(p_pathFindingLayer, p_linePathAnimation,
     return this
     0
 )
-PathAnimation__m_setAllBinaryGameLayerManager_1__pO := method(this, p_allBinaryGameLayerManager,
+PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager := method(this, p_allBinaryGameLayerManager,
     l_allBinaryGameLayerManager := 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     PathAnimation__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
@@ -70,8 +70,8 @@ PathAnimation__m_nextFrame_0 := method(this,
     return 0
     0
 )
-PathAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
-    l_graphics := 0; l_x := 0; l_y := 0; l_waypointBehaviorBase := 0; l_geographicMapCellHistory := 0; l_list := 0; l_size := 0; l_geographicMapCompositeInterface := 0; l_geographicMapInterface := 0; l_tiledLayer := 0; l_geographicMapCellPosition := 0; l_nextPoint := 0; l_point := 0; l_start := 0; l_index := 0; jfirst_N76923 := 0; l_e := 0
+PathAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
+    l_graphics := 0; l_x := 0; l_y := 0; l_waypointBehaviorBase := 0; l_geographicMapCellHistory := 0; l_list := 0; l_size := 0; l_geographicMapCompositeInterface := 0; l_geographicMapInterface := 0; l_tiledLayer := 0; l_geographicMapCellPosition := 0; l_nextPoint := 0; l_point := 0; l_start := 0; l_index := 0; jfirst_N76938 := 0; l_e := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
@@ -96,10 +96,10 @@ PathAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
                 l_point = 0
                 l_start = ji(l_size - 2)
                 l_index = 0
-                jfirst_N76923 = 1
+                jfirst_N76938 = 1
                 while(true,
-                    if((jfirst_N76923 != 0) not, l_index = ji(l_index + 1))
-                    jfirst_N76923 = 0
+                    if((jfirst_N76938 != 0) not, l_index = ji(l_index + 1))
+                    jfirst_N76938 = 0
                     if((if(l_index < ji(l_size - 1), 1, 0) != 0) not, break)
                     if(if(l_index == l_start, 1, 0) != 0,
                         jm_setBasicColorP_1__hO(this, PathAnimation__uget_startColor(this))
@@ -107,7 +107,7 @@ PathAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
                         jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
                         if(jexc != 0, break)
                     ,
-                        if(jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition) != 0,
+                        if(jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition) != 0,
                             jm_setBasicColorP_1__hO(this, PathAnimation__uget_endColor(this))
                             if(jexc != 0, break)
                             jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
@@ -127,7 +127,7 @@ PathAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
                     if(jexc != 0, break)
                     l_nextPoint = jm_getMidPoint_0(l_geographicMapCellPosition)
                     if(jexc != 0, break)
-                    jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
+                    jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
                     if(jexc != 0, break)
                 )
                 if(jexc != 0, break)

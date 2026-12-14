@@ -54,7 +54,7 @@ VehicleProperties__m_getVehicleFrictionProperties_0 := method(this,
     return 0
     0
 )
-VehicleProperties__m_setVehicleFrictionProperties_1__pO := method(this, p_vehicleFrictionProperties,
+VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties := method(this, p_vehicleFrictionProperties,
     l_vehicleFrictionProperties := 0
     l_vehicleFrictionProperties = p_vehicleFrictionProperties
     VehicleProperties__uset_vehicleFrictionProperties(this, l_vehicleFrictionProperties)

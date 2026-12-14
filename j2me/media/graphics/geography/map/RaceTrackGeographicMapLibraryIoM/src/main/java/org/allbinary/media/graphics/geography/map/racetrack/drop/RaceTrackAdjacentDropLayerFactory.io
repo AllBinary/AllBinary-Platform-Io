@@ -83,10 +83,10 @@ RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0 := method(this,
     return 0
     0
 )
-RaceTrackAdjacentDropLayerFactory__m_add_1__pO := method(this, p_layerInterfaceFactoryInterface,
+RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface := method(this, p_layerInterfaceFactoryInterface,
     l_layerInterfaceFactoryInterface := 0
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
-    jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
+    jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
     if(jexc != 0, return 0)
     return 0
     0

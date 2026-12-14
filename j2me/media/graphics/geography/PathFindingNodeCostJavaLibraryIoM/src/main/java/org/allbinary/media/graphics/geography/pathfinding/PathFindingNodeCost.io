@@ -77,14 +77,14 @@ PathFindingNodeCost__m_getPathFindingNodeCostInfo_0 := method(this,
     return 0
     0
 )
-PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO := method(this, p_pathFindingNodeCostInfo,
+PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo := method(this, p_pathFindingNodeCostInfo,
     l_pathFindingNodeCostInfo := 0
     l_pathFindingNodeCostInfo = p_pathFindingNodeCostInfo
     PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this, l_pathFindingNodeCostInfo)
     return 0
     0
 )
-PathFindingNodeCost__m_compareTo_1__pO := method(this, p_pathFindingNodeCost,
+PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost := method(this, p_pathFindingNodeCost,
     l_pathFindingNodeCost := 0
     l_pathFindingNodeCost = p_pathFindingNodeCost
     return jm_compareTo_1__hU(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost))

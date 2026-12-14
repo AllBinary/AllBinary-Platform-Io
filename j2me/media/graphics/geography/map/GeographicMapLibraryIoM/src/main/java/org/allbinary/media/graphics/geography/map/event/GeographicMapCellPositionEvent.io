@@ -50,15 +50,15 @@ GeographicMapCellPositionEvent__new_2 := method(p_anyType, p_geographicMapCellPo
     return this
     0
 )
-GeographicMapCellPositionEvent__m_init_1__pO := method(this, p_anyType,
+GeographicMapCellPositionEvent__m_init_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
-    jm_setSource_1__hO(this, l_anyType)
+    jm_setSource_1__hO__xAny(this, l_anyType)
     if(jexc != 0, return 0)
     return 0
     0
 )
-GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO := method(this, p_geographicMapCellPosition,
+GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition := method(this, p_geographicMapCellPosition,
     l_geographicMapCellPosition := 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
     GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this, l_geographicMapCellPosition)

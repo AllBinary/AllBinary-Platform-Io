@@ -48,10 +48,10 @@ WaypointInfoHudPaintable__new_0 := method(
     return this
     0
 )
-WaypointInfoHudPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     l_font = jm_getFont_0(l_graphics)
     if(jexc != 0, return 0)
@@ -72,7 +72,7 @@ WaypointInfoHudPaintable__m_updateSelectionInfo_0 := method(this,
     return 0
     0
 )
-WaypointInfoHudPaintable__m_setRtsLayer_1__pO := method(this, p_rtsLayer,
+WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer := method(this, p_rtsLayer,
     l_rtsLayer := 0
     l_rtsLayer = p_rtsLayer
     WaypointInfoHudPaintable__uset_rtsLayerP(this, l_rtsLayer)
@@ -84,12 +84,12 @@ WaypointInfoHudPaintable__m_getRtsLayer_0 := method(this,
     return 0
     0
 )
-WaypointInfoHudPaintable__m_paint_1__pO := method(this, p_graphics,
+WaypointInfoHudPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
-    jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this))
+    jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this))
     if(jexc != 0, return 0)
     jm_paintXY_3__hOUU(jm_getAnimationInterface_0(this), l_graphics, WaypointInfoHudPaintable__uget_imageX(this), WaypointInfoHudPaintable__uget_y(this))
     if(jexc != 0, return 0)

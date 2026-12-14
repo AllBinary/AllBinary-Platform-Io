@@ -88,11 +88,11 @@ OpenGLESGL11VBOImage__m_initVertices_0 := method(this,
     return 0
     0
 )
-OpenGLESGL11VBOImage__m_set_1__pO := method(this, p_gl,
+OpenGLESGL11VBOImage__m_set_1__pO__xGL := method(this, p_gl,
     l_gl := 0; l_gl10 := 0
     l_gl = p_gl
     l_gl10 = l_gl
-    if(OpenGLESImage__m_initTexture_1__hO(this, l_gl10) != 0,
+    if(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10) != 0,
         jm_load_6__hOIIOIZ(OpenGLESGL11VBOImage__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
         if(jexc != 0, return 0)
         jm_glDisable_1__hI(l_gl10, GL10__sget_GL_TEXTURE_2D())
@@ -103,7 +103,7 @@ OpenGLESGL11VBOImage__m_set_1__pO := method(this, p_gl,
     return 0
     0
 )
-OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII := method(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,
+OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int := method(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,
     l_gl := 0; l_viewHeight := 0; l_x_src := 0; l_y_src := 0; l_width := 0; l_height := 0; l_x := 0; l_y := 0; l_z := 0
     l_gl = p_gl
     l_viewHeight = p_viewHeight
@@ -173,7 +173,7 @@ OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII := method(this, p_gl, p_viewHei
     return 0
     0
 )
-OpenGLESGL11VBOImage__m_draw_4__pOIII := method(this, p_gl, p_x, p_y, p_z,
+OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int := method(this, p_gl, p_x, p_y, p_z,
     l_gl := 0; l_x := 0; l_y := 0; l_z := 0
     l_gl = p_gl
     l_x = p_x

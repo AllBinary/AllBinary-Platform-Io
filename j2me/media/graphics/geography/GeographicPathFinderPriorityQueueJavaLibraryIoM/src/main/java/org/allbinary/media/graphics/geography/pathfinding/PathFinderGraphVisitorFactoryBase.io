@@ -42,7 +42,7 @@ PathFinderGraphVisitorFactoryBase__new_0 := method(
     return this
     0
 )
-PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO := method(this, p_geographicMapInterface,
+PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap := method(this, p_geographicMapInterface,
     l_geographicMapInterface := 0
     l_geographicMapInterface = p_geographicMapInterface
     jthrow(RuntimeException__new_0())

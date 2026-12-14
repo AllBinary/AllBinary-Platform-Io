@@ -104,7 +104,7 @@ AbFileSystem__m_readAsString_1__pS := method(this, p_fileName,
     return 0
     0
 )
-AbFileSystem__m_readAsString_2__pSA := method(this, p_fileName, p_bytes,
+AbFileSystem__m_readAsString_2__pSA__xString_byteA := method(this, p_fileName, p_bytes,
     l_fileName := 0; l_bytes := 0; l_closeable := 0; l_idFile := 0; l_size := 0; l_e := 0; jsave_N70261 := 0
     l_fileName = p_fileName
     l_bytes = p_bytes
@@ -127,7 +127,7 @@ AbFileSystem__m_readAsString_2__pSA := method(this, p_fileName, p_bytes,
     )
     jsave_N70261 = jexc
     jexc = 0
-    jm_close_1__hO(this, l_closeable)
+    jm_close_1__hO__xAny(this, l_closeable)
     if(jexc != 0, return 0)
     if(jexc == 0, jexc = jsave_N70261)
     if(jexc != 0, return 0)
@@ -135,7 +135,7 @@ AbFileSystem__m_readAsString_2__pSA := method(this, p_fileName, p_bytes,
     return 0
     0
 )
-AbFileSystem__m_close_1__pO := method(this, p_closeable,
+AbFileSystem__m_close_1__pO__xAny := method(this, p_closeable,
     l_closeable := 0; l_inputStream := 0; l_e := 0
     l_closeable = p_closeable
     while(true,

@@ -52,10 +52,10 @@ BuildingAdvancedRTSFormInput__new_2 := method(p_groupInterface, p_isUnitProducer
     return this
     0
 )
-BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO := method(this, p_allBinaryGameLayerManager,
+BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager := method(this, p_allBinaryGameLayerManager,
     l_allBinaryGameLayerManager := 0; l_geographicMapCompositeInterface := 0; l_geographicMapInterface := 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     if(jexc != 0, return 0)
     l_geographicMapCompositeInterface = l_allBinaryGameLayerManager
     l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
@@ -74,7 +74,7 @@ BuildingAdvancedRTSFormInput__m_isPositionBlocked_0 := method(this,
     return 0
     0
 )
-BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO := method(this, p_rtsPlayerLayerInterface, p_layerInterface,
+BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer := method(this, p_rtsPlayerLayerInterface, p_layerInterface,
     l_rtsPlayerLayerInterface := 0; l_layerInterface := 0; l_advancedRTSPlayerLayerInterface := 0; l_advancedPlayerOwnedRTSLayers := 0; l_totalHouses := 0
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_layerInterface = p_layerInterface
@@ -92,16 +92,16 @@ BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO := method(this, p_rts
         )
         return 0
     )
-    return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(this, l_rtsPlayerLayerInterface, l_layerInterface)
+    return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerInterface)
     return 0
     0
 )
-BuildingAdvancedRTSFormInput__m_add_3__pOOO := method(this, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface,
+BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer := method(this, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface,
     l_rtsPlayerLayerInterface := 0; l_layerManager := 0; l_layerInterface := 0
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_layerManager = p_layerManager
     l_layerInterface = p_layerInterface
-    jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface)
+    jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface)
     if(jexc != 0, return 0)
     jm_fireEvent_1__hO(BuildingEventHandler__s_getInstance_0(), BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this))
     if(jexc != 0, return 0)
@@ -109,7 +109,7 @@ BuildingAdvancedRTSFormInput__m_add_3__pOOO := method(this, p_rtsPlayerLayerInte
         jm_fireEvent_1__hO(LocalPlayerBuildingEventHandler__s_getInstance_0(), BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this))
         if(jexc != 0, return 0)
     )
-    BuildingRTSFormInput__m_add_3__hOOO(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
+    BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
     if(jexc != 0, return 0)
     return 0
     0

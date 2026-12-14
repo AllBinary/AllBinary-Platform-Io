@@ -67,10 +67,10 @@ PositionWidget__m_set_1__pI := method(this, p_position,
     return 0
     0
 )
-PositionWidget__m_paint_1__pO := method(this, p_graphics,
+PositionWidget__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this))
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PositionWidget__uget_positionString(this))
     if(jexc != 0, return 0)
     return 0
     0

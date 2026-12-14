@@ -62,7 +62,7 @@ SelectionHudPaintable__new_0 := method(
     return this
     0
 )
-SelectionHudPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_commonButtons := 0; l_font := 0
     l_graphics = p_graphics
     l_commonButtons = CommonButtons__s_getInstance_0()
@@ -109,7 +109,7 @@ SelectionHudPaintable__m_getPrimitiveLongUtil_0 := method(this,
     return 0
     0
 )
-SelectionHudPaintable__m_setAnimationInterface_1__pO := method(this, p_animationInterface,
+SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation := method(this, p_animationInterface,
     l_animationInterface := 0
     l_animationInterface = p_animationInterface
     SelectionHudPaintable__uset_animationInterface(this, l_animationInterface)
@@ -133,7 +133,7 @@ SelectionHudPaintable__m_getName_0 := method(this,
     return 0
     0
 )
-SelectionHudPaintable__m_setBasicColorP_1__pO := method(this, p_basicColor,
+SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor := method(this, p_basicColor,
     l_basicColor := 0
     l_basicColor = p_basicColor
     SelectionHudPaintable__uset_basicColor(this, l_basicColor)
@@ -181,10 +181,10 @@ SelectionHudPaintable__m_getX_0 := method(this,
     return 0
     0
 )
-SelectionHudPaintable__m_paint_1__pO := method(this, p_graphics,
+SelectionHudPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
-    jm_process_1__hO(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
     jm_setColor_1__hI(l_graphics, SelectionHudPaintable__uget_backgroundColor(this))
     if(jexc != 0, return 0)

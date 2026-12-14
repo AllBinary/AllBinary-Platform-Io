@@ -62,7 +62,7 @@ WaypointBehaviorBase__m_isRunning_0 := method(this,
     return 0
     0
 )
-WaypointBehaviorBase__m_processTick_1__pO := method(this, p_allBinaryLayerManager,
+WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager := method(this, p_allBinaryLayerManager,
     l_allBinaryLayerManager := 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0
@@ -78,7 +78,7 @@ WaypointBehaviorBase__m_getWaypoint_0 := method(this,
     return 0
     0
 )
-WaypointBehaviorBase__m_setWaypoint_1__pO := method(this, p_waypoint,
+WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase := method(this, p_waypoint,
     l_waypoint := 0
     l_waypoint = p_waypoint
     WaypointBehaviorBase__uset_waypoint(this, l_waypoint)
@@ -102,7 +102,7 @@ WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0 := method(this,
     return 0
     0
 )
-WaypointBehaviorBase__m_isInSensorRange_2__pOI := method(this, p_layerInterface, p_targetDistance,
+WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int := method(this, p_layerInterface, p_targetDistance,
     l_layerInterface := 0; l_targetDistance := 0
     l_layerInterface = p_layerInterface
     l_targetDistance = p_targetDistance
@@ -158,7 +158,7 @@ WaypointBehaviorBase__m_needToMove_0 := method(this,
     return 0
     0
 )
-WaypointBehaviorBase__m_setWaypointPathsList_1__pO := method(this, p_waypointPathsList,
+WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList := method(this, p_waypointPathsList,
     l_waypointPathsList := 0
     l_waypointPathsList = p_waypointPathsList
     jthrow(RuntimeException__new_0())
@@ -172,7 +172,7 @@ WaypointBehaviorBase__m_getWaypointPathsList_0 := method(this,
     return 0
     0
 )
-WaypointBehaviorBase__m_setTarget_1__pO := method(this, p_layerInterface,
+WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface := method(this, p_layerInterface,
     l_layerInterface := 0
     l_layerInterface = p_layerInterface
     jthrow(RuntimeException__new_0())
@@ -180,7 +180,7 @@ WaypointBehaviorBase__m_setTarget_1__pO := method(this, p_layerInterface,
     return 0
     0
 )
-WaypointBehaviorBase__m_setTargetWithDistance_2__pOI := method(this, p_layerInterface, p_anotherTargetDistance,
+WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int := method(this, p_layerInterface, p_anotherTargetDistance,
     l_layerInterface := 0; l_anotherTargetDistance := 0
     l_layerInterface = p_layerInterface
     l_anotherTargetDistance = p_anotherTargetDistance

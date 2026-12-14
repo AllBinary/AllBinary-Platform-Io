@@ -69,7 +69,7 @@ WaypointBase__m_getSound_0 := method(this,
     return 0
     0
 )
-WaypointBase__m_setAllBinaryGameLayerManager_1__pO := method(this, p_allBinaryGameLayerManager,
+WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager := method(this, p_allBinaryGameLayerManager,
     l_allBinaryGameLayerManager := 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     WaypointBase__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
@@ -81,7 +81,7 @@ WaypointBase__m_getConnectedWaypointList_0 := method(this,
     return 0
     0
 )
-WaypointBase__m_onEvent_1__pO := method(this, p_eventObject,
+WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -89,7 +89,7 @@ WaypointBase__m_onEvent_1__pO := method(this, p_eventObject,
     return 0
     0
 )
-WaypointBase__m_getPathFindingInfo_1__pO := method(this, p_geographicMapCellPosition,
+WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition := method(this, p_geographicMapCellPosition,
     l_geographicMapCellPosition := 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
     jthrow(RuntimeException__new_0())
@@ -97,7 +97,7 @@ WaypointBase__m_getPathFindingInfo_1__pO := method(this, p_geographicMapCellPosi
     return 0
     0
 )
-WaypointBase__m_getPathsList_3__pOOO := method(this, p_geographicMapCellPosition, p_pathFindingInfo, p_multipassState,
+WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState := method(this, p_geographicMapCellPosition, p_pathFindingInfo, p_multipassState,
     l_geographicMapCellPosition := 0; l_pathFindingInfo := 0; l_multipassState := 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_pathFindingInfo = p_pathFindingInfo
@@ -107,7 +107,7 @@ WaypointBase__m_getPathsList_3__pOOO := method(this, p_geographicMapCellPosition
     return 0
     0
 )
-WaypointBase__m_getPathsListRunnable_1__pO := method(this, p_geographicMapCellPosition,
+WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition := method(this, p_geographicMapCellPosition,
     l_geographicMapCellPosition := 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
     jthrow(RuntimeException__new_0())
@@ -115,7 +115,7 @@ WaypointBase__m_getPathsListRunnable_1__pO := method(this, p_geographicMapCellPo
     return 0
     0
 )
-WaypointBase__m_getPathsListFromCacheOnly_1__pO := method(this, p_geographicMapCellPosition,
+WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition := method(this, p_geographicMapCellPosition,
     l_geographicMapCellPosition := 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
     jthrow(RuntimeException__new_0())
@@ -123,7 +123,7 @@ WaypointBase__m_getPathsListFromCacheOnly_1__pO := method(this, p_geographicMapC
     return 0
     0
 )
-WaypointBase__m_visit_1__pO := method(this, p_unitLayer,
+WaypointBase__m_visit_1__pO__xPathFindingLayerInterface := method(this, p_unitLayer,
     l_unitLayer := 0
     l_unitLayer = p_unitLayer
     return 0

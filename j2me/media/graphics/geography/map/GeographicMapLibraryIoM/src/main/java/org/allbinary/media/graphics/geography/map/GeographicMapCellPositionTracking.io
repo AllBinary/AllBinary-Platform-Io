@@ -52,19 +52,19 @@ GeographicMapCellPositionTracking__new_0 := method(
     return this
     0
 )
-GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO := method(this, p_geographicMap,
+GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap := method(this, p_geographicMap,
     l_geographicMap := 0; l_geographicMapCellPosition := 0
     l_geographicMap = p_geographicMap
     l_geographicMapCellPosition = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this)
     if(if(l_geographicMapCellPosition != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this), 1, 0) != 0,
-        GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO(l_geographicMap, l_geographicMapCellPosition))
+        GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMap, l_geographicMapCellPosition))
         if(jexc != 0, return 0)
     )
     return GeographicMapCellPositionTracking__uget_currentCellType(this)
     return 0
     0
 )
-GeographicMapCellPositionTracking__m_updateStart_2__pOO := method(this, p_gameCanvasInterface, p_layer,
+GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer := method(this, p_gameCanvasInterface, p_layer,
     l_gameCanvasInterface := 0; l_layer := 0; l_geographicMapCompositeInterface := 0; l_geographicMapInterface := 0
     l_gameCanvasInterface = p_gameCanvasInterface
     l_layer = p_layer

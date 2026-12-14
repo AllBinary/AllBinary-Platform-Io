@@ -43,7 +43,7 @@ DefaultGameInitializationListener__init_0 := method(this,
     if(jexc != 0, return 0)
     jm_removeAllListeners_0(l_gameInitializedEventHandler)
     if(jexc != 0, return 0)
-    jm_addListenerInterface_1__hO(l_gameInitializedEventHandler, this)
+    jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler, this)
     if(jexc != 0, return 0)
     return 0
     0
@@ -57,7 +57,7 @@ DefaultGameInitializationListener__new_0 := method(
     return this
     0
 )
-DefaultGameInitializationListener__m_onEvent_1__pO := method(this, p_eventObject,
+DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
     l_eventObject := 0
     l_eventObject = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -65,7 +65,7 @@ DefaultGameInitializationListener__m_onEvent_1__pO := method(this, p_eventObject
     return 0
     0
 )
-DefaultGameInitializationListener__m_onGameInitialized_1__pO := method(this, p_gameInitializedEvent,
+DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent := method(this, p_gameInitializedEvent,
     l_gameInitializedEvent := 0; l_ON_GAME_INITIALIZED := 0; l_commonStrings := 0; l_e := 0
     l_gameInitializedEvent = p_gameInitializedEvent
     l_ON_GAME_INITIALIZED = jr_str(jr_lit("jls_b86d241cc8034a80"))

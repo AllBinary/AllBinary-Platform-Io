@@ -41,17 +41,17 @@ RTSFormInput__initFields := method(this,
     0
 )
 RTSFormInput__init_1 := method(this, p_groupInterfaceArray,
-    l_groupInterfaceArray := 0; l_size := 0; l_index := 0; jfirst_N83598 := 0
+    l_groupInterfaceArray := 0; l_size := 0; l_index := 0; jfirst_N84405 := 0
     l_groupInterfaceArray = p_groupInterfaceArray
     Object__init_0(this)
     if(jexc != 0, return 0)
     RTSFormInput__initFields(this)
     l_size = jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this))
     l_index = 0
-    jfirst_N83598 = 1
+    jfirst_N84405 = 1
     while(true,
-        if((jfirst_N83598 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N83598 = 0
+        if((jfirst_N84405 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N84405 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         jr_aset(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_index, CollidableDestroyableDamageableLayer__s_getNullInstance_0())
         if(jexc != 0, break)
@@ -76,19 +76,19 @@ RTSFormInput__new_1 := method(p_groupInterfaceArray,
     return this
     0
 )
-RTSFormInput__m_setAllBinaryGameLayerManager_1__pO := method(this, p_allBinaryGameLayerManager,
+RTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager := method(this, p_allBinaryGameLayerManager,
     l_allBinaryGameLayerManager := 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     return 0
     0
 )
-RTSFormInput__m_processAtPoint_4__pOOOO := method(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_point,
+RTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint := method(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_point,
     l_associatedRtsLayer := 0; l_rtsPlayerLayerInterface := 0; l_layerManager := 0; l_point := 0; l_index := 0; l_scrollSelectionForm := 0; l_item := 0
     l_associatedRtsLayer = p_associatedRtsLayer
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_layerManager = p_layerManager
     l_point = p_point
-    l_index = jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point)
+    l_index = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point)
     if(jexc != 0, return 0)
     if(if(l_index < 0, 1, 0) != 0, return 0)
     l_scrollSelectionForm = jm_getCurrentScrollSelectionForm_0(l_rtsPlayerLayerInterface)
@@ -96,20 +96,20 @@ RTSFormInput__m_processAtPoint_4__pOOOO := method(this, p_associatedRtsLayer, p_
     l_item = jm_get_1__hI(l_scrollSelectionForm, l_index)
     if(jexc != 0, return 0)
     if(if(l_item == 0, 1, 0) != 0, return 0)
-    jm_processGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
+    jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
     if(jexc != 0, return 0)
     return 0
     0
 )
-RTSFormInput__m_process_1__pO := method(this, p_layerManager,
+RTSFormInput__m_process_1__pO__xAllBinaryLayerManager := method(this, p_layerManager,
     l_layerManager := 0
     l_layerManager = p_layerManager
-    jm_setAllBinaryGameLayerManager_1__hO(this, l_layerManager)
+    jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_layerManager)
     if(jexc != 0, return 0)
     return 0
     0
 )
-RTSFormInput__m_processGameSpecific_5__pOOOOI := method(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_index,
+RTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int := method(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_index,
     l_associatedRtsLayer := 0; l_rtsPlayerLayerInterface := 0; l_layerManager := 0; l_item := 0; l_index := 0
     l_associatedRtsLayer = p_associatedRtsLayer
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
@@ -119,13 +119,13 @@ RTSFormInput__m_processGameSpecific_5__pOOOOI := method(this, p_associatedRtsLay
     return 0
     0
 )
-RTSFormInput__m_processSticky_4__pOOOO := method(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_point,
+RTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint := method(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_point,
     l_associatedRtsLayer := 0; l_rtsPlayerLayerInterface := 0; l_layerManager := 0; l_point := 0; l_index := 0; l_scrollSelectionForm := 0; l_item := 0
     l_associatedRtsLayer = p_associatedRtsLayer
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_layerManager = p_layerManager
     l_point = p_point
-    l_index = jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point)
+    l_index = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point)
     if(jexc != 0, return 0)
     if(if(l_index < 0, 1, 0) != 0, return 0)
     l_scrollSelectionForm = jm_getCurrentScrollSelectionForm_0(l_rtsPlayerLayerInterface)
@@ -133,13 +133,13 @@ RTSFormInput__m_processSticky_4__pOOOO := method(this, p_associatedRtsLayer, p_r
     l_item = jm_get_1__hI(l_scrollSelectionForm, l_index)
     if(jexc != 0, return 0)
     if(if(l_item == 0, 1, 0) != 0, return 0)
-    jm_processStickyGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
+    jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
     if(jexc != 0, return 0)
     return 1
     return 0
     0
 )
-RTSFormInput__m_processStickyGameSpecific_5__pOOOOI := method(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_index,
+RTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int := method(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_index,
     l_associatedRtsLayer := 0; l_rtsPlayerLayerInterface := 0; l_layerManager := 0; l_item := 0; l_index := 0
     l_associatedRtsLayer = p_associatedRtsLayer
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
@@ -149,31 +149,31 @@ RTSFormInput__m_processStickyGameSpecific_5__pOOOOI := method(this, p_associated
     return 0
     0
 )
-RTSFormInput__m_getItemAt_2__pOO := method(this, p_rtsPlayerLayerInterface, p_point,
+RTSFormInput__m_getItemAt_2__pOO__xRTSPlayerLayerInterface_GPoint := method(this, p_rtsPlayerLayerInterface, p_point,
     l_rtsPlayerLayerInterface := 0; l_point := 0; l_scrollSelectionForm := 0
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_point = p_point
-    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_dedbd8b2c5c4ecd6"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jr_lit("jls_a88c50cd97cab755")))
+    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_dedbd8b2c5c4ecd6"))), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jr_lit("jls_a88c50cd97cab755")))
     if(jexc != 0, return 0)
     l_scrollSelectionForm = jm_getCurrentScrollSelectionForm_0(l_rtsPlayerLayerInterface)
     if(jexc != 0, return 0)
-    return jm_getSelectedItem_1__hO(l_scrollSelectionForm, l_point)
+    return jm_getSelectedItem_1__hO__xGPoint(l_scrollSelectionForm, l_point)
     return 0
     0
 )
-RTSFormInput__m_getIndexAt_2__pOO := method(this, p_rtsPlayerLayerInterface, p_point,
+RTSFormInput__m_getIndexAt_2__pOO__xRTSPlayerLayerInterface_GPoint := method(this, p_rtsPlayerLayerInterface, p_point,
     l_rtsPlayerLayerInterface := 0; l_point := 0; l_scrollSelectionForm := 0
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_point = p_point
-    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_dedbd8b2c5c4ecd6"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jr_lit("jls_a88c50cd97cab755")))
+    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_dedbd8b2c5c4ecd6"))), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jr_lit("jls_a88c50cd97cab755")))
     if(jexc != 0, return 0)
     l_scrollSelectionForm = jm_getCurrentScrollSelectionForm_0(l_rtsPlayerLayerInterface)
     if(jexc != 0, return 0)
-    return jm_getSelectedIndexForPoint_1__hO(l_scrollSelectionForm, l_point)
+    return jm_getSelectedIndexForPoint_1__hO__xGPoint(l_scrollSelectionForm, l_point)
     return 0
     0
 )
-RTSFormInput__m_getInstance_3__pOOO := method(this, p_layerManager, p_aItem, p_geographicMapCellPosition,
+RTSFormInput__m_getInstance_3__pOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition := method(this, p_layerManager, p_aItem, p_geographicMapCellPosition,
     l_layerManager := 0; l_aItem := 0; l_geographicMapCellPosition := 0; l_item := 0; l_layerInterfaceFactoryInterface := 0; l_cellPoint := 0
     l_layerManager = p_layerManager
     l_aItem = p_aItem
@@ -197,7 +197,7 @@ RTSFormInput__m_getSelectedGeographicCellPosition_0 := method(this,
     return 0
     0
 )
-RTSFormInput__m_setSelectedGeographicCellPosition_1__pO := method(this, p_selectedGeographicCellPosition,
+RTSFormInput__m_setSelectedGeographicCellPosition_1__pO__xGeographicMapCellPosition := method(this, p_selectedGeographicCellPosition,
     l_selectedGeographicCellPosition := 0
     l_selectedGeographicCellPosition = p_selectedGeographicCellPosition
     jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_ad48c7f61be3e032"))), jm_toString_0(l_selectedGeographicCellPosition))), this, jr_str(jr_lit("jls_13ffcd24de51951e")))
@@ -223,7 +223,7 @@ RTSFormInput__m_getSelectedStickyItem_0 := method(this,
     return 0
     0
 )
-RTSFormInput__m_setSelectedStickyItem_1__pO := method(this, p_selectedStickyItem,
+RTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem := method(this, p_selectedStickyItem,
     l_selectedStickyItem := 0
     l_selectedStickyItem = p_selectedStickyItem
     RTSFormInput__uset_selectedStickyItem(this, l_selectedStickyItem)

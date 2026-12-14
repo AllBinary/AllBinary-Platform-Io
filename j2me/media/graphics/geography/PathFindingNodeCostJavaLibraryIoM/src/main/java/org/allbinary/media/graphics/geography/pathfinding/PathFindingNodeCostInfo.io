@@ -90,7 +90,7 @@ PathFindingNodeCostInfo__m_addCostFromStart_1__pL := method(this, p_cost,
     return 0
     0
 )
-PathFindingNodeCostInfo__m_compareTo_1__pO := method(this, p_pathFindingNodeCostInfo,
+PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo := method(this, p_pathFindingNodeCostInfo,
     l_pathFindingNodeCostInfo := 0
     l_pathFindingNodeCostInfo = p_pathFindingNodeCostInfo
     if(if(PathFindingNodeCostInfo__uget_totalCostP(this) < jgetf_totalCostP(l_pathFindingNodeCostInfo), 1, 0) != 0,

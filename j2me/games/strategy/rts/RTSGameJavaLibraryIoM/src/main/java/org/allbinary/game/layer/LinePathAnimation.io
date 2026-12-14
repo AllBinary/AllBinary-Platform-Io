@@ -61,7 +61,7 @@ LinePathAnimation__s_getInstance_0 := method(
     return 0
     0
 )
-LinePathAnimation__m_paint_4__pOOOO := method(this, p_graphics, p_point, p_nextPoint, p_tiledLayer,
+LinePathAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer := method(this, p_graphics, p_point, p_nextPoint, p_tiledLayer,
     l_graphics := 0; l_point := 0; l_nextPoint := 0; l_tiledLayer := 0
     l_graphics = p_graphics
     l_point = p_point

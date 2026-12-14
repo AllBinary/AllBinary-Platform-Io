@@ -75,7 +75,7 @@ ImageSwtRotationUtil__new_0 := method(
     return this
     0
 )
-ImageSwtRotationUtil__m_getRotatedImage_2__pOI := method(this, p_bufferedImage, p_totalAngle,
+ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int := method(this, p_bufferedImage, p_totalAngle,
     l_bufferedImage := 0; l_totalAngle := 0
     l_bufferedImage = p_bufferedImage
     l_totalAngle = p_totalAngle
@@ -88,7 +88,7 @@ ImageSwtRotationUtil__m_getRotatedImage_2__pOI := method(this, p_bufferedImage, 
     return 0
     0
 )
-ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD := method(this, p_bufferedImage, p_newBufferedImage, p_gc, p_angle,
+ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float := method(this, p_bufferedImage, p_newBufferedImage, p_gc, p_angle,
     l_bufferedImage := 0; l_newBufferedImage := 0; l_gc := 0; l_angle := 0
     l_bufferedImage = p_bufferedImage
     l_newBufferedImage = p_newBufferedImage
@@ -103,28 +103,28 @@ ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD := method(this, p_bufferedImag
     return 0
     0
 )
-ImageSwtRotationUtil__m_rotateImage_4__pOOOI := method(this, p_originalSwtImage, p_newSwtImage, p_gc, p_totalAngle,
+ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int := method(this, p_originalSwtImage, p_newSwtImage, p_gc, p_totalAngle,
     l_originalSwtImage := 0; l_newSwtImage := 0; l_gc := 0; l_totalAngle := 0
     l_originalSwtImage = p_originalSwtImage
     l_newSwtImage = p_newSwtImage
     l_gc = p_gc
     l_totalAngle = p_totalAngle
-    return jm_getRotatedImage2_4__hOOOI(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle)
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle)
     return 0
     0
 )
-ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI := method(this, p_bufferedImage, p_newSwtImage, p_gc, p_totalAngle,
+ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int := method(this, p_bufferedImage, p_newSwtImage, p_gc, p_totalAngle,
     l_bufferedImage := 0; l_newSwtImage := 0; l_gc := 0; l_totalAngle := 0
     l_bufferedImage = p_bufferedImage
     l_newSwtImage = p_newSwtImage
     l_gc = p_gc
     l_totalAngle = p_totalAngle
-    return jm_getRotatedImage2_4__hOOOI(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle)
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle)
     return 0
     0
 )
-ImageSwtRotationUtil__m_getRotatedImages_3__pOII := method(this, p_bufferedImage, p_numberOfFrames, p_totalAngle,
-    l_bufferedImage := 0; l_numberOfFrames := 0; l_totalAngle := 0; l_bufferedImageArray := 0; l_angle := 0; l_size := 0; l_index := 0; jfirst_N76485 := 0
+ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int := method(this, p_bufferedImage, p_numberOfFrames, p_totalAngle,
+    l_bufferedImage := 0; l_numberOfFrames := 0; l_totalAngle := 0; l_bufferedImageArray := 0; l_angle := 0; l_size := 0; l_index := 0; jfirst_N76648 := 0
     l_bufferedImage = p_bufferedImage
     l_numberOfFrames = p_numberOfFrames
     l_totalAngle = p_totalAngle
@@ -133,13 +133,13 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII := method(this, p_bufferedImage
     l_angle = 0
     l_size = jr_alen(l_bufferedImageArray)
     l_index = 0
-    jfirst_N76485 = 1
+    jfirst_N76648 = 1
     while(true,
-        if((jfirst_N76485 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N76485 = 0
+        if((jfirst_N76648 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N76648 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_angle = ji(jr_imul(jidiv(l_totalAngle, l_size), l_index))
-        jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(this, l_bufferedImage, l_angle))
+        jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
@@ -147,8 +147,8 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII := method(this, p_bufferedImage
     return 0
     0
 )
-ImageSwtRotationUtil__m_createSpriteImage_1__pA := method(this, p_bufferedImageArray,
-    l_bufferedImageArray := 0; l_columns := 0; l_rows := 0; l_size := 0; l_firstBufferedImage := 0; l_imageData := 0; l_bufferedImage := 0; l_gc := 0; l_columnIndex := 0; l_rowIndex := 0; l_nextBufferedImage := 0; l_index := 0; jfirst_N77475 := 0
+ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA := method(this, p_bufferedImageArray,
+    l_bufferedImageArray := 0; l_columns := 0; l_rows := 0; l_size := 0; l_firstBufferedImage := 0; l_imageData := 0; l_bufferedImage := 0; l_gc := 0; l_columnIndex := 0; l_rowIndex := 0; l_nextBufferedImage := 0; l_index := 0; jfirst_N77638 := 0
     l_bufferedImageArray = p_bufferedImageArray
     l_columns = 9
     l_rows = 0
@@ -172,10 +172,10 @@ ImageSwtRotationUtil__m_createSpriteImage_1__pA := method(this, p_bufferedImageA
     l_rowIndex = 0
     l_nextBufferedImage = 0
     l_index = 0
-    jfirst_N77475 = 1
+    jfirst_N77638 = 1
     while(true,
-        if((jfirst_N77475 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N77475 = 0
+        if((jfirst_N77638 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N77638 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         if(if((if(jidiv(l_index, 9) != 0, 1, 0) != 0) and (if(jirem(l_index, 9) == 0, 1, 0) != 0), 1, 0) != 0,
             l_rowIndex = ji(l_rowIndex + 1)

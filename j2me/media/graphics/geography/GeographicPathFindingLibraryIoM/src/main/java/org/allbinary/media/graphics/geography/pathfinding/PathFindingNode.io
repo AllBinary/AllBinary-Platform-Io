@@ -40,7 +40,7 @@ PathFindingNode__init_2 := method(this, p_parent, p_geographicMapCellPosition,
     if(jexc != 0, return 0)
     PathFindingNode__initFields(this)
     PathFindingNode__uset_parent(this, l_parent)
-    jm_setGeographicMapCellPositionP_1__hO(this, l_geographicMapCellPosition)
+    jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
     if(jexc != 0, return 0)
     if(if(PathFindingNode__uget_geographicMapCellPosition(this) == SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(), 1, 0) != 0,
         jthrow(Exception__new_1(jr_str(jr_lit("jls_c316e1f1c9bf2236"))))
@@ -63,7 +63,7 @@ PathFindingNode__m_getParentP_0 := method(this,
     return 0
     0
 )
-PathFindingNode__m_setGeographicMapCellPositionP_1__pO := method(this, p_geographicMapCellPosition,
+PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition := method(this, p_geographicMapCellPosition,
     l_geographicMapCellPosition := 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
     PathFindingNode__uset_geographicMapCellPosition(this, l_geographicMapCellPosition)

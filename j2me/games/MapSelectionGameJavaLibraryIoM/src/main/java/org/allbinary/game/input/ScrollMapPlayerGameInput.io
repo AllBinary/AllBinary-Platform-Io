@@ -208,18 +208,18 @@ ScrollMapPlayerGameInput__m_processInputKey_1__pI := method(this, p_key,
     return 0
     0
 )
-ScrollMapPlayerGameInput__m_processInput_1__pO := method(this, p_layerManager,
-    l_layerManager := 0; l_size := 0; l_key := 0; l_index := 0; jfirst_N81940 := 0; l_gameKeyEvent := 0; l_e := 0
+ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager := method(this, p_layerManager,
+    l_layerManager := 0; l_size := 0; l_key := 0; l_index := 0; jfirst_N82018 := 0; l_gameKeyEvent := 0; l_e := 0
     l_layerManager = p_layerManager
     while(true,
         l_size = jm_size_0(ScrollMapPlayerGameInput__uget_inputList(this))
         if(jexc != 0, break)
         l_key = 0
         l_index = 0
-        jfirst_N81940 = 1
+        jfirst_N82018 = 1
         while(true,
-            if((jfirst_N81940 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N81940 = 0
+            if((jfirst_N82018 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N82018 = 0
             if((if(l_index < l_size, 1, 0) != 0) not, break)
             l_gameKeyEvent = jm_get_1__hI(ScrollMapPlayerGameInput__uget_inputList(this), l_index)
             if(jexc != 0, break)

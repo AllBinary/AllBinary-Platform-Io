@@ -50,21 +50,21 @@ CollidableUnitBehavior__new_1 := method(p_collidable,
     return this
     0
 )
-CollidableUnitBehavior__m_collideNone_2__pOO := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
+CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
     l_ownerLayer := 0; l_collidableInterfaceCompositeInterface := 0; l_rtsLayer := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
-    jm_chase_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+    jm_chase_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
     if(jexc != 0, return 0)
     l_rtsLayer = l_collidableInterfaceCompositeInterface
     if(if(jm_getType_0(l_rtsLayer) == UnitLayer__s_getStaticType_0(), 1, 0) != 0,
-        jm_collideUnit_2__hOO(this, l_ownerLayer, l_rtsLayer)
+        jm_collideUnit_2__hOO__xCollidableCompositeLayer_UnitLayer(this, l_ownerLayer, l_rtsLayer)
         if(jexc != 0, return 0)
     )
     return 0
     0
 )
-CollidableUnitBehavior__m_steer_2__pOO := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
+CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
     l_ownerLayer := 0; l_collidableInterfaceCompositeInterface := 0; l_ownerUnitLayer := 0; l_unitLayer := 0; l_angleInfo2 := 0; l_angleInfo := 0; l_angle := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
@@ -90,14 +90,14 @@ CollidableUnitBehavior__m_steer_2__pOO := method(this, p_ownerLayer, p_collidabl
     return 0
     0
 )
-CollidableUnitBehavior__m_chase_2__pOO := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
+CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer := method(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,
     l_ownerLayer := 0; l_collidableInterfaceCompositeInterface := 0; l_rtsLayer := 0; l_ownerUnitLayer := 0; l_list := 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
     l_rtsLayer = l_collidableInterfaceCompositeInterface
     if(if(jm_getType_0(l_rtsLayer) == UnitLayer__s_getStaticType_0(), 1, 0) != 0,
-        if(jnot(jm_contains_1__hO(jm_getList_0(CollidableUnitBehavior__uget_simpleSteeringVisitor(this)), l_collidableInterfaceCompositeInterface)) != 0,
-            jm_add_1__hO(jm_getList_0(CollidableUnitBehavior__uget_simpleSteeringVisitor(this)), l_collidableInterfaceCompositeInterface)
+        if(jnot(jm_contains_1__hO__xCollidableCompositeLayer(jm_getList_0(CollidableUnitBehavior__uget_simpleSteeringVisitor(this)), l_collidableInterfaceCompositeInterface)) != 0,
+            jm_add_1__hO__xCollidableCompositeLayer(jm_getList_0(CollidableUnitBehavior__uget_simpleSteeringVisitor(this)), l_collidableInterfaceCompositeInterface)
             if(jexc != 0, return 0)
         )
         l_ownerUnitLayer = l_ownerLayer
@@ -111,7 +111,7 @@ CollidableUnitBehavior__m_chase_2__pOO := method(this, p_ownerLayer, p_collidabl
     return 0
     0
 )
-CollidableUnitBehavior__m_collideUnit_2__pOO := method(this, p_ownerLayer, p_unitLayer,
+CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLayer := method(this, p_ownerLayer, p_unitLayer,
     l_ownerLayer := 0; l_unitLayer := 0; l_ownerUnitLayer := 0; l_partialPositionList := 0; l_geographicMapCompositeInterface := 0; l_geographicMapInterface := 0; l_basicGeographicMap := 0; l_dropCellPositionHistory := 0; l_tiledLayerUtil := 0; l_tiledLayer := 0; l_diff := 0; l_x := 0; l_y := 0
     l_ownerLayer = p_ownerLayer
     l_unitLayer = p_unitLayer
@@ -131,30 +131,30 @@ CollidableUnitBehavior__m_collideUnit_2__pOO := method(this, p_ownerLayer, p_uni
     if(if((if(jm_getXP_0(l_ownerLayer) < jm_getXP_0(l_unitLayer), 1, 0) != 0) and (if(jm_getX2_0(l_ownerLayer) > jm_getXP_0(l_unitLayer), 1, 0) != 0), 1, 0) != 0,
         l_diff = ji(jm_getWidth_0(l_ownerLayer) + 1)
         if(jexc != 0, return 0)
-        jm_getAllDXY_5__hOOIIO(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this), l_basicGeographicMap, l_ownerLayer, ji(0 - l_diff), 0, l_partialPositionList)
+        jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this), l_basicGeographicMap, l_ownerLayer, ji(0 - l_diff), 0, l_partialPositionList)
         if(jexc != 0, return 0)
-        if(jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList)) != 0,
+        if(jnot(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(l_dropCellPositionHistory, l_partialPositionList)) != 0,
             l_x = ji(jm_getXP_0(l_unitLayer) - l_diff)
             if(jexc != 0, return 0)
             l_y = jm_getYP_0(l_ownerLayer)
             if(jexc != 0, return 0)
-            l_x = jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_ownerLayer))
+            l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_ownerLayer))
             if(jexc != 0, return 0)
-            l_y = jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_ownerLayer))
+            l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_ownerLayer))
             if(jexc != 0, return 0)
             jm_setPosition_3__hIII(l_ownerLayer, l_x, l_y, jm_getZP_0(l_ownerLayer))
             if(jexc != 0, return 0)
         )
-        jm_getAllDXY_5__hOOIIO(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this), l_basicGeographicMap, l_unitLayer, l_diff, 0, l_partialPositionList)
+        jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this), l_basicGeographicMap, l_unitLayer, l_diff, 0, l_partialPositionList)
         if(jexc != 0, return 0)
-        if(jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList)) != 0,
+        if(jnot(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(l_dropCellPositionHistory, l_partialPositionList)) != 0,
             l_x = ji(jm_getXP_0(l_unitLayer) + l_diff)
             if(jexc != 0, return 0)
             l_y = jm_getYP_0(l_unitLayer)
             if(jexc != 0, return 0)
-            l_x = jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_unitLayer))
+            l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_unitLayer))
             if(jexc != 0, return 0)
-            l_y = jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_unitLayer))
+            l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_unitLayer))
             if(jexc != 0, return 0)
             jm_setPosition_3__hIII(l_unitLayer, l_x, l_y, jm_getZP_0(l_unitLayer))
             if(jexc != 0, return 0)
@@ -163,30 +163,30 @@ CollidableUnitBehavior__m_collideUnit_2__pOO := method(this, p_ownerLayer, p_uni
     if(if((if(jm_getYP_0(l_ownerLayer) < jm_getYP_0(l_unitLayer), 1, 0) != 0) and (if(jm_getY2_0(l_ownerLayer) > jm_getYP_0(l_unitLayer), 1, 0) != 0), 1, 0) != 0,
         l_diff = ji(jm_getHeight_0(l_ownerLayer) + 1)
         if(jexc != 0, return 0)
-        jm_getAllDXY_5__hOOIIO(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this), l_basicGeographicMap, l_ownerLayer, 0, ji(0 - l_diff), l_partialPositionList)
+        jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this), l_basicGeographicMap, l_ownerLayer, 0, ji(0 - l_diff), l_partialPositionList)
         if(jexc != 0, return 0)
-        if(jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList)) != 0,
+        if(jnot(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(l_dropCellPositionHistory, l_partialPositionList)) != 0,
             l_x = jm_getXP_0(l_ownerLayer)
             if(jexc != 0, return 0)
             l_y = ji(jm_getYP_0(l_unitLayer) - l_diff)
             if(jexc != 0, return 0)
-            l_x = jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_ownerLayer))
+            l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_ownerLayer))
             if(jexc != 0, return 0)
-            l_y = jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_ownerLayer))
+            l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_ownerLayer))
             if(jexc != 0, return 0)
             jm_setPosition_3__hIII(l_ownerLayer, l_x, l_y, jm_getZP_0(l_ownerLayer))
             if(jexc != 0, return 0)
         )
-        jm_getAllDXY_5__hOOIIO(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this), l_basicGeographicMap, l_unitLayer, 0, l_diff, l_partialPositionList)
+        jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this), l_basicGeographicMap, l_unitLayer, 0, l_diff, l_partialPositionList)
         if(jexc != 0, return 0)
-        if(jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList)) != 0,
+        if(jnot(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(l_dropCellPositionHistory, l_partialPositionList)) != 0,
             l_x = jm_getXP_0(l_unitLayer)
             if(jexc != 0, return 0)
             l_y = ji(jm_getYP_0(l_unitLayer) + l_diff)
             if(jexc != 0, return 0)
-            l_x = jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_unitLayer))
+            l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_unitLayer))
             if(jexc != 0, return 0)
-            l_y = jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_unitLayer))
+            l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_unitLayer))
             if(jexc != 0, return 0)
             jm_setPosition_3__hIII(l_unitLayer, l_x, l_y, jm_getZP_0(l_unitLayer))
             if(jexc != 0, return 0)
@@ -195,14 +195,14 @@ CollidableUnitBehavior__m_collideUnit_2__pOO := method(this, p_ownerLayer, p_uni
     return 0
     0
 )
-// jclass SimpleSteeringVisitor extends CollidableRTSBehavior
+// jclass SimpleSteeringVisitor extends SteeringVisitor
 // jfield SimpleSteeringVisitor jouter
 // jouter SimpleSteeringVisitor CollidableUnitBehavior
 SimpleSteeringVisitor__sinit := 0
 SimpleSteeringVisitor__clinit := method(
     if(SimpleSteeringVisitor__sinit != 0, return 0)
     SimpleSteeringVisitor__sinit = 1
-    CollidableRTSBehavior__clinit()
+    SteeringVisitor__clinit()
     return 0
     0
 )
@@ -212,7 +212,7 @@ SimpleSteeringVisitor__initFields := method(this,
 )
 SimpleSteeringVisitor__init_1 := method(this, p_jouter,
     SimpleSteeringVisitor__uset_jouter(this, p_jouter)
-    CollidableRTSBehavior__init_0(this)
+    SteeringVisitor__init_0(this)
     if(jexc != 0, return 0)
     return SimpleSteeringVisitor__initFields(this)
     0
@@ -226,7 +226,7 @@ SimpleSteeringVisitor__new_1 := method(p_jouter,
     return this
     0
 )
-CollidableUnitBehavior__m_visit_1__pO := method(this, p_anyType,
+SimpleSteeringVisitor__m_visit_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0; l_logUtil := 0; l_ownerLayer := 0; l_allbinaryLayer := 0; l_clear := 0; l_e := 0; l_commonStrings := 0
     l_anyType = p_anyType
     l_logUtil = LogUtil__s_getInstance_0()
@@ -236,7 +236,7 @@ CollidableUnitBehavior__m_visit_1__pO := method(this, p_anyType,
         if(if(jm_size_0(jm_getList_0(this)) > 0, 1, 0) != 0,
             l_allbinaryLayer = jm_get_1__hI(jm_getList_0(this), 0)
             if(jexc != 0, break)
-            l_clear = jm_steer_2__hOO(this, l_ownerLayer, l_allbinaryLayer)
+            l_clear = jm_steer_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(SimpleSteeringVisitor__uget_jouter(this), l_ownerLayer, l_allbinaryLayer)
             if(jexc != 0, break)
             if(l_clear != 0,
                 jm_clear_0(jm_getList_0(this))

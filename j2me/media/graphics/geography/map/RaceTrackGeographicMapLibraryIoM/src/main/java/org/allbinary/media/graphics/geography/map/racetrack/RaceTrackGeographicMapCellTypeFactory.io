@@ -95,7 +95,7 @@ RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0 := method(this,
     return 0
     0
 )
-RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO := method(this, p_cellType,
+RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType := method(this, p_cellType,
     l_cellType := 0
     l_cellType = p_cellType
     if(if((if(l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this), 1, 0) != 0) and (if(l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE(this), 1, 0) != 0), 1, 0) != 0, return 1)

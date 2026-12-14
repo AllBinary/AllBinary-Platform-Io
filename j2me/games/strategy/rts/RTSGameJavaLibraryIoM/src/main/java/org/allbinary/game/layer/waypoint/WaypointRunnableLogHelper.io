@@ -61,13 +61,13 @@ WaypointRunnableLogHelper__s_getInstance_0 := method(
     return 0
     0
 )
-WaypointRunnableLogHelper__m_start_1__pO := method(this, p_pathFindingLayerInterface,
+WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface := method(this, p_pathFindingLayerInterface,
     l_pathFindingLayerInterface := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     return 0
     0
 )
-WaypointRunnableLogHelper__m_end_1__pO := method(this, p_pathFindingLayerInterface,
+WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface := method(this, p_pathFindingLayerInterface,
     l_pathFindingLayerInterface := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     return 0

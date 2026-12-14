@@ -42,7 +42,7 @@ GeologicalGeographicMapCellPositionFactoryInitVisitor__new_0 := method(
     return this
     0
 )
-GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO := method(this, p_tiledLayer, p_cellPosition,
+GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition := method(this, p_tiledLayer, p_cellPosition,
     l_tiledLayer := 0; l_cellPosition := 0; l_geologicalGeographicMapCellPosition := 0
     l_tiledLayer = p_tiledLayer
     l_cellPosition = p_cellPosition

@@ -61,7 +61,7 @@ TileLayerPositionIntoViewPosition__m_getZ_0 := method(this,
     return 0
     0
 )
-TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO := method(this, p_tiledLayer,
+TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer := method(this, p_tiledLayer,
     l_tiledLayer := 0
     l_tiledLayer = p_tiledLayer
     TileLayerPositionIntoViewPosition__uset_tiledLayer(this, l_tiledLayer)

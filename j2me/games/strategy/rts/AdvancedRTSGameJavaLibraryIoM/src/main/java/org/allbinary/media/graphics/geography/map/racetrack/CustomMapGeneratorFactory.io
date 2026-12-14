@@ -42,7 +42,7 @@ CustomMapGeneratorFactory__new_0 := method(
     return this
     0
 )
-CustomMapGeneratorFactory__m_create_1__pO := method(this, p_raceTrackGeographicMap,
+CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap := method(this, p_raceTrackGeographicMap,
     l_raceTrackGeographicMap := 0
     l_raceTrackGeographicMap = p_raceTrackGeographicMap
     return CustomMapGenerator__new_1(l_raceTrackGeographicMap)

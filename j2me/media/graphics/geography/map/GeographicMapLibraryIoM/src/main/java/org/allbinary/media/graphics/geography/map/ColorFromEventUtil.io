@@ -66,7 +66,7 @@ ColorFromEventUtil__s_getInstance_0 := method(
     return 0
     0
 )
-ColorFromEventUtil__m_getForegroundColor_1__pO := method(this, p_gameCanvasInterface,
+ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas := method(this, p_gameCanvasInterface,
     l_gameCanvasInterface := 0; l_color := 0; l_geographicMapCompositeInterface := 0; l_geographicMapInterface := 0; l_foregroundBasicColor := 0
     l_gameCanvasInterface = p_gameCanvasInterface
     l_color = ColorFromEventUtil__uget_YELLOW(this)

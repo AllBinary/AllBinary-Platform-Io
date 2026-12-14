@@ -61,21 +61,21 @@ WaypointLogHelper__s_getInstance_0 := method(
     return 0
     0
 )
-WaypointLogHelper__m_onWaypointEvent_2__pOO := method(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer,
+WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface := method(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer,
     l_associatedAdvancedRTSGameLayer := 0; l_advancedRTSGameLayer := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_advancedRTSGameLayer = p_advancedRTSGameLayer
     return 0
     0
 )
-WaypointLogHelper__m_addWaypointFromBuilding_2__pOO := method(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer,
+WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface := method(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer,
     l_associatedAdvancedRTSGameLayer := 0; l_advancedRTSGameLayer := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_advancedRTSGameLayer = p_advancedRTSGameLayer
     return 0
     0
 )
-WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO := method(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer, p_list,
+WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList := method(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer, p_list,
     l_associatedAdvancedRTSGameLayer := 0; l_advancedRTSGameLayer := 0; l_list := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_advancedRTSGameLayer = p_advancedRTSGameLayer
@@ -83,7 +83,7 @@ WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO := method(this, p_assoc
     return 0
     0
 )
-WaypointLogHelper__m_insertWaypoint_4__pOIOS := method(this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName,
+WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String := method(this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName,
     l_associatedAdvancedRTSGameLayer := 0; l_index := 0; l_rtsLayer := 0; l_waypointName := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_index = p_index
@@ -92,7 +92,7 @@ WaypointLogHelper__m_insertWaypoint_4__pOIOS := method(this, p_associatedAdvance
     return 0
     0
 )
-WaypointLogHelper__m_insertWaypointList_5__pOIOSO := method(this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName, p_list,
+WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList := method(this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName, p_list,
     l_associatedAdvancedRTSGameLayer := 0; l_index := 0; l_rtsLayer := 0; l_waypointName := 0; l_list := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_index = p_index
@@ -102,33 +102,33 @@ WaypointLogHelper__m_insertWaypointList_5__pOIOSO := method(this, p_associatedAd
     return 0
     0
 )
-WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO := method(this, p_associatedAdvancedRTSGameLayer, p_pathsList,
+WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList := method(this, p_associatedAdvancedRTSGameLayer, p_pathsList,
     l_associatedAdvancedRTSGameLayer := 0; l_pathsList := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_pathsList = p_pathsList
     return 0
     0
 )
-WaypointLogHelper__m_moveAwayFromBuilding_1__pO := method(this, p_associatedAdvancedRTSGameLayer,
+WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface := method(this, p_associatedAdvancedRTSGameLayer,
     l_associatedAdvancedRTSGameLayer := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     return 0
     0
 )
-WaypointLogHelper__m_needToMove_2__pOO := method(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior,
+WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase := method(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior,
     l_associatedAdvancedRTSGameLayer := 0; l_unitWaypointBehavior := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior = p_unitWaypointBehavior
     return 0
     0
 )
-WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO := method(this, p_associatedAdvancedRTSGameLayer,
+WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface := method(this, p_associatedAdvancedRTSGameLayer,
     l_associatedAdvancedRTSGameLayer := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     return 0
     0
 )
-WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO := method(this, p_associatedAdvancedRTSGameLayer, p_existingCurrentPathGeographicMapCellPosition, p_currentPathGeographicMapCellPosition,
+WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition := method(this, p_associatedAdvancedRTSGameLayer, p_existingCurrentPathGeographicMapCellPosition, p_currentPathGeographicMapCellPosition,
     l_associatedAdvancedRTSGameLayer := 0; l_existingCurrentPathGeographicMapCellPosition := 0; l_currentPathGeographicMapCellPosition := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_existingCurrentPathGeographicMapCellPosition = p_existingCurrentPathGeographicMapCellPosition
@@ -136,7 +136,7 @@ WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO := method(t
     return 0
     0
 )
-WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO := method(this, p_associatedAdvancedRTSGameLayer, p_existingNextUnvisitedPathGeographicMapCellPosition, p_nextUnvisitedPathGeographicMapCellPosition,
+WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition := method(this, p_associatedAdvancedRTSGameLayer, p_existingNextUnvisitedPathGeographicMapCellPosition, p_nextUnvisitedPathGeographicMapCellPosition,
     l_associatedAdvancedRTSGameLayer := 0; l_existingNextUnvisitedPathGeographicMapCellPosition := 0; l_nextUnvisitedPathGeographicMapCellPosition := 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_existingNextUnvisitedPathGeographicMapCellPosition = p_existingNextUnvisitedPathGeographicMapCellPosition

@@ -76,7 +76,7 @@ DisplayPointScalar__m_processY_1__pI := method(this, p_value,
     return 0
     0
 )
-DisplayPointScalar__m_process_1__pO := method(this, p_point,
+DisplayPointScalar__m_process_1__pO__xGPoint := method(this, p_point,
     l_point := 0
     l_point = p_point
     return l_point

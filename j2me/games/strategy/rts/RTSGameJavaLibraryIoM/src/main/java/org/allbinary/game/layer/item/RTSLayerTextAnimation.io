@@ -53,7 +53,7 @@ RTSLayerTextAnimation__new_2 := method(p_text, p_image,
     return this
     0
 )
-RTSLayerTextAnimation__m_updateMeasurement_1__pO := method(this, p_graphics,
+RTSLayerTextAnimation__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -65,14 +65,14 @@ RTSLayerTextAnimation__m_updateMeasurement_1__pO := method(this, p_graphics,
     return 0
     0
 )
-RTSLayerTextAnimation__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+RTSLayerTextAnimation__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0; l_adjustedCostY := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(RTSLayerTextAnimation__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(RTSLayerTextAnimation__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
-    Animation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    Animation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if(jexc != 0, return 0)
     l_adjustedCostY = ji(jm_getHeight_0(RTSLayerTextAnimation__uget_image(this)) - RTSLayerTextAnimation__uget_fontHeight(this))
     if(jexc != 0, return 0)

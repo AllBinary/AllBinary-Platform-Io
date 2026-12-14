@@ -49,7 +49,7 @@ PreGameScrollSelectionForm__new_5 := method(p_title, p_items, p_formPaintableFac
     return this
     0
 )
-PreGameScrollSelectionForm__m_init_1__pO := method(this, p_rectangle,
+PreGameScrollSelectionForm__m_init_1__pO__xRectangle := method(this, p_rectangle,
     l_rectangle := 0
     l_rectangle = p_rectangle
     ScrollCurrentSelectionForm__m_init_2__hOU(this, l_rectangle, jgetf_TEMP_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()))

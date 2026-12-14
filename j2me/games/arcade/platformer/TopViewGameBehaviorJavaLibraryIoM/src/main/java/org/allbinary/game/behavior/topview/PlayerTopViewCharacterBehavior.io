@@ -45,7 +45,7 @@ PlayerTopViewCharacterBehavior__new_0 := method(
     return this
     0
 )
-PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO := method(this, p_layer, p_direction, p_x, p_y, p_geographicMapInterfaceArray, p_geographicMapCellPosition,
+PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition := method(this, p_layer, p_direction, p_x, p_y, p_geographicMapInterfaceArray, p_geographicMapCellPosition,
     l_layer := 0; l_direction := 0; l_x := 0; l_y := 0; l_geographicMapInterfaceArray := 0; l_geographicMapCellPosition := 0
     l_layer = p_layer
     l_direction = p_direction
@@ -53,12 +53,12 @@ PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO := method(this, p_laye
     l_y = p_y
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer))
+    jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO__xAllBinaryLayer(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer))
     if(jexc != 0, return 0)
     return 0
     0
 )
-PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII := method(this, p_layer, p_geographicMapInterfaceArray, p_x, p_y,
+PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int := method(this, p_layer, p_geographicMapInterfaceArray, p_x, p_y,
     l_layer := 0; l_geographicMapInterfaceArray := 0; l_x := 0; l_y := 0; l_basicGeographicMapUtil := 0
     l_layer = p_layer
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
@@ -71,7 +71,7 @@ PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII := method(this, p_layer, 
     return 0
     0
 )
-PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII := method(this, p_layer, p_ax, p_ay,
+PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII__xAllBinaryLayer_int_int := method(this, p_layer, p_ax, p_ay,
     l_layer := 0; l_ax := 0; l_ay := 0
     l_layer = p_layer
     l_ax = p_ax
@@ -79,7 +79,7 @@ PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII := method(this, p_layer
     return 0
     0
 )
-PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII := method(this, p_terrainTiledLayer, p_x, p_y,
+PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTiledLayer_int_int := method(this, p_terrainTiledLayer, p_x, p_y,
     l_terrainTiledLayer := 0; l_x := 0; l_y := 0
     l_terrainTiledLayer = p_terrainTiledLayer
     l_x = p_x

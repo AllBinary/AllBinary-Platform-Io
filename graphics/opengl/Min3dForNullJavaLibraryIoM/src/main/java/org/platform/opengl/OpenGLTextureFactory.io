@@ -51,7 +51,7 @@ OpenGLTextureFactory__new_0 := method(
     return this
     0
 )
-OpenGLTextureFactory__m_load_6__pOIIOIZ := method(this, p_gl, p_target, p_level, p_image, p_border, p_flip,
+OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean := method(this, p_gl, p_target, p_level, p_image, p_border, p_flip,
     l_gl := 0; l_target := 0; l_level := 0; l_image := 0; l_border := 0; l_flip := 0
     l_gl = p_gl
     l_target = p_target

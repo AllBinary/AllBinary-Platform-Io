@@ -58,7 +58,7 @@ GeographicPathFinderBase__new_0 := method(
     return this
     0
 )
-GeographicPathFinderBase__m_searchTotalPath_3__pOOI := method(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths,
+GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int := method(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths,
     l_startPathFindingNodeList := 0; l_endPathFindingNodeList := 0; l_totalPaths := 0
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
@@ -68,7 +68,7 @@ GeographicPathFinderBase__m_searchTotalPath_3__pOOI := method(this, p_startPathF
     return 0
     0
 )
-GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO := method(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState,
+GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState := method(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState,
     l_startPathFindingNodeList := 0; l_endPathFindingNodeList := 0; l_totalPaths := 0; l_multipassState := 0
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList

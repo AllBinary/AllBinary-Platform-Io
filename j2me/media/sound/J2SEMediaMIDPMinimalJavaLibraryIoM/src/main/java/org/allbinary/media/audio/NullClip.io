@@ -55,7 +55,7 @@ NullClip__new_0 := method(
     return this
     0
 )
-NullClip__m_open_4__pOAII := method(this, p_format, p_data, p_offset, p_bufferSize,
+NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int := method(this, p_format, p_data, p_offset, p_bufferSize,
     l_format := 0; l_data := 0; l_offset := 0; l_bufferSize := 0
     l_format = p_format
     l_data = p_data
@@ -64,7 +64,7 @@ NullClip__m_open_4__pOAII := method(this, p_format, p_data, p_offset, p_bufferSi
     return 0
     0
 )
-NullClip__m_open_1__pO := method(this, p_stream,
+NullClip__m_open_1__pO__xAudioInputStream := method(this, p_stream,
     l_stream := 0
     l_stream = p_stream
     return 0
@@ -189,27 +189,27 @@ NullClip__m_getControls_0 := method(this,
     return 0
     0
 )
-NullClip__m_isControlSupported_1__pO := method(this, p_control,
+NullClip__m_isControlSupported_1__pO__xType := method(this, p_control,
     l_control := 0
     l_control = p_control
     return 0
     return 0
     0
 )
-NullClip__m_getControl_1__pO := method(this, p_control,
+NullClip__m_getControl_1__pO__xType := method(this, p_control,
     l_control := 0
     l_control = p_control
     return NullClip__sget_NULL_CONTROL()
     return 0
     0
 )
-NullClip__m_addLineListener_1__pO := method(this, p_listener,
+NullClip__m_addLineListener_1__pO__xLineListener := method(this, p_listener,
     l_listener := 0
     l_listener = p_listener
     return 0
     0
 )
-NullClip__m_removeLineListener_1__pO := method(this, p_listener,
+NullClip__m_removeLineListener_1__pO__xLineListener := method(this, p_listener,
     l_listener := 0
     l_listener = p_listener
     return 0

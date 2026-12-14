@@ -52,10 +52,10 @@ TechRTSFormInput__new_1 := method(p_groupInterface,
     return this
     0
 )
-TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO := method(this, p_allBinaryGameLayerManager,
+TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager := method(this, p_allBinaryGameLayerManager,
     l_allBinaryGameLayerManager := 0; l_geographicMapCompositeInterface := 0; l_geographicMapInterface := 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     if(jexc != 0, return 0)
     l_geographicMapCompositeInterface = l_allBinaryGameLayerManager
     l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
@@ -65,14 +65,14 @@ TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO := method(this, p_allBina
     return 0
     0
 )
-TechRTSFormInput__m_processGameSpecific_5__pOOOOI := method(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex,
+TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int := method(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex,
     l_associatedRtsLayer := 0; l_rtsPlayerLayerInterface := 0; l_layerManager := 0; l_item := 0; l_itemIndex := 0; l_commonStrings := 0; l_stringMaker := 0; l_technologyRTSInterfaceImageItem := 0; l_rtsInterface := 0; l_cost := 0; l_capital := 0
     l_associatedRtsLayer = p_associatedRtsLayer
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_layerManager = p_layerManager
     l_item = p_item
     l_itemIndex = p_itemIndex
-    RTSFormInput__m_process_1__hO(this, l_layerManager)
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager)
     if(jexc != 0, return 0)
     l_commonStrings = CommonStrings__s_getInstance_0()
     if(jexc != 0, return 0)

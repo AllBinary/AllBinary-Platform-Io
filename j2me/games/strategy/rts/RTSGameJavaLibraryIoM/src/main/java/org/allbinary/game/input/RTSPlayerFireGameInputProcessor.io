@@ -45,11 +45,11 @@ RTSPlayerFireGameInputProcessor__new_1 := method(p_rtsPlayerGameInput,
     return this
     0
 )
-RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO := method(this, p_allbinaryLayerManager, p_gameKeyEvent,
+RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent := method(this, p_allbinaryLayerManager, p_gameKeyEvent,
     l_allbinaryLayerManager := 0; l_gameKeyEvent := 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
-    jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent)
+    jm_addForRemoval_1__hO__xGameKeyEvent(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent)
     if(jexc != 0, return 0)
     return 0
     0

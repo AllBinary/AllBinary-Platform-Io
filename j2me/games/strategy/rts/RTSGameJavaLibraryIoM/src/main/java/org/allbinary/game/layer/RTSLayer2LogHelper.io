@@ -61,52 +61,52 @@ RTSLayer2LogHelper__s_getInstance_0 := method(
     return 0
     0
 )
-RTSLayer2LogHelper__m_steeringUp_1__pO := method(this, p_pathFindingLayerInterface,
+RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface := method(this, p_pathFindingLayerInterface,
     l_pathFindingLayerInterface := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     return 0
     0
 )
-RTSLayer2LogHelper__m_steeringFireOrStop_1__pO := method(this, p_pathFindingLayerInterface,
+RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface := method(this, p_pathFindingLayerInterface,
     l_pathFindingLayerInterface := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     return 0
     0
 )
-RTSLayer2LogHelper__m_buildingAbove_1__pO := method(this, p_pathFindingLayerInterface,
+RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface := method(this, p_pathFindingLayerInterface,
     l_pathFindingLayerInterface := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     return 0
     0
 )
-RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI := method(this, p_pathFindingLayerInterface, p_angle,
+RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int := method(this, p_pathFindingLayerInterface, p_angle,
     l_pathFindingLayerInterface := 0; l_angle := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     l_angle = p_angle
     return 0
     0
 )
-RTSLayer2LogHelper__m_buildingChaseRight_2__pOI := method(this, p_pathFindingLayerInterface, p_angle,
+RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int := method(this, p_pathFindingLayerInterface, p_angle,
     l_pathFindingLayerInterface := 0; l_angle := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     l_angle = p_angle
     return 0
     0
 )
-RTSLayer2LogHelper__m_buildingDown_1__pO := method(this, p_pathFindingLayerInterface,
+RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface := method(this, p_pathFindingLayerInterface,
     l_pathFindingLayerInterface := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     return 0
     0
 )
-RTSLayer2LogHelper__m_buildingChaseDown_2__pOI := method(this, p_pathFindingLayerInterface, p_angle,
+RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int := method(this, p_pathFindingLayerInterface, p_angle,
     l_pathFindingLayerInterface := 0; l_angle := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     l_angle = p_angle
     return 0
     0
 )
-RTSLayer2LogHelper__m_buildingChaseUp_2__pOI := method(this, p_pathFindingLayerInterface, p_angle,
+RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int := method(this, p_pathFindingLayerInterface, p_angle,
     l_pathFindingLayerInterface := 0; l_angle := 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     l_angle = p_angle

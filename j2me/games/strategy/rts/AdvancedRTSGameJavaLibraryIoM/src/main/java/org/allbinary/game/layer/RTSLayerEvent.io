@@ -66,7 +66,7 @@ RTSLayerEvent__m_getRtsLayer_0 := method(this,
     return 0
     0
 )
-RTSLayerEvent__m_setRtsLayer_1__pO := method(this, p_rtsLayer,
+RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface := method(this, p_rtsLayer,
     l_rtsLayer := 0
     l_rtsLayer = p_rtsLayer
     RTSLayerEvent__uset_rtsLayer(this, l_rtsLayer)

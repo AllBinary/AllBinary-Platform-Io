@@ -54,10 +54,10 @@ MultiSelectPaintable__new_0 := method(
     return this
     0
 )
-MultiSelectPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
+MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0
     l_graphics = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if(jexc != 0, return 0)
     l_font = jm_getFont_0(l_graphics)
     if(jexc != 0, return 0)
@@ -68,8 +68,8 @@ MultiSelectPaintable__m_updateMeasurement_1__pO := method(this, p_graphics,
     return 0
     0
 )
-MultiSelectPaintable__m_update_1__pO := method(this, p_list,
-    l_list := 0; l_size := 0; l_index := 0; jfirst_N77804 := 0; l_rtsLayer := 0; l_COMMA_SEP := 0; l_stringBuffer := 0; jfirst_N78161 := 0; l_rootName := 0
+MultiSelectPaintable__m_update_1__pO__xBasicArrayList := method(this, p_list,
+    l_list := 0; l_size := 0; l_index := 0; jfirst_N77819 := 0; l_rtsLayer := 0; l_COMMA_SEP := 0; l_stringBuffer := 0; jfirst_N78176 := 0; l_rootName := 0
     l_list = p_list
     jm_clear_0(this)
     if(jexc != 0, return 0)
@@ -78,10 +78,10 @@ MultiSelectPaintable__m_update_1__pO := method(this, p_list,
     MultiSelectPaintable__uset_totalCharArray(this, jm_getCharArray_1__hI(jm_getPrimitiveLongUtil_0(this), l_size))
     if(jexc != 0, return 0)
     l_index = ji(jm_size_0(l_list) - 1)
-    jfirst_N77804 = 1
+    jfirst_N77819 = 1
     while(true,
-        if((jfirst_N77804 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N77804 = 0
+        if((jfirst_N77819 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N77819 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         l_rtsLayer = jm_get_1__hI(l_list, l_index)
         if(jexc != 0, break)
@@ -96,10 +96,10 @@ MultiSelectPaintable__m_update_1__pO := method(this, p_list,
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)
     l_index = ji(jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1)
-    jfirst_N78161 = 1
+    jfirst_N78176 = 1
     while(true,
-        if((jfirst_N78161 != 0) not, l_index = ji(l_index - 1))
-        jfirst_N78161 = 0
+        if((jfirst_N78176 != 0) not, l_index = ji(l_index - 1))
+        jfirst_N78176 = 0
         if((if(l_index >= 0, 1, 0) != 0) not, break)
         l_rootName = jm_get_1__hI(MultiSelectPaintable__uget_rootNameList(this), l_index)
         if(jexc != 0, break)
@@ -122,7 +122,7 @@ MultiSelectPaintable__m_clear_0 := method(this,
     return 0
     0
 )
-MultiSelectPaintable__m_paint_1__pO := method(this, p_graphics,
+MultiSelectPaintable__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     jm_setColor_1__hI(l_graphics, MultiSelectPaintable__uget_backgroundColor(this))

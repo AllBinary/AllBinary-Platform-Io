@@ -54,7 +54,7 @@ OpenGLLogUtil__s_getInstance_0 := method(
     return 0
     0
 )
-OpenGLLogUtil__m_logError_1__pO := method(this, p_gl,
+OpenGLLogUtil__m_logError_1__pO__xGL10 := method(this, p_gl,
     l_gl := 0; l_error := 0; l_stringBuffer := 0; l_maxTextureSize := 0
     l_gl = p_gl
     l_error = jm_glGetError_0(l_gl)
@@ -87,7 +87,7 @@ OpenGLLogUtil__m_logError_1__pO := method(this, p_gl,
     return 0
     0
 )
-OpenGLLogUtil__m_logError_2__pOO := method(this, p_gl, p_image,
+OpenGLLogUtil__m_logError_2__pOO__xGL10_Image := method(this, p_gl, p_image,
     l_gl := 0; l_image := 0; l_error := 0; l_stringBuffer := 0; l_maxTextureSize := 0
     l_gl = p_gl
     l_image = p_image

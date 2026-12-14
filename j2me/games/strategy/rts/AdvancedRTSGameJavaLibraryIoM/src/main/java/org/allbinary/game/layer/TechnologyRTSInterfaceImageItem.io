@@ -68,7 +68,7 @@ TechnologyRTSInterfaceImageItem__new_6 := method(p_label, p_img, p_layout, p_alt
     return this
     0
 )
-TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO := method(this, p_graphics,
+TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0; l_font := 0; l_fontHeight := 0; l_imageHeight := 0; l_image := 0
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
@@ -107,14 +107,14 @@ TechnologyRTSInterfaceImageItem__m_update_0 := method(this,
     return 0
     0
 )
-TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII := method(this, p_graphics, p_x, p_y,
+TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII__xGraphics_int_int := method(this, p_graphics, p_x, p_y,
     l_graphics := 0; l_x := 0; l_y := 0; l_xa := 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics)
     if(jexc != 0, return 0)
-    ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if(jexc != 0, return 0)
     l_xa = ji(l_x + 2)
     jm_drawString_4__hSIII(l_graphics, TechnologyRTSInterfaceImageItem__uget_COST(this), l_xa, ji(l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostLabelY(this)), 0)

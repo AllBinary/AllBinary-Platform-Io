@@ -50,7 +50,7 @@ GeographicMapCellPositionEventUtil__new_1 := method(p_anyType,
     return this
     0
 )
-GeographicMapCellPositionEventUtil__m_update_1__pO := method(this, p_geographicMapCellPositionTracking,
+GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking := method(this, p_geographicMapCellPositionTracking,
     l_geographicMapCellPositionTracking := 0
     l_geographicMapCellPositionTracking = p_geographicMapCellPositionTracking
     jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
@@ -60,7 +60,7 @@ GeographicMapCellPositionEventUtil__m_update_1__pO := method(this, p_geographicM
     return 0
     0
 )
-GeographicMapCellPositionEventUtil__m_remove_1__pO := method(this, p_geographicMapCellPositionTracking,
+GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking := method(this, p_geographicMapCellPositionTracking,
     l_geographicMapCellPositionTracking := 0
     l_geographicMapCellPositionTracking = p_geographicMapCellPositionTracking
     jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))

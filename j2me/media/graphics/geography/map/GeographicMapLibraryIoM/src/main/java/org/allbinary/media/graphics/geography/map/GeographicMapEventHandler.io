@@ -65,11 +65,11 @@ GeographicMapEventHandler__new_0 := method(
     return this
     0
 )
-GeographicMapEventHandler__m_addListener_1__pO := method(this, p_gameLayer,
+GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer := method(this, p_gameLayer,
     l_gameLayer := 0
     l_gameLayer = p_gameLayer
-    if(jnot(jm_contains_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer)) != 0,
-        jm_add_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer)
+    if(jnot(jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer)) != 0,
+        jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer)
         if(jexc != 0, return 0)
     )
     return 0
@@ -83,22 +83,22 @@ GeographicMapEventHandler__m_removeAllListeners_0 := method(this,
     return 0
     0
 )
-GeographicMapEventHandler__m_removeListener_1__pO := method(this, p_eventListenerInterface,
+GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
     if(jexc != 0, return 0)
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
 GeographicMapEventHandler__m_fireEvent_0 := method(this,
-    l_index := 0; jfirst_N69961 := 0; l_gameLayer := 0; l_e := 0
+    l_index := 0; jfirst_N69976 := 0; l_gameLayer := 0; l_e := 0
     l_index = jm_size_0(GeographicMapEventHandler__uget_list(this))
-    jfirst_N69961 = 1
+    jfirst_N69976 = 1
     while(true,
-        jfirst_N69961 = 0
+        jfirst_N69976 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         while(true,
             l_gameLayer = jm_get_1__hI(GeographicMapEventHandler__uget_list(this), l_index)

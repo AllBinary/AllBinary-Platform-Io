@@ -65,11 +65,11 @@ GeographicMapCellPositionEventHandler__new_0 := method(
     return this
     0
 )
-GeographicMapCellPositionEventHandler__m_addListener_1__pO := method(this, p_miniMapLayer,
+GeographicMapCellPositionEventHandler__m_addListener_1__pO__xMiniMapLayer := method(this, p_miniMapLayer,
     l_miniMapLayer := 0
     l_miniMapLayer = p_miniMapLayer
-    if(jnot(jm_contains_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer)) != 0,
-        jm_add_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer)
+    if(jnot(jm_contains_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer)) != 0,
+        jm_add_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer)
         if(jexc != 0, return 0)
     )
     return 0
@@ -83,28 +83,28 @@ GeographicMapCellPositionEventHandler__m_removeAllListeners_0 := method(this,
     return 0
     0
 )
-GeographicMapCellPositionEventHandler__m_removeListener_1__pO := method(this, p_eventListenerInterface,
+GeographicMapCellPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface := method(this, p_eventListenerInterface,
     l_eventListenerInterface := 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(GeographicMapCellPositionEventHandler__uget_list(this), l_eventListenerInterface)
     if(jexc != 0, return 0)
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if(jexc != 0, return 0)
     return 0
     0
 )
-GeographicMapCellPositionEventHandler__m_fireEvent_1__pO := method(this, p_eventObject,
-    l_eventObject := 0; l_index := 0; jfirst_N70512 := 0; l_miniMapLayer := 0; l_e := 0
+GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
+    l_eventObject := 0; l_index := 0; jfirst_N70527 := 0; l_miniMapLayer := 0; l_e := 0
     l_eventObject = p_eventObject
     l_index = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this))
-    jfirst_N70512 = 1
+    jfirst_N70527 = 1
     while(true,
-        jfirst_N70512 = 0
+        jfirst_N70527 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         while(true,
             l_miniMapLayer = jm_get_1__hI(GeographicMapCellPositionEventHandler__uget_list(this), l_index)
             if(jexc != 0, break)
-            jm_onGeographicMapCellPositionEvent_1__hO(l_miniMapLayer, l_eventObject)
+            jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_miniMapLayer, l_eventObject)
             if(jexc != 0, break)
             break
         )
@@ -117,24 +117,24 @@ GeographicMapCellPositionEventHandler__m_fireEvent_1__pO := method(this, p_event
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0
 )
-GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO := method(this, p_eventObject,
-    l_eventObject := 0; l_list := 0; l_index := 0; jfirst_N70951 := 0; l_miniMapLayer := 0; l_e := 0; l_eventListenerInterface := 0; l_geographicMapCellPositionEventListenerInterface := 0; l_size := 0; jfirst_N71359 := 0
+GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventObject := method(this, p_eventObject,
+    l_eventObject := 0; l_list := 0; l_index := 0; jfirst_N70966 := 0; l_miniMapLayer := 0; l_e := 0; l_eventListenerInterface := 0; l_geographicMapCellPositionEventListenerInterface := 0; l_size := 0; jfirst_N71374 := 0
     l_eventObject = p_eventObject
     l_list = GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList(this)
     l_index = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this))
-    jfirst_N70951 = 1
+    jfirst_N70966 = 1
     while(true,
-        jfirst_N70951 = 0
+        jfirst_N70966 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         while(true,
             l_miniMapLayer = jm_get_1__hI(GeographicMapCellPositionEventHandler__uget_list(this), l_index)
             if(jexc != 0, break)
-            jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_miniMapLayer, l_eventObject)
+            jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_miniMapLayer, l_eventObject)
             if(jexc != 0, break)
             break
         )
@@ -152,16 +152,16 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO := method(this, p
     l_size = jm_size_0(l_list)
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N71359 = 1
+    jfirst_N71374 = 1
     while(true,
-        if((jfirst_N71359 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N71359 = 0
+        if((jfirst_N71374 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N71374 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         while(true,
             l_eventListenerInterface = jm_get_1__hI(l_list, l_index)
             if(jexc != 0, break)
             l_geographicMapCellPositionEventListenerInterface = (l_eventListenerInterface)
-            jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
+            jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
             if(jexc != 0, break)
             break
         )
@@ -177,12 +177,12 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO := method(this, p
     return 0
     0
 )
-GeographicMapCellPositionEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+GeographicMapCellPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_geographicMapCellPositionEventListenerInterface := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_geographicMapCellPositionEventListenerInterface = (l_eventListenerInterface)
-    jm_onGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
+    jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

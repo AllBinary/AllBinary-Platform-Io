@@ -65,7 +65,7 @@ AllBinaryTiledLayer__new_5 := method(p_dataId, p_width, p_height, p_cellWidth, p
     return this
     0
 )
-AllBinaryTiledLayer__m_setCells_1__pA := method(this, p_mapTwoDArray,
+AllBinaryTiledLayer__m_setCells_1__pA__xintAA := method(this, p_mapTwoDArray,
     l_mapTwoDArray := 0; l_stringBuffer := 0; l_rows := 0; l_columns := 0; l_col := 0; jfirst_N70274 := 0; l_row := 0; jfirst_N70282 := 0
     l_mapTwoDArray = p_mapTwoDArray
     l_stringBuffer = StringMaker__new_0()
@@ -113,7 +113,7 @@ AllBinaryTiledLayer__m_setCells_1__pA := method(this, p_mapTwoDArray,
     return 0
     0
 )
-AllBinaryTiledLayer__m_updateCells_3__pAII := method(this, p_mapTwoDArray, p_fromTileId, p_toTileId,
+AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int := method(this, p_mapTwoDArray, p_fromTileId, p_toTileId,
     l_mapTwoDArray := 0; l_fromTileId := 0; l_toTileId := 0; l_rows := 0; l_columns := 0; l_col := 0; jfirst_N70632 := 0; l_row := 0; jfirst_N70640 := 0
     l_mapTwoDArray = p_mapTwoDArray
     l_fromTileId = p_fromTileId
@@ -152,13 +152,13 @@ AllBinaryTiledLayer__m_getName_0 := method(this,
     return 0
     0
 )
-AllBinaryTiledLayer__m_paint_1__pO := method(this, p_graphics,
+AllBinaryTiledLayer__m_paint_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0
     0
 )
-AllBinaryTiledLayer__m_paintThreed_1__pO := method(this, p_graphics,
+AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics := method(this, p_graphics,
     l_graphics := 0
     l_graphics = p_graphics
     return 0

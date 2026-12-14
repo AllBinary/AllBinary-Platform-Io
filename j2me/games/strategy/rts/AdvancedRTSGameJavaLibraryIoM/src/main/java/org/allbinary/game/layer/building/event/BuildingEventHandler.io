@@ -62,12 +62,12 @@ BuildingEventHandler__s_getInstance_0 := method(
     return 0
     0
 )
-BuildingEventHandler__m_process_2__pOO := method(this, p_eventObject, p_eventListenerInterface,
+BuildingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface := method(this, p_eventObject, p_eventListenerInterface,
     l_eventObject := 0; l_eventListenerInterface := 0; l_buildingEventListenerInterface := 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_buildingEventListenerInterface = (l_eventListenerInterface)
-    jm_onBuildingEvent_1__hO(l_buildingEventListenerInterface, l_eventObject)
+    jm_onBuildingEvent_1__hO__xRTSLayerEvent(l_buildingEventListenerInterface, l_eventObject)
     if(jexc != 0, return 0)
     return 0
     0

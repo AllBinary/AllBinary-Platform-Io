@@ -64,14 +64,14 @@ BuildingPropertiesFactory__s_getInstance_0 := method(
     return 0
     0
 )
-BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO := method(this, p_buildingLayer,
+BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer := method(this, p_buildingLayer,
     l_buildingLayer := 0
     l_buildingLayer = p_buildingLayer
     return ji(jidiv(10000, jm_getMaxLevel_0(l_buildingLayer)) + jirem(10000, jm_getMaxLevel_0(l_buildingLayer)))
     return 0
     0
 )
-BuildingPropertiesFactory__m_getDamageFloaters_1__pO := method(this, p_buildingLayer,
+BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer := method(this, p_buildingLayer,
     l_buildingLayer := 0; l_damageFloaters := 0
     l_buildingLayer = p_buildingLayer
     l_damageFloaters = DamageFloaters__s_getInstance_0()
@@ -88,7 +88,7 @@ BuildingPropertiesFactory__m_getDamageFloaters_1__pO := method(this, p_buildingL
     return 0
     0
 )
-BuildingPropertiesFactory__m_getHealthBar_1__pO := method(this, p_buildingLayer,
+BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer := method(this, p_buildingLayer,
     l_buildingLayer := 0; l_healthBar := 0
     l_buildingLayer = p_buildingLayer
     l_healthBar = NullPaintable__s_getInstance_0()
@@ -106,7 +106,7 @@ BuildingPropertiesFactory__m_getHashtable_0 := method(this,
     return 0
     0
 )
-BuildingPropertiesFactory__m_getTrackingEvent_1__pO := method(this, p_buildingLayer,
+BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer := method(this, p_buildingLayer,
     l_buildingLayer := 0
     l_buildingLayer = p_buildingLayer
     return TrackingEvent__new_1(l_buildingLayer)
