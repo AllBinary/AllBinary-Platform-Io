@@ -76,8 +76,8 @@ PreLogUtil__s_putOE_4__pSOSO := method(p_specialMessage, p_anyType, p_functionNa
     l_exception = p_exception
     l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
     if(jexc != 0, return 0)
-    if(if(jr_classNameOf(l_anyType) != 0, 1, 0) != 0,
-        l_className = jr_newString1(jr_classNameOf(l_anyType))
+    if(if(jm_getName_0(jr_classOfObject(l_anyType)) != 0, 1, 0) != 0,
+        l_className = jr_newString1(jm_getName_0(jr_classOfObject(l_anyType)))
         if(jexc != 0, return 0)
     )
     l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)

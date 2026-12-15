@@ -62,7 +62,7 @@ DamageableBaseBehavior__s_getInstance_0 := method(
     0
 )
 DamageableBaseBehavior__m_getName_0 := method(this,
-    return jr_classNameOf(this)
+    return jm_getName_0(jr_classOfObject(this))
     return 0
     0
 )

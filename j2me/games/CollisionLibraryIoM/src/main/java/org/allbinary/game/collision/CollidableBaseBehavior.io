@@ -60,7 +60,7 @@ CollidableBaseBehavior__m_update_0 := method(this,
     0
 )
 CollidableBaseBehavior__m_getName_0 := method(this,
-    return jr_classNameOf(this)
+    return jm_getName_0(jr_classOfObject(this))
     return 0
     0
 )
@@ -82,7 +82,7 @@ CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCo
     l_ownerLayer := 0; l_allbinaryCollidableLayer := 0
     l_ownerLayer = p_ownerLayer
     l_allbinaryCollidableLayer = p_allbinaryCollidableLayer
-    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this)))))
+    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hU(jm_append_1__hU(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jm_getName_0(jr_classOfObject(this))))))
     if(jexc != 0, return 0)
     return 0
     0

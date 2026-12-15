@@ -81,7 +81,7 @@ SoftwareInformation__m_toString_0 := method(this,
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, l_VERSION)
     if(jexc != 0, return 0)
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getVersion_0(this)))
+    jm_append_1__hO(l_stringBuffer, jm_getVersion_0(this))
     if(jexc != 0, return 0)
     return jm_toString_0(l_stringBuffer)
     return 0

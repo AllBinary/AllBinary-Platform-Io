@@ -87,7 +87,7 @@ Globals__m_init_2__pOS__xClassLoader_String := method(this, p_classLoader, p_pat
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_948eb83d55e491b1")))
     if(jexc != 0, return 0)
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader))
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classOfObject(l_classLoader)))
     if(jexc != 0, return 0)
     jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings))
     if(jexc != 0, return 0)

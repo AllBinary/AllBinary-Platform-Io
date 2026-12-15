@@ -66,7 +66,7 @@ ImageCreationUtil__m_createImageWH_2__pII := method(this, p_width, p_height,
     l_width := 0; l_height := 0; l_image := 0
     l_width = p_width
     l_height = p_height
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), l_width, l_height)
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(this)), l_width, l_height)
     if(jexc != 0, return 0)
     return l_image
     return 0
@@ -78,7 +78,7 @@ ImageCreationUtil__m_createImage_4__pIIDD := method(this, p_width, p_height, p_m
     l_height = p_height
     l_maxScaleX = p_maxScaleX
     l_maxScaleY = p_maxScaleY
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), ji(jr_d2i(jr_f32(jr_f32(l_width) * l_maxScaleX)) + 1), ji(jr_d2i(jr_f32(jr_f32(l_height) * l_maxScaleY)) + 1))
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(this)), ji(jr_d2i(jr_f32(jr_f32(l_width) * l_maxScaleX)) + 1), ji(jr_d2i(jr_f32(jr_f32(l_height) * l_maxScaleY)) + 1))
     if(jexc != 0, return 0)
     return l_image
     return 0

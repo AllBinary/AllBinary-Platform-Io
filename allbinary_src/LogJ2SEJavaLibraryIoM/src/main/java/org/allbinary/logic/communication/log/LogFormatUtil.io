@@ -97,7 +97,7 @@ LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any := method(this, p_class
     l_exception = p_exception
     l_stringBuffer = jm_getF_2__hSS(this, l_className, l_functionName)
     if(jexc != 0, return 0)
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)))
+    jm_append_1__hO(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception))
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this))
     if(jexc != 0, return 0)
@@ -163,7 +163,7 @@ LogFormatUtil__m_getO_1__pO__xAny := method(this, p_exception,
         jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_STACK_TRACE(this))
         if(jexc != 0, return 0)
         if(if(l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)), 1, 0) != 0,
-            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception))
+            jm_append_1__hU(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception))
             if(jexc != 0, return 0)
         ,
             jm_append_1__hS(l_stringBuffer, jgetf_NULL_STRING(LogFormatUtil__uget_stringUtil(this)))

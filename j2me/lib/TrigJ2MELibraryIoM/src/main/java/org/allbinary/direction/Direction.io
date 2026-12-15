@@ -106,7 +106,7 @@ Direction__m_toString_0 := method(this,
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5fff04fe332a7bba")))
     if(jexc != 0, return 0)
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getOtherName_0(this)))
+    jm_append_1__hO(l_stringBuffer, jm_getOtherName_0(this))
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_06241f176de8f913")))
     if(jexc != 0, return 0)

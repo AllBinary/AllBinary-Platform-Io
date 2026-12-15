@@ -54,7 +54,7 @@ ArrayUtil__m_copyOf_2__pAI__xAnyA_int := method(this, p_original, p_newLength,
     l_original := 0; l_newLength := 0
     l_original = p_original
     l_newLength = p_newLength
-    return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original))
+    return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classOfObject(l_original))
     return 0
     0
 )
@@ -168,16 +168,16 @@ ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int := method(this, p_original, p_n
     0
 )
 ArrayUtil__m_reverse_1__pA__xintA := method(this, p_intArray,
-    l_intArray := 0; l_length := 0; l_temp := 0; l_size := 0; l_index := 0; jfirst_N70021 := 0
+    l_intArray := 0; l_length := 0; l_temp := 0; l_size := 0; l_index := 0; jfirst_N68923 := 0
     l_intArray = p_intArray
     l_length = ji(jr_alen(l_intArray) - 1)
     l_temp = 0
     l_size = jidiv(l_length, 2)
     l_index = 0
-    jfirst_N70021 = 1
+    jfirst_N68923 = 1
     while(true,
-        if((jfirst_N70021 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N70021 = 0
+        if((jfirst_N68923 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N68923 = 0
         if((if(l_index <= l_size, 1, 0) != 0) not, break)
         l_temp = jr_aget(l_intArray, l_index)
         if(jexc != 0, break)
@@ -191,7 +191,7 @@ ArrayUtil__m_reverse_1__pA__xintA := method(this, p_intArray,
     0
 )
 ArrayUtil__m_flip_3__pAII__xintA_int_int := method(this, p_intArray, p_width, p_height,
-    l_intArray := 0; l_width := 0; l_height := 0; l_length := 0; l_temp := 0; l_index := 0; l_rowIndex := 0; l_y := 0; jfirst_N70424 := 0; l_x := 0; jfirst_N70432 := 0
+    l_intArray := 0; l_width := 0; l_height := 0; l_length := 0; l_temp := 0; l_index := 0; l_rowIndex := 0; l_y := 0; jfirst_N69326 := 0; l_x := 0; jfirst_N69334 := 0
     l_intArray = p_intArray
     l_width = p_width
     l_height = p_height
@@ -200,16 +200,16 @@ ArrayUtil__m_flip_3__pAII__xintA_int_int := method(this, p_intArray, p_width, p_
     l_index = 0
     l_rowIndex = 0
     l_y = 0
-    jfirst_N70424 = 1
+    jfirst_N69326 = 1
     while(true,
-        if((jfirst_N70424 != 0) not, l_y = ji(l_y + 1))
-        jfirst_N70424 = 0
+        if((jfirst_N69326 != 0) not, l_y = ji(l_y + 1))
+        jfirst_N69326 = 0
         if((if(l_y <= jidiv(l_length, 2), 1, 0) != 0) not, break)
         l_x = 0
-        jfirst_N70432 = 1
+        jfirst_N69334 = 1
         while(true,
-            if((jfirst_N70432 != 0) not, l_x = ji(l_x + 1))
-            jfirst_N70432 = 0
+            if((jfirst_N69334 != 0) not, l_x = ji(l_x + 1))
+            jfirst_N69334 = 0
             if((if(l_x < l_width, 1, 0) != 0) not, break)
             l_rowIndex = (ji(jr_imul(ji(l_length - l_y), l_width)))
             l_index = ji(l_x + (ji(jr_imul(l_y, l_width))))
@@ -227,7 +227,7 @@ ArrayUtil__m_flip_3__pAII__xintA_int_int := method(this, p_intArray, p_width, p_
     0
 )
 ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA := method(this, p_twoDimensionalIntArray,
-    l_twoDimensionalIntArray := 0; l_stringBuffer := 0; l_commonSeps := 0; l_endIndex := 0; l_endIndex2 := 0; l_index := 0; jfirst_N71144 := 0; l_index2 := 0; jfirst_N71191 := 0
+    l_twoDimensionalIntArray := 0; l_stringBuffer := 0; l_commonSeps := 0; l_endIndex := 0; l_endIndex2 := 0; l_index := 0; jfirst_N70046 := 0; l_index2 := 0; jfirst_N70093 := 0
     l_twoDimensionalIntArray = p_twoDimensionalIntArray
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)
@@ -237,18 +237,18 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA := method(this, p_twoD
     l_endIndex2 = jr_alen(jr_aget(l_twoDimensionalIntArray, 0))
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N71144 = 1
+    jfirst_N70046 = 1
     while(true,
-        if((jfirst_N71144 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N71144 = 0
+        if((jfirst_N70046 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N70046 = 0
         if((if(l_index < l_endIndex, 1, 0) != 0) not, break)
         jm_append_1__hS(l_stringBuffer, jgetf_BRACE_OPEN(l_commonSeps))
         if(jexc != 0, break)
         l_index2 = 0
-        jfirst_N71191 = 1
+        jfirst_N70093 = 1
         while(true,
-            if((jfirst_N71191 != 0) not, l_index2 = ji(l_index2 + 1))
-            jfirst_N71191 = 0
+            if((jfirst_N70093 != 0) not, l_index2 = ji(l_index2 + 1))
+            jfirst_N70093 = 0
             if((if(l_index2 < l_endIndex2, 1, 0) != 0) not, break)
             jm_appendint_1__hU(l_stringBuffer, ji(jr_aget(jr_aget(l_twoDimensionalIntArray, l_index), l_index2)))
             if(jexc != 0, break)
@@ -267,17 +267,17 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA := method(this, p_twoD
     0
 )
 ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA := method(this, p_objectArray,
-    l_objectArray := 0; l_stringBuffer := 0; l_commonSeps := 0; l_index := 0; jfirst_N71693 := 0
+    l_objectArray := 0; l_stringBuffer := 0; l_commonSeps := 0; l_index := 0; jfirst_N70595 := 0
     l_objectArray = p_objectArray
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)
     l_commonSeps = CommonSeps__s_getInstance_0()
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N71693 = 1
+    jfirst_N70595 = 1
     while(true,
-        if((jfirst_N71693 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N71693 = 0
+        if((jfirst_N70595 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N70595 = 0
         if((if(l_index < jr_alen(l_objectArray), 1, 0) != 0) not, break)
         jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jr_aget(l_objectArray, l_index)))
         if(jexc != 0, break)
@@ -290,17 +290,17 @@ ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA := method(this, p_objectArray,
     0
 )
 ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA := method(this, p_byteArray,
-    l_byteArray := 0; l_stringBuffer := 0; l_commonSeps := 0; l_index := 0; jfirst_N72073 := 0
+    l_byteArray := 0; l_stringBuffer := 0; l_commonSeps := 0; l_index := 0; jfirst_N70975 := 0
     l_byteArray = p_byteArray
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)
     l_commonSeps = CommonSeps__s_getInstance_0()
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N72073 = 1
+    jfirst_N70975 = 1
     while(true,
-        if((jfirst_N72073 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N72073 = 0
+        if((jfirst_N70975 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N70975 = 0
         if((if(l_index < jr_alen(l_byteArray), 1, 0) != 0) not, break)
         jm_appendbyte_1__hI(l_stringBuffer, jr_aget(l_byteArray, l_index))
         if(jexc != 0, break)

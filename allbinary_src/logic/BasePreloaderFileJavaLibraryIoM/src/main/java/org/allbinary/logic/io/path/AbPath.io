@@ -60,12 +60,14 @@ AbPath__initFields := method(this,
     0
 )
 AbPath__s_createAbPath_0 := method(
-    l_EMPTY_STRING := 0; l_ex := 0
+    l_EMPTY_STRING := 0; jreturn_N66096 := 0; l_ex := 0
     AbPath__clinit()
     while(true,
         l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         if(jexc != 0, break)
-        return AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING)
+        jreturn_N66096 = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING)
+        if(jexc != 0, break)
+        return jreturn_N66096
         break
     )
     if((jexc != 0) and ((jr_catch(jcid_Exception)) != 0),
@@ -112,7 +114,7 @@ AbPath__new_2 := method(p_aPath, p_name,
 )
 AbPath__m_init_0 := method(this,
     AbPath__uset_schema(this, AbPath__uget_EMPTY_STRING(this))
-    jm_setPath_1__hS(this, jgetf_SEPARATOR(AbPath__uget_abPathData(this)))
+    jm_setPath_1__hU(this, jgetf_SEPARATOR(AbPath__uget_abPathData(this)))
     if(jexc != 0, return 0)
     AbPath__uset_nameP(this, AbPath__uget_EMPTY_STRING(this))
     return 0
@@ -121,7 +123,7 @@ AbPath__m_init_0 := method(this,
 AbPath__m_getSchema_1__pS := method(this, p_aPath,
     l_aPath := 0; l_beginIndex := 0
     l_aPath = p_aPath
-    l_beginIndex = jm_indexOf_1__hS(l_aPath, jgetf_COLON(AbPath__uget_commonSeps(this)))
+    l_beginIndex = jm_indexOf_1__hU(l_aPath, jgetf_COLON(AbPath__uget_commonSeps(this)))
     if(jexc != 0, return 0)
     if(if(l_beginIndex >= 0, 1, 0) != 0,
         AbPath__uset_hasSchemaP(this, 1)
@@ -147,7 +149,7 @@ AbPath__m_getPathFromPath_1__pS := method(this, p_aPath,
         l_tempPath = jm_adjustStart_1__hS(AbPath__uget_abPathUtil(this), l_tempPath)
         if(jexc != 0, return 0)
     ,
-        l_beginIndex = jm_indexOf_1__hS(l_tempPath, jgetf_COLON(AbPath__uget_commonSeps(this)))
+        l_beginIndex = jm_indexOf_1__hU(l_tempPath, jgetf_COLON(AbPath__uget_commonSeps(this)))
         if(jexc != 0, return 0)
         if(if(l_beginIndex >= 0, 1, 0) != 0,
             l_beginIndex = ji(l_beginIndex + 1)
@@ -190,7 +192,7 @@ AbPath__m_toString_0 := method(this,
         jm_append_1__hS(l_stringBuffer, AbPath__sget_NETWORK_SEP())
         if(jexc != 0, return 0)
     )
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getPath_0(this)))
+    jm_append_1__hO(l_stringBuffer, jm_getPath_0(this))
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, AbPath__uget_nameP(this))
     if(jexc != 0, return 0)
@@ -207,9 +209,9 @@ AbPath__m_toFileSystemString_0 := method(this,
         if(jexc != 0, return 0)
         jm_append_1__hS(l_stringBuffer, AbPath__uget_schema(this))
         if(jexc != 0, return 0)
-        jm_append_1__hS(l_stringBuffer, jgetf_COLON(AbPath__uget_commonSeps(this)))
+        jm_append_1__hU(l_stringBuffer, jgetf_COLON(AbPath__uget_commonSeps(this)))
         if(jexc != 0, return 0)
-        jm_append_1__hS(l_stringBuffer, jgetf_PATH_START(l_filePathData))
+        jm_append_1__hU(l_stringBuffer, jgetf_PATH_START(l_filePathData))
         if(jexc != 0, return 0)
         jm_append_1__hS(l_stringBuffer, FilePathUtil__s_adjust_1__hO(jm_getPath_0(this)))
         if(jexc != 0, return 0)

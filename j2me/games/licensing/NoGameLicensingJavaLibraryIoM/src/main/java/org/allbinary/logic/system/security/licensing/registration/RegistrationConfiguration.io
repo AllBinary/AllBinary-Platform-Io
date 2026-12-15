@@ -76,7 +76,7 @@ RegistrationConfiguration__m_write_0 := method(this,
     0
 )
 RegistrationConfiguration__m_toString_0 := method(this,
-    return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3b63dd50e795ef73"))), jr_strOf(jm_getRegistrationCode_0(this))))
+    return jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3b63dd50e795ef73"))), jm_getRegistrationCode_0(this)))
     return 0
     0
 )

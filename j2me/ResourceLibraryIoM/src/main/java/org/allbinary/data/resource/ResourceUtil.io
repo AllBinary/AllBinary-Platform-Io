@@ -90,7 +90,7 @@ ResourceUtil__m_setLoadingPaths_2__pSS := method(this, p_path, p_ext,
 ResourceUtil__m_setClassLoader_1__pO__xClassLoader := method(this, p_classLoader,
     l_classLoader := 0
     l_classLoader = p_classLoader
-    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_02a9d31d4de8db95"))), jr_classNameOf(l_classLoader))), this, jr_str(jr_lit("jls_205946cd36297f78")))
+    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_02a9d31d4de8db95"))), jm_getName_0(jr_classOfObject(l_classLoader)))), this, jr_str(jr_lit("jls_205946cd36297f78")))
     if(jexc != 0, return 0)
     ResourceUtil__sset_classLoader(l_classLoader)
     return 0
@@ -123,7 +123,7 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI := method(this, p_resource, p_
     if(jexc != 0, return 0)
     l_resourcePath = jm_substring_1__hI(l_resource, ji(l_index + l_startIndex))
     if(jexc != 0, return 0)
-    l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+    l_inputStream = jm_getResourceAsStream_1__hS(jr_classOfObject(l_resource), l_resourcePath)
     if(jexc != 0, return 0)
     if(if(l_inputStream != 0, 1, 0) != 0, return l_inputStream)
     l_classLoader = ResourceUtil__sget_classLoader()

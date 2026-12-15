@@ -90,8 +90,8 @@ LogUtil__m_putF_3__pSOS__xString_Any_String := method(this, p_specialMessage, p_
     l_functionName = p_functionName
     l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
     if(jexc != 0, return 0)
-    if(if(jr_classNameOf(l_anyType) != 0, 1, 0) != 0,
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
+    if(if(jm_getName_0(jr_classOfObject(l_anyType)) != 0, 1, 0) != 0,
+        l_className = jr_newString1(jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
         if(jexc != 0, return 0)
     )
     l_message = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage)
@@ -125,12 +125,12 @@ LogUtil__m_put_4__pSOSO__xString_Any_String_Any := method(this, p_specialMessage
     l_exception = p_exception
     l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
     if(jexc != 0, return 0)
-    if(if(jr_classNameOf(l_anyType) != 0, 1, 0) != 0,
+    if(if(jm_getName_0(jr_classOfObject(l_anyType)) != 0, 1, 0) != 0,
         l_hashCodeValue = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)
         if(jexc != 0, return 0)
         l_hexString = Integer__s_toHexString_1__hI(l_hashCodeValue)
         if(jexc != 0, return 0)
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)))
+        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)))
         if(jexc != 0, return 0)
     )
     l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)

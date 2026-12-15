@@ -79,7 +79,7 @@ Log__m_toString_0 := method(this,
     l_className := 0; l_clazz := 0
     l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
     if(jexc != 0, return 0)
-    l_clazz = jr_classNameOf(Log__uget_anyType(this))
+    l_clazz = jr_classOfObject(Log__uget_anyType(this))
     if(jexc != 0, return 0)
     if(if(jm_getName_0(l_clazz) != 0, 1, 0) != 0,
         l_className = jm_getName_0(l_clazz)

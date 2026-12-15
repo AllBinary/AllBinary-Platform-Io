@@ -53,7 +53,7 @@ BasicInputMappingHelpPaintable__new_2 := method(p_gameInputMappingArray, p_basic
     0
 )
 BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input := method(this, p_selectedGameKey, p_selectedInput,
-    l_selectedGameKey := 0; l_selectedInput := 0; l_gameKeyMapping := 0; l_EQUAL := 0; l_stringMaker := 0; l_size := 0; l_keyInfo := 0; l_gameInputMapping := 0; l_gameKey := 0; l_list := 0; l_index := 0; jfirst_N69665 := 0
+    l_selectedGameKey := 0; l_selectedInput := 0; l_gameKeyMapping := 0; l_EQUAL := 0; l_stringMaker := 0; l_size := 0; l_keyInfo := 0; l_gameInputMapping := 0; l_gameKey := 0; l_list := 0; l_index := 0; jfirst_N66671 := 0
     l_selectedGameKey = p_selectedGameKey
     l_selectedInput = p_selectedInput
     l_gameKeyMapping = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
@@ -68,10 +68,10 @@ BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input := method(this, 
     l_gameKey = 0
     l_list = 0
     l_index = 0
-    jfirst_N69665 = 1
+    jfirst_N66671 = 1
     while(true,
-        if((jfirst_N69665 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N69665 = 0
+        if((jfirst_N66671 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N66671 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_gameInputMapping = jr_aget(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index)
         if(jexc != 0, break)
@@ -81,17 +81,17 @@ BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input := method(this, 
         if(jexc != 0, break)
         jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
         if(jexc != 0, break)
-        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))))
+        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this, l_list))))
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
-    HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
+    HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo)
     if(jexc != 0, return 0)
     return 0
     0
 )
 BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList := method(this, p_keyList,
-    l_keyList := 0; l_commonSeps := 0; l_stringBuffer := 0; l_AND := 0; l_key := 0; l_size := 0; l_index := 0; jfirst_N70340 := 0
+    l_keyList := 0; l_commonSeps := 0; l_stringBuffer := 0; l_AND := 0; l_key := 0; l_size := 0; l_index := 0; jfirst_N67346 := 0
     l_keyList = p_keyList
     l_commonSeps = CommonSeps__s_getInstance_0()
     if(jexc != 0, return 0)
@@ -102,10 +102,10 @@ BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList := method(this, p_k
     l_size = jm_size_0(l_keyList)
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N70340 = 1
+    jfirst_N67346 = 1
     while(true,
-        if((jfirst_N70340 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N70340 = 0
+        if((jfirst_N67346 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N67346 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_key = jr_aget(jgetf_objectArray(l_keyList), l_index)
         if(jexc != 0, break)
@@ -113,16 +113,16 @@ BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList := method(this, p_k
         if(jexc != 0, break)
         if(if(ji(l_index + 1) < jm_size_0(l_keyList), 1, 0) != 0,
             if(if(jm_size_0(l_keyList) == 2, 1, 0) != 0,
-                jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)), l_AND)
+                jm_append_1__hS(jm_append_1__hU(l_stringBuffer, jgetf_SPACE(l_commonSeps)), l_AND)
                 if(jexc != 0, break)
             ,
                 if(if(ji(l_index + 2) == jm_size_0(l_keyList), 1, 0) != 0,
-                    jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps))
+                    jm_append_1__hU(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps))
                     if(jexc != 0, break)
                     jm_append_1__hS(l_stringBuffer, l_AND)
                     if(jexc != 0, break)
                 ,
-                    jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps))
+                    jm_append_1__hU(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps))
                     if(jexc != 0, break)
                 )
             )

@@ -124,7 +124,7 @@ BasicAI__m_getGameInput_0 := method(this,
     0
 )
 BasicAI__m_getName_0 := method(this,
-    return jr_classNameOf(this)
+    return jm_getName_0(jr_classOfObject(this))
     return 0
     0
 )
@@ -132,13 +132,13 @@ BasicAI__m_toString_0 := method(this,
     l_stringBuffer := 0
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)
-    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
+    jm_append_1__hU(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jm_getName_0(this))
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_79dbd2bf5bf0cc57")))
     if(jexc != 0, return 0)
-    jm_append_1__hS(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)))
+    jm_append_1__hU(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)))
     if(jexc != 0, return 0)
     return jm_toString_0(l_stringBuffer)
     return 0

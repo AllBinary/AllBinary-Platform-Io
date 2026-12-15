@@ -112,16 +112,16 @@ DisplayInfoSingleton__s_getInstance_0 := method(
     0
 )
 DisplayInfoSingleton__init_0 := method(this,
-    l_size := 0; l_index := 0; jfirst_N78942 := 0
+    l_size := 0; l_index := 0; jfirst_N72073 := 0
     Object__init_0(this)
     if(jexc != 0, return 0)
     DisplayInfoSingleton__initFields(this)
     l_size = jr_alen(DisplayInfoSingleton__uget_last(this))
     l_index = 0
-    jfirst_N78942 = 1
+    jfirst_N72073 = 1
     while(true,
-        if((jfirst_N78942 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N78942 = 0
+        if((jfirst_N72073 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N72073 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         jr_aset(DisplayInfoSingleton__uget_last(this), l_index, 0)
         if(jexc != 0, break)
@@ -516,7 +516,7 @@ DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker := method(this, p_str
     if(jexc != 0, return 0)
     jm_append_1__hS(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this)))
     if(jexc != 0, return 0)
-    jm_append_1(l_stringBuffer, jr_strOf(if(jm_isPortrait_0(this) != 0, DisplayInfoSingleton__uget_PORTRAIT(this), DisplayInfoSingleton__uget_LANDSCAPE(this))))
+    jm_append_1__hO(l_stringBuffer, if(jm_isPortrait_0(this) != 0, DisplayInfoSingleton__uget_PORTRAIT(this), DisplayInfoSingleton__uget_LANDSCAPE(this)))
     if(jexc != 0, return 0)
     return jm_toString_0(l_stringBuffer)
     return 0

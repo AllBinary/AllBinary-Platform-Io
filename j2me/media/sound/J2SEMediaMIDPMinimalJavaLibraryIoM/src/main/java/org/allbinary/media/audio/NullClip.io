@@ -167,7 +167,7 @@ NullClip__m_getLevel_0 := method(this,
     0
 )
 NullClip__m_getLineInfo_0 := method(this,
-    return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
+    return Info__new_2(jr_classOfObject(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
     return 0
     0
 )

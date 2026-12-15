@@ -54,7 +54,7 @@ BaseTouchInput__m_getList_0 := method(this,
     0
 )
 BaseTouchInput__m_toString_0 := method(this,
-    return jr_classNameOf(this)
+    return jm_getName_0(jr_classOfObject(this))
     return 0
     0
 )

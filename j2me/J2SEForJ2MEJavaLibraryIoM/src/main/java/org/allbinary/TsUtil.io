@@ -100,7 +100,7 @@ TsUtil__m_getRecord_2__pOI__xAny_int := method(this, p_anyType, p_recordId,
     l_data = 0
     l_data = jr_newArray(jm_getRecordSize_1__hI(l_recordStore, l_recordId))
     if(jexc != 0, return 0)
-    jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0)
+    jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0)
     if(jexc != 0, return 0)
     return if(if(jr_alen(l_data) < 1, 1, 0) != 0, jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0()), l_data)
     return 0
@@ -133,7 +133,7 @@ TsUtil__m_equalsNotstring_2__pOO__xAny_Any := method(this, p_anyType, p_object2,
 TsUtil__m_getClassClassLoader_1__pO__xAny := method(this, p_anyType,
     l_anyType := 0
     l_anyType = p_anyType
-    return jm_getClassLoader_0(jr_classNameOf(l_anyType))
+    return jm_getClassLoader_0(jr_classOfObject(l_anyType))
     return 0
     0
 )

@@ -120,14 +120,14 @@ BasicArrayList__m_removeAt_1__pI := method(this, p_index,
     0
 )
 BasicArrayList__m_remove_1__pO__xAny := method(this, p_anyType,
-    l_anyType := 0; l_index := 0; jfirst_N69308 := 0; l_numMoved := 0; jfirst_N68906 := 0
+    l_anyType := 0; l_index := 0; jfirst_N68428 := 0; l_numMoved := 0; jfirst_N68026 := 0
     l_anyType = p_anyType
     if(if(l_anyType == 0, 1, 0) != 0,
         l_index = 0
-        jfirst_N69308 = 1
+        jfirst_N68428 = 1
         while(true,
-            if((jfirst_N69308 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N69308 = 0
+            if((jfirst_N68428 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N68428 = 0
             if((if(l_index < BasicArrayList__uget_currentIndex(this), 1, 0) != 0) not, break)
             if(if(jr_aget(BasicArrayList__uget_objectArray(this), l_index) == 0, 1, 0) != 0,
                 l_numMoved = ji(ji(BasicArrayList__uget_currentIndex(this) - l_index) - 1)
@@ -143,10 +143,10 @@ BasicArrayList__m_remove_1__pO__xAny := method(this, p_anyType,
         if(jexc != 0, return 0)
     ,
         l_index = 0
-        jfirst_N68906 = 1
+        jfirst_N68026 = 1
         while(true,
-            if((jfirst_N68906 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N68906 = 0
+            if((jfirst_N68026 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N68026 = 0
             if((if(l_index < BasicArrayList__uget_currentIndex(this), 1, 0) != 0) not, break)
             if(if((if(l_anyType == jr_aget(BasicArrayList__uget_objectArray(this), l_index), 1, 0) != 0) or (jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_index)) != 0), 1, 0) != 0,
                 l_numMoved = ji(ji(BasicArrayList__uget_currentIndex(this) - l_index) - 1)
@@ -166,18 +166,18 @@ BasicArrayList__m_remove_1__pO__xAny := method(this, p_anyType,
     0
 )
 BasicArrayList__m_removeAll2_1__pO__xBasicArrayList := method(this, p_list,
-    l_list := 0; l_result := 0; l_size := 0; l_index := 0; jfirst_N69795 := 0
+    l_list := 0; l_result := 0; l_size := 0; l_index := 0; jfirst_N68915 := 0
     l_list = p_list
     l_result = 1
     l_size = jm_size_0(l_list)
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N69795 = 1
+    jfirst_N68915 = 1
     while(true,
-        if((jfirst_N69795 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N69795 = 0
+        if((jfirst_N68915 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N68915 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
-        if(jm_remove_1__hO(this, jm_get_1__hI(l_list, l_index)) != 0,
+        if(jm_remove_1__hO__xAny(this, jm_get_1__hI(l_list, l_index)) != 0,
             nil
         ,
             l_result = 0
@@ -189,16 +189,16 @@ BasicArrayList__m_removeAll2_1__pO__xBasicArrayList := method(this, p_list,
     0
 )
 BasicArrayList__m_addAll2_1__pO__xBasicArrayList := method(this, p_list,
-    l_list := 0; l_listSize := 0; l_index := 0; jfirst_N70110 := 0
+    l_list := 0; l_listSize := 0; l_index := 0; jfirst_N69230 := 0
     l_list = p_list
     jm_ensureCapacity_1__hU(this, ji(BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list)))
     if(jexc != 0, return 0)
     l_listSize = jgetf_currentIndex(l_list)
     l_index = 0
-    jfirst_N70110 = 1
+    jfirst_N69230 = 1
     while(true,
-        if((jfirst_N70110 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N70110 = 0
+        if((jfirst_N69230 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N69230 = 0
         if((if(l_index < l_listSize, 1, 0) != 0) not, break)
         jr_aset(BasicArrayList__uget_objectArray(this), ji(BasicArrayList__uset_currentIndex(this, ji(BasicArrayList__uget_currentIndex(this) + 1)) - 1), jr_aget(jgetf_objectArray(l_list), l_index))
         if(jexc != 0, break)
@@ -213,7 +213,7 @@ BasicArrayList__m_addAllList_1__pO__xBasicArrayList := method(this, p_list,
     l_list = p_list
     l_newObjectArray = jm_toArray_0(l_list)
     if(jexc != 0, return 0)
-    return jm_addAll_1__hA(this, l_newObjectArray)
+    return jm_addAll_1__hA__xAnyA(this, l_newObjectArray)
     return 0
     0
 )
@@ -254,24 +254,24 @@ BasicArrayList__m_trimToSize_0 := method(this,
     0
 )
 BasicArrayList__m_indexOf_1__pO__xAny := method(this, p_anyType,
-    l_anyType := 0; l_i := 0; jfirst_N71421 := 0; jfirst_N71272 := 0
+    l_anyType := 0; l_i := 0; jfirst_N70541 := 0; jfirst_N70392 := 0
     l_anyType = p_anyType
     if(if(l_anyType == 0, 1, 0) != 0,
         l_i = 0
-        jfirst_N71421 = 1
+        jfirst_N70541 = 1
         while(true,
-            if((jfirst_N71421 != 0) not, l_i = ji(l_i + 1))
-            jfirst_N71421 = 0
+            if((jfirst_N70541 != 0) not, l_i = ji(l_i + 1))
+            jfirst_N70541 = 0
             if((if(l_i < BasicArrayList__uget_currentIndex(this), 1, 0) != 0) not, break)
             if(if(jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0, 1, 0) != 0, return l_i)
         )
         if(jexc != 0, return 0)
     ,
         l_i = 0
-        jfirst_N71272 = 1
+        jfirst_N70392 = 1
         while(true,
-            if((jfirst_N71272 != 0) not, l_i = ji(l_i + 1))
-            jfirst_N71272 = 0
+            if((jfirst_N70392 != 0) not, l_i = ji(l_i + 1))
+            jfirst_N70392 = 0
             if((if(l_i < BasicArrayList__uget_currentIndex(this), 1, 0) != 0) not, break)
             if(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i)) != 0, return l_i)
         )
@@ -282,24 +282,24 @@ BasicArrayList__m_indexOf_1__pO__xAny := method(this, p_anyType,
     0
 )
 BasicArrayList__m_lastIndexOf_1__pO__xAny := method(this, p_anyType,
-    l_anyType := 0; l_i := 0; jfirst_N71814 := 0; jfirst_N71656 := 0
+    l_anyType := 0; l_i := 0; jfirst_N70934 := 0; jfirst_N70776 := 0
     l_anyType = p_anyType
     if(if(l_anyType == 0, 1, 0) != 0,
         l_i = ji(BasicArrayList__uget_currentIndex(this) - 1)
-        jfirst_N71814 = 1
+        jfirst_N70934 = 1
         while(true,
-            if((jfirst_N71814 != 0) not, l_i = ji(l_i - 1))
-            jfirst_N71814 = 0
+            if((jfirst_N70934 != 0) not, l_i = ji(l_i - 1))
+            jfirst_N70934 = 0
             if((if(l_i >= 0, 1, 0) != 0) not, break)
             if(if(jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0, 1, 0) != 0, return l_i)
         )
         if(jexc != 0, return 0)
     ,
         l_i = ji(BasicArrayList__uget_currentIndex(this) - 1)
-        jfirst_N71656 = 1
+        jfirst_N70776 = 1
         while(true,
-            if((jfirst_N71656 != 0) not, l_i = ji(l_i - 1))
-            jfirst_N71656 = 0
+            if((jfirst_N70776 != 0) not, l_i = ji(l_i - 1))
+            jfirst_N70776 = 0
             if((if(l_i >= 0, 1, 0) != 0) not, break)
             if(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i)) != 0, return l_i)
         )
@@ -357,12 +357,12 @@ BasicArrayList__m_set_2__pIO__xint_Any := method(this, p_index, p_element,
     0
 )
 BasicArrayList__m_clear_0 := method(this,
-    l_i := 0; jfirst_N72856 := 0
+    l_i := 0; jfirst_N71976 := 0
     l_i = 0
-    jfirst_N72856 = 1
+    jfirst_N71976 = 1
     while(true,
-        if((jfirst_N72856 != 0) not, l_i = ji(l_i + 1))
-        jfirst_N72856 = 0
+        if((jfirst_N71976 != 0) not, l_i = ji(l_i + 1))
+        jfirst_N71976 = 0
         if((if(l_i < BasicArrayList__uget_currentIndex(this), 1, 0) != 0) not, break)
         jr_aset(BasicArrayList__uget_objectArray(this), l_i, 0)
         if(jexc != 0, break)
@@ -397,7 +397,7 @@ BasicArrayList__m_toArray_0 := method(this,
 BasicArrayList__m_toArrayType_1__pA__xAnyA := method(this, p_objectArray,
     l_objectArray := 0
     l_objectArray = p_objectArray
-    if(if(jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this), 1, 0) != 0, return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classNameOf(l_objectArray)))
+    if(if(jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this), 1, 0) != 0, return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classOfObject(l_objectArray)))
     jr_arraycopy(BasicArrayList__uget_objectArray(this), 0, l_objectArray, 0, BasicArrayList__uget_currentIndex(this))
     if(jexc != 0, return 0)
     if(if(jr_alen(l_objectArray) > BasicArrayList__uget_currentIndex(this), 1, 0) != 0,
@@ -409,17 +409,17 @@ BasicArrayList__m_toArrayType_1__pA__xAnyA := method(this, p_objectArray,
     0
 )
 BasicArrayList__m_clone_0 := method(this,
-    l_size := 0; l_list := 0; l_anyType := 0; l_index := 0; jfirst_N73795 := 0
+    l_size := 0; l_list := 0; l_anyType := 0; l_index := 0; jfirst_N72915 := 0
     l_size = jm_size_0(this)
     if(jexc != 0, return 0)
     l_list = BasicArrayListS__new_1(l_size)
     if(jexc != 0, return 0)
     l_anyType = 0
     l_index = 0
-    jfirst_N73795 = 1
+    jfirst_N72915 = 1
     while(true,
-        if((jfirst_N73795 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N73795 = 0
+        if((jfirst_N72915 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N72915 = 0
         if((if(l_index < l_size, 1, 0) != 0) not, break)
         l_anyType = jr_aget(BasicArrayList__uget_objectArray(this), l_index)
         if(jexc != 0, break)
@@ -432,16 +432,16 @@ BasicArrayList__m_clone_0 := method(this,
     0
 )
 BasicArrayList__m_toString_0 := method(this,
-    l_COMMA_SEP := 0; l_stringBuffer := 0; l_index := 0; jfirst_N74097 := 0
+    l_COMMA_SEP := 0; l_stringBuffer := 0; l_index := 0; jfirst_N73217 := 0
     l_COMMA_SEP = jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())
     if(jexc != 0, return 0)
     l_stringBuffer = StringMaker__new_0()
     if(jexc != 0, return 0)
     l_index = 0
-    jfirst_N74097 = 1
+    jfirst_N73217 = 1
     while(true,
-        if((jfirst_N74097 != 0) not, l_index = ji(l_index + 1))
-        jfirst_N74097 = 0
+        if((jfirst_N73217 != 0) not, l_index = ji(l_index + 1))
+        jfirst_N73217 = 0
         if((if(l_index < BasicArrayList__uget_currentIndex(this), 1, 0) != 0) not, break)
         jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(BasicArrayList__uget_objectArray(this), l_index)))
         if(jexc != 0, break)
