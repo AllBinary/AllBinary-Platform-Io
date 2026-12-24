@@ -91,6 +91,10 @@ AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable := method(this, p_newDisplay,
     if(if(l_newDisplay != NullCanvas__sget_NULL_CANVAS(), 1, 0) != 0,
         l_title = jm_getTitle_0(l_newDisplay)
         if(jexc != 0, return 0)
+        if(if(l_title == 0, 1, 0) != 0,
+            l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+            if(jexc != 0, return 0)
+        )
         jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this))
         if(jexc != 0, return 0)
     )

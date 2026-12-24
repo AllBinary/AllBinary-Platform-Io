@@ -179,6 +179,7 @@ PlayerGameNotificationHud__m_setAndRemove_0 := method(this,
     PlayerGameNotificationHud__uset_string(this, jm_removeAt_1__hI(jgetf_stringList(PlayerGameNotificationHud__uget_gameNotification(this)), 0))
     if(jexc != 0, return 0)
     PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_setAndRemoveProcessor(this))
+    PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this))
     return 0
     0
 )
@@ -208,6 +209,7 @@ PlayerGameNotificationHud__m_setNextUnremoveable_0 := method(this,
     PlayerGameNotificationHud__uset_string(this, jr_aget(jgetf_objectArray(jgetf_stringList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index))
     if(jexc != 0, return 0)
     PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(this))
+    PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this))
     return 0
     0
 )

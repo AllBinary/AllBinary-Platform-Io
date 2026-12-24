@@ -17,10 +17,23 @@
 // jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 // jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 CommandCurrentSelectionForm__sinit := 0
+CommandCurrentSelectionForm__sv_BUTTON_GAP := 0
+CommandCurrentSelectionForm__sget_BUTTON_GAP := method(
+    CommandCurrentSelectionForm__clinit()
+    return CommandCurrentSelectionForm__sv_BUTTON_GAP
+    0
+)
+CommandCurrentSelectionForm__sset_BUTTON_GAP := method(v,
+    CommandCurrentSelectionForm__clinit()
+    CommandCurrentSelectionForm__sv_BUTTON_GAP = v
+    return v
+    0
+)
 CommandCurrentSelectionForm__clinit := method(
     if(CommandCurrentSelectionForm__sinit != 0, return 0)
     CommandCurrentSelectionForm__sinit = 1
     ScrollCurrentSelectionForm__clinit()
+    CommandCurrentSelectionForm__sv_BUTTON_GAP = 3
     return 0
     0
 )
@@ -29,6 +42,35 @@ CommandCurrentSelectionForm__initFields := method(this,
     if(jexc != 0, return 0)
     CommandCurrentSelectionForm__uset_unSelectedAnimationArray(this, jr_newArray(16))
     if(jexc != 0, return 0)
+    return 0
+    0
+)
+CommandCurrentSelectionForm__m_centeredLeft_1__pI := method(this, p_width,
+    l_width := 0
+    l_width = p_width
+    return jidiv(ji(jm_getMaxX_0(CommandCurrentSelectionForm__uget_rectangle(this)) - l_width), 2)
+    return 0
+    0
+)
+CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int := method(this, p_index, p_item, p_dx, p_dy,
+    l_index := 0; l_item := 0; l_dx := 0; l_dy := 0; l_buttonWidth := 0
+    l_index = p_index
+    l_item = p_item
+    l_dx = p_dx
+    l_dy = p_dy
+    l_buttonWidth = ji(ji(jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this)) - CommandCurrentSelectionForm__sget_BUTTON_GAP())
+    if(jexc != 0, return 0)
+    return ji(ji(ji(jm_centeredLeft_1__hI(this, l_buttonWidth) - l_dx) + CommandCurrentSelectionForm__uget_halfBorder(this)) + CommandCurrentSelectionForm__sget_BUTTON_GAP())
+    return 0
+    0
+)
+CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int := method(this, p_index, p_item, p_dx, p_dy,
+    l_index := 0; l_item := 0; l_dx := 0; l_dy := 0
+    l_index = p_index
+    l_item = p_item
+    l_dx = p_dx
+    l_dy = p_dy
+    return jm_centeredLeft_1__hU(this, ji(jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this)))
     return 0
     0
 )
@@ -45,7 +87,7 @@ CommandCurrentSelectionForm__init_6 := method(this, p_title, p_items, p_border, 
     CommandCurrentSelectionForm__initFields(this)
     jm_initAnimations_0(this)
     if(jexc != 0, return 0)
-    jm_addAll_1__hA(this, l_items)
+    jm_addAll_1__hA__xABCustomItemA(this, l_items)
     if(jexc != 0, return 0)
     return 0
     0
@@ -70,22 +112,22 @@ CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics := method(this
     0
 )
 CommandCurrentSelectionForm__m_initAnimations_0 := method(this,
-    l_nullAnimation := 0; l_index := 0; jfirst_N75437 := 0; jfirst_N75551 := 0
+    l_nullAnimation := 0; l_index := 0; jfirst_N78812 := 0; jfirst_N78926 := 0
     l_nullAnimation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
     if(jexc != 0, return 0)
     l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this))
-    jfirst_N75437 = 1
+    jfirst_N78812 = 1
     while(true,
-        jfirst_N75437 = 0
+        jfirst_N78812 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         jr_aset(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index, l_nullAnimation)
         if(jexc != 0, break)
     )
     if(jexc != 0, return 0)
     l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
-    jfirst_N75551 = 1
+    jfirst_N78926 = 1
     while(true,
-        jfirst_N75551 = 0
+        jfirst_N78926 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index, l_nullAnimation)
         if(jexc != 0, break)
@@ -95,12 +137,12 @@ CommandCurrentSelectionForm__m_initAnimations_0 := method(this,
     0
 )
 CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA := method(this, p_items,
-    l_items := 0; l_index := 0; jfirst_N75690 := 0
+    l_items := 0; l_index := 0; jfirst_N79065 := 0
     l_items = p_items
     l_index = jr_alen(l_items)
-    jfirst_N75690 = 1
+    jfirst_N79065 = 1
     while(true,
-        jfirst_N75690 = 0
+        jfirst_N79065 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         jm_addAt_2__hIO(this, l_index, jr_aget(l_items, l_index))
         if(jexc != 0, break)
@@ -121,7 +163,7 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem := method(this, p
     if(jexc != 0, return 0)
     l_height = jm_getMinimumHeight_0(l_item)
     if(jexc != 0, return 0)
-    l_adjustedBorder = 3
+    l_adjustedBorder = CommandCurrentSelectionForm__sget_BUTTON_GAP()
     l_offset = ji(0 - (ji(CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)))
     l_rectWidth = ji(ji(l_width + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder)
     l_rectHeight = ji(ji(l_height + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder)
@@ -144,13 +186,13 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem := method(this, p
     0
 )
 CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA := method(this, p_graphics, p_items,
-    l_graphics := 0; l_items := 0; l_index := 0; jfirst_N76875 := 0
+    l_graphics := 0; l_items := 0; l_index := 0; jfirst_N80262 := 0
     l_graphics = p_graphics
     l_items = p_items
     l_index = jr_alen(l_items)
-    jfirst_N76875 = 1
+    jfirst_N80262 = 1
     while(true,
-        jfirst_N76875 = 0
+        jfirst_N80262 = 0
         if((if((l_index = ji(l_index - 1)) >= 0, 1, 0) != 0) not, break)
         jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics)
         if(jexc != 0, break)
@@ -173,7 +215,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem := method(this
     if(jexc != 0, return 0)
     l_height = jm_getMinimumHeight_0(l_item)
     if(jexc != 0, return 0)
-    l_adjustedBorder = 3
+    l_adjustedBorder = CommandCurrentSelectionForm__sget_BUTTON_GAP()
     l_offset = ji(0 - (ji(CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)))
     l_rectWidth = ji(ji(l_width + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder)
     l_rectHeight = ji(ji(l_height + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder)

@@ -121,7 +121,7 @@ OpenGLCapabilities__m_requireInitialization_0 := method(this,
     0
 )
 OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 := method(this, p_gl,
-    l_gl := 0; l_METHOD_NAME := 0; l_features := 0; l_openGLFeatureFactory := 0; l_openGLImageSpecificFactory := 0; l_stringBuffer := 0; l_GL_SHADING_LANGUAGE_VERSION := 0; l_startIndex := 0; l_e := 0; l_commonStrings := 0; l_stringUtil := 0; l_maxTextureSizeArray := 0
+    l_gl := 0; l_METHOD_NAME := 0; l_features := 0; l_openGLFeatureFactory := 0; l_openGLImageSpecificFactory := 0; l_stringBuffer := 0; l_GL_SHADING_LANGUAGE_VERSION := 0; l_fixedES := 0; l_startIndex := 0; l_e := 0; l_commonStrings := 0; l_stringUtil := 0; l_maxTextureSizeArray := 0
     l_gl = p_gl
     l_METHOD_NAME = jr_str(jr_lit("jls_bbe89c68f33dede6"))
     while(true,
@@ -136,7 +136,9 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 := method(this, p_gl,
         OpenGLCapabilities__uset_glVersionString(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_VERSION()))
         if(jexc != 0, break)
         l_GL_SHADING_LANGUAGE_VERSION = 35724
-        OpenGLCapabilities__uset_glShaderVersionString(this, jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION))
+        l_fixedES = if((if(OpenGLCapabilities__uget_glVersionString(this) != 0, 1, 0) != 0) and ((if((if((jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit("jls_6b06db1bd591a9c7"))) != 0) or (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit("jls_06daa7297e0648d2"))) != 0), 1, 0) != 0) or (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit("jls_7195cc5e6ec559e7"))) != 0), 1, 0)) != 0), 1, 0)
+        if(jexc != 0, break)
+        OpenGLCapabilities__uset_glShaderVersionString(this, if(l_fixedES != 0, 0, jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION)))
         if(jexc != 0, break)
         if(if(OpenGLCapabilities__uget_glShaderVersionString(this) == 0, 1, 0) != 0, OpenGLCapabilities__uset_glShaderVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this))))
         while(true,
@@ -196,7 +198,23 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 := method(this, p_gl,
                 if(if(jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit("jls_6c339dfbce2c15dd"))) >= 0, 1, 0) != 0,
                     OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this))
                 ,
-                    OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this))
+                    if(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit("jls_acd9bd20c1423e52"))) != 0,
+                        OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_2_0(this))
+                    ,
+                        if(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit("jls_5912f28bb4da3412"))) != 0,
+                            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_0(this))
+                        ,
+                            if(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit("jls_685b102116c51d30"))) != 0,
+                                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_1(this))
+                            ,
+                                if(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit("jls_4bef7ca6426f95d8"))) != 0,
+                                    OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_2(this))
+                                ,
+                                    OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this))
+                                )
+                            )
+                        )
+                    )
                 )
             )
         )
@@ -250,7 +268,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 := method(this, p_gl,
         )
         l_maxTextureSizeArray = jr_newArray(1)
         if(jexc != 0, break)
-        jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
+        jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
         if(jexc != 0, break)
         OpenGLCapabilities__uset_maxTextureSize(this, jr_aget(l_maxTextureSizeArray, 0))
         if(jexc != 0, break)
@@ -354,7 +372,7 @@ OpenGLCapabilities__m_isTextureSizeValid_1__pI := method(this, p_widthAndHeight,
     0
 )
 OpenGLCapabilities__m_toString_0 := method(this,
-    l_commonSeps := 0; l_stringBuffer := 0; l_tokenizer := 0; l_list := 0; l_size := 0; l_index := 0; jfirst_N80327 := 0; l_e := 0; l_commonStrings := 0
+    l_commonSeps := 0; l_stringBuffer := 0; l_tokenizer := 0; l_list := 0; l_size := 0; l_index := 0; jfirst_N77966 := 0; l_e := 0; l_commonStrings := 0
     l_commonSeps = CommonSeps__s_getInstance_0()
     if(jexc != 0, return 0)
     l_stringBuffer = StringMaker__new_0()
@@ -405,10 +423,10 @@ OpenGLCapabilities__m_toString_0 := method(this,
         l_size = jm_size_0(l_list)
         if(jexc != 0, break)
         l_index = 0
-        jfirst_N80327 = 1
+        jfirst_N77966 = 1
         while(true,
-            if((jfirst_N80327 != 0) not, l_index = ji(l_index + 1))
-            jfirst_N80327 = 0
+            if((jfirst_N77966 != 0) not, l_index = ji(l_index + 1))
+            jfirst_N77966 = 0
             if((if(l_index < l_size, 1, 0) != 0) not, break)
             jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
             if(jexc != 0, break)
@@ -443,11 +461,18 @@ jlsc atPut("jls_d8512c5e3161a690", list(85, 110, 107))
 jlsc atPut("jls_e18f9e7875910cb5", list(71, 76, 95, 65, 82, 66, 95, 115, 104, 97, 100, 105, 110, 103, 95, 108, 97, 110, 103, 117, 97, 103, 101, 95, 49, 48, 48))
 jlsc atPut("jls_c927a73c9190b16b", list(71, 76, 95, 69, 88, 84, 95, 103, 112, 117, 95, 115, 104, 97, 100, 101, 114, 52))
 jlsc atPut("jls_bbe89c68f33dede6", list(105, 110, 105, 116, 71, 76, 67, 97, 112, 97, 98, 105, 108, 105, 116, 105, 101, 115))
+jlsc atPut("jls_6b06db1bd591a9c7", list(79, 112, 101, 110, 71, 76, 32, 69, 83, 45, 67, 77, 32, 49, 46))
+jlsc atPut("jls_06daa7297e0648d2", list(79, 112, 101, 110, 71, 76, 32, 69, 83, 45, 67, 76, 32, 49, 46))
+jlsc atPut("jls_7195cc5e6ec559e7", list(79, 112, 101, 110, 71, 76, 32, 69, 83, 32, 49, 46))
 jlsc atPut("jls_b4e38f62a7d6c1b1", list(112, 105, 120, 101, 108, 102, 108, 105, 110, 103, 101, 114))
 jlsc atPut("jls_14093f6a314f3fd6", list(80, 114, 111, 98, 97, 98, 108, 121, 32, 78, 111, 116, 32, 102, 111, 114, 32))
 jlsc atPut("jls_4b295e30ef867a43", list(80, 114, 111, 98, 97, 98, 108, 121, 32, 102, 111, 114, 32))
 jlsc atPut("jls_dabf99f263223979", list(32, 49, 46, 48))
 jlsc atPut("jls_6c339dfbce2c15dd", list(32, 49, 46, 49))
+jlsc atPut("jls_acd9bd20c1423e52", list(79, 112, 101, 110, 71, 76, 32, 69, 83, 32, 50, 46, 48))
+jlsc atPut("jls_5912f28bb4da3412", list(79, 112, 101, 110, 71, 76, 32, 69, 83, 32, 51, 46, 48))
+jlsc atPut("jls_685b102116c51d30", list(79, 112, 101, 110, 71, 76, 32, 69, 83, 32, 51, 46, 49))
+jlsc atPut("jls_4bef7ca6426f95d8", list(79, 112, 101, 110, 71, 76, 32, 69, 83, 32, 51, 46, 50))
 jlsc atPut("jls_7eb9a49f3e31ed87", list(86, 66, 79, 58, 63))
 jlsc atPut("jls_c1fcfbc1bafaf689", list(124, 124))
 jlsc atPut("jls_abf0d5bc728599a8", list(86, 66, 79, 32, 105, 109, 112, 108, 101, 109, 101, 110, 116, 97, 116, 105, 111, 110, 32, 119, 97, 115, 32, 100, 101, 116, 101, 99, 116, 101, 100, 44, 32, 98, 117, 116, 32, 100, 105, 115, 97, 98, 108, 101, 100, 32, 98, 121, 32, 100, 101, 102, 97, 117, 108, 116, 32, 102, 111, 114, 32, 65, 110, 100, 114, 111, 105, 100))
